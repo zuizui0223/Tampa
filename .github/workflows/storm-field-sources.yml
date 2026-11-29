@@ -1,0 +1,24 @@
+name: Caribbean and Back Sound storm field sources
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/247_storm_field_sources.py','.github/workflows/storm-field-sources.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl
+      - run: python analysis/247_storm_field_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: storm-field-sources
+          path: storm_field_sources/
+          retention-days: 30
