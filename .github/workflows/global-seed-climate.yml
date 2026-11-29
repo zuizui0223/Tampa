@@ -1,0 +1,35 @@
+name: Global seed dormancy and thermal seasonality
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/243_global_seed_climate.py','analysis/244_reproductive_trait_sources.py','.github/workflows/global-seed-climate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  climate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy netCDF4 rasterio scipy
+      - run: python analysis/243_global_seed_climate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-seed-climate
+          path: global_seed_climate/
+          retention-days: 30
+  traits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/244_reproductive_trait_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reproductive-trait-sources
+          path: reproductive_traits/
+          retention-days: 30
