@@ -1,0 +1,40 @@
+name: Reproductive partner access and independent source expansion
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/231_clonal_mate_access.py', 'analysis/232_reproductive_genetic_source.py', '.github/workflows/clonal-mate-access.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas scipy openpyxl
+      - name: Download original Enhalus map
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/14911175880/zip -o enhalus.zip
+          echo 'b5b116221241e9e603896a9dc99f66287f4707a313c12bf83ff7dd00487dc1f2  enhalus.zip' | sha256sum -c -
+      - run: python analysis/231_clonal_mate_access.py enhalus.zip mate.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clonal-mate-access
+          path: mate.json
+          retention-days: 30
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/232_reproductive_genetic_source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reproductive-genetic-sources
+          path: new_reproductive_sources/
+          retention-days: 30
