@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   trajectories:
     runs-on: ubuntu-latest
@@ -15,6 +16,14 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install numpy
+      - name: Download and verify both source archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15311806080/zip -o prior_long.zip
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15245435514/zip -o prior_provider.zip
+          echo 'cc73277d005777f333b72a023791c6de4a9f8afbdc1b41b4452c865e0849f602  prior_long.zip' | sha256sum -c -
+          echo '2f2834d2d247c2407e2928aec761edae1f6e90432c7edbb42d4857e153ffa58b  prior_provider.zip' | sha256sum -c -
       - run: python analysis/229_moreton_long_trajectories.py
       - uses: actions/upload-artifact@v4
         with:

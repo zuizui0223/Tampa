@@ -5,6 +5,17 @@ No fixed quadrat, causal mechanism or landscape-weighted estimate.
 import collections as C, csv, concurrent.futures as F, hashlib, io, itertools, json, math, statistics as ST, sys, urllib.request as U
 from pathlib import Path
 import numpy as np
+import zipfile
+RAW_PINS={'2004-07':'aa8927662d94d8abf8242a296cf63a4bd836a990963a1a278fc07130aee03f3c','2007-08':'03447628f7766b8646bd355eb8f67027f92c25c33dbfdb1a2526e9e7fdcf2109','2012-02':'5c5f6534df0e4d95f4e0a082668da904a296751ed4576d54109ae989f7e24f4a','2013-02':'0fea797b6bd16db62bb0618d7a0d1e9ec06be21e2bc6995f58f4b827edb5f7c9','2013-05':'ca78f636319175b2c1d3a41f2b40f03d2ce927565fd14f2fc32cb597024c4586','2014-07':'0b167ab20a21d94f8fed44213fba7094858ca590f3e6c1adef162c412432cedd','2015-06':'dcfe04a53c298b4dae17d2c7648dcf741817d4e00916d0a1afc6d67eef690a10'}
+def archived_bytes(label):
+    expected=(PIN|RAW_PINS)[label]
+    for path in ('prior_long.zip','prior_provider.zip'):
+        with zipfile.ZipFile(path) as z:
+            for info in z.infolist():
+                if info.is_dir():continue
+                b=z.read(info)
+                if hashlib.sha256(b).hexdigest()==expected:return b
+    raise ValueError('No pinned archived bytes for '+label)
 SPECS={'2004-07':'846264','2007-08':'846142','2011-06':'846143','2012-02':'846144','2012-06':'846146','2013-02':'846185','2013-05':'846186','2014-07':'846266','2015-06':'867188'}
 PIN={'2011-06':'ecd000b5b44f126a429e3e678a9e2987aa6c7e4c356903e45bb803ccb65f0cd3','2012-06':'5c894f0a0235c863e23e318cd530d617dfadad39ba619a83541c95a1987be756'}
 NAMES=['Cymodocea serrulata','Halodule uninervis','Halophila ovalis','Halophila spinulosa','Syringodium isoetifolium','Zostera muelleri']
@@ -15,7 +26,7 @@ def q(v):
 def get(item):
     label,doi=item;url='https://doi.pangaea.de/10.1594/PANGAEA.'+doi+'?format=textfile';r={'doi':doi,'url':url}
     try:
-        with U.urlopen(U.Request(url,headers={'User-Agent':'Tampa-research/1.0','Accept':'text/plain','Accept-Encoding':'identity'}),timeout=50) as f:b=f.read(30_000_001)
+        b=archived_bytes(label)
         assert len(b)<30_000_001
         sha=hashlib.sha256(b).hexdigest();r['sha256']=sha
         if label in PIN:assert sha==PIN[label], 'prior bytes drift'
@@ -28,11 +39,17 @@ def get(item):
             a=[i for i,x in enumerate(h) if x.strip().lower().startswith(p.lower())]
             assert len(a)==1,(p,a)
             return a[0]
-        ids={p:col(p) for p in ['Date/Time','Latitude','Longitude','UTM east','UTM north','UTM Zone','URL image','Seagr cov','Seagr in epiphyte cov','Seagr detritus cov','Seagr indet cov']+FIELDS+sum(PLUS,[])}
+        base=['Date/Time','Latitude','Longitude','UTM east','UTM north','UTM Zone','URL image','Seagr cov']+FIELDS
+        extra=['Seagr in epiphyte cov','Seagr detritus cov','Seagr indet cov']+sum(PLUS,[])
+        omitted=set(extra if label=='2004-07' else ['C. serrulata + algae cov','H. uninervis + algae cov'] if label=='2007-08' else [])
+        ids={p:col(p) for p in base+[k for k in extra if k not in omitted]}
+        assert all(not any(x.strip().lower().startswith(p.lower()) for x in h) for p in omitted)
+        r['not_separately_coded']=sorted(omitted)
         qc=C.Counter();groups=C.defaultdict(list);dates=C.Counter();zones=C.Counter()
         for x in rr:
             dates[x[ids['Date/Time']][:10]]+=1;zones[x[ids['UTM Zone']]]+=1
-            if not x[ids['Date/Time']].startswith(label):qc['outside_month']+=1;continue
+            date=x[ids['Date/Time']][:10]
+            if not (('2004-07-28'<=date<='2004-08-03') if label=='2004-07' else date.startswith(label)):qc['outside_campaign']+=1;continue
             u=x[ids['URL image']].strip()
             if not u:qc['missing_photo_url']+=1;continue
             groups[u].append(x)
@@ -46,7 +63,9 @@ def get(item):
                 assert x[ids['UTM Zone']]=='56J'
             except (ValueError,AssertionError):qc['coordinate_or_zone']+=1;continue
             try:
-                vals={p:float(x[ids[p]]) for p in ['Seagr cov','Seagr in epiphyte cov','Seagr detritus cov','Seagr indet cov']+FIELDS+sum(PLUS,[])}
+                vals={p:float(x[ids[p]]) for p in ['Seagr cov']+FIELDS+[k for k in extra if k not in omitted]}
+                # Not separately coded: do not impute a missing measured species. Only add categories actually available.
+                vals.update({p:0. for p in omitted})
                 assert all(math.isfinite(v) and 0<=v<=100 for v in vals.values())
             except (ValueError,AssertionError):qc['cover_missing_or_invalid']+=1;continue
             sp=np.array([vals[p]+sum(vals[k] for k in plus) for p,plus in zip(FIELDS,PLUS)])
@@ -111,7 +130,7 @@ def main():
     with F.ThreadPoolExecutor(max_workers=5) as ex:got=list(ex.map(get,SPECS.items()))
     data={k:a for k,a,r in got if r['state']=='ACQUIRED' and len(a)>=100};audit={k:r for k,a,r in got}
     panels={'all_winter_2004_2015':['2004-07','2007-08','2011-06','2012-06','2013-05','2014-07','2015-06'],'winter_2011_2014':['2011-06','2012-06','2013-05','2014-07'],'winter_2011_2015':['2011-06','2012-06','2013-05','2014-07','2015-06'],'all_2011_2015':['2011-06','2012-02','2012-06','2013-02','2013-05','2014-07','2015-06']}
-    result={'source':audit,'species':NAMES,'pairwise':{},'trajectory':{},'limits':['Observed sampled grid/subcell averages, not fixed plots or individual survival. Sampling design and observer differences (2004/2007 vs later), month differences and patchiness can alter observed cover.','No pooling across grids or years; same grid cell common support is not spatial independence. Fine support uses shared subcells and equal subcell weights, not exact photos. Thresholds chosen after previous two-year analysis; descriptive, no p-value.','All campaigns attempted; no silent dropping of missing campaign from named panel. 2015 is additional source not in original paper.']}
+    result={'source':audit,'species':NAMES,'pairwise':{},'trajectory':{},'limits':['Observed sampled grid/subcell averages, not fixed plots or individual survival. Sampling design and observer differences (2004/2007 vs later), month differences and patchiness can alter observed cover.','Early survey aggregate and species codes are not fully harmonized; no separately coded epiphyte categories were added where absent. The 2004/2007 series is descriptive only. No pooling across grids or years; same grid cell common support is not spatial independence. Fine support uses shared subcells and equal subcell weights, not exact photos. Thresholds chosen after previous two-year analysis; descriptive, no p-value.','All campaigns attempted; no silent dropping of missing campaign from named panel. 2015 is additional source not in original paper.']}
     for w,shift,fine in [(200,0,None),(200,100,None),(100,0,None),(500,0,None),(200,0,50),(200,0,25),(500,0,50)]:
         key=str((w,shift,fine));gm={k:maps(a,w,shift,fine) for k,a in data.items()}
         result['pairwise'][key]={a+'__'+b:paired([gm[a],gm[b]],3,fine) for a,b in itertools.combinations(gm,2)}
