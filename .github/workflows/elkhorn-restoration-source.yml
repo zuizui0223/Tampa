@@ -1,0 +1,24 @@
+name: Elkhorn restoration animal and plant source audit
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/239_elkhorn_restoration_source.py', '.github/workflows/elkhorn-restoration-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl
+      - run: python analysis/239_elkhorn_restoration_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: elkhorn-restoration-animal-source
+          path: elkhorn_animals/
+          retention-days: 30
