@@ -15,7 +15,9 @@ def load(path):
         raw=z.read(next(k for k in z.namelist() if k.endswith('PaustralisRIpopgeneticsRawdata.csv')))
         rd=z.read(next(k for k in z.namelist() if k.endswith('README.md')))
     assert sha(raw)==CSV and sha(rd)==README
-    print('SOURCE_README '+json.dumps(rd.decode('utf-8-sig')))
+    try:txt=rd.decode('utf-8-sig');enc='utf-8-sig'
+    except UnicodeDecodeError:txt=rd.decode('mac_roman');enc='mac_roman'
+    print('SOURCE_README '+json.dumps({'encoding':enc,'text':txt}))
     rr=list(csv.reader(io.StringIO(raw.decode('utf-8-sig'))));assert len(rr)==387
     h=rr[2];assert h[:7]==['Pop #','Sample site','Latitude (S)','Longitude (E)','Sample code','Year collected','Life stage']
     assert h[7:21]==['Locus '+k+'-'+i for k in LOCI for i in ('a','b')]
