@@ -1,0 +1,717 @@
+{
+  "run_id": 46266859479,
+  "job_id": 141358661520,
+  "artifact_id": 15312686622,
+  "artifact_digest": "sha256:190ca08757cde65d4bf8971f1863435ad598f47ecb2fa090eeb9bf909b23edbd",
+  "head_sha": "a2dda0809ac31418ddfe53383d1a38cb70c38a27",
+  "source": {
+    "rows": 6600,
+    "species_rows": {
+      "RM": 2604,
+      "ZM": 3996
+    },
+    "numeric_ZM_rows": 3989,
+    "numeric_ZM_quadrat_years": 2879,
+    "node_years_with_multiple_dates": 53,
+    "node_years": 240,
+    "source_sha256": "4e36a32e80bd9c6ae3cf5600ad4ea479de8acbd55c8cf7eb79fd029c2de01772"
+  },
+  "panels": {
+    "(5, True, False)": {
+      "windows": 90,
+      "nodes": 12,
+      "mean_equal_node": {
+        "fine": 77.44262941919192,
+        "coarse_path": 58.94757470538719,
+        "end": 17.146438341750844,
+        "fine_end": 22.149174031986533,
+        "space": 11.748895202020202,
+        "time": 48.54729587542087,
+        "cover_span": 28.2165140993266,
+        "endpoint_stable": 0.4321338383838384,
+        "full_stable": 0.3525883838383838
+      },
+      "final_fraction_of_fine": 0.2214082666142221,
+      "end_fraction_of_coarse": 0.29087606110084524,
+      "spatial_share": 0.15171095416226374,
+      "temporal_share": 0.6268807792235142,
+      "endpoint_stable_windows": 44,
+      "endpoint_stable_but_variable": 11,
+      "locations": {
+        "Duck Harbor Beach": {
+          "windows": 29,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 40.94675925925927,
+            "coarse_path": 23.19507575757575,
+            "end": 14.283038720538718,
+            "fine_end": 22.778409090909093,
+            "space": 13.123526936026934,
+            "time": 13.5401936026936,
+            "cover_span": 17.705176767676765,
+            "endpoint_stable": 0.537878787878788,
+            "full_stable": 0.452020202020202
+          },
+          "final_fraction_of_fine": 0.3488197595835109,
+          "end_fraction_of_coarse": 0.6157789209148726,
+          "spatial_share": 0.32050221246897137,
+          "temporal_share": 0.33067802794751733,
+          "endpoint_stable_windows": 13,
+          "endpoint_stable_but_variable": 3
+        },
+        "Fire Island": {
+          "windows": 24,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 0.9416035353535354,
+            "coarse_path": 0.8721590909090909,
+            "end": 0.858270202020202,
+            "fine_end": 0.858270202020202,
+            "space": 0.03472222222222221,
+            "time": 0.0486111111111111,
+            "cover_span": 0.8652146464646465,
+            "endpoint_stable": 0.9583333333333334,
+            "full_stable": 0.9583333333333334
+          },
+          "final_fraction_of_fine": 0.9114984914515588,
+          "end_fraction_of_coarse": 0.9840752804922185,
+          "spatial_share": 0.03687562856185047,
+          "temporal_share": 0.05162587998659066,
+          "endpoint_stable_windows": 23,
+          "endpoint_stable_but_variable": 0
+        },
+        "Moriches Bay": {
+          "windows": 3,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 142.44444444444446,
+            "coarse_path": 114.94444444444441,
+            "end": 29.833333333333332,
+            "fine_end": 31.222222222222225,
+            "space": 14.44444444444445,
+            "time": 98.16666666666667,
+            "cover_span": 48.11111111111111,
+            "endpoint_stable": 0,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.2094383775351014,
+          "end_fraction_of_coarse": 0.25954567423876274,
+          "spatial_share": 0.10140405616224651,
+          "temporal_share": 0.6891575663026521,
+          "endpoint_stable_windows": 0,
+          "endpoint_stable_but_variable": 0
+        },
+        "Pleasant Bay": {
+          "windows": 34,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 125.43771043771044,
+            "coarse_path": 96.77861952861952,
+            "end": 23.61111111111111,
+            "fine_end": 33.73779461279461,
+            "space": 19.392887205387204,
+            "time": 82.43371212121212,
+            "cover_span": 46.184553872053876,
+            "endpoint_stable": 0.23232323232323235,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.1882297678164005,
+          "end_fraction_of_coarse": 0.24397032346724887,
+          "spatial_share": 0.1546017313112334,
+          "temporal_share": 0.6571685008723661,
+          "endpoint_stable_windows": 8,
+          "endpoint_stable_but_variable": 8
+        }
+      },
+      "equal_location_end_fraction_coarse": 0.5258425497782757
+    },
+    "(5, True, True)": {
+      "windows": 84,
+      "nodes": 12,
+      "mean_equal_node": {
+        "fine": 77.20838594276096,
+        "coarse_path": 58.73069234006733,
+        "end": 16.933028198653197,
+        "fine_end": 21.93576388888889,
+        "space": 11.740214646464645,
+        "time": 48.5351430976431,
+        "cover_span": 28.001367845117844,
+        "endpoint_stable": 0.442550505050505,
+        "full_stable": 0.36300505050505044
+      },
+      "final_fraction_of_fine": 0.21931592005053221,
+      "end_fraction_of_coarse": 0.28831650920452584,
+      "spatial_share": 0.15205880168468158,
+      "temporal_share": 0.6286252782647861,
+      "endpoint_stable_windows": 39,
+      "endpoint_stable_but_variable": 11,
+      "locations": {
+        "Duck Harbor Beach": {
+          "windows": 29,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 40.94675925925927,
+            "coarse_path": 23.19507575757575,
+            "end": 14.283038720538718,
+            "fine_end": 22.778409090909093,
+            "space": 13.123526936026934,
+            "time": 13.5401936026936,
+            "cover_span": 17.705176767676765,
+            "endpoint_stable": 0.537878787878788,
+            "full_stable": 0.452020202020202
+          },
+          "final_fraction_of_fine": 0.3488197595835109,
+          "end_fraction_of_coarse": 0.6157789209148726,
+          "spatial_share": 0.32050221246897137,
+          "temporal_share": 0.33067802794751733,
+          "endpoint_stable_windows": 13,
+          "endpoint_stable_but_variable": 3
+        },
+        "Fire Island": {
+          "windows": 18,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 0.004629629629629629,
+            "coarse_path": 0.004629629629629629,
+            "end": 0.004629629629629629,
+            "fine_end": 0.004629629629629629,
+            "space": 0,
+            "time": 0,
+            "cover_span": 0.004629629629629629,
+            "endpoint_stable": 1,
+            "full_stable": 1
+          },
+          "final_fraction_of_fine": 1,
+          "end_fraction_of_coarse": 1,
+          "spatial_share": 0,
+          "temporal_share": 0,
+          "endpoint_stable_windows": 18,
+          "endpoint_stable_but_variable": 0
+        },
+        "Moriches Bay": {
+          "windows": 3,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 142.44444444444446,
+            "coarse_path": 114.94444444444441,
+            "end": 29.833333333333332,
+            "fine_end": 31.222222222222225,
+            "space": 14.44444444444445,
+            "time": 98.16666666666667,
+            "cover_span": 48.11111111111111,
+            "endpoint_stable": 0,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.2094383775351014,
+          "end_fraction_of_coarse": 0.25954567423876274,
+          "spatial_share": 0.10140405616224651,
+          "temporal_share": 0.6891575663026521,
+          "endpoint_stable_windows": 0,
+          "endpoint_stable_but_variable": 0
+        },
+        "Pleasant Bay": {
+          "windows": 34,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 125.43771043771044,
+            "coarse_path": 96.77861952861952,
+            "end": 23.61111111111111,
+            "fine_end": 33.73779461279461,
+            "space": 19.392887205387204,
+            "time": 82.43371212121212,
+            "cover_span": 46.184553872053876,
+            "endpoint_stable": 0.23232323232323235,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.1882297678164005,
+          "end_fraction_of_coarse": 0.24397032346724887,
+          "spatial_share": 0.1546017313112334,
+          "temporal_share": 0.6571685008723661,
+          "endpoint_stable_windows": 8,
+          "endpoint_stable_but_variable": 8
+        }
+      },
+      "equal_location_end_fraction_coarse": 0.5298237296552211
+    },
+    "(5, False, False)": {
+      "windows": 127,
+      "nodes": 15,
+      "mean_equal_node": {
+        "fine": 71.3173550986051,
+        "coarse_path": 55.183977673561,
+        "end": 18.32216109507776,
+        "fine_end": 22.811182259098928,
+        "space": 10.311199294532628,
+        "time": 42.68399470899471,
+        "cover_span": 28.967994428411092,
+        "endpoint_stable": 0.39325396825396824,
+        "full_stable": 0.2837301587301588
+      },
+      "final_fraction_of_fine": 0.256910271977208,
+      "end_fraction_of_coarse": 0.3320195800937348,
+      "spatial_share": 0.1445819082925343,
+      "temporal_share": 0.5985078197302576,
+      "endpoint_stable_windows": 54,
+      "endpoint_stable_but_variable": 18,
+      "locations": {
+        "Duck Harbor Beach": {
+          "windows": 37,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 50.03835978835979,
+            "coarse_path": 31.191578483245152,
+            "end": 21.951278659611997,
+            "fine_end": 30.25881834215168,
+            "space": 13.57716049382716,
+            "time": 14.509920634920634,
+            "cover_span": 25.130511463844798,
+            "endpoint_stable": 0.38888888888888884,
+            "full_stable": 0.31746031746031744
+          },
+          "final_fraction_of_fine": 0.43868901283847495,
+          "end_fraction_of_coarse": 0.7037565819698202,
+          "spatial_share": 0.2713350427802303,
+          "temporal_share": 0.28997594438129476,
+          "endpoint_stable_windows": 13,
+          "endpoint_stable_but_variable": 3
+        },
+        "Fire Island": {
+          "windows": 24,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 0.9416035353535354,
+            "coarse_path": 0.8721590909090909,
+            "end": 0.858270202020202,
+            "fine_end": 0.858270202020202,
+            "space": 0.03472222222222221,
+            "time": 0.0486111111111111,
+            "cover_span": 0.8652146464646465,
+            "endpoint_stable": 0.9583333333333334,
+            "full_stable": 0.9583333333333334
+          },
+          "final_fraction_of_fine": 0.9114984914515588,
+          "end_fraction_of_coarse": 0.9840752804922185,
+          "spatial_share": 0.03687562856185047,
+          "temporal_share": 0.05162587998659066,
+          "endpoint_stable_windows": 23,
+          "endpoint_stable_but_variable": 0
+        },
+        "Moriches Bay": {
+          "windows": 3,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 142.44444444444446,
+            "coarse_path": 114.94444444444441,
+            "end": 29.833333333333332,
+            "fine_end": 31.222222222222225,
+            "space": 14.44444444444445,
+            "time": 98.16666666666667,
+            "cover_span": 48.11111111111111,
+            "endpoint_stable": 0,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.2094383775351014,
+          "end_fraction_of_coarse": 0.25954567423876274,
+          "spatial_share": 0.10140405616224651,
+          "temporal_share": 0.6891575663026521,
+          "endpoint_stable_windows": 0,
+          "endpoint_stable_but_variable": 0
+        },
+        "Pleasant Bay": {
+          "windows": 42,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 127.83035714285715,
+            "coarse_path": 101.02281746031747,
+            "end": 24.308531746031747,
+            "fine_end": 34.49503968253968,
+            "space": 18.49702380952381,
+            "time": 85.02480158730158,
+            "cover_span": 49.93253968253968,
+            "endpoint_stable": 0.2380952380952381,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.1901624331602679,
+          "end_fraction_of_coarse": 0.24062417142127643,
+          "spatial_share": 0.1446997741612535,
+          "temporal_share": 0.6651377926784785,
+          "endpoint_stable_windows": 10,
+          "endpoint_stable_but_variable": 10
+        },
+        "Tingles Island": {
+          "windows": 21,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 35.332010582010575,
+            "coarse_path": 27.888888888888886,
+            "end": 14.659391534391537,
+            "fine_end": 17.22156084656085,
+            "space": 5.002645502645503,
+            "time": 15.669973544973546,
+            "cover_span": 20.800595238095237,
+            "endpoint_stable": 0.38095238095238093,
+            "full_stable": 0.14285714285714285
+          },
+          "final_fraction_of_fine": 0.4149039721463069,
+          "end_fraction_of_coarse": 0.5256355530259914,
+          "spatial_share": 0.14158960727790054,
+          "temporal_share": 0.44350642057579287,
+          "endpoint_stable_windows": 8,
+          "endpoint_stable_but_variable": 5
+        }
+      },
+      "equal_location_end_fraction_coarse": 0.5427274522296138
+    },
+    "(4, True, False)": {
+      "windows": 110,
+      "nodes": 12,
+      "mean_equal_node": {
+        "fine": 56.93957986457986,
+        "coarse_path": 42.455147630147636,
+        "end": 10.885825285825286,
+        "fine_end": 19.863694638694636,
+        "space": 11.731150793650796,
+        "time": 34.32260378510378,
+        "cover_span": 25.29567723942724,
+        "endpoint_stable": 0.6720695970695972,
+        "full_stable": 0.368956043956044
+      },
+      "final_fraction_of_fine": 0.19118204440066444,
+      "end_fraction_of_coarse": 0.25640766534739834,
+      "spatial_share": 0.20602805327245377,
+      "temporal_share": 0.6027899023268818,
+      "endpoint_stable_windows": 69,
+      "endpoint_stable_but_variable": 26,
+      "locations": {
+        "Duck Harbor Beach": {
+          "windows": 34,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 29.027930402930398,
+            "coarse_path": 16.377442002442006,
+            "end": 10.812423687423689,
+            "fine_end": 19.04929792429792,
+            "space": 10.44368131868132,
+            "time": 7.771825396825395,
+            "cover_span": 13.38400488400488,
+            "endpoint_stable": 0.6556776556776557,
+            "full_stable": 0.5091575091575091
+          },
+          "final_fraction_of_fine": 0.3724834508467804,
+          "end_fraction_of_coarse": 0.6602022272960253,
+          "spatial_share": 0.3597804312506902,
+          "temporal_share": 0.26773611790252955,
+          "endpoint_stable_windows": 20,
+          "endpoint_stable_but_variable": 6
+        },
+        "Fire Island": {
+          "windows": 30,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 0.7532828282828282,
+            "coarse_path": 0.6977272727272728,
+            "end": 0.6866161616161617,
+            "fine_end": 0.6866161616161617,
+            "space": 0.027777777777777766,
+            "time": 0.03888888888888888,
+            "cover_span": 0.6921717171717172,
+            "endpoint_stable": 0.9666666666666667,
+            "full_stable": 0.9666666666666667
+          },
+          "final_fraction_of_fine": 0.911498491451559,
+          "end_fraction_of_coarse": 0.9840752804922187,
+          "spatial_share": 0.036875628561850476,
+          "temporal_share": 0.05162587998659068,
+          "endpoint_stable_windows": 29,
+          "endpoint_stable_but_variable": 0
+        },
+        "Moriches Bay": {
+          "windows": 6,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 105.16666666666667,
+            "coarse_path": 81.1111111111111,
+            "end": 9.97222222222222,
+            "fine_end": 26.722222222222225,
+            "space": 20.402777777777786,
+            "time": 74.79166666666667,
+            "cover_span": 45.333333333333336,
+            "endpoint_stable": 0.6666666666666666,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.09482303222398307,
+          "end_fraction_of_coarse": 0.12294520547945204,
+          "spatial_share": 0.19400422609614376,
+          "temporal_share": 0.7111727416798732,
+          "endpoint_stable_windows": 4,
+          "endpoint_stable_but_variable": 4
+        },
+        "Pleasant Bay": {
+          "windows": 40,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 92.81043956043955,
+            "coarse_path": 71.63431013431016,
+            "end": 22.072039072039075,
+            "fine_end": 32.996642246642246,
+            "space": 16.050366300366303,
+            "time": 54.68803418803418,
+            "cover_span": 41.77319902319902,
+            "endpoint_stable": 0.39926739926739924,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.2378184951668657,
+          "end_fraction_of_coarse": 0.30812105303527443,
+          "spatial_share": 0.17293707880689504,
+          "temporal_share": 0.5892444260262394,
+          "endpoint_stable_windows": 16,
+          "endpoint_stable_but_variable": 16
+        }
+      },
+      "equal_location_end_fraction_coarse": 0.5188359415757426
+    },
+    "(4, True, True)": {
+      "windows": 104,
+      "nodes": 12,
+      "mean_equal_node": {
+        "fine": 56.75212721306471,
+        "coarse_path": 42.28158386752137,
+        "end": 10.7150393009768,
+        "fine_end": 19.692908653846153,
+        "space": 11.72420634920635,
+        "time": 34.31288156288156,
+        "cover_span": 25.123502365689863,
+        "endpoint_stable": 0.6804029304029303,
+        "full_stable": 0.3772893772893773
+      },
+      "final_fraction_of_fine": 0.18880418809235627,
+      "end_fraction_of_coarse": 0.25342095354208255,
+      "spatial_share": 0.20658620081658122,
+      "temporal_share": 0.6046096110910625,
+      "endpoint_stable_windows": 64,
+      "endpoint_stable_but_variable": 26,
+      "locations": {
+        "Duck Harbor Beach": {
+          "windows": 34,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 29.027930402930398,
+            "coarse_path": 16.377442002442006,
+            "end": 10.812423687423689,
+            "fine_end": 19.04929792429792,
+            "space": 10.44368131868132,
+            "time": 7.771825396825395,
+            "cover_span": 13.38400488400488,
+            "endpoint_stable": 0.6556776556776557,
+            "full_stable": 0.5091575091575091
+          },
+          "final_fraction_of_fine": 0.3724834508467804,
+          "end_fraction_of_coarse": 0.6602022272960253,
+          "spatial_share": 0.3597804312506902,
+          "temporal_share": 0.26773611790252955,
+          "endpoint_stable_windows": 20,
+          "endpoint_stable_but_variable": 6
+        },
+        "Fire Island": {
+          "windows": 24,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 0.003472222222222222,
+            "coarse_path": 0.003472222222222222,
+            "end": 0.003472222222222222,
+            "fine_end": 0.003472222222222222,
+            "space": 0,
+            "time": 0,
+            "cover_span": 0.003472222222222222,
+            "endpoint_stable": 1,
+            "full_stable": 1
+          },
+          "final_fraction_of_fine": 1,
+          "end_fraction_of_coarse": 1,
+          "spatial_share": 0,
+          "temporal_share": 0,
+          "endpoint_stable_windows": 24,
+          "endpoint_stable_but_variable": 0
+        },
+        "Moriches Bay": {
+          "windows": 6,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 105.16666666666667,
+            "coarse_path": 81.1111111111111,
+            "end": 9.97222222222222,
+            "fine_end": 26.722222222222225,
+            "space": 20.402777777777786,
+            "time": 74.79166666666667,
+            "cover_span": 45.333333333333336,
+            "endpoint_stable": 0.6666666666666666,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.09482303222398307,
+          "end_fraction_of_coarse": 0.12294520547945204,
+          "spatial_share": 0.19400422609614376,
+          "temporal_share": 0.7111727416798732,
+          "endpoint_stable_windows": 4,
+          "endpoint_stable_but_variable": 4
+        },
+        "Pleasant Bay": {
+          "windows": 40,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 92.81043956043955,
+            "coarse_path": 71.63431013431016,
+            "end": 22.072039072039075,
+            "fine_end": 32.996642246642246,
+            "space": 16.050366300366303,
+            "time": 54.68803418803418,
+            "cover_span": 41.77319902319902,
+            "endpoint_stable": 0.39926739926739924,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.2378184951668657,
+          "end_fraction_of_coarse": 0.30812105303527443,
+          "spatial_share": 0.17293707880689504,
+          "temporal_share": 0.5892444260262394,
+          "endpoint_stable_windows": 16,
+          "endpoint_stable_but_variable": 16
+        }
+      },
+      "equal_location_end_fraction_coarse": 0.5228171214526879
+    },
+    "(4, False, False)": {
+      "windows": 150,
+      "nodes": 15,
+      "mean_equal_node": {
+        "fine": 52.70018202861953,
+        "coarse_path": 39.98745054713804,
+        "end": 13.366154250841753,
+        "fine_end": 20.81522832491583,
+        "space": 10.080902777777778,
+        "time": 29.253125,
+        "cover_span": 25.49814499158249,
+        "endpoint_stable": 0.5858333333333334,
+        "full_stable": 0.3275
+      },
+      "final_fraction_of_fine": 0.25362633934704604,
+      "end_fraction_of_coarse": 0.3342587253739883,
+      "spatial_share": 0.19128781703833986,
+      "temporal_share": 0.5550858436146142,
+      "endpoint_stable_windows": 81,
+      "endpoint_stable_but_variable": 31,
+      "locations": {
+        "Duck Harbor Beach": {
+          "windows": 42,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 36.79363425925926,
+            "coarse_path": 23.102083333333336,
+            "end": 16.724305555555556,
+            "fine_end": 25.182060185185183,
+            "space": 11.074652777777779,
+            "time": 8.994675925925927,
+            "cover_span": 19.400694444444444,
+            "endpoint_stable": 0.5041666666666667,
+            "full_stable": 0.37916666666666665
+          },
+          "final_fraction_of_fine": 0.4545434527535649,
+          "end_fraction_of_coarse": 0.7239306219376559,
+          "spatial_share": 0.30099371809107983,
+          "temporal_share": 0.2444628291553554,
+          "endpoint_stable_windows": 20,
+          "endpoint_stable_but_variable": 6
+        },
+        "Fire Island": {
+          "windows": 30,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 0.7532828282828282,
+            "coarse_path": 0.6977272727272728,
+            "end": 0.6866161616161617,
+            "fine_end": 0.6866161616161617,
+            "space": 0.027777777777777766,
+            "time": 0.03888888888888888,
+            "cover_span": 0.6921717171717172,
+            "endpoint_stable": 0.9666666666666667,
+            "full_stable": 0.9666666666666667
+          },
+          "final_fraction_of_fine": 0.911498491451559,
+          "end_fraction_of_coarse": 0.9840752804922187,
+          "spatial_share": 0.036875628561850476,
+          "temporal_share": 0.05162587998659068,
+          "endpoint_stable_windows": 29,
+          "endpoint_stable_but_variable": 0
+        },
+        "Moriches Bay": {
+          "windows": 6,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 105.16666666666667,
+            "coarse_path": 81.1111111111111,
+            "end": 9.97222222222222,
+            "fine_end": 26.722222222222225,
+            "space": 20.402777777777786,
+            "time": 74.79166666666667,
+            "cover_span": 45.333333333333336,
+            "endpoint_stable": 0.6666666666666666,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.09482303222398307,
+          "end_fraction_of_coarse": 0.12294520547945204,
+          "spatial_share": 0.19400422609614376,
+          "temporal_share": 0.7111727416798732,
+          "endpoint_stable_windows": 4,
+          "endpoint_stable_but_variable": 4
+        },
+        "Pleasant Bay": {
+          "windows": 48,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 95.41927083333333,
+            "coarse_path": 75.04600694444444,
+            "end": 25.69704861111111,
+            "fine_end": 35.841145833333336,
+            "space": 15.258680555555555,
+            "time": 54.463541666666664,
+            "cover_span": 45.40625,
+            "endpoint_stable": 0.375,
+            "full_stable": 0
+          },
+          "final_fraction_of_fine": 0.26930669650573585,
+          "end_fraction_of_coarse": 0.3424172671856384,
+          "spatial_share": 0.1599119383568498,
+          "temporal_share": 0.5707813651374144,
+          "endpoint_stable_windows": 18,
+          "endpoint_stable_but_variable": 18
+        },
+        "Tingles Island": {
+          "windows": 24,
+          "nodes": 3,
+          "mean_equal_node": {
+            "fine": 25.368055555555557,
+            "coarse_path": 19.980324074074073,
+            "end": 13.750578703703704,
+            "fine_end": 15.644097222222223,
+            "space": 3.6406250000000004,
+            "time": 7.976851851851852,
+            "cover_span": 16.658275462962962,
+            "endpoint_stable": 0.4166666666666667,
+            "full_stable": 0.2916666666666667
+          },
+          "final_fraction_of_fine": 0.5420430696231407,
+          "end_fraction_of_coarse": 0.6882059896889302,
+          "spatial_share": 0.14351218176840955,
+          "temporal_share": 0.3144447486084497,
+          "endpoint_stable_windows": 10,
+          "endpoint_stable_but_variable": 3
+        }
+      },
+      "equal_location_end_fraction_coarse": 0.5723148729567791
+    }
+  },
+  "limits": [
+    "NPS 2316692 is a previously opened independent monitoring network, not untouched external validation and not a rerun of the terminal v2 loss endpoint.",
+    "Only measured numeric Zostera cover retained; missing or RM-only records not assigned zero. Same published quadrat ID across years, no repair of anomalous identifiers. Five consecutive annual dates with >=6 known permanent quadrats; all windows selected without using cover values, but overlapping and nonindependent.",
+    "Strict single survey date per transect-year and within-window calendar month span <=2 as season sensitivity. NPS checks focal cover only, not multispecies composition or taxonomic masking.",
+    "Ratios describe actual observed variation under aggregation; fixed quadrats reduce location mismatch but do not eliminate observation error. Five-year windows are not independent; no p-values or causal claims."
+  ]
+}

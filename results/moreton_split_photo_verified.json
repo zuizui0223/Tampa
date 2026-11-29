@@ -1,0 +1,5569 @@
+{
+  "run_id": 46266859479,
+  "job_id": 141358661259,
+  "artifact_id": 15312357209,
+  "artifact_digest": "sha256:b716d983d76eae45afa7da638feb6b52538f8775618c91cc2dda4e3a331be61e",
+  "head_sha": "a2dda0809ac31418ddfe53383d1a38cb70c38a27",
+  "archive": "4b8a1611df7d86fca733fb457f3578c0ae4a88e3da7f2a53720045cde571199c",
+  "split_draws": 399,
+  "panels": {
+    "(200, 0, 50, True, 4, 'random')": {
+      "mode": "random",
+      "balanced": true,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 192,
+        "coarse_cells": 34,
+        "fine_cells": 48,
+        "median_split_n": 5,
+        "metrics": {
+          "named_L1": {
+            "between": 46.30974781786411,
+            "within": 20.484743026748106,
+            "ratio": 2.260694593893358,
+            "difference": 25.825004791116,
+            "cells_between_gt_within": 33,
+            "loo_difference_range": [
+              23.70487285103767,
+              26.609841079690117
+            ]
+          },
+          "named_squared_L2": {
+            "between": 1980.6146548551824,
+            "within": 497.2412866611936,
+            "ratio": 3.9832063587364943,
+            "difference": 1483.3733681939889,
+            "cells_between_gt_within": 33,
+            "loo_difference_range": [
+              1344.0618802796291,
+              1528.3838941421473
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 18.25467446843963,
+            "within": 9.66605642531263,
+            "ratio": 1.8885338203319268,
+            "difference": 8.588618043127001,
+            "cells_between_gt_within": 31,
+            "loo_difference_range": [
+              7.99618066571291,
+              8.911171436742215
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 635.7387264920611,
+            "within": 193.80109929533123,
+            "ratio": 3.2803669783279523,
+            "difference": 441.93762719672986,
+            "cells_between_gt_within": 30,
+            "loo_difference_range": [
+              393.3139142060333,
+              457.4452322695716
+            ]
+          },
+          "coordinate_distance": {
+            "between": 16.375843785171636,
+            "within": 7.932771152763043,
+            "ratio": 2.0643282744224645,
+            "difference": 8.443072632408594,
+            "cells_between_gt_within": 34,
+            "loo_difference_range": [
+              7.907440907315934,
+              8.679209146778206
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1659.979225881122,
+          "variance_reference": 175.7884475983668,
+          "signed_difference": 1484.190778282756
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 48,
+          "coarse_cells": 34,
+          "fine_cells": 48,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 43.30979053680319,
+              "within": 19.541185390398542,
+              "ratio": 2.21633384421414,
+              "difference": 23.76860514640465,
+              "cells_between_gt_within": 29,
+              "loo_difference_range": [
+                21.33178380922954,
+                24.736972918366025
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1742.8593535585842,
+              "within": 425.3675100473894,
+              "ratio": 4.097302479365233,
+              "difference": 1317.491843511195,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                1134.3662930259645,
+                1367.7616852033773
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.09976290403701,
+              "within": 10.826535401778795,
+              "ratio": 1.671796399526226,
+              "difference": 7.273227502258216,
+              "cells_between_gt_within": 21,
+              "loo_difference_range": [
+                4.9702942428522,
+                7.731860279155078
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 685.3028804804304,
+              "within": 217.10660546100672,
+              "ratio": 3.15652708504769,
+              "difference": 468.1962750194237,
+              "cells_between_gt_within": 21,
+              "loo_difference_range": [
+                234.32099173035004,
+                492.5182978782946
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.024118718455288,
+              "within": 7.464153573762085,
+              "ratio": 2.146809890780262,
+              "difference": 8.559965144693201,
+              "cells_between_gt_within": 31,
+              "loo_difference_range": [
+                8.07892658386109,
+                8.865196052801256
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1468.0054684036302,
+            "variance_reference": 148.36095011723373,
+            "signed_difference": 1319.6445182863965
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 48,
+          "coarse_cells": 34,
+          "fine_cells": 48,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 46.56728851053316,
+              "within": 19.521221538455894,
+              "ratio": 2.385470008564668,
+              "difference": 27.046066972077266,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                23.586813843436886,
+                28.101898271679204
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2134.578921841863,
+              "within": 450.9239729204509,
+              "ratio": 4.73378895341728,
+              "difference": 1683.6549489214121,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                1393.2418193093079,
+                1742.9169347283269
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.836546822044863,
+              "within": 9.66724830911232,
+              "ratio": 1.6381648961181001,
+              "difference": 6.169298512932542,
+              "cells_between_gt_within": 23,
+              "loo_difference_range": [
+                5.431356443617343,
+                6.501064805430968
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 425.7403653216801,
+              "within": 185.962983754034,
+              "ratio": 2.2893823100020283,
+              "difference": 239.77738156764607,
+              "cells_between_gt_within": 23,
+              "loo_difference_range": [
+                206.9503451030369,
+                251.50331393610443
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.864546672432716,
+              "within": 7.508568725417025,
+              "ratio": 2.2460401295049826,
+              "difference": 9.355977947015692,
+              "cells_between_gt_within": 32,
+              "loo_difference_range": [
+                8.472504182557683,
+                9.662266714679825
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1838.734180107938,
+            "variance_reference": 154.88241197308494,
+            "signed_difference": 1683.8517681348528
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 48,
+          "coarse_cells": 34,
+          "fine_cells": 48,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 40.46740158104709,
+              "within": 19.417363026151452,
+              "ratio": 2.0840832777625513,
+              "difference": 21.05003855489564,
+              "cells_between_gt_within": 25,
+              "loo_difference_range": [
+                19.08941325174408,
+                21.954200377386467
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1564.91894653085,
+              "within": 485.1178017115847,
+              "ratio": 3.2258534751961863,
+              "difference": 1079.8011448192653,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                948.2331733843309,
+                1124.417449183256
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.06516052014904,
+              "within": 9.115829085621492,
+              "ratio": 1.8720360331312182,
+              "difference": 7.949331434527547,
+              "cells_between_gt_within": 21,
+              "loo_difference_range": [
+                6.368856249776011,
+                8.269130926366476
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 584.2896123574758,
+              "within": 181.63206192366482,
+              "ratio": 3.2168858634828323,
+              "difference": 402.65755043381097,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                271.473295635264,
+                419.2841327448731
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.27786320959092,
+              "within": 7.946289034761797,
+              "ratio": 2.174331078822739,
+              "difference": 9.331574174829122,
+              "cells_between_gt_within": 32,
+              "loo_difference_range": [
+                8.665881348857356,
+                9.650295716708289
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1261.0935962819783,
+            "variance_reference": 184.273214095291,
+            "signed_difference": 1076.8203821866869
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 48,
+          "coarse_cells": 34,
+          "fine_cells": 48,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 54.89451064307302,
+              "within": 23.45920215198653,
+              "ratio": 2.3399990454673043,
+              "difference": 31.435308491086488,
+              "cells_between_gt_within": 30,
+              "loo_difference_range": [
+                28.347574617610647,
+                32.71955988380644
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2480.1013974894327,
+              "within": 627.5558619653498,
+              "ratio": 3.9520010054919545,
+              "difference": 1852.5455355240829,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                1601.88848022225,
+                1924.9460715174075
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 22.01722762752762,
+              "within": 9.054612904737915,
+              "ratio": 2.4316034113404106,
+              "difference": 12.962614722789706,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                11.424142817059487,
+                13.45015712230312
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 847.6220478086584,
+              "within": 190.50274604261926,
+              "ratio": 4.449395430861813,
+              "difference": 657.1193017660391,
+              "cells_between_gt_within": 26,
+              "loo_difference_range": [
+                539.3011335855816,
+                680.0388086296679
+              ]
+            },
+            "coordinate_distance": {
+              "between": 15.336846540207619,
+              "within": 8.81207327711126,
+              "ratio": 1.7404356566171548,
+              "difference": 6.524773263096359,
+              "cells_between_gt_within": 32,
+              "loo_difference_range": [
+                5.853629730810043,
+                6.7483261814095865
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2072.0836587309423,
+            "variance_reference": 215.6372142078574,
+            "signed_difference": 1856.4464445230842
+          }
+        }
+      }
+    },
+    "(200, 0, 50, False, 4, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 559,
+        "coarse_cells": 107,
+        "fine_cells": 289,
+        "median_split_n": 4,
+        "metrics": {
+          "named_L1": {
+            "between": 49.53784545532509,
+            "within": 20.653199541680863,
+            "ratio": 2.3985555049401053,
+            "difference": 28.884645913644228,
+            "cells_between_gt_within": 104,
+            "loo_difference_range": [
+              27.50470073748552,
+              29.19436652932361
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2216.780352337359,
+            "within": 470.2280261847877,
+            "ratio": 4.714266757605427,
+            "difference": 1746.5523261525714,
+            "cells_between_gt_within": 102,
+            "loo_difference_range": [
+              1612.804354255196,
+              1764.738213468382
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 19.048526733692945,
+            "within": 10.607137497242197,
+            "ratio": 1.7958216096138535,
+            "difference": 8.441389236450748,
+            "cells_between_gt_within": 93,
+            "loo_difference_range": [
+              8.165576220546459,
+              8.561753869858418
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 606.4818762380398,
+            "within": 221.50020281368137,
+            "ratio": 2.738064654271185,
+            "difference": 384.98167342435846,
+            "cells_between_gt_within": 93,
+            "loo_difference_range": [
+              366.67846718225144,
+              390.5796617074796
+            ]
+          },
+          "coordinate_distance": {
+            "between": 17.34018359698196,
+            "within": 7.6552044952653295,
+            "ratio": 2.2651496256836374,
+            "difference": 9.684979101716628,
+            "cells_between_gt_within": 104,
+            "loo_difference_range": [
+              9.517926259188998,
+              9.789725231712369
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1911.9908849783867,
+          "variance_reference": 164.5380380525275,
+          "signed_difference": 1747.4528469258596
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 135,
+          "coarse_cells": 67,
+          "fine_cells": 135,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 43.57939537606322,
+              "within": 20.63322840261625,
+              "ratio": 2.1120977544424138,
+              "difference": 22.946166973446967,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                21.905944091332792,
+                23.3658485874215
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1736.170992825105,
+              "within": 489.0403929890096,
+              "ratio": 3.5501586734250044,
+              "difference": 1247.1305998360954,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                1154.9465111801596,
+                1269.854543619212
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.61511342898872,
+              "within": 11.90841374193646,
+              "ratio": 1.395241531664056,
+              "difference": 4.706699687052261,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                4.138319576743681,
+                4.8520611275904955
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 511.1639846287009,
+              "within": 278.7132262614612,
+              "ratio": 1.8340140921377637,
+              "difference": 232.4507583672397,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                173.5490143248813,
+                239.82639314883488
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.072672694447817,
+              "within": 7.172978968986376,
+              "ratio": 2.38013700699033,
+              "difference": 9.899693725461441,
+              "cells_between_gt_within": 63,
+              "loo_difference_range": [
+                9.471794125112144,
+                10.071175610359816
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1418.3380935980797,
+            "variance_reference": 170.83175993925377,
+            "signed_difference": 1247.5063336588257
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 136,
+          "coarse_cells": 69,
+          "fine_cells": 136,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 47.62549945508317,
+              "within": 21.525965115307883,
+              "ratio": 2.212467557202115,
+              "difference": 26.09953433977529,
+              "cells_between_gt_within": 61,
+              "loo_difference_range": [
+                24.407429600042526,
+                26.60786266800655
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2088.110874919275,
+              "within": 484.31888370251187,
+              "ratio": 4.311438073519092,
+              "difference": 1603.791991216763,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                1442.2813162571395,
+                1634.2854785009847
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.305369624902486,
+              "within": 11.174867304464973,
+              "ratio": 1.5485973258929027,
+              "difference": 6.130502320437513,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                5.775012017198581,
+                6.297210282469601
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 464.2415568214511,
+              "within": 233.17690660454454,
+              "ratio": 1.9909413997363803,
+              "difference": 231.06465021690659,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                215.42067837524735,
+                238.0718731155704
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.881213176156024,
+              "within": 7.440326091974521,
+              "ratio": 2.268880821549593,
+              "difference": 9.440887084181503,
+              "cells_between_gt_within": 65,
+              "loo_difference_range": [
+                9.017034999419609,
+                9.60278927064948
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1776.9409905989853,
+            "variance_reference": 167.47103115743795,
+            "signed_difference": 1609.469959441547
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 142,
+          "coarse_cells": 72,
+          "fine_cells": 142,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 40.03507888748823,
+              "within": 20.34213650509392,
+              "ratio": 1.9680862370313443,
+              "difference": 19.692942382394314,
+              "cells_between_gt_within": 61,
+              "loo_difference_range": [
+                18.53113236476487,
+                20.024060812645125
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1410.0269868070127,
+              "within": 464.1894128491758,
+              "ratio": 3.037611259059797,
+              "difference": 945.8375739578369,
+              "cells_between_gt_within": 59,
+              "loo_difference_range": [
+                851.0808225726549,
+                963.1114882156355
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.230266033419483,
+              "within": 9.730056042775113,
+              "ratio": 1.8736033948084045,
+              "difference": 8.50020999064437,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                7.7766705241236185,
+                8.671002598440866
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 595.4780021575119,
+              "within": 188.82968981924742,
+              "ratio": 3.153518934059144,
+              "difference": 406.64831233826453,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                344.7688185710088,
+                416.26019456576876
+              ]
+            },
+            "coordinate_distance": {
+              "between": 18.676871312266208,
+              "within": 7.86115655368066,
+              "ratio": 2.3758426873615104,
+              "difference": 10.815714758585548,
+              "cells_between_gt_within": 69,
+              "loo_difference_range": [
+                10.523117812739061,
+                10.975486136120457
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1104.2605125026882,
+            "variance_reference": 164.96166309940133,
+            "signed_difference": 939.2988494032872
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 146,
+          "coarse_cells": 70,
+          "fine_cells": 146,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 60.38261870296015,
+              "within": 21.818876213646828,
+              "ratio": 2.767448612463059,
+              "difference": 38.56374248931333,
+              "cells_between_gt_within": 66,
+              "loo_difference_range": [
+                36.584103473412554,
+                39.25672796943522
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3000.7333239705777,
+              "within": 557.9783837362612,
+              "ratio": 5.377866618913556,
+              "difference": 2442.7549402343166,
+              "cells_between_gt_within": 64,
+              "loo_difference_range": [
+                2247.376934335184,
+                2481.353840969977
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 22.250546986265267,
+              "within": 9.104689430433131,
+              "ratio": 2.443855680776006,
+              "difference": 13.145857555832135,
+              "cells_between_gt_within": 56,
+              "loo_difference_range": [
+                12.414153451645372,
+                13.38042938993831
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 813.0632928523236,
+              "within": 174.39347794755824,
+              "ratio": 4.662234519440109,
+              "difference": 638.6698149047653,
+              "cells_between_gt_within": 55,
+              "loo_difference_range": [
+                581.9195193056696,
+                649.9484374548551
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.1959155391442,
+              "within": 8.13165972757979,
+              "ratio": 2.114687052241202,
+              "difference": 9.06425581156441,
+              "cells_between_gt_within": 69,
+              "loo_difference_range": [
+                8.663091290061923,
+                9.211162209475981
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2640.5794047357663,
+            "variance_reference": 196.5481645155117,
+            "signed_difference": 2444.0312402202553
+          }
+        }
+      }
+    },
+    "(200, 0, 50, False, 6, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 6,
+      "overall": {
+        "n": 453,
+        "coarse_cells": 95,
+        "fine_cells": 245,
+        "median_split_n": 5,
+        "metrics": {
+          "named_L1": {
+            "between": 48.922915681655354,
+            "within": 19.778997149101905,
+            "ratio": 2.4734780693305662,
+            "difference": 29.14391853255345,
+            "cells_between_gt_within": 94,
+            "loo_difference_range": [
+              27.588795756495106,
+              29.479364765453674
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2083.1100664833375,
+            "within": 408.28762914223165,
+            "ratio": 5.102065107531491,
+            "difference": 1674.8224373411058,
+            "cells_between_gt_within": 92,
+            "loo_difference_range": [
+              1523.164176759072,
+              1693.5198380236397
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 18.79669885463409,
+            "within": 9.52788094516313,
+            "ratio": 1.9728100049545978,
+            "difference": 9.268817909470961,
+            "cells_between_gt_within": 85,
+            "loo_difference_range": [
+              8.922189325934433,
+              9.39885421510772
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 599.0206769005758,
+            "within": 169.67041227708307,
+            "ratio": 3.5304957939415815,
+            "difference": 429.35026462349276,
+            "cells_between_gt_within": 82,
+            "loo_difference_range": [
+              390.12554810306347,
+              434.9632238544986
+            ]
+          },
+          "coordinate_distance": {
+            "between": 16.561333075491575,
+            "within": 7.551452643565533,
+            "ratio": 2.1931320842756277,
+            "difference": 9.009880431926042,
+            "cells_between_gt_within": 92,
+            "loo_difference_range": [
+              8.826234124992537,
+              9.115478416353906
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1824.967572727426,
+          "variance_reference": 147.29942950188575,
+          "signed_difference": 1677.6681432255411
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 111,
+          "coarse_cells": 59,
+          "fine_cells": 111,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 42.11121888630506,
+              "within": 19.327026775386567,
+              "ratio": 2.178877246651032,
+              "difference": 22.784192110918493,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                21.629437090562565,
+                23.20736610850973
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1521.1735893584432,
+              "within": 391.2125496616521,
+              "ratio": 3.8883558072818993,
+              "difference": 1129.9610396967912,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                1022.0651062441517,
+                1152.8658737337566
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.372766672166502,
+              "within": 10.352520125742203,
+              "ratio": 1.5815247372912198,
+              "difference": 6.0202465464243,
+              "cells_between_gt_within": 40,
+              "loo_difference_range": [
+                4.680874770952135,
+                6.183189249677686
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 520.145831917044,
+              "within": 195.34675857614832,
+              "ratio": 2.6626796150000382,
+              "difference": 324.7990733408957,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                188.4516912418131,
+                333.34991665574256
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.354585905794973,
+              "within": 7.178507605139306,
+              "ratio": 2.2782710286586925,
+              "difference": 9.176078300655668,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                8.673191581691167,
+                9.353497008984805
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1275.4526987859138,
+            "variance_reference": 144.498524716426,
+            "signed_difference": 1130.9541740694872
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 113,
+          "coarse_cells": 60,
+          "fine_cells": 113,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 44.97403917056544,
+              "within": 20.374227105339283,
+              "ratio": 2.207398540226319,
+              "difference": 24.599812065226157,
+              "cells_between_gt_within": 56,
+              "loo_difference_range": [
+                22.619820774033155,
+                25.073937846375024
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1796.7777931200094,
+              "within": 417.63218804303034,
+              "ratio": 4.302297199694962,
+              "difference": 1379.145605076979,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                1211.3715621439942,
+                1407.6291747650007
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.869814404503128,
+              "within": 10.12299478979876,
+              "ratio": 1.6664845487723985,
+              "difference": 6.746819614704368,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                6.345940907750559,
+                6.942827899240584
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 435.87048739524295,
+              "within": 187.45872433380683,
+              "ratio": 2.325154451702608,
+              "difference": 248.41176306143612,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                230.7291661083832,
+                256.7819032301424
+              ]
+            },
+            "coordinate_distance": {
+              "between": 15.50986593896942,
+              "within": 7.311113362563315,
+              "ratio": 2.1214095815266605,
+              "difference": 8.198752576406104,
+              "cells_between_gt_within": 55,
+              "loo_difference_range": [
+                7.682785619664581,
+                8.36502505456999
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1526.3571421466254,
+            "variance_reference": 145.32518184853146,
+            "signed_difference": 1381.0319602980937
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 117,
+          "coarse_cells": 60,
+          "fine_cells": 117,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 40.344434896357605,
+              "within": 19.60469962560974,
+              "ratio": 2.057896099752297,
+              "difference": 20.739735270747865,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                19.360017092804217,
+                21.21841166680985
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1417.1500335011244,
+              "within": 417.1299245670116,
+              "ratio": 3.3973828057820397,
+              "difference": 1000.0201089341128,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                888.3554387954063,
+                1023.172033503044
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.353011613567254,
+              "within": 9.001185371914437,
+              "ratio": 2.038954965957312,
+              "difference": 9.351826241652818,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                8.486948454122668,
+                9.569419462151215
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 587.123158522484,
+              "within": 154.6733506103413,
+              "ratio": 3.7958908642354685,
+              "difference": 432.4498079121427,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                358.79552083008974,
+                441.6832592203215
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.511764986335876,
+              "within": 7.273748085835426,
+              "ratio": 2.4075297604047505,
+              "difference": 10.238016900500451,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                9.877294178408672,
+                10.425064731298063
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1158.0548864493846,
+            "variance_reference": 154.0654650393688,
+            "signed_difference": 1003.9894214100161
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 112,
+          "coarse_cells": 60,
+          "fine_cells": 112,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 62.91734405768886,
+              "within": 21.535229197124753,
+              "ratio": 2.9216008560563256,
+              "difference": 41.3821148605641,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                39.11188868053912,
+                42.18122179439721
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3031.405645204722,
+              "within": 501.2597052783933,
+              "ratio": 6.04757496619665,
+              "difference": 2530.1459399263285,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                2303.017923110634,
+                2579.6888645856725
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 23.008077583384722,
+              "within": 8.476379701527296,
+              "ratio": 2.7143755227528406,
+              "difference": 14.531697881857426,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                13.696425270450135,
+                14.829647627189443
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 831.6561281629108,
+              "within": 146.51693057201445,
+              "ratio": 5.676177660261208,
+              "difference": 685.1391975908964,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                619.5003051003304,
+                700.2030702640998
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.260104304566447,
+              "within": 7.917331002580135,
+              "ratio": 2.053735570644644,
+              "difference": 8.342773301986313,
+              "cells_between_gt_within": 56,
+              "loo_difference_range": [
+                7.994200772031133,
+                8.523769083448544
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2724.3174519237095,
+            "variance_reference": 193.37874151018121,
+            "signed_difference": 2530.9387104135294
+          }
+        }
+      }
+    },
+    "(200, 0, 50, False, 4, 'separated')": {
+      "mode": "separated",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 559,
+        "coarse_cells": 107,
+        "fine_cells": 289,
+        "median_split_n": 4,
+        "metrics": {
+          "named_L1": {
+            "between": 52.27490634509324,
+            "within": 31.32351443008054,
+            "ratio": 1.6688710477165583,
+            "difference": 20.951391915012703,
+            "cells_between_gt_within": 88,
+            "loo_difference_range": [
+              19.496452216097726,
+              21.303339008550555
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2509.138071860003,
+            "within": 1168.7189110506877,
+            "ratio": 2.1469132125228194,
+            "difference": 1340.4191608093154,
+            "cells_between_gt_within": 86,
+            "loo_difference_range": [
+              1201.4958981754407,
+              1364.8411439185109
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 20.18077109387569,
+            "within": 13.277146842568333,
+            "ratio": 1.5199629357998363,
+            "difference": 6.903624251307358,
+            "cells_between_gt_within": 77,
+            "loo_difference_range": [
+              6.536677310281952,
+              7.079916303992643
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 667.6610339792622,
+            "within": 363.38419256999236,
+            "ratio": 1.837341985784542,
+            "difference": 304.2768414092699,
+            "cells_between_gt_within": 77,
+            "loo_difference_range": [
+              283.7269177433197,
+              312.5483210452065
+            ]
+          },
+          "coordinate_distance": {
+            "between": 24.50218053663415,
+            "within": 26.86955626389621,
+            "ratio": 0.9118937542544001,
+            "difference": -2.3673757272620612,
+            "cells_between_gt_within": 29,
+            "loo_difference_range": [
+              -2.5605065901743393,
+              -2.257863022608334
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1911.9908849783867,
+          "variance_reference": 164.5380380525275,
+          "signed_difference": 1747.4528469258596
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 135,
+          "coarse_cells": 67,
+          "fine_cells": 135,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 46.031332921186134,
+              "within": 33.78037495245462,
+              "ratio": 1.362664949278229,
+              "difference": 12.250957968731512,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                11.138093695530468,
+                13.21991187734865
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2079.683559641469,
+              "within": 1422.140004600832,
+              "ratio": 1.4623620409477174,
+              "difference": 657.5435550406369,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                573.695237692768,
+                720.3547873560676
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.292642240707707,
+              "within": 15.23522605588206,
+              "ratio": 1.2006807233191812,
+              "difference": 3.0574161848256463,
+              "cells_between_gt_within": 30,
+              "loo_difference_range": [
+                2.481770975504821,
+                3.3029830967169422
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 593.5284924855864,
+              "within": 459.85874548701287,
+              "ratio": 1.290675665756907,
+              "difference": 133.66974699857354,
+              "cells_between_gt_within": 35,
+              "loo_difference_range": [
+                74.29353104400647,
+                163.55092161639703
+              ]
+            },
+            "coordinate_distance": {
+              "between": 24.376058060525022,
+              "within": 26.782515404834047,
+              "ratio": 0.9101481952709088,
+              "difference": -2.4064573443090254,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                -2.789529734311678,
+                -2.2325160494329093
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1418.3380935980797,
+            "variance_reference": 170.83175993925377,
+            "signed_difference": 1247.5063336588257
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 136,
+          "coarse_cells": 69,
+          "fine_cells": 136,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 50.81748093878273,
+              "within": 32.13088432457118,
+              "ratio": 1.5815774139749248,
+              "difference": 18.686596614211552,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                16.85747793696956,
+                19.28007597618525
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2445.5950313816757,
+              "within": 1235.0098926817286,
+              "ratio": 1.980223029688657,
+              "difference": 1210.585138699947,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                1055.4691521775603,
+                1254.5246260337694
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.641844339348015,
+              "within": 13.372344495001302,
+              "ratio": 1.3940595343110176,
+              "difference": 5.269499844346713,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                4.857286606763574,
+                5.684051312645927
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 528.5379467007234,
+              "within": 328.18233941643877,
+              "ratio": 1.610500880822988,
+              "difference": 200.35560728428464,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                175.72399653747902,
+                222.4910250384652
+              ]
+            },
+            "coordinate_distance": {
+              "between": 24.579733582510624,
+              "within": 27.243434877598407,
+              "ratio": 0.9022259378431727,
+              "difference": -2.663701295087783,
+              "cells_between_gt_within": 16,
+              "loo_difference_range": [
+                -3.1328995174705345,
+                -2.465057242536841
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1776.9409905989853,
+            "variance_reference": 167.47103115743795,
+            "signed_difference": 1609.469959441547
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 142,
+          "coarse_cells": 72,
+          "fine_cells": 142,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 43.825646411201966,
+              "within": 31.87631349874405,
+              "ratio": 1.3748655851602392,
+              "difference": 11.949332912457916,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                10.904957319675631,
+                12.704253094323517
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1797.449073480794,
+              "within": 1252.6336213174754,
+              "ratio": 1.4349359963612514,
+              "difference": 544.8154521633185,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                456.0607402219568,
+                604.6784989074029
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.47385519380311,
+              "within": 12.966055328416438,
+              "ratio": 1.5019105426092207,
+              "difference": 6.507799865386673,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                5.953825215603383,
+                6.755914417481317
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 659.9540180667346,
+              "within": 359.1893724388146,
+              "ratio": 1.8373428300113563,
+              "difference": 300.76464562792006,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                250.21203500296133,
+                316.97161246775005
+              ]
+            },
+            "coordinate_distance": {
+              "between": 25.601796387675506,
+              "within": 27.389678477922782,
+              "ratio": 0.9347242395821337,
+              "difference": -1.787882090247276,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                -2.0787637891461337,
+                -1.645871421548192
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1104.2605125026882,
+            "variance_reference": 164.96166309940133,
+            "signed_difference": 939.2988494032872
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 146,
+          "coarse_cells": 70,
+          "fine_cells": 146,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 65.53994555461074,
+              "within": 36.06417949263038,
+              "ratio": 1.8173142014225958,
+              "difference": 29.47576606198036,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                27.364182961429332,
+                30.30295107737136
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3462.0788593055454,
+              "within": 1494.3286310024348,
+              "ratio": 2.316812237602041,
+              "difference": 1967.7502283031106,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                1763.4236374089521,
+                2038.3239460509276
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 23.759958073507182,
+              "within": 13.286794099584277,
+              "ratio": 1.7882385995768981,
+              "difference": 10.473163973922905,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                9.647516246836897,
+                10.826156688520816
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 933.7867334586227,
+              "within": 407.58679460307985,
+              "ratio": 2.291013216873162,
+              "difference": 526.1999388555429,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                464.56995423676767,
+                546.0925327157679
+              ]
+            },
+            "coordinate_distance": {
+              "between": 24.255494444115403,
+              "within": 27.18337389097532,
+              "ratio": 0.8922915360468939,
+              "difference": -2.9278794468599187,
+              "cells_between_gt_within": 19,
+              "loo_difference_range": [
+                -3.3993231784323115,
+                -2.789375799276491
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2640.5794047357663,
+            "variance_reference": 196.5481645155117,
+            "signed_difference": 2444.0312402202553
+          }
+        }
+      }
+    },
+    "(200, 100, 50, True, 4, 'random')": {
+      "mode": "random",
+      "balanced": true,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 192,
+        "coarse_cells": 29,
+        "fine_cells": 48,
+        "median_split_n": 5,
+        "metrics": {
+          "named_L1": {
+            "between": 50.32480118083825,
+            "within": 21.813803949517304,
+            "ratio": 2.307016295612753,
+            "difference": 28.510997231320946,
+            "cells_between_gt_within": 29,
+            "loo_difference_range": [
+              26.13757002299926,
+              29.48802225769954
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2228.288796182514,
+            "within": 531.3237328707105,
+            "ratio": 4.193843900296345,
+            "difference": 1696.9650633118035,
+            "cells_between_gt_within": 29,
+            "loo_difference_range": [
+              1540.276900368261,
+              1757.317967685931
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 19.12639713421946,
+            "within": 9.939109949143452,
+            "ratio": 1.9243571337962473,
+            "difference": 9.187287185076007,
+            "cells_between_gt_within": 27,
+            "loo_difference_range": [
+              8.51043845962186,
+              9.588820439763541
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 681.9680655853166,
+            "within": 201.84095195355346,
+            "ratio": 3.3787398393872388,
+            "difference": 480.1271136317631,
+            "cells_between_gt_within": 26,
+            "loo_difference_range": [
+              424.425803654953,
+              499.7678441260065
+            ]
+          },
+          "coordinate_distance": {
+            "between": 16.911829157571727,
+            "within": 7.889838710114137,
+            "ratio": 2.1434949152879543,
+            "difference": 9.02199044745759,
+            "cells_between_gt_within": 29,
+            "loo_difference_range": [
+              8.402034897976156,
+              9.321824142912813
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1887.7574390090938,
+          "variance_reference": 188.94408270919877,
+          "signed_difference": 1698.8133562998958
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 48,
+          "coarse_cells": 29,
+          "fine_cells": 48,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 48.57142908876777,
+              "within": 21.40490572267423,
+              "ratio": 2.2691727643217803,
+              "difference": 27.166523366093543,
+              "cells_between_gt_within": 25,
+              "loo_difference_range": [
+                24.41849342425126,
+                28.397781674639138
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2063.8077916595903,
+              "within": 486.94494011995727,
+              "ratio": 4.238277516860896,
+              "difference": 1576.862851539633,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                1372.1593843148135,
+                1644.543806791143
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.41704043825609,
+              "within": 11.412064184567102,
+              "ratio": 1.7014485832032362,
+              "difference": 8.004976253688989,
+              "cells_between_gt_within": 17,
+              "loo_difference_range": [
+                5.328583980615402,
+                8.57120750370885
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 776.7284393991868,
+              "within": 237.65098987892432,
+              "ratio": 3.268357686180501,
+              "difference": 539.0774495202625,
+              "cells_between_gt_within": 17,
+              "loo_difference_range": [
+                266.9353880056363,
+                570.4405027881273
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.362118928426334,
+              "within": 7.520286976750047,
+              "ratio": 2.3087043063786794,
+              "difference": 9.841831951676287,
+              "cells_between_gt_within": 25,
+              "loo_difference_range": [
+                8.813412051088577,
+                10.25406749599248
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1744.3371847289438,
+            "variance_reference": 162.56560250614868,
+            "signed_difference": 1581.7715822227954
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 48,
+          "coarse_cells": 29,
+          "fine_cells": 48,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 52.00238504909244,
+              "within": 20.80211524045722,
+              "ratio": 2.499860444381879,
+              "difference": 31.20026980863522,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                27.250058654587495,
+                32.63585051519138
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2515.2974965655685,
+              "within": 493.1020591320005,
+              "ratio": 5.100967335227125,
+              "difference": 2022.195437433568,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                1690.9313953424662,
+                2107.7494872488196
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.193573822389045,
+              "within": 9.921280066583087,
+              "ratio": 1.7329995431033682,
+              "difference": 7.272293755805958,
+              "cells_between_gt_within": 21,
+              "loo_difference_range": [
+                6.432316897759043,
+                7.733320895849507
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 502.1075226412171,
+              "within": 195.71980691680798,
+              "ratio": 2.5654405169868233,
+              "difference": 306.3877157244091,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                270.57247929172377,
+                325.402433641885
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.213317169357463,
+              "within": 7.376278049791228,
+              "ratio": 2.3336047059457927,
+              "difference": 9.837039119566235,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                8.80876337920205,
+                10.195932634383963
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2189.1720151272557,
+            "variance_reference": 165.05196093856134,
+            "signed_difference": 2024.1200541886947
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 48,
+          "coarse_cells": 29,
+          "fine_cells": 48,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 41.746649307523604,
+              "within": 20.825526289172018,
+              "ratio": 2.004590363184688,
+              "difference": 20.921123018351587,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                18.862344651391542,
+                21.982138182839208
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1604.2618973571255,
+              "within": 514.5224630285442,
+              "ratio": 3.1179627958597522,
+              "difference": 1089.7394343285814,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                936.2246382975707,
+                1142.6778748114746
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.307222048098048,
+              "within": 9.317235294083718,
+              "ratio": 1.857549101404344,
+              "difference": 7.98998675401433,
+              "cells_between_gt_within": 19,
+              "loo_difference_range": [
+                6.865303442895909,
+                8.474872007163722
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 569.6465990441974,
+              "within": 186.15416890109498,
+              "ratio": 3.060079730724992,
+              "difference": 383.4924301431024,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                311.8264684981059,
+                406.8361434108341
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.651882687132485,
+              "within": 7.909034170595252,
+              "ratio": 2.231863247317841,
+              "difference": 9.742848516537233,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                8.967930773974581,
+                10.134073386717859
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1292.2052372437724,
+            "variance_reference": 200.08156479173297,
+            "signed_difference": 1092.123672452039
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 48,
+          "coarse_cells": 29,
+          "fine_cells": 48,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 58.978741277969135,
+              "within": 24.222668545765757,
+              "ratio": 2.434857297681139,
+              "difference": 34.75607273220338,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                31.02441976229192,
+                36.388253453663204
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2729.787999147773,
+              "within": 630.7254692023406,
+              "ratio": 4.328012950864428,
+              "difference": 2099.0625299454323,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                1758.1835791710155,
+                2193.195911452613
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 22.587752228134647,
+              "within": 9.105860251339898,
+              "ratio": 2.4805731259505035,
+              "difference": 13.48189197679475,
+              "cells_between_gt_within": 23,
+              "loo_difference_range": [
+                11.687238561255745,
+                14.075041135292883
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 879.3897012566653,
+              "within": 187.83884211738655,
+              "ratio": 4.681617983500486,
+              "difference": 691.5508591392787,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                553.9234308327839,
+                719.792833563314
+              ]
+            },
+            "coordinate_distance": {
+              "between": 15.419997845370636,
+              "within": 8.753755643320025,
+              "ratio": 1.761529390774988,
+              "difference": 6.666242202050611,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                5.881341753043387,
+                6.916773075105504
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2325.315318936404,
+            "variance_reference": 228.07720260035217,
+            "signed_difference": 2097.238116336052
+          }
+        }
+      }
+    },
+    "(200, 100, 50, False, 4, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 559,
+        "coarse_cells": 103,
+        "fine_cells": 289,
+        "median_split_n": 4,
+        "metrics": {
+          "named_L1": {
+            "between": 51.356329320223566,
+            "within": 21.143650969993544,
+            "ratio": 2.4289243798579054,
+            "difference": 30.21267835023002,
+            "cells_between_gt_within": 102,
+            "loo_difference_range": [
+              28.79152375610766,
+              30.531695959491937
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2269.26917396684,
+            "within": 488.5458407305558,
+            "ratio": 4.644946256370635,
+            "difference": 1780.723333236284,
+            "cells_between_gt_within": 101,
+            "loo_difference_range": [
+              1642.109193043316,
+              1799.3525629381134
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 18.875998036004308,
+            "within": 10.26573849548293,
+            "ratio": 1.8387374706953634,
+            "difference": 8.610259540521378,
+            "cells_between_gt_within": 91,
+            "loo_difference_range": [
+              8.378629756666351,
+              8.737925360872945
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 580.8078416798786,
+            "within": 200.78704145149595,
+            "ratio": 2.8926560074853445,
+            "difference": 380.02080022838265,
+            "cells_between_gt_within": 90,
+            "loo_difference_range": [
+              366.5145808248197,
+              386.2157152900568
+            ]
+          },
+          "coordinate_distance": {
+            "between": 18.394490347911855,
+            "within": 7.681686334644816,
+            "ratio": 2.3945901390104565,
+            "difference": 10.71280401326704,
+            "cells_between_gt_within": 102,
+            "loo_difference_range": [
+              10.444960405991617,
+              10.825212634811427
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1952.4957459394543,
+          "variance_reference": 170.72813107151572,
+          "signed_difference": 1781.767614867939
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 135,
+          "coarse_cells": 63,
+          "fine_cells": 135,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 45.5831902476273,
+              "within": 21.284624553301768,
+              "ratio": 2.1416017996218883,
+              "difference": 24.298565694325532,
+              "cells_between_gt_within": 59,
+              "loo_difference_range": [
+                23.186218403195923,
+                24.72170227416367
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1818.086763271069,
+              "within": 500.98476590035466,
+              "ratio": 3.6290260443422038,
+              "difference": 1317.1019973707143,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                1221.8383324402796,
+                1341.2755035434411
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.129985618867,
+              "within": 11.408739522660705,
+              "ratio": 1.4138271442545147,
+              "difference": 4.721246096206295,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                4.184812493074258,
+                4.888863817622187
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 471.2081242293464,
+              "within": 245.7146076064982,
+              "ratio": 1.9177049700845088,
+              "difference": 225.49351662284823,
+              "cells_between_gt_within": 43,
+              "loo_difference_range": [
+                176.97057074905848,
+                233.19277553712618
+              ]
+            },
+            "coordinate_distance": {
+              "between": 18.535908498636136,
+              "within": 7.1124946580862,
+              "ratio": 2.6061050854446197,
+              "difference": 11.423413840549937,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                10.838676822465809,
+                11.610106307754661
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1502.2729829748434,
+            "variance_reference": 178.8390251897773,
+            "signed_difference": 1323.4339577850658
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 136,
+          "coarse_cells": 65,
+          "fine_cells": 136,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 48.78599964536664,
+              "within": 22.148107269257515,
+              "ratio": 2.2027164241291,
+              "difference": 26.63789237610912,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                24.83990596704222,
+                27.110302661904377
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2125.3225552824383,
+              "within": 499.4744165782432,
+              "ratio": 4.255117949468597,
+              "difference": 1625.8481387041952,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                1453.827812589806,
+                1654.0050302310776
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.81677641272727,
+              "within": 11.005314228705155,
+              "ratio": 1.6189248250863915,
+              "difference": 6.811462184022114,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                6.414196007307858,
+                6.9942971390434465
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 487.52127814313354,
+              "within": 222.99552285639163,
+              "ratio": 2.18623796522182,
+              "difference": 264.5257552867419,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                244.86737969437422,
+                272.33810694653243
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.31467237822544,
+              "within": 7.384830425948591,
+              "ratio": 2.344626941924851,
+              "difference": 9.929841952276847,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                9.484426592598645,
+                10.096759410660246
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1792.8646232910078,
+            "variance_reference": 170.0858556139214,
+            "signed_difference": 1622.7787676770868
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 142,
+          "coarse_cells": 70,
+          "fine_cells": 142,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 40.28542445805105,
+              "within": 20.708743266090146,
+              "ratio": 1.9453341006944174,
+              "difference": 19.5766811919609,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                18.69937545644793,
+                19.981548885188865
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1395.727988969125,
+              "within": 482.89698068800186,
+              "ratio": 2.8903224596280923,
+              "difference": 912.8310082811231,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                839.8623046005749,
+                931.4288698058587
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.691176114422188,
+              "within": 9.877330413867718,
+              "ratio": 1.8923307544900876,
+              "difference": 8.81384570055447,
+              "cells_between_gt_within": 53,
+              "loo_difference_range": [
+                8.254936995259389,
+                9.022662105135531
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 594.884660161006,
+              "within": 193.14916109397583,
+              "ratio": 3.0799236030415247,
+              "difference": 401.7354990670301,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                362.12921309586125,
+                411.5576975267452
+              ]
+            },
+            "coordinate_distance": {
+              "between": 18.631838504094894,
+              "within": 7.833655773678578,
+              "ratio": 2.378434672442294,
+              "difference": 10.798182730416315,
+              "cells_between_gt_within": 67,
+              "loo_difference_range": [
+                10.493495960484195,
+                10.973635458899855
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1086.9256769808394,
+            "variance_reference": 170.72923563624698,
+            "signed_difference": 916.1964413445925
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 146,
+          "coarse_cells": 67,
+          "fine_cells": 146,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 60.86221306123043,
+              "within": 22.626757483356876,
+              "ratio": 2.689833623133923,
+              "difference": 38.23545557787355,
+              "cells_between_gt_within": 63,
+              "loo_difference_range": [
+                36.160682981315425,
+                38.94596088567228
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2930.674222318942,
+              "within": 590.1289253341728,
+              "ratio": 4.9661592518268565,
+              "difference": 2340.5452969847693,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                2134.805594925159,
+                2382.1787173157836
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 22.731064302695852,
+              "within": 9.120557309006346,
+              "ratio": 2.492288961360885,
+              "difference": 13.610506993689507,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                12.852583755037548,
+                13.863159165424989
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 820.326854117749,
+              "within": 176.0623583787138,
+              "ratio": 4.65929720396684,
+              "difference": 644.2644957390352,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                585.0194091404994,
+                658.046087747478
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.342157722394287,
+              "within": 8.230408874147637,
+              "ratio": 2.1070833767283874,
+              "difference": 9.11174884824665,
+              "cells_between_gt_within": 66,
+              "loo_difference_range": [
+                8.69075033828274,
+                9.283593245267527
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2548.4688949787046,
+            "variance_reference": 212.50632730377495,
+            "signed_difference": 2335.96256767493
+          }
+        }
+      }
+    },
+    "(200, 100, 50, False, 6, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 6,
+      "overall": {
+        "n": 453,
+        "coarse_cells": 95,
+        "fine_cells": 245,
+        "median_split_n": 5,
+        "metrics": {
+          "named_L1": {
+            "between": 50.5546535263045,
+            "within": 20.449922505183473,
+            "ratio": 2.472119564926974,
+            "difference": 30.104731021121026,
+            "cells_between_gt_within": 93,
+            "loo_difference_range": [
+              28.547779249247036,
+              30.4724680768124
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2114.411625064385,
+            "within": 434.08906710787124,
+            "ratio": 4.870916559017952,
+            "difference": 1680.322557956514,
+            "cells_between_gt_within": 91,
+            "loo_difference_range": [
+              1528.2044912379201,
+              1700.6046529564892
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 18.63516025983639,
+            "within": 9.807406423171564,
+            "ratio": 1.9001109422576643,
+            "difference": 8.827753836664826,
+            "cells_between_gt_within": 86,
+            "loo_difference_range": [
+              8.581834262396601,
+              8.971429815996915
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 570.1287466716899,
+            "within": 178.30388225028142,
+            "ratio": 3.197511683292527,
+            "difference": 391.8248644214085,
+            "cells_between_gt_within": 85,
+            "loo_difference_range": [
+              377.5414775356479,
+              398.4080682884557
+            ]
+          },
+          "coordinate_distance": {
+            "between": 17.39072935430475,
+            "within": 7.588056865606178,
+            "ratio": 2.291855433125497,
+            "difference": 9.802672488698573,
+            "cells_between_gt_within": 94,
+            "loo_difference_range": [
+              9.497610439583077,
+              9.915310797146681
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1838.1071053020291,
+          "variance_reference": 161.57342514414844,
+          "signed_difference": 1676.5336801578808
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 111,
+          "coarse_cells": 59,
+          "fine_cells": 111,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 44.43244844043304,
+              "within": 20.240342725086702,
+              "ratio": 2.1952419009862743,
+              "difference": 24.19210571534634,
+              "cells_between_gt_within": 55,
+              "loo_difference_range": [
+                22.83975573898691,
+                24.64350985608041
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1620.3182069684613,
+              "within": 418.50975992652945,
+              "ratio": 3.8716378018350457,
+              "difference": 1201.8084470419317,
+              "cells_between_gt_within": 53,
+              "loo_difference_range": [
+                1111.6269281264806,
+                1225.4843364161222
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.995754650697931,
+              "within": 10.55637779338576,
+              "ratio": 1.515269248957752,
+              "difference": 5.439376857312171,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                4.562045333073455,
+                5.630845242329354
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 477.05501372541636,
+              "within": 196.60225634034407,
+              "ratio": 2.426498162358687,
+              "difference": 280.4527573850723,
+              "cells_between_gt_within": 37,
+              "loo_difference_range": [
+                201.89553874997796,
+                289.20187904828094
+              ]
+            },
+            "coordinate_distance": {
+              "between": 18.2539188878513,
+              "within": 7.125592469941617,
+              "ratio": 2.5617405099790753,
+              "difference": 11.128326417909681,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                10.49725842003581,
+                11.334993042978361
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1361.9543327628896,
+            "variance_reference": 158.2852053451565,
+            "signed_difference": 1203.6691274177329
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 113,
+          "coarse_cells": 58,
+          "fine_cells": 113,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 44.303593386675864,
+              "within": 21.47732355477137,
+              "ratio": 2.062807931988967,
+              "difference": 22.826269831904494,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                20.743493373049613,
+                23.309957852962846
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1678.1670336754032,
+              "within": 439.6901546610475,
+              "ratio": 3.8167036852782945,
+              "difference": 1238.4768790143557,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                1062.3898520538773,
+                1263.365262076253
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.300724604904183,
+              "within": 10.46392618966821,
+              "ratio": 1.6533683716143217,
+              "difference": 6.836798415235972,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                6.396317794136989,
+                7.042555464335878
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 453.1113536343938,
+              "within": 195.91881885381713,
+              "ratio": 2.312750537621801,
+              "difference": 257.1925347805767,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                235.07406979298355,
+                265.83564505637355
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.001603390423146,
+              "within": 7.175697264595327,
+              "ratio": 2.229971917763946,
+              "difference": 8.825906125827817,
+              "cells_between_gt_within": 55,
+              "loo_difference_range": [
+                8.304583439164514,
+                8.994524277253284
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1390.160498574857,
+            "variance_reference": 156.63766263415098,
+            "signed_difference": 1233.5228359407065
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 117,
+          "coarse_cells": 61,
+          "fine_cells": 117,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 41.97429558976941,
+              "within": 19.709323091870857,
+              "ratio": 2.1296670308825463,
+              "difference": 22.264972497898555,
+              "cells_between_gt_within": 55,
+              "loo_difference_range": [
+                21.272353061529635,
+                22.79341683206709
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1493.427535413734,
+              "within": 434.33973462273383,
+              "ratio": 3.4383857067807084,
+              "difference": 1059.087800791,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                975.4679601367741,
+                1083.7718699808288
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.337550576751475,
+              "within": 9.390198893261646,
+              "ratio": 2.059333438680196,
+              "difference": 9.94735168348983,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                9.123065690244733,
+                10.204412111854312
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 633.1805927713093,
+              "within": 176.87973996904321,
+              "ratio": 3.5797236748659063,
+              "difference": 456.3008528022661,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                384.74466637514723,
+                468.3776795098358
+              ]
+            },
+            "coordinate_distance": {
+              "between": 17.65824581842393,
+              "within": 7.468388376935131,
+              "ratio": 2.364398438752659,
+              "difference": 10.189857441488797,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                9.832923672422346,
+                10.381325167141634
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1215.6307257997685,
+            "variance_reference": 160.7293140309377,
+            "signed_difference": 1054.9014117688307
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 112,
+          "coarse_cells": 60,
+          "fine_cells": 112,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 61.912785992483414,
+              "within": 21.14721188159718,
+              "ratio": 2.9277044339997103,
+              "difference": 40.765574110886234,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                38.465699136879614,
+                41.570620515184125
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2941.831553116713,
+              "within": 498.8441303963984,
+              "ratio": 5.897296116883313,
+              "difference": 2442.987422720315,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                2213.556348029061,
+                2490.836302538097
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 23.081944161964653,
+              "within": 8.502750106637846,
+              "ratio": 2.714644541175597,
+              "difference": 14.579194055326807,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                13.744726463808837,
+                14.882969847692275
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 828.456110338999,
+              "within": 154.0938292274691,
+              "ratio": 5.376309450497559,
+              "difference": 674.3622811115299,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                608.5407290196185,
+                692.191821531714
+              ]
+            },
+            "coordinate_distance": {
+              "between": 16.376967737913738,
+              "within": 8.002465426360102,
+              "ratio": 2.0464902833529335,
+              "difference": 8.374502311553636,
+              "cells_between_gt_within": 59,
+              "loo_difference_range": [
+                8.025975340516396,
+                8.532474014149562
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2632.9004145779013,
+            "variance_reference": 193.46799183881623,
+            "signed_difference": 2439.432422739085
+          }
+        }
+      }
+    },
+    "(200, 100, 50, False, 4, 'separated')": {
+      "mode": "separated",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 559,
+        "coarse_cells": 103,
+        "fine_cells": 289,
+        "median_split_n": 4,
+        "metrics": {
+          "named_L1": {
+            "between": 54.93640202591637,
+            "within": 32.82638354441244,
+            "ratio": 1.6735441463294365,
+            "difference": 22.110018481503936,
+            "cells_between_gt_within": 88,
+            "loo_difference_range": [
+              20.60938140779321,
+              22.53976437347949
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2628.6856792856784,
+            "within": 1239.8070112274502,
+            "ratio": 2.120237791431097,
+            "difference": 1388.8786680582282,
+            "cells_between_gt_within": 89,
+            "loo_difference_range": [
+              1244.9825275489957,
+              1418.0710705841263
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 20.13481516789008,
+            "within": 13.04939658973521,
+            "ratio": 1.5429690583339564,
+            "difference": 7.085418578154869,
+            "cells_between_gt_within": 81,
+            "loo_difference_range": [
+              6.802677583823048,
+              7.205485707072348
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 649.6411994561441,
+            "within": 336.3595155448837,
+            "ratio": 1.9313893897241512,
+            "difference": 313.2816839112604,
+            "cells_between_gt_within": 81,
+            "loo_difference_range": [
+              298.4945163419103,
+              323.75709257705716
+            ]
+          },
+          "coordinate_distance": {
+            "between": 25.38223117428565,
+            "within": 27.023945670213745,
+            "ratio": 0.9392496374895535,
+            "difference": -1.6417144959280954,
+            "cells_between_gt_within": 29,
+            "loo_difference_range": [
+              -1.8795040016201137,
+              -1.5319415606631144
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1952.4957459394543,
+          "variance_reference": 170.72813107151572,
+          "signed_difference": 1781.767614867939
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 135,
+          "coarse_cells": 63,
+          "fine_cells": 135,
+          "median_split_n": 5,
+          "metrics": {
+            "named_L1": {
+              "between": 49.218424416472956,
+              "within": 36.06472891909721,
+              "ratio": 1.3647246462570948,
+              "difference": 13.153695497375743,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                12.238662936273526,
+                14.199722844107628
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2246.2285485402044,
+              "within": 1490.2766115892018,
+              "ratio": 1.5072561235090915,
+              "difference": 755.9519369510026,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                683.954931901826,
+                824.4027388014675
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.99404587829045,
+              "within": 14.93989195578948,
+              "ratio": 1.204429451801854,
+              "difference": 3.0541539225009693,
+              "cells_between_gt_within": 33,
+              "loo_difference_range": [
+                2.4940058674875454,
+                3.315511243831631
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 562.0378015546892,
+              "within": 407.8123076752806,
+              "ratio": 1.3781776346049128,
+              "difference": 154.2254938794086,
+              "cells_between_gt_within": 35,
+              "loo_difference_range": [
+                105.30276158982916,
+                168.8938082968184
+              ]
+            },
+            "coordinate_distance": {
+              "between": 25.63008308482877,
+              "within": 26.91915771066789,
+              "ratio": 0.9521131143962849,
+              "difference": -1.2890746258391204,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                -1.9859923459815545,
+                -1.0545854845173996
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1502.2729829748434,
+            "variance_reference": 178.8390251897773,
+            "signed_difference": 1323.4339577850658
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 136,
+          "coarse_cells": 65,
+          "fine_cells": 136,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 51.55605825432528,
+              "within": 33.755015447980036,
+              "ratio": 1.5273599365930817,
+              "difference": 17.801042806345244,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                15.971892433527715,
+                18.26648878769438
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2447.5764487703964,
+              "within": 1299.437985225351,
+              "ratio": 1.8835654156638595,
+              "difference": 1148.1384635450454,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                997.2318075934922,
+                1182.0352609877666
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.97956547008589,
+              "within": 13.069029381367331,
+              "ratio": 1.4522551687843996,
+              "difference": 5.91053608871856,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                5.441560090104781,
+                6.161273631771448
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 552.4166968763399,
+              "within": 307.62919647795894,
+              "ratio": 1.7957225881059034,
+              "difference": 244.78750039838093,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                219.2835909186589,
+                258.53727592543896
+              ]
+            },
+            "coordinate_distance": {
+              "between": 24.71253372508072,
+              "within": 26.997806184006514,
+              "ratio": 0.9153534015560276,
+              "difference": -2.2852724589257924,
+              "cells_between_gt_within": 15,
+              "loo_difference_range": [
+                -2.7778826196424307,
+                -2.1020038820880376
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1792.8646232910078,
+            "variance_reference": 170.0858556139214,
+            "signed_difference": 1622.7787676770868
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 142,
+          "coarse_cells": 70,
+          "fine_cells": 142,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 44.16463706709957,
+              "within": 31.453026096423418,
+              "ratio": 1.4041458819163226,
+              "difference": 12.711610970676151,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                11.648011129671458,
+                13.499460405033776
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1782.9586570159443,
+              "within": 1218.9390962025232,
+              "ratio": 1.4627134879589676,
+              "difference": 564.0195608134211,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                480.83971749187657,
+                622.9653787237606
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.731037144403217,
+              "within": 12.413057690424655,
+              "ratio": 1.5895388256854392,
+              "difference": 7.3179794539785625,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                6.75968930113767,
+                7.575124083746366
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 643.9945946652193,
+              "within": 330.37929151886544,
+              "ratio": 1.949258356068742,
+              "difference": 313.6153031463539,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                280.18691985862006,
+                327.436066228722
+              ]
+            },
+            "coordinate_distance": {
+              "between": 25.736907208482155,
+              "within": 27.46720274071847,
+              "ratio": 0.9370050329270968,
+              "difference": -1.7302955322363154,
+              "cells_between_gt_within": 22,
+              "loo_difference_range": [
+                -2.0328366764437753,
+                -1.571265654295423
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1086.9256769808394,
+            "variance_reference": 170.72923563624698,
+            "signed_difference": 916.1964413445925
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 146,
+          "coarse_cells": 67,
+          "fine_cells": 146,
+          "median_split_n": 4,
+          "metrics": {
+            "named_L1": {
+              "between": 66.67771344171997,
+              "within": 36.978395152215114,
+              "ratio": 1.8031532511687647,
+              "difference": 29.69931828950486,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                27.495141293891294,
+                30.56748977873978
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3438.7157881193725,
+              "within": 1528.2085719303702,
+              "ratio": 2.2501613008070804,
+              "difference": 1910.5072161890023,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                1696.0257346161086,
+                1971.732754818129
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 23.959335465529495,
+              "within": 13.411995824449182,
+              "ratio": 1.7864108950774658,
+              "difference": 10.547339641080313,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                9.685286345598843,
+                10.91750135281385
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 907.6635063808238,
+              "within": 391.20975478776984,
+              "ratio": 2.3201453830649714,
+              "difference": 516.453751593054,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                451.8747345330848,
+                540.9455571727467
+              ]
+            },
+            "coordinate_distance": {
+              "between": 24.475543233339362,
+              "within": 27.562325318907117,
+              "ratio": 0.8880071964229268,
+              "difference": -3.086782085567755,
+              "cells_between_gt_within": 18,
+              "loo_difference_range": [
+                -3.5820626934041564,
+                -2.954279129179641
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2548.4688949787046,
+            "variance_reference": 212.50632730377495,
+            "signed_difference": 2335.96256767493
+          }
+        }
+      }
+    },
+    "(200, 0, 100, True, 4, 'random')": {
+      "mode": "random",
+      "balanced": true,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 280,
+        "coarse_cells": 53,
+        "fine_cells": 70,
+        "median_split_n": 8,
+        "metrics": {
+          "named_L1": {
+            "between": 44.01489446582372,
+            "within": 18.779820476079237,
+            "ratio": 2.343733504901584,
+            "difference": 25.235073989744485,
+            "cells_between_gt_within": 53,
+            "loo_difference_range": [
+              24.387631072033688,
+              25.719947237619355
+            ]
+          },
+          "named_squared_L2": {
+            "between": 1579.0337115863235,
+            "within": 398.8310806173195,
+            "ratio": 3.9591541089081135,
+            "difference": 1180.202630969004,
+            "cells_between_gt_within": 52,
+            "loo_difference_range": [
+              1119.0158953479124,
+              1202.9245427751302
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 17.758195402503908,
+            "within": 8.132016493344285,
+            "ratio": 2.183738242173789,
+            "difference": 9.626178909159623,
+            "cells_between_gt_within": 53,
+            "loo_difference_range": [
+              9.276979793048257,
+              9.810854739830274
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 554.8278334311617,
+            "within": 138.3185236622491,
+            "ratio": 4.011233049204308,
+            "difference": 416.5093097689126,
+            "cells_between_gt_within": 52,
+            "loo_difference_range": [
+              394.151945092945,
+              424.53381949097843
+            ]
+          },
+          "coordinate_distance": {
+            "between": 27.03189776519645,
+            "within": 9.991225579370466,
+            "ratio": 2.7055637519596165,
+            "difference": 17.040672185825983,
+            "cells_between_gt_within": 53,
+            "loo_difference_range": [
+              16.352226533425224,
+              17.31987745341833
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1313.7098860678154,
+          "variance_reference": 135.1734307089093,
+          "signed_difference": 1178.5364553589059
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 70,
+          "coarse_cells": 53,
+          "fine_cells": 70,
+          "median_split_n": 9,
+          "metrics": {
+            "named_L1": {
+              "between": 38.75613477235535,
+              "within": 17.45098871322175,
+              "ratio": 2.2208561021526387,
+              "difference": 21.3051460591336,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                20.314739310415376,
+                21.77888826453144
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1176.2055438082866,
+              "within": 338.301339766056,
+              "ratio": 3.476798361548502,
+              "difference": 837.9042040422306,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                778.2419792609428,
+                856.2720094891577
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 14.739036797634416,
+              "within": 8.930984625193489,
+              "ratio": 1.6503260744685355,
+              "difference": 5.808052172440927,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                4.933819129101991,
+                5.96134419175864
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 403.95868167106886,
+              "within": 157.28964441050454,
+              "ratio": 2.568247154382216,
+              "difference": 246.66903726056432,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                175.164491813628,
+                252.52467422786336
+              ]
+            },
+            "coordinate_distance": {
+              "between": 27.850882792514422,
+              "within": 9.817363369888312,
+              "ratio": 2.8369004734955907,
+              "difference": 18.03351942262611,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                16.693076284700265,
+                18.410343720983338
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 946.605930382603,
+            "variance_reference": 114.23961695824323,
+            "signed_difference": 832.36631342436
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 70,
+          "coarse_cells": 53,
+          "fine_cells": 70,
+          "median_split_n": 9,
+          "metrics": {
+            "named_L1": {
+              "between": 40.90848675675972,
+              "within": 19.676796324386693,
+              "ratio": 2.0790217107679902,
+              "difference": 21.23169043237303,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                19.526844719493887,
+                21.75856938371855
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1383.0791303333815,
+              "within": 416.1851482522933,
+              "ratio": 3.3232303847011684,
+              "difference": 966.8939820810882,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                842.781779698279,
+                993.2300467451697
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.473179384203261,
+              "within": 8.606361823277792,
+              "ratio": 1.797876931266433,
+              "difference": 6.866817560925469,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                6.446757083135278,
+                7.06565601315263
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 372.258521384668,
+              "within": 143.6558293014766,
+              "ratio": 2.591322073004396,
+              "difference": 228.60269208319139,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                192.79576414513443,
+                235.29583236375782
+              ]
+            },
+            "coordinate_distance": {
+              "between": 28.892595392511744,
+              "within": 9.91337928009937,
+              "ratio": 2.9145051930487753,
+              "difference": 18.979216112412374,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                17.967333238711806,
+                19.391486594060602
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1105.0756299860075,
+            "variance_reference": 134.44335330914132,
+            "signed_difference": 970.6322766768662
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 70,
+          "coarse_cells": 53,
+          "fine_cells": 70,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 38.79403724834189,
+              "within": 19.035652122236336,
+              "ratio": 2.037967336197795,
+              "difference": 19.75838512610555,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                18.384504703831077,
+                20.263383591756018
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1233.2548363641074,
+              "within": 430.26089319603426,
+              "ratio": 2.8662954404322667,
+              "difference": 802.9939431680732,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                728.0253411173318,
+                824.1764280971474
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.72382270224162,
+              "within": 7.796494091529982,
+              "ratio": 2.145043978217104,
+              "difference": 8.927328610711637,
+              "cells_between_gt_within": 37,
+              "loo_difference_range": [
+                7.9423005332587415,
+                9.172493403254242
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 504.94469361412615,
+              "within": 132.10255227942727,
+              "ratio": 3.8223689467108253,
+              "difference": 372.8421413346989,
+              "cells_between_gt_within": 35,
+              "loo_difference_range": [
+                287.87367604504794,
+                383.5335298462175
+              ]
+            },
+            "coordinate_distance": {
+              "between": 25.173578810201917,
+              "within": 10.05820147925858,
+              "ratio": 2.502791265626699,
+              "difference": 15.115377330943337,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                13.367616850806106,
+                15.435320400451824
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 945.560731851033,
+            "variance_reference": 146.0462326406575,
+            "signed_difference": 799.5144992103756
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 70,
+          "coarse_cells": 53,
+          "fine_cells": 70,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 57.600919085837916,
+              "within": 18.955844744472177,
+              "ratio": 3.0386891147457438,
+              "difference": 38.64507434136574,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                36.60446486875175,
+                39.452551350982965
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2523.595335839519,
+              "within": 410.5769412548944,
+              "ratio": 6.146461435769771,
+              "difference": 2113.0183945846247,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                1957.9001128605676,
+                2160.3062623842166
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 24.096742725936338,
+              "within": 7.194225433375872,
+              "ratio": 3.3494561644044842,
+              "difference": 16.902517292560464,
+              "cells_between_gt_within": 50,
+              "loo_difference_range": [
+                16.01981234427943,
+                17.290365730951237
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 938.1494370547838,
+              "within": 120.22606865758809,
+              "ratio": 7.803211462621276,
+              "difference": 817.9233683971956,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                750.269233917614,
+                835.3010661989346
+              ]
+            },
+            "coordinate_distance": {
+              "between": 26.210534065557745,
+              "within": 10.1759581882356,
+              "ratio": 2.5757313051718,
+              "difference": 16.034575877322148,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                14.634275629054352,
+                16.38124287297851
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2257.597252051618,
+            "variance_reference": 145.96451992759512,
+            "signed_difference": 2111.6327321240233
+          }
+        }
+      }
+    },
+    "(200, 0, 100, False, 4, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 473,
+        "coarse_cells": 110,
+        "fine_cells": 180,
+        "median_split_n": 8,
+        "metrics": {
+          "named_L1": {
+            "between": 47.240797951782326,
+            "within": 17.647904750822875,
+            "ratio": 2.6768502334295303,
+            "difference": 29.592893200959452,
+            "cells_between_gt_within": 107,
+            "loo_difference_range": [
+              28.27173036828893,
+              29.901305617026765
+            ]
+          },
+          "named_squared_L2": {
+            "between": 1962.2857246928152,
+            "within": 346.3892211688404,
+            "ratio": 5.664973402091917,
+            "difference": 1615.8965035239748,
+            "cells_between_gt_within": 104,
+            "loo_difference_range": [
+              1491.508267708072,
+              1632.5004012966424
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 18.25604549304434,
+            "within": 8.572355546885925,
+            "ratio": 2.1296416595408485,
+            "difference": 9.683689946158415,
+            "cells_between_gt_within": 104,
+            "loo_difference_range": [
+              9.449307022990803,
+              9.814040301140306
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 566.7199381115483,
+            "within": 155.27526228581718,
+            "ratio": 3.6497760800325016,
+            "difference": 411.44467582573117,
+            "cells_between_gt_within": 102,
+            "loo_difference_range": [
+              399.8678262144202,
+              417.23766173153865
+            ]
+          },
+          "coordinate_distance": {
+            "between": 26.091244671307766,
+            "within": 9.814066228582346,
+            "ratio": 2.658556001519533,
+            "difference": 16.277178442725422,
+            "cells_between_gt_within": 107,
+            "loo_difference_range": [
+              15.915688553165134,
+              16.443213434255536
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1737.8865681584925,
+          "variance_reference": 120.53316604185338,
+          "signed_difference": 1617.3534021166388
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 110,
+          "coarse_cells": 75,
+          "fine_cells": 110,
+          "median_split_n": 9,
+          "metrics": {
+            "named_L1": {
+              "between": 39.68742890297452,
+              "within": 17.96247932323362,
+              "ratio": 2.2094627466955914,
+              "difference": 21.724949579740898,
+              "cells_between_gt_within": 67,
+              "loo_difference_range": [
+                20.78331864030842,
+                22.09024219920566
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1271.549723212,
+              "within": 351.0840556443409,
+              "ratio": 3.6217814587972046,
+              "difference": 920.465667567659,
+              "cells_between_gt_within": 65,
+              "loo_difference_range": [
+                834.4654824379254,
+                936.7145222672285
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 14.543373388031938,
+              "within": 9.785838766495226,
+              "ratio": 1.4861652368344314,
+              "difference": 4.757534621536712,
+              "cells_between_gt_within": 53,
+              "loo_difference_range": [
+                4.124675999102015,
+                4.905954307485591
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 394.8703391466787,
+              "within": 200.05391556468615,
+              "ratio": 1.9738195977423891,
+              "difference": 194.81642358199255,
+              "cells_between_gt_within": 52,
+              "loo_difference_range": [
+                143.34880335945013,
+                203.202017172135
+              ]
+            },
+            "coordinate_distance": {
+              "between": 25.84761713583191,
+              "within": 9.314741344600248,
+              "ratio": 2.774915177952393,
+              "difference": 16.53287579123166,
+              "cells_between_gt_within": 71,
+              "loo_difference_range": [
+                15.572311850067717,
+                16.7745300771282
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1042.5607907509825,
+            "variance_reference": 123.76357218182554,
+            "signed_difference": 918.7972185691572
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 115,
+          "coarse_cells": 80,
+          "fine_cells": 115,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 40.700230782878805,
+              "within": 19.310512787758093,
+              "ratio": 2.1076721902838713,
+              "difference": 21.389717995120712,
+              "cells_between_gt_within": 72,
+              "loo_difference_range": [
+                20.059427791131416,
+                21.74771575788374
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1407.9499633367718,
+              "within": 380.78875799122613,
+              "ratio": 3.69745674941699,
+              "difference": 1027.1612053455456,
+              "cells_between_gt_within": 69,
+              "loo_difference_range": [
+                912.7352171186345,
+                1046.0842197147874
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.181671732231077,
+              "within": 9.066125918760566,
+              "ratio": 1.7848496565381127,
+              "difference": 7.115545813470511,
+              "cells_between_gt_within": 65,
+              "loo_difference_range": [
+                6.844417923478912,
+                7.251420398019694
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 402.3880028584,
+              "within": 156.47186521901833,
+              "ratio": 2.5716316623130013,
+              "difference": 245.91613763938167,
+              "cells_between_gt_within": 64,
+              "loo_difference_range": [
+                222.8131385726679,
+                251.0940520509839
+              ]
+            },
+            "coordinate_distance": {
+              "between": 27.01835083721316,
+              "within": 9.974855249114242,
+              "ratio": 2.708645906376673,
+              "difference": 17.043495588098917,
+              "cells_between_gt_within": 75,
+              "loo_difference_range": [
+                16.35082285504334,
+                17.28649235897013
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1156.5662781994406,
+            "variance_reference": 129.68939177338578,
+            "signed_difference": 1026.8768864260542
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 125,
+          "coarse_cells": 87,
+          "fine_cells": 125,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 38.70610648526069,
+              "within": 18.246910404612194,
+              "ratio": 2.121241658285181,
+              "difference": 20.459196080648496,
+              "cells_between_gt_within": 77,
+              "loo_difference_range": [
+                19.444905514753902,
+                20.759222323178616
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1211.7529087984499,
+              "within": 375.31073165766884,
+              "ratio": 3.228665760359133,
+              "difference": 836.442177140781,
+              "cells_between_gt_within": 75,
+              "loo_difference_range": [
+                752.2914887891948,
+                849.1841326497695
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.592321664112095,
+              "within": 8.079451525252864,
+              "ratio": 2.1774153368116784,
+              "difference": 9.512870138859231,
+              "cells_between_gt_within": 63,
+              "loo_difference_range": [
+                8.938316560691074,
+                9.673761762843744
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 529.5130116290926,
+              "within": 136.87672123017532,
+              "ratio": 3.868539565165725,
+              "difference": 392.63629039891725,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                342.58827944395387,
+                399.2311468818477
+              ]
+            },
+            "coordinate_distance": {
+              "between": 27.92803949519545,
+              "within": 10.074928978919836,
+              "ratio": 2.772033386402065,
+              "difference": 17.853110516275613,
+              "cells_between_gt_within": 83,
+              "loo_difference_range": [
+                16.829732401336326,
+                18.081672160904244
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 960.290382591545,
+            "variance_reference": 125.30926582611013,
+            "signed_difference": 834.9811167654346
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 123,
+          "coarse_cells": 83,
+          "fine_cells": 123,
+          "median_split_n": 7,
+          "metrics": {
+            "named_L1": {
+              "between": 60.5657997218997,
+              "within": 17.881533486539702,
+              "ratio": 3.387058485084096,
+              "difference": 42.68426623536,
+              "cells_between_gt_within": 78,
+              "loo_difference_range": [
+                41.087737263083305,
+                43.242581960483015
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2886.897439565118,
+              "within": 371.61870412524297,
+              "ratio": 7.768439552472514,
+              "difference": 2515.278735439875,
+              "cells_between_gt_within": 78,
+              "loo_difference_range": [
+                2360.901473586002,
+                2548.9808522048493
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 24.133516983671242,
+              "within": 7.175392612120319,
+              "ratio": 3.3633723321154716,
+              "difference": 16.958124371550923,
+              "cells_between_gt_within": 75,
+              "loo_difference_range": [
+                16.399403465689517,
+                17.208723938280208
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 926.2431743082125,
+              "within": 111.89294809397676,
+              "ratio": 8.277940568071175,
+              "difference": 814.3502262142357,
+              "cells_between_gt_within": 71,
+              "loo_difference_range": [
+                771.426361082805,
+                825.3997869379805
+              ]
+            },
+            "coordinate_distance": {
+              "between": 26.601988732618885,
+              "within": 10.171990618434013,
+              "ratio": 2.615219550479126,
+              "difference": 16.429998114184873,
+              "cells_between_gt_within": 79,
+              "loo_difference_range": [
+                15.535783075948586,
+                16.655197422050165
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2650.427682689341,
+            "variance_reference": 130.49948662919235,
+            "signed_difference": 2519.9281960601475
+          }
+        }
+      }
+    },
+    "(200, 0, 100, False, 6, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 6,
+      "overall": {
+        "n": 417,
+        "coarse_cells": 102,
+        "fine_cells": 161,
+        "median_split_n": 9,
+        "metrics": {
+          "named_L1": {
+            "between": 46.82843634138155,
+            "within": 16.711353974320318,
+            "ratio": 2.8021928332881325,
+            "difference": 30.11708236706123,
+            "cells_between_gt_within": 100,
+            "loo_difference_range": [
+              28.67924559355463,
+              30.43923141826492
+            ]
+          },
+          "named_squared_L2": {
+            "between": 1851.1684417782544,
+            "within": 289.26080413650715,
+            "ratio": 6.399651855025115,
+            "difference": 1561.9076376417472,
+            "cells_between_gt_within": 97,
+            "loo_difference_range": [
+              1426.5891286057372,
+              1578.2088460426905
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 17.865080549098344,
+            "within": 7.761039789870208,
+            "ratio": 2.3018926629413805,
+            "difference": 10.104040759228138,
+            "cells_between_gt_within": 92,
+            "loo_difference_range": [
+              9.84791506370878,
+              10.23990756479521
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 545.1083211761609,
+            "within": 120.0695714417851,
+            "ratio": 4.5399372599614285,
+            "difference": 425.03874973437576,
+            "cells_between_gt_within": 91,
+            "loo_difference_range": [
+              405.2929578289968,
+              430.2237401498251
+            ]
+          },
+          "coordinate_distance": {
+            "between": 26.201909763312496,
+            "within": 9.902476136751076,
+            "ratio": 2.6459957490904022,
+            "difference": 16.29943362656142,
+            "cells_between_gt_within": 101,
+            "loo_difference_range": [
+              15.90955789130782,
+              16.47710478828667
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1666.4013019776285,
+          "variance_reference": 103.45025821565706,
+          "signed_difference": 1562.9510437619708
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 100,
+          "coarse_cells": 70,
+          "fine_cells": 100,
+          "median_split_n": 10,
+          "metrics": {
+            "named_L1": {
+              "between": 39.50945384408984,
+              "within": 17.257820884461967,
+              "ratio": 2.2893651584750234,
+              "difference": 22.251632959627873,
+              "cells_between_gt_within": 63,
+              "loo_difference_range": [
+                21.281432670375953,
+                22.632377938467346
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1184.7497286093856,
+              "within": 299.7100133417741,
+              "ratio": 3.9529868068116802,
+              "difference": 885.0397152676114,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                813.7086236656374,
+                899.3673472603385
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 13.800367053210916,
+              "within": 8.751035507752919,
+              "ratio": 1.5769981782138327,
+              "difference": 5.0493315454579974,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                4.386664852880086,
+                5.213310331310468
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 348.3022331711151,
+              "within": 146.00702034915187,
+              "ratio": 2.3855170274566757,
+              "difference": 202.29521282196325,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                148.33174389297278,
+                211.73676048840665
+              ]
+            },
+            "coordinate_distance": {
+              "between": 26.174130502362424,
+              "within": 9.356661692753041,
+              "ratio": 2.7973791681102367,
+              "difference": 16.81746880960938,
+              "cells_between_gt_within": 67,
+              "loo_difference_range": [
+                15.7898258216241,
+                17.08470946773208
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 994.089298935641,
+            "variance_reference": 109.37935807051726,
+            "signed_difference": 884.7099408651237
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 102,
+          "coarse_cells": 76,
+          "fine_cells": 102,
+          "median_split_n": 9,
+          "metrics": {
+            "named_L1": {
+              "between": 40.65928476388552,
+              "within": 18.806401232935663,
+              "ratio": 2.1619917739859176,
+              "difference": 21.85288353094986,
+              "cells_between_gt_within": 70,
+              "loo_difference_range": [
+                20.481488394069295,
+                22.20078396633329
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1354.9811787014362,
+              "within": 340.97889156821844,
+              "ratio": 3.973797827981824,
+              "difference": 1014.0022871332178,
+              "cells_between_gt_within": 67,
+              "loo_difference_range": [
+                896.7221672419446,
+                1032.2161379123706
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.298528045097163,
+              "within": 8.51036995994627,
+              "ratio": 1.7976337241622982,
+              "difference": 6.788158085150892,
+              "cells_between_gt_within": 63,
+              "loo_difference_range": [
+                6.518348730964602,
+                6.924649817013054
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 349.7290175802943,
+              "within": 136.26671449190135,
+              "ratio": 2.5665036313844602,
+              "difference": 213.46230308839293,
+              "cells_between_gt_within": 62,
+              "loo_difference_range": [
+                201.72341890233676,
+                217.9488326032557
+              ]
+            },
+            "coordinate_distance": {
+              "between": 27.04182184907592,
+              "within": 10.073732903300316,
+              "ratio": 2.6843894024842156,
+              "difference": 16.968088945775605,
+              "cells_between_gt_within": 70,
+              "loo_difference_range": [
+                16.238098458868837,
+                17.225714985545366
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1132.5772154099852,
+            "variance_reference": 116.96714063125386,
+            "signed_difference": 1015.6100747787308
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 106,
+          "coarse_cells": 78,
+          "fine_cells": 106,
+          "median_split_n": 9,
+          "metrics": {
+            "named_L1": {
+              "between": 38.01740646655832,
+              "within": 17.011281000336503,
+              "ratio": 2.234835017175149,
+              "difference": 21.006125466221818,
+              "cells_between_gt_within": 72,
+              "loo_difference_range": [
+                19.875786671308553,
+                21.35497141424195
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1116.0895455442947,
+              "within": 307.7479718964417,
+              "ratio": 3.6266349333403984,
+              "difference": 808.341573647853,
+              "cells_between_gt_within": 70,
+              "loo_difference_range": [
+                713.9767419598268,
+                822.7902930898591
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 17.399026101373824,
+              "within": 7.316433687899599,
+              "ratio": 2.3780747347098194,
+              "difference": 10.082592413474226,
+              "cells_between_gt_within": 59,
+              "loo_difference_range": [
+                9.441400289429577,
+                10.257415978001655
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 509.37993902888775,
+              "within": 108.4902778653103,
+              "ratio": 4.6951666919065165,
+              "difference": 400.88966116357744,
+              "cells_between_gt_within": 58,
+              "loo_difference_range": [
+                344.9440833779822,
+                408.7255867033953
+              ]
+            },
+            "coordinate_distance": {
+              "between": 25.877227638984543,
+              "within": 9.933133479322326,
+              "ratio": 2.605142445015244,
+              "difference": 15.944094159662217,
+              "cells_between_gt_within": 75,
+              "loo_difference_range": [
+                15.334952600024513,
+                16.155422538337895
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 918.1338636833834,
+            "variance_reference": 107.06349781493493,
+            "signed_difference": 811.0703658684483
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 109,
+          "coarse_cells": 77,
+          "fine_cells": 109,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 60.51451746181206,
+              "within": 16.481523868666724,
+              "ratio": 3.671657908820988,
+              "difference": 44.032993593145335,
+              "cells_between_gt_within": 72,
+              "loo_difference_range": [
+                42.30528829185479,
+                44.656493882586
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2820.002290386944,
+              "within": 296.1422762959179,
+              "ratio": 9.52245767020808,
+              "difference": 2523.860014091026,
+              "cells_between_gt_within": 71,
+              "loo_difference_range": [
+                2356.686105720134,
+                2562.0043390382652
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 24.094841384901866,
+              "within": 6.610129132069614,
+              "ratio": 3.6451392860093543,
+              "difference": 17.484712252832253,
+              "cells_between_gt_within": 68,
+              "loo_difference_range": [
+                16.88720789874499,
+                17.74731861046581
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 923.0339111746482,
+              "within": 95.32636361667717,
+              "ratio": 9.68288179843215,
+              "difference": 827.707547557971,
+              "cells_between_gt_within": 66,
+              "loo_difference_range": [
+                781.5316414507301,
+                839.268928835198
+              ]
+            },
+            "coordinate_distance": {
+              "between": 26.418348825863696,
+              "within": 10.23487831647053,
+              "ratio": 2.5812079058477746,
+              "difference": 16.183470509393167,
+              "cells_between_gt_within": 74,
+              "loo_difference_range": [
+                15.219369200417413,
+                16.426075979288445
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2634.6411332602397,
+            "variance_reference": 112.1616299575515,
+            "signed_difference": 2522.4795033026876
+          }
+        }
+      }
+    },
+    "(200, 0, 100, False, 4, 'separated')": {
+      "mode": "separated",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 473,
+        "coarse_cells": 110,
+        "fine_cells": 180,
+        "median_split_n": 8,
+        "metrics": {
+          "named_L1": {
+            "between": 52.16548355241937,
+            "within": 30.403852147102583,
+            "ratio": 1.7157524415007595,
+            "difference": 21.761631405316784,
+            "cells_between_gt_within": 93,
+            "loo_difference_range": [
+              20.5196018113944,
+              22.346240081381293
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2385.2652005584605,
+            "within": 1091.275050434018,
+            "ratio": 2.185759859175559,
+            "difference": 1293.9901501244424,
+            "cells_between_gt_within": 89,
+            "loo_difference_range": [
+              1174.1458133628055,
+              1333.4749233141256
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 20.3384513247589,
+            "within": 12.438371429575934,
+            "ratio": 1.63513780239736,
+            "difference": 7.900079895182966,
+            "cells_between_gt_within": 87,
+            "loo_difference_range": [
+              7.644392554771801,
+              8.064038688454632
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 686.0407179416144,
+            "within": 328.21431974346297,
+            "ratio": 2.090221774838568,
+            "difference": 357.8263981981514,
+            "cells_between_gt_within": 87,
+            "loo_difference_range": [
+              340.35206148437294,
+              365.3581553793143
+            ]
+          },
+          "coordinate_distance": {
+            "between": 40.830116461805844,
+            "within": 47.31370064734931,
+            "ratio": 0.862966031047358,
+            "difference": -6.483584185543464,
+            "cells_between_gt_within": 22,
+            "loo_difference_range": [
+              -6.868687771130412,
+              -6.313781425325283
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1737.8865681584925,
+          "variance_reference": 120.53316604185338,
+          "signed_difference": 1617.3534021166388
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 110,
+          "coarse_cells": 75,
+          "fine_cells": 110,
+          "median_split_n": 9,
+          "metrics": {
+            "named_L1": {
+              "between": 43.236045831370845,
+              "within": 32.552940690999115,
+              "ratio": 1.3281763463945857,
+              "difference": 10.68310514037173,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                9.669363317944327,
+                11.394508105589114
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1631.6426002896803,
+              "within": 1193.5945632255443,
+              "ratio": 1.3669990217451764,
+              "difference": 438.048037064136,
+              "cells_between_gt_within": 54,
+              "loo_difference_range": [
+                360.29824702446217,
+                484.64125550488137
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.597242205409046,
+              "within": 14.294012385052143,
+              "ratio": 1.1611324908858682,
+              "difference": 2.3032298203569024,
+              "cells_between_gt_within": 33,
+              "loo_difference_range": [
+                1.7540279710824453,
+                2.5172937368482113
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 504.7682795560381,
+              "within": 416.294015732023,
+              "ratio": 1.2125283104741236,
+              "difference": 88.47426382401511,
+              "cells_between_gt_within": 38,
+              "loo_difference_range": [
+                57.35696087644179,
+                121.16755201758295
+              ]
+            },
+            "coordinate_distance": {
+              "between": 40.30252042796696,
+              "within": 46.87307800273403,
+              "ratio": 0.8598223574226591,
+              "difference": -6.570557574767072,
+              "cells_between_gt_within": 17,
+              "loo_difference_range": [
+                -7.555831730901446,
+                -6.321212667517278
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1042.5607907509825,
+            "variance_reference": 123.76357218182554,
+            "signed_difference": 918.7972185691572
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 115,
+          "coarse_cells": 80,
+          "fine_cells": 115,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 47.23114024904844,
+              "within": 32.4662772546547,
+              "ratio": 1.4547753620959698,
+              "difference": 14.764862994393738,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                13.15808910824682,
+                15.226063791791123
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1974.454688714745,
+              "within": 1213.245767814336,
+              "ratio": 1.6274152699264948,
+              "difference": 761.2089209004091,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                617.4722458485154,
+                794.7638974307939
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.241708071448123,
+              "within": 12.585425035848463,
+              "ratio": 1.4494312285431952,
+              "difference": 5.65628303559966,
+              "cells_between_gt_within": 49,
+              "loo_difference_range": [
+                5.121552441113577,
+                6.018008137316109
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 535.4198574306226,
+              "within": 318.9597228523894,
+              "ratio": 1.6786441016516944,
+              "difference": 216.46013457823324,
+              "cells_between_gt_within": 53,
+              "loo_difference_range": [
+                182.1055002058057,
+                235.71726033238798
+              ]
+            },
+            "coordinate_distance": {
+              "between": 42.5394812556172,
+              "within": 49.073341951294076,
+              "ratio": 0.8668551919255505,
+              "difference": -6.5338606956768785,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                -7.1960433427197845,
+                -6.294955895944831
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1156.5662781994406,
+            "variance_reference": 129.68939177338578,
+            "signed_difference": 1026.8768864260542
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 125,
+          "coarse_cells": 87,
+          "fine_cells": 125,
+          "median_split_n": 8,
+          "metrics": {
+            "named_L1": {
+              "between": 44.91658467701445,
+              "within": 34.44973946922096,
+              "ratio": 1.3038294445490675,
+              "difference": 10.46684520779349,
+              "cells_between_gt_within": 56,
+              "loo_difference_range": [
+                9.37028028496052,
+                11.318276547418993
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1762.3429357510042,
+              "within": 1366.1909791130984,
+              "ratio": 1.289968212859288,
+              "difference": 396.15195663790587,
+              "cells_between_gt_within": 56,
+              "loo_difference_range": [
+                308.9982703244881,
+                465.9402370203234
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.519415258890625,
+              "within": 12.240686195057606,
+              "ratio": 1.5946340709863092,
+              "difference": 7.278729063833019,
+              "cells_between_gt_within": 55,
+              "loo_difference_range": [
+                6.911039866900844,
+                7.460458471552007
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 636.2973400476932,
+              "within": 313.02165282456895,
+              "ratio": 2.032758227125911,
+              "difference": 323.27568722312424,
+              "cells_between_gt_within": 57,
+              "loo_difference_range": [
+                281.802148702463,
+                338.4988183972305
+              ]
+            },
+            "coordinate_distance": {
+              "between": 42.391821312399045,
+              "within": 47.87753120441748,
+              "ratio": 0.8854220392317913,
+              "difference": -5.485709892018434,
+              "cells_between_gt_within": 19,
+              "loo_difference_range": [
+                -6.628621566464574,
+                -5.270182420601788
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 960.290382591545,
+            "variance_reference": 125.30926582611013,
+            "signed_difference": 834.9811167654346
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 123,
+          "coarse_cells": 83,
+          "fine_cells": 123,
+          "median_split_n": 7,
+          "metrics": {
+            "named_L1": {
+              "between": 66.34409198410388,
+              "within": 30.35805901004102,
+              "ratio": 2.185386488713273,
+              "difference": 35.986032974062866,
+              "cells_between_gt_within": 66,
+              "loo_difference_range": [
+                34.4472447582994,
+                36.77331909047129
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3436.331047248389,
+              "within": 1105.9293126163268,
+              "ratio": 3.107188685612255,
+              "difference": 2330.4017346320625,
+              "cells_between_gt_within": 66,
+              "loo_difference_range": [
+                2173.6513763823177,
+                2392.743030777816
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 26.56242404578089,
+              "within": 12.01918699142106,
+              "ratio": 2.2100017301286985,
+              "difference": 14.54323705435983,
+              "cells_between_gt_within": 59,
+              "loo_difference_range": [
+                13.936582763694844,
+                14.872013464430422
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 1103.952551309596,
+              "within": 360.8953579984305,
+              "ratio": 3.0589269904502263,
+              "difference": 743.0571933111655,
+              "cells_between_gt_within": 61,
+              "loo_difference_range": [
+                696.5565643828614,
+                771.3381979269747
+              ]
+            },
+            "coordinate_distance": {
+              "between": 41.803306299957406,
+              "within": 48.47559452715786,
+              "ratio": 0.8623577845246976,
+              "difference": -6.672288227200454,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                -7.445389914278191,
+                -6.347279728340404
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2650.427682689341,
+            "variance_reference": 130.49948662919235,
+            "signed_difference": 2519.9281960601475
+          }
+        }
+      }
+    },
+    "(200, 0, 25, True, 4, 'random')": {
+      "mode": "random",
+      "balanced": true,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 56,
+        "coarse_cells": 10,
+        "fine_cells": 14,
+        "median_split_n": 3,
+        "metrics": {
+          "named_L1": {
+            "between": 39.39250947681703,
+            "within": 17.248365236006684,
+            "ratio": 2.2838401748696464,
+            "difference": 22.14414424081035,
+            "cells_between_gt_within": 10,
+            "loo_difference_range": [
+              17.3664189698784,
+              24.23432136475446
+            ]
+          },
+          "named_squared_L2": {
+            "between": 1876.7902532924745,
+            "within": 480.78263271738376,
+            "ratio": 3.903614909475525,
+            "difference": 1396.0076205750906,
+            "cells_between_gt_within": 10,
+            "loo_difference_range": [
+              911.2059176251289,
+              1543.4757828940099
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 16.989944862155387,
+            "within": 9.957105210944027,
+            "ratio": 1.7063136827640872,
+            "difference": 7.03283965121136,
+            "cells_between_gt_within": 9,
+            "loo_difference_range": [
+              5.781704840805714,
+              7.8219417177202235
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 523.4327881971858,
+            "within": 213.2196277764724,
+            "ratio": 2.4548996434133334,
+            "difference": 310.2131604207134,
+            "cells_between_gt_within": 8,
+            "loo_difference_range": [
+              245.92281287482803,
+              344.98216968216275
+            ]
+          },
+          "coordinate_distance": {
+            "between": 9.635971132213381,
+            "within": 5.406106711033119,
+            "ratio": 1.782423405099957,
+            "difference": 4.229864421180262,
+            "cells_between_gt_within": 10,
+            "loo_difference_range": [
+              3.8556815895767684,
+              4.586743815303821
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1578.2135556403255,
+          "variance_reference": 178.70292952032284,
+          "signed_difference": 1399.5106261200028
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 14,
+          "coarse_cells": 10,
+          "fine_cells": 14,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 41.40650386382622,
+              "within": 22.105817669172936,
+              "ratio": 1.8731043783812857,
+              "difference": 19.30068619465328,
+              "cells_between_gt_within": 8,
+              "loo_difference_range": [
+                7.5099799266685086,
+                21.929435974194732
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2014.0624438093498,
+              "within": 672.4516727234748,
+              "ratio": 2.995103626781477,
+              "difference": 1341.610771085875,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                237.124997360492,
+                1527.195537213211
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.526599519632406,
+              "within": 13.21166833751044,
+              "ratio": 1.4022906908003332,
+              "difference": 5.314931182121965,
+              "cells_between_gt_within": 5,
+              "loo_difference_range": [
+                3.9992464958692944,
+                6.210477698876813
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 539.1035839513712,
+              "within": 342.4815512778471,
+              "ratio": 1.574109851873479,
+              "difference": 196.62203267352413,
+              "cells_between_gt_within": 5,
+              "loo_difference_range": [
+                103.4197923468007,
+                254.34334527077706
+              ]
+            },
+            "coordinate_distance": {
+              "between": 8.345065909202988,
+              "within": 5.1138297102481145,
+              "ratio": 1.6318622993017302,
+              "difference": 3.231236198954874,
+              "cells_between_gt_within": 10,
+              "loo_difference_range": [
+                2.7451331504970358,
+                3.503938654893147
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1622.1414568376626,
+            "variance_reference": 250.24126965632536,
+            "signed_difference": 1371.9001871813373
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 14,
+          "coarse_cells": 10,
+          "fine_cells": 14,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 44.57387270258976,
+              "within": 16.13490121136173,
+              "ratio": 2.762574875339313,
+              "difference": 28.43897149122803,
+              "cells_between_gt_within": 10,
+              "loo_difference_range": [
+                16.55063944583685,
+                31.59394493177384
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2338.9530150616083,
+              "within": 416.2858516993877,
+              "ratio": 5.618622409369404,
+              "difference": 1922.6671633622207,
+              "cells_between_gt_within": 9,
+              "loo_difference_range": [
+                830.0684299123589,
+                2170.113358901493
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 14.62547232664997,
+              "within": 10.223563700918962,
+              "ratio": 1.4305649922575758,
+              "difference": 4.401908625731007,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                2.7571332265849984,
+                5.3825300519818144
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 355.8394681773878,
+              "within": 208.64469335073827,
+              "ratio": 1.7054805586606054,
+              "difference": 147.19477482664954,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                82.75133432423634,
+                189.95075405411623
+              ]
+            },
+            "coordinate_distance": {
+              "between": 10.30319161174094,
+              "within": 5.236152305293588,
+              "ratio": 1.967702811341972,
+              "difference": 5.067039306447352,
+              "cells_between_gt_within": 8,
+              "loo_difference_range": [
+                4.331498412237153,
+                5.720700434109978
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 2062.451628370289,
+            "variance_reference": 156.5280870165041,
+            "signed_difference": 1905.923541353785
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 14,
+          "coarse_cells": 10,
+          "fine_cells": 14,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 29.67545185881368,
+              "within": 12.67694997911446,
+              "ratio": 2.3408983949376316,
+              "difference": 16.99850187969922,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                10.137948343079909,
+                19.302226051239185
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1089.5404767004304,
+              "within": 269.043759087824,
+              "ratio": 4.049677570646683,
+              "difference": 820.4967176126064,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                399.12703237936637,
+                930.2476356932052
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.643228696741858,
+              "within": 8.386782685881373,
+              "ratio": 1.8652240415238444,
+              "difference": 7.2564460108604845,
+              "cells_between_gt_within": 5,
+              "loo_difference_range": [
+                3.6084292908196325,
+                8.530846444815749
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 465.30682482282083,
+              "within": 146.79334484596916,
+              "ratio": 3.1698087219898774,
+              "difference": 318.51347997685167,
+              "cells_between_gt_within": 5,
+              "loo_difference_range": [
+                161.02932960390936,
+                369.475504067847
+              ]
+            },
+            "coordinate_distance": {
+              "between": 11.227488200182165,
+              "within": 5.4862001597777175,
+              "ratio": 2.0464962766938246,
+              "difference": 5.741288040404448,
+              "cells_between_gt_within": 9,
+              "loo_difference_range": [
+                4.967556608030977,
+                6.382070296038642
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 925.8934236633465,
+            "variance_reference": 110.54219432740472,
+            "signed_difference": 815.351229335942
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 14,
+          "coarse_cells": 10,
+          "fine_cells": 14,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 41.91420948203845,
+              "within": 18.075792084377618,
+              "ratio": 2.3188034740819843,
+              "difference": 23.838417397660834,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                12.09934616634178,
+                26.48713044184537
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2064.6050775985086,
+              "within": 565.3492473588487,
+              "ratio": 3.651910897986966,
+              "difference": 1499.2558302396599,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                570.3679632385354,
+                1665.8398113774
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.164478905597317,
+              "within": 8.006406119465332,
+              "ratio": 2.3936431177284723,
+              "difference": 11.158072786131985,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                8.167104683003792,
+                12.39785865125776
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 733.4812758371635,
+              "within": 154.95892163133516,
+              "ratio": 4.733391715142408,
+              "difference": 578.5223542058284,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                410.21815165808164,
+                642.8026157842537
+              ]
+            },
+            "coordinate_distance": {
+              "between": 8.66813880772743,
+              "within": 5.788244668813057,
+              "ratio": 1.497541880776254,
+              "difference": 2.8798941389143735,
+              "cells_between_gt_within": 7,
+              "loo_difference_range": [
+                1.816290485001872,
+                3.3285714000140207
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1702.3677136900037,
+            "variance_reference": 197.50016708105713,
+            "signed_difference": 1504.8675466089467
+          }
+        }
+      }
+    },
+    "(200, 0, 25, False, 4, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 490,
+        "coarse_cells": 91,
+        "fine_cells": 337,
+        "median_split_n": 3,
+        "metrics": {
+          "named_L1": {
+            "between": 47.79274388360029,
+            "within": 21.574118515860473,
+            "ratio": 2.2152814191905397,
+            "difference": 26.218625367739815,
+            "cells_between_gt_within": 85,
+            "loo_difference_range": [
+              24.407791751896365,
+              26.589213129414233
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2211.8092259485147,
+            "within": 565.3258918609126,
+            "ratio": 3.9124498944631516,
+            "difference": 1646.483334087602,
+            "cells_between_gt_within": 84,
+            "loo_difference_range": [
+              1460.4741316144712,
+              1669.972154062566
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 20.447451918274943,
+            "within": 12.49860454536293,
+            "ratio": 1.6359787881968864,
+            "difference": 7.948847372912013,
+            "cells_between_gt_within": 79,
+            "loo_difference_range": [
+              7.403822034616048,
+              8.0817320875261
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 684.2961090090414,
+            "within": 303.69171421631603,
+            "ratio": 2.2532590682458506,
+            "difference": 380.6043947927254,
+            "cells_between_gt_within": 73,
+            "loo_difference_range": [
+              341.65714976410646,
+              386.486954954165
+            ]
+          },
+          "coordinate_distance": {
+            "between": 9.979574160715197,
+            "within": 5.432600446015543,
+            "ratio": 1.83697922567351,
+            "difference": 4.5469737146996545,
+            "cells_between_gt_within": 86,
+            "loo_difference_range": [
+              4.451904728071829,
+              4.611889120730989
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1857.427874007433,
+          "variance_reference": 209.49004056198368,
+          "signed_difference": 1647.9378334454495
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 119,
+          "coarse_cells": 52,
+          "fine_cells": 119,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 36.51437096681341,
+              "within": 21.251449954250706,
+              "ratio": 1.7182061010152307,
+              "difference": 15.262921012562703,
+              "cells_between_gt_within": 45,
+              "loo_difference_range": [
+                13.642699977164359,
+                15.635258989073218
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1332.4049703655069,
+              "within": 588.2824692873224,
+              "ratio": 2.26490680910423,
+              "difference": 744.1225010781844,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                591.5909675896243,
+                765.635519429464
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 16.870327491404797,
+              "within": 13.549458324152873,
+              "ratio": 1.2450923932015967,
+              "difference": 3.3208691672519244,
+              "cells_between_gt_within": 34,
+              "loo_difference_range": [
+                2.8899832169710016,
+                3.5534715947782645
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 482.52617578541646,
+              "within": 367.0581297702353,
+              "ratio": 1.3145770019791139,
+              "difference": 115.46804601518113,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                96.2116498340448,
+                125.36028834207967
+              ]
+            },
+            "coordinate_distance": {
+              "between": 9.459663930649757,
+              "within": 5.283391095596774,
+              "ratio": 1.79045309338041,
+              "difference": 4.176272835052983,
+              "cells_between_gt_within": 46,
+              "loo_difference_range": [
+                3.9570289113418884,
+                4.283560789232854
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 957.3480110435056,
+            "variance_reference": 217.11109106903763,
+            "signed_difference": 740.236919974468
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 141,
+          "coarse_cells": 55,
+          "fine_cells": 141,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 44.89279032058863,
+              "within": 23.35539618829722,
+              "ratio": 1.9221592285847515,
+              "difference": 21.53739413229141,
+              "cells_between_gt_within": 47,
+              "loo_difference_range": [
+                18.99072747763552,
+                22.06835093442565
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1995.4680898174893,
+              "within": 612.5046368008714,
+              "ratio": 3.2578824223109137,
+              "difference": 1382.963453016618,
+              "cells_between_gt_within": 44,
+              "loo_difference_range": [
+                1140.5201389561712,
+                1417.2314885106139
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.25641854216168,
+              "within": 13.172982381775144,
+              "ratio": 1.3858986532479904,
+              "difference": 5.083436160386535,
+              "cells_between_gt_within": 43,
+              "loo_difference_range": [
+                4.800139540503222,
+                5.25259359229938
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 515.1467660302018,
+              "within": 312.76049470282794,
+              "ratio": 1.6470966594411895,
+              "difference": 202.38627132737383,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                187.58008740221396,
+                211.6257837547208
+              ]
+            },
+            "coordinate_distance": {
+              "between": 10.437656648470908,
+              "within": 5.317191521522985,
+              "ratio": 1.96300182271435,
+              "difference": 5.120465126947923,
+              "cells_between_gt_within": 51,
+              "loo_difference_range": [
+                4.94812090660797,
+                5.234796943646533
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1609.7823564818311,
+            "variance_reference": 221.814478044667,
+            "signed_difference": 1387.9678784371642
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 124,
+          "coarse_cells": 50,
+          "fine_cells": 124,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 35.91561520467835,
+              "within": 20.60571453783268,
+              "ratio": 1.7429929517239628,
+              "difference": 15.309900666845675,
+              "cells_between_gt_within": 41,
+              "loo_difference_range": [
+                13.899261843566634,
+                15.78533033111203
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1278.4932468972424,
+              "within": 530.6712237185582,
+              "ratio": 2.4092002538567874,
+              "difference": 747.8220231786843,
+              "cells_between_gt_within": 42,
+              "loo_difference_range": [
+                623.3763287000544,
+                776.053464172664
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.14820149630028,
+              "within": 12.149496597147634,
+              "ratio": 1.5760489616331717,
+              "difference": 6.9987048991526475,
+              "cells_between_gt_within": 38,
+              "loo_difference_range": [
+                6.325191178870407,
+                7.22878818158127
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 614.4968885702291,
+              "within": 272.01676075978065,
+              "ratio": 2.2590405343180096,
+              "difference": 342.48012781044844,
+              "cells_between_gt_within": 40,
+              "loo_difference_range": [
+                306.1641279125594,
+                355.26398427114293
+              ]
+            },
+            "coordinate_distance": {
+              "between": 10.762238051852114,
+              "within": 5.546384269940486,
+              "ratio": 1.9404061327268252,
+              "difference": 5.215853781911628,
+              "cells_between_gt_within": 48,
+              "loo_difference_range": [
+                5.088181719258713,
+                5.340985745135629
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 943.605010537137,
+            "variance_reference": 200.09223670828297,
+            "signed_difference": 743.5127738288539
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 106,
+          "coarse_cells": 49,
+          "fine_cells": 106,
+          "median_split_n": 2,
+          "metrics": {
+            "named_L1": {
+              "between": 62.908649169050214,
+              "within": 21.29138767952979,
+              "ratio": 2.9546523747502174,
+              "difference": 41.61726148952042,
+              "cells_between_gt_within": 43,
+              "loo_difference_range": [
+                38.542753379017704,
+                42.62674286662561
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3414.425927637163,
+              "within": 604.2026019530338,
+              "ratio": 5.6511274804185225,
+              "difference": 2810.223325684129,
+              "cells_between_gt_within": 43,
+              "loo_difference_range": [
+                2485.7006542052704,
+                2875.736807841675
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 24.03767322741445,
+              "within": 9.914040810947844,
+              "ratio": 2.4246090656465937,
+              "difference": 14.123632416466608,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                13.230351262235729,
+                14.494998557557366
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 916.2232363301262,
+              "within": 216.71690187207534,
+              "ratio": 4.227742406870317,
+              "difference": 699.5063344580508,
+              "cells_between_gt_within": 39,
+              "loo_difference_range": [
+                633.1240404390846,
+                718.9700659919715
+              ]
+            },
+            "coordinate_distance": {
+              "between": 9.199177151476972,
+              "within": 5.520639712561679,
+              "ratio": 1.666324489632087,
+              "difference": 3.678537438915293,
+              "cells_between_gt_within": 41,
+              "loo_difference_range": [
+                3.4199322761779243,
+                3.7870187537275735
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 3049.0908611349087,
+            "variance_reference": 234.8394659530875,
+            "signed_difference": 2814.251395181823
+          }
+        }
+      }
+    },
+    "(200, 0, 25, False, 6, 'random')": {
+      "mode": "random",
+      "balanced": false,
+      "minimum_photos_per_date": 6,
+      "overall": {
+        "n": 264,
+        "coarse_cells": 61,
+        "fine_cells": 191,
+        "median_split_n": 3,
+        "metrics": {
+          "named_L1": {
+            "between": 45.923351403550356,
+            "within": 18.87892547074953,
+            "ratio": 2.432519344106882,
+            "difference": 27.044425932800827,
+            "cells_between_gt_within": 58,
+            "loo_difference_range": [
+              24.33975143880978,
+              27.551352141956535
+            ]
+          },
+          "named_squared_L2": {
+            "between": 1970.9505505163627,
+            "within": 411.24600750984536,
+            "ratio": 4.792631453009736,
+            "difference": 1559.7045430065173,
+            "cells_between_gt_within": 59,
+            "loo_difference_range": [
+              1279.2364307997816,
+              1587.7002898672986
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 18.846256053242172,
+            "within": 10.636092169073317,
+            "ratio": 1.7719154510565112,
+            "difference": 8.210163884168855,
+            "cells_between_gt_within": 53,
+            "loo_difference_range": [
+              7.588913065028645,
+              8.404975356173173
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 549.4457639137993,
+            "within": 213.49767996323936,
+            "ratio": 2.573544424503369,
+            "difference": 335.9480839505599,
+            "cells_between_gt_within": 51,
+            "loo_difference_range": [
+              297.82758580457687,
+              343.9285255700786
+            ]
+          },
+          "coordinate_distance": {
+            "between": 9.164259956131644,
+            "within": 4.936787576324948,
+            "ratio": 1.8563204947444223,
+            "difference": 4.227472379806697,
+            "cells_between_gt_within": 55,
+            "loo_difference_range": [
+              4.078115351461376,
+              4.316128274686126
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1723.6575747618726,
+          "variance_reference": 164.21874076598368,
+          "signed_difference": 1559.438833995889
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 77,
+          "coarse_cells": 33,
+          "fine_cells": 77,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 35.70762334075931,
+              "within": 19.163144388448274,
+              "ratio": 1.8633488647241112,
+              "difference": 16.54447895231104,
+              "cells_between_gt_within": 29,
+              "loo_difference_range": [
+                14.612816888451293,
+                17.172071633386548
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1182.672026366005,
+              "within": 436.94483497765333,
+              "ratio": 2.7066849901692747,
+              "difference": 745.7271913883517,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                572.2030433104796,
+                775.0905971621227
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.737848533219768,
+              "within": 11.158970979939026,
+              "ratio": 1.410331522638816,
+              "difference": 4.578877553280742,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                3.9290124329611174,
+                4.824597750421436
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 398.0339305256321,
+              "within": 236.60649501380124,
+              "ratio": 1.6822612181563943,
+              "difference": 161.42743551183088,
+              "cells_between_gt_within": 19,
+              "loo_difference_range": [
+                132.08852533750607,
+                170.8690953987268
+              ]
+            },
+            "coordinate_distance": {
+              "between": 8.801565224678676,
+              "within": 4.541786276621817,
+              "ratio": 1.9379082785078308,
+              "difference": 4.259778948056859,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                3.9120564870930306,
+                4.427003000792638
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 921.9614970664135,
+            "variance_reference": 179.78575153350738,
+            "signed_difference": 742.1757455329064
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 72,
+          "coarse_cells": 31,
+          "fine_cells": 72,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 39.96642172026328,
+              "within": 22.401817066668194,
+              "ratio": 1.784070533266231,
+              "difference": 17.564604653595083,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                15.381939846308889,
+                18.35291206853112
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1478.9328366027323,
+              "within": 514.756141039134,
+              "ratio": 2.873074682736611,
+              "difference": 964.1766955635983,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                792.7946960801115,
+                1014.6844310715244
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.72641132721718,
+              "within": 11.97969419356122,
+              "ratio": 1.5631794121491136,
+              "difference": 6.746717133655958,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                6.283178297927358,
+                7.037909570553369
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 532.259038660763,
+              "within": 252.49878270098668,
+              "ratio": 2.107966751234097,
+              "difference": 279.7602559597764,
+              "cells_between_gt_within": 26,
+              "loo_difference_range": [
+                250.18784562051675,
+                292.4075240295021
+              ]
+            },
+            "coordinate_distance": {
+              "between": 9.937547039537991,
+              "within": 4.693498134098183,
+              "ratio": 2.1173007329739586,
+              "difference": 5.244048905439808,
+              "cells_between_gt_within": 29,
+              "loo_difference_range": [
+                4.976953207489426,
+                5.455246579386442
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1173.1485520372198,
+            "variance_reference": 209.03616631237378,
+            "signed_difference": 964.1123857248458
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 63,
+          "coarse_cells": 25,
+          "fine_cells": 63,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 30.1518501155667,
+              "within": 16.839996708437763,
+              "ratio": 1.7904902618216645,
+              "difference": 13.311853407128936,
+              "cells_between_gt_within": 21,
+              "loo_difference_range": [
+                10.415643560579694,
+                14.020560540529567
+              ]
+            },
+            "named_squared_L2": {
+              "between": 885.7822723196183,
+              "within": 329.68921449934555,
+              "ratio": 2.686718986742518,
+              "difference": 556.0930578202727,
+              "cells_between_gt_within": 21,
+              "loo_difference_range": [
+                373.26763046493556,
+                586.2252951265896
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 15.85245177387915,
+              "within": 10.713712954608743,
+              "ratio": 1.479641263588256,
+              "difference": 5.138738819270406,
+              "cells_between_gt_within": 18,
+              "loo_difference_range": [
+                4.501843468625272,
+                5.520251902905416
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 407.8153159260581,
+              "within": 199.12771807517402,
+              "ratio": 2.048008784854859,
+              "difference": 208.68759785088406,
+              "cells_between_gt_within": 17,
+              "loo_difference_range": [
+                178.68688767129774,
+                224.78923093541871
+              ]
+            },
+            "coordinate_distance": {
+              "between": 10.353886207758874,
+              "within": 4.960279988061409,
+              "ratio": 2.0873592282449787,
+              "difference": 5.393606219697466,
+              "cells_between_gt_within": 23,
+              "loo_difference_range": [
+                5.139330867273385,
+                5.652853591455978
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 676.387054593058,
+            "variance_reference": 118.799320350054,
+            "signed_difference": 557.587734243004
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 52,
+          "coarse_cells": 31,
+          "fine_cells": 52,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 63.82917067534429,
+              "within": 16.492843836742384,
+              "ratio": 3.8701130809925637,
+              "difference": 47.336326838601906,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                42.603374547479824,
+                49.14301670843777
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3485.9770262738275,
+              "within": 379.7703000576223,
+              "ratio": 9.179172320070586,
+              "difference": 3106.2067262162054,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                2596.82057457639,
+                3220.186060606277
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 22.848647784335395,
+              "within": 8.541593140557486,
+              "ratio": 2.674986669154804,
+              "difference": 14.307054643777908,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                13.267782697484462,
+                14.881938921377529
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 770.1352225002282,
+              "within": 154.62854030367888,
+              "ratio": 4.980550298073954,
+              "difference": 615.5066821965494,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                548.584305846116,
+                643.4443164281265
+              ]
+            },
+            "coordinate_distance": {
+              "between": 8.478727301158647,
+              "within": 5.188085260769862,
+              "ratio": 1.6342690751964408,
+              "difference": 3.2906420403887857,
+              "cells_between_gt_within": 24,
+              "loo_difference_range": [
+                3.0837655539788162,
+                3.434129754410162
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 3262.550286678615,
+            "variance_reference": 157.23940110871112,
+            "signed_difference": 3105.3108855699047
+          }
+        }
+      }
+    },
+    "(200, 0, 25, False, 4, 'separated')": {
+      "mode": "separated",
+      "balanced": false,
+      "minimum_photos_per_date": 4,
+      "overall": {
+        "n": 490,
+        "coarse_cells": 91,
+        "fine_cells": 337,
+        "median_split_n": 3,
+        "metrics": {
+          "named_L1": {
+            "between": 48.23460052637507,
+            "within": 27.679715306849236,
+            "ratio": 1.7425974216736113,
+            "difference": 20.554885219525833,
+            "cells_between_gt_within": 74,
+            "loo_difference_range": [
+              18.684383944187243,
+              20.94775328575103
+            ]
+          },
+          "named_squared_L2": {
+            "between": 2285.1269605079715,
+            "within": 968.8197695307647,
+            "ratio": 2.3586708615728837,
+            "difference": 1316.3071909772068,
+            "cells_between_gt_within": 68,
+            "loo_difference_range": [
+              1126.6291597658428,
+              1344.2045293646083
+            ]
+          },
+          "provider_cover_abs": {
+            "between": 21.38722596062998,
+            "within": 14.634578798185942,
+            "ratio": 1.461417253995795,
+            "difference": 6.752647162444038,
+            "cells_between_gt_within": 66,
+            "loo_difference_range": [
+              6.156565464248971,
+              6.982398797582305
+            ]
+          },
+          "provider_cover_squared": {
+            "between": 738.5849316064393,
+            "within": 401.3479820676287,
+            "ratio": 1.8402607328470006,
+            "difference": 337.2369495388106,
+            "cells_between_gt_within": 66,
+            "loo_difference_range": [
+              299.03958231146396,
+              346.59363889582613
+            ]
+          },
+          "coordinate_distance": {
+            "between": 12.983427085074938,
+            "within": 14.158937583780853,
+            "ratio": 0.916977492714392,
+            "difference": -1.1755104987059148,
+            "cells_between_gt_within": 28,
+            "loo_difference_range": [
+              -1.2638896060904172,
+              -1.101966832432909
+            ]
+          }
+        },
+        "full_sample_iid_squared_L2": {
+          "raw": 1857.427874007433,
+          "variance_reference": 209.49004056198368,
+          "signed_difference": 1647.9378334454495
+        }
+      },
+      "per_period": {
+        "2011-06__2012-06": {
+          "n": 119,
+          "coarse_cells": 52,
+          "fine_cells": 119,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 38.240631295787544,
+              "within": 27.78828163156288,
+              "ratio": 1.3761423539177222,
+              "difference": 10.452349664224663,
+              "cells_between_gt_within": 35,
+              "loo_difference_range": [
+                9.244726890756304,
+                10.939977435418614
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1497.6096199216709,
+              "within": 1074.9589947703626,
+              "ratio": 1.393178369786651,
+              "difference": 422.6506251513083,
+              "cells_between_gt_within": 31,
+              "loo_difference_range": [
+                292.8363291303094,
+                456.65833348760793
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.58554391788767,
+              "within": 15.782241109584858,
+              "ratio": 1.177623874127757,
+              "difference": 2.8033028083028118,
+              "cells_between_gt_within": 27,
+              "loo_difference_range": [
+                2.4705244319950204,
+                3.1313087457205104
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 549.5364303226659,
+              "within": 497.77892395106545,
+              "ratio": 1.1039768939206605,
+              "difference": 51.757506371600414,
+              "cells_between_gt_within": 28,
+              "loo_difference_range": [
+                34.613908457318104,
+                77.07633002594554
+              ]
+            },
+            "coordinate_distance": {
+              "between": 12.857454273265692,
+              "within": 14.677371269529875,
+              "ratio": 0.8760052489751814,
+              "difference": -1.8199169962641832,
+              "cells_between_gt_within": 13,
+              "loo_difference_range": [
+                -2.0554708407731783,
+                -1.70276947730316
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 957.3480110435056,
+            "variance_reference": 217.11109106903763,
+            "signed_difference": 740.236919974468
+          }
+        },
+        "2012-06__2013-05": {
+          "n": 141,
+          "coarse_cells": 55,
+          "fine_cells": 141,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 46.8881590007215,
+              "within": 30.05034570707071,
+              "ratio": 1.560320119368508,
+              "difference": 16.83781329365079,
+              "cells_between_gt_within": 38,
+              "loo_difference_range": [
+                14.140365391681364,
+                17.535735762051736
+              ]
+            },
+            "named_squared_L2": {
+              "between": 2175.986155509332,
+              "within": 1044.6527742876126,
+              "ratio": 2.08297551977806,
+              "difference": 1131.3333812217195,
+              "cells_between_gt_within": 36,
+              "loo_difference_range": [
+                874.8020086517513,
+                1169.253598157924
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 18.54149972943723,
+              "within": 14.32109787157287,
+              "ratio": 1.2946982065000605,
+              "difference": 4.22040185786436,
+              "cells_between_gt_within": 33,
+              "loo_difference_range": [
+                3.7967055959729565,
+                4.510131521898882
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 553.2165053369451,
+              "within": 359.378492703927,
+              "ratio": 1.539370097455195,
+              "difference": 193.83801263301814,
+              "cells_between_gt_within": 38,
+              "loo_difference_range": [
+                166.82994427985724,
+                208.62355453362952
+              ]
+            },
+            "coordinate_distance": {
+              "between": 13.564551556171873,
+              "within": 14.441144536465584,
+              "ratio": 0.9392989261979747,
+              "difference": -0.8765929802937116,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                -1.0729008211744968,
+                -0.7638094975865533
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 1609.7823564818311,
+            "variance_reference": 221.814478044667,
+            "signed_difference": 1387.9678784371642
+          }
+        },
+        "2013-05__2014-07": {
+          "n": 124,
+          "coarse_cells": 50,
+          "fine_cells": 124,
+          "median_split_n": 3,
+          "metrics": {
+            "named_L1": {
+              "between": 36.751916666666666,
+              "within": 27.263078769841268,
+              "ratio": 1.3480471878077858,
+              "difference": 9.488837896825398,
+              "cells_between_gt_within": 34,
+              "loo_difference_range": [
+                7.94901826206673,
+                10.319732547781015
+              ]
+            },
+            "named_squared_L2": {
+              "between": 1401.7274304510584,
+              "within": 989.6841804804894,
+              "ratio": 1.416338118863861,
+              "difference": 412.0432499705689,
+              "cells_between_gt_within": 32,
+              "loo_difference_range": [
+                313.78724180670287,
+                486.74551017404985
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 19.650605952380953,
+              "within": 13.951644047619048,
+              "ratio": 1.4084795946134014,
+              "difference": 5.698961904761905,
+              "cells_between_gt_within": 34,
+              "loo_difference_range": [
+                5.007614188532557,
+                5.922410106899903
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 638.9519956762566,
+              "within": 358.88417589351855,
+              "ratio": 1.7803849782048753,
+              "difference": 280.06781978273807,
+              "cells_between_gt_within": 34,
+              "loo_difference_range": [
+                232.98374467626329,
+                297.7188382136783
+              ]
+            },
+            "coordinate_distance": {
+              "between": 13.734275352175183,
+              "within": 14.44834978583766,
+              "ratio": 0.9505774400366181,
+              "difference": -0.7140744336624767,
+              "cells_between_gt_within": 20,
+              "loo_difference_range": [
+                -0.8669863438576195,
+                -0.5980642104808818
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 943.605010537137,
+            "variance_reference": 200.09223670828297,
+            "signed_difference": 743.5127738288539
+          }
+        },
+        "2014-07__2015-06": {
+          "n": 106,
+          "coarse_cells": 49,
+          "fine_cells": 106,
+          "median_split_n": 2,
+          "metrics": {
+            "named_L1": {
+              "between": 63.21640387107224,
+              "within": 26.44960958589785,
+              "ratio": 2.39006945133804,
+              "difference": 36.766794285174385,
+              "cells_between_gt_within": 40,
+              "loo_difference_range": [
+                33.59735249944885,
+                38.34683166611552
+              ]
+            },
+            "named_squared_L2": {
+              "between": 3456.9292313639407,
+              "within": 954.682359401545,
+              "ratio": 3.6210255665884112,
+              "difference": 2502.2468719623957,
+              "cells_between_gt_within": 40,
+              "loo_difference_range": [
+                2171.307640128279,
+                2622.502744294946
+              ]
+            },
+            "provider_cover_abs": {
+              "between": 24.863940179246306,
+              "within": 12.756698790627363,
+              "ratio": 1.9490889129963944,
+              "difference": 12.107241388618943,
+              "cells_between_gt_within": 35,
+              "loo_difference_range": [
+                11.101142250881834,
+                12.591072806437388
+              ]
+            },
+            "provider_cover_squared": {
+              "between": 965.3091451053702,
+              "within": 342.23905235058305,
+              "ratio": 2.820569828239608,
+              "difference": 623.0700927547872,
+              "cells_between_gt_within": 36,
+              "loo_difference_range": [
+                557.4048863538451,
+                664.8672706131044
+              ]
+            },
+            "coordinate_distance": {
+              "between": 12.118875789240889,
+              "within": 13.990520605068507,
+              "ratio": 0.8662205025344406,
+              "difference": -1.8716448158276187,
+              "cells_between_gt_within": 12,
+              "loo_difference_range": [
+                -2.1610725730680787,
+                -1.7691944467986334
+              ]
+            }
+          },
+          "full_sample_iid_squared_L2": {
+            "raw": 3049.0908611349087,
+            "variance_reference": 234.8394659530875,
+            "signed_difference": 2814.251395181823
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Same-campaign split photographs capture sampling variability and within-subcell heterogeneity, not repeat measurements of identical quadrats or pure observer error.",
+    "Across-date contrasts use the same per-split sample size and same named cover fields. Random splits do not correct systematic shifts of sampled habitat, season, spatial dependence or observer effects. Squared-L2 iid variance reference is conditional on independent sampling and cannot isolate true change here.",
+    "Spatially separated halves are a stress test, not a statistical null. Coarse cells and transitions overlap; no p-values. Balanced and pairwise supports are separate, not interchangeable.",
+    "Response-open descriptive diagnostic. No subtraction from earlier Shapley/L1 losses or inference of true biological variation."
+  ]
+}
