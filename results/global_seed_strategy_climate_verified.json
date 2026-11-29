@@ -1,0 +1,1709 @@
+{
+  "run_id": 46313814150,
+  "job_id": 141505991905,
+  "artifact_id": 15330743772,
+  "artifact_digest": "sha256:680794e7151576f9bd8cf4272a3a86555dab9075fe82cbdd01730b66164de8f1",
+  "head_sha": "21123e582110791182a79c7859f1e92b05c44e5a",
+  "source": "compact workflow log JSON",
+  "range_qc": {
+    "n": 61,
+    "count_disagreement": 17,
+    "genera": [
+      "Amphibolis",
+      "Cymodocea",
+      "Enhalus",
+      "Halodule",
+      "Halophila",
+      "Oceana",
+      "Phyllospadix",
+      "Posidonia",
+      "Syringodium",
+      "Thalassia",
+      "Thalassodendron",
+      "Zostera"
+    ],
+    "traits_matched": 56
+  },
+  "climate": {
+    "sources": {
+      "ranges": {
+        "file": "ranges.tsv",
+        "bytes": 32346,
+        "sha256": "1cd0d7d1f8244abb5679698cf4a894eaee8300076c206cee869250d917782d54",
+        "url": "https://raw.githubusercontent.com/ftuya/seagrass-ranges/1866988e918bf3e4e322fab9d4fb847b7ba5d115/seagrasses_ranges.txt",
+        "git_blob": "eceae058b0ec51d1444ba3794a7ec2ee8c08d35a"
+      },
+      "traits": {
+        "file": "traits.tsv",
+        "bytes": 3463,
+        "sha256": "6d920e256f1890a0909dd011c9018c6690a50e72ffd17df24a187c5f4802adb3",
+        "url": "https://raw.githubusercontent.com/ftuya/Seagrass-Phylogenetic-Signature/a98bde68aa37d83570e301a8e44f560d552011e4/phylo_traits.txt",
+        "git_blob": "4ffbf5037b120fb950aa096e8f334cf691fa8cd2"
+      },
+      "noaa": {
+        "file": "sst.mon.ltm.1991-2020.nc",
+        "bytes": 45945542,
+        "sha256": "5bcb7c974b5e440466d477d209b02fa538a41f173cebe9611ab6e729c130c346",
+        "url": "https://psl.noaa.gov/thredds/fileServer/Datasets/noaa.oisst.v2.highres/sst.mon.ltm.1991-2020.nc",
+        "sst_units": "degC",
+        "climo_period": "1991/01/01 - 2020/12/31"
+      },
+      "meow": {
+        "file": "meow.geojson",
+        "bytes": 229669,
+        "sha256": "910efd1e74a51105c0917c60182ce52c6570a207fac5087ceec238bc94a47b07",
+        "url": "https://services.arcgis.com/bDAhvQYMG4WL8O5o/ArcGIS/rest/services/MEOW/FeatureServer/0/query?where=1%3D1&outFields=ECO_CODE%2CECOREGION%2CREALM%2CPROVINCE&returnGeometry=true&outSR=4326&maxAllowableOffset=0.025&f=geojson"
+      }
+    },
+    "range_species": 61,
+    "limits": [
+      "IUCN-derived range/MEOW list, not direct occurrence or occupied cell records. Source reported ecoregion count sometimes disagrees with enumerated list; use explicit names and report all discrepancies; no fuzzy geographical join.",
+      "NOAA 1991–2020 monthly 0.25-degree SST, area-weighted mean of within-cell annual max-minus-min over valid ocean pixels inside each MEOW polygon; broad region including offshore waters, not shallow sediment temperature or seasonal seed niche. Equal ecoregion median then equal species per genus. No measured disturbance timing or predictability.",
+      "Orth 2000 genus-level seed coat/dormancy typology, not a species-level persistence measurement. Explicitly exclude unclassified Oceana primary; sensitivity class assignment. Persistent-vs-transient differs by source and population; do not use as definitive species trait.",
+      "Only 11 genus-level units, class confounded with ancestry, no phylogenetic causal inference or adaptation claim. Within-family and genus omission diagnostics descriptive. No animal-specific dispersal observations, so no test of animal-mediated dormancy loss."
+    ],
+    "comparisons": {
+      "('exact_trait_overlap', 0.8, False)": {
+        "species": 52,
+        "genera": 11,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 14,
+            "mean_sst": 25.97403839656285,
+            "seasonality": 4.549498464379992,
+            "cold_month": 23.643104246684484
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 11,
+            "mean_sst": 17.458622889085248,
+            "seasonality": 7.978708939118818,
+            "cold_month": 13.345443313772028
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 6,
+            "species": 38,
+            "seasonality_q": [
+              4.2997487400259295,
+              5.299069000141961,
+              7.496191588315097
+            ],
+            "mean_sst_q": [
+              19.288393862319715,
+              25.37587258929298,
+              26.3453220810209
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.6900577925156375,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.4177984529071388,
+          "Hydrocharitaceae": 0.9944947021348138,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.7135208739776804,
+          "Cymodocea": 2.848994577911509,
+          "Enhalus": 2.582057107879658,
+          "Halodule": 3.2154227187107134,
+          "Halophila": 3.148822792216298,
+          "Phyllospadix": 1.0854344258576756,
+          "Posidonia": 2.997171961942964,
+          "Syringodium": 3.378691543129099,
+          "Thalassia": 2.498927523090382,
+          "Thalassodendron": 2.658611495687504,
+          "Zostera": 2.4629806972685317
+        }
+      },
+      "('exact_trait_overlap', 0.8, True)": {
+        "species": 53,
+        "genera": 12,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 14,
+            "mean_sst": 25.97403839656285,
+            "seasonality": 4.549498464379992,
+            "cold_month": 23.643104246684484
+          },
+          {
+            "genus": "Oceana",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 1,
+            "mean_sst": 27.903809547424316,
+            "seasonality": 3.8608198165893555,
+            "cold_month": 25.66264247894287
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 11,
+            "mean_sst": 17.458622889085248,
+            "seasonality": 7.978708939118818,
+            "cold_month": 13.345443313772028
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 7,
+            "species": 39,
+            "seasonality_q": [
+              4.038659324248632,
+              4.549498464379992,
+              7.013674237511374
+            ],
+            "mean_sst_q": [
+              21.118164835554182,
+              25.97403839656285,
+              27.02875804901123
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.2639858430450754,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.24422898391882608,
+          "Hydrocharitaceae": 0.9944947021348138,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.2874489245071183,
+          "Cymodocea": 2.3254211726298752,
+          "Enhalus": 2.155985158409096,
+          "Halodule": 2.6307779566292124,
+          "Halophila": 2.575278017883866,
+          "Oceana": 2.6900577925156375,
+          "Phyllospadix": 0.8557877125850144,
+          "Posidonia": 2.571100012472402,
+          "Syringodium": 2.7668353103112002,
+          "Thalassia": 2.0728555736198198,
+          "Thalassodendron": 2.232539546216942,
+          "Zostera": 2.003742938760727
+        }
+      },
+      "('exact_trait_overlap', 1.0, False)": {
+        "species": 50,
+        "genera": 11,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 14,
+            "mean_sst": 25.97403839656285,
+            "seasonality": 4.549498464379992,
+            "cold_month": 23.643104246684484
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 9,
+            "mean_sst": 17.64818345175849,
+            "seasonality": 7.805209239323934,
+            "cold_month": 13.789643790986803
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 6,
+            "species": 36,
+            "seasonality_q": [
+              4.2997487400259295,
+              5.299069000141961,
+              7.366066813468933
+            ],
+            "mean_sst_q": [
+              19.430564284324646,
+              25.37587258929298,
+              26.3453220810209
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.6611411758831576,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.4177984529071388,
+          "Hydrocharitaceae": 0.9944947021348138,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.6846042573452005,
+          "Cymodocea": 2.814294637952533,
+          "Enhalus": 2.553140491247178,
+          "Halodule": 3.180722778751737,
+          "Halophila": 3.11412285225732,
+          "Phyllospadix": 1.0507344858986984,
+          "Posidonia": 2.9682553453104843,
+          "Syringodium": 3.3439916031701227,
+          "Thalassia": 2.470010906457902,
+          "Thalassodendron": 2.629694879055024,
+          "Zostera": 2.4629806972685317
+        }
+      },
+      "('exact_trait_overlap', 1.0, True)": {
+        "species": 51,
+        "genera": 12,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 14,
+            "mean_sst": 25.97403839656285,
+            "seasonality": 4.549498464379992,
+            "cold_month": 23.643104246684484
+          },
+          {
+            "genus": "Oceana",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 1,
+            "mean_sst": 27.903809547424316,
+            "seasonality": 3.8608198165893555,
+            "cold_month": 25.66264247894287
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 9,
+            "mean_sst": 17.64818345175849,
+            "seasonality": 7.805209239323934,
+            "cold_month": 13.789643790986803
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 7,
+            "species": 37,
+            "seasonality_q": [
+              4.038659324248632,
+              4.549498464379992,
+              6.926924387613932
+            ],
+            "mean_sst_q": [
+              21.2129451168908,
+              25.97403839656285,
+              27.02875804901123
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.239200171645807,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.24422898391882608,
+          "Hydrocharitaceae": 0.9944947021348138,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.26266325310785,
+          "Cymodocea": 2.2965045559973944,
+          "Enhalus": 2.1311994870098276,
+          "Halodule": 2.6018613399967325,
+          "Halophila": 2.546361401251385,
+          "Oceana": 2.6611411758831576,
+          "Phyllospadix": 0.8268710959525336,
+          "Posidonia": 2.546314341073134,
+          "Syringodium": 2.7379186936787203,
+          "Thalassia": 2.0480699022205515,
+          "Thalassodendron": 2.2077538748176737,
+          "Zostera": 2.003742938760727
+        }
+      },
+      "('all_range', 0.8, False)": {
+        "species": 56,
+        "genera": 11,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 16,
+            "mean_sst": 26.046374440193176,
+            "seasonality": 4.6886462569236755,
+            "cold_month": 23.66000923514366
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 13,
+            "mean_sst": 17.438740180088924,
+            "seasonality": 8.363083600997925,
+            "cold_month": 13.211683731812697
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 6,
+            "species": 42,
+            "seasonality_q": [
+              4.33453568816185,
+              5.368642896413803,
+              7.784472584724426
+            ],
+            "mean_sst_q": [
+              19.27348183057247,
+              25.412040611108146,
+              26.363406091928482
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.777311534919437,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.4177984529071388,
+          "Hydrocharitaceae": 1.1336424946784973,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.8007746163814797,
+          "Cymodocea": 2.953699068796068,
+          "Enhalus": 2.6693108502834573,
+          "Halodule": 3.320127209595271,
+          "Halophila": 3.225697724592119,
+          "Phyllospadix": 1.1901389167422343,
+          "Posidonia": 3.0844257043467636,
+          "Syringodium": 3.4833960340136585,
+          "Thalassia": 2.586181265494181,
+          "Thalassodendron": 2.7458652380913033,
+          "Zostera": 2.4908102557772693
+        }
+      },
+      "('all_range', 0.8, True)": {
+        "species": 57,
+        "genera": 12,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 16,
+            "mean_sst": 26.046374440193176,
+            "seasonality": 4.6886462569236755,
+            "cold_month": 23.66000923514366
+          },
+          {
+            "genus": "Oceana",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 1,
+            "mean_sst": 27.903809547424316,
+            "seasonality": 3.8608198165893555,
+            "cold_month": 25.66264247894287
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 13,
+            "mean_sst": 17.438740180088924,
+            "seasonality": 8.363083600997925,
+            "cold_month": 13.211683731812697
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 7,
+            "species": 43,
+            "seasonality_q": [
+              4.038659324248632,
+              4.6886462569236755,
+              7.205861568450928
+            ],
+            "mean_sst_q": [
+              21.10822348105602,
+              26.046374440193176,
+              27.02875804901123
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.338774765105475,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.24422898391882608,
+          "Hydrocharitaceae": 1.1336424946784973,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.362237846567518,
+          "Cymodocea": 2.4126749150336746,
+          "Enhalus": 2.2307740804694953,
+          "Halodule": 2.718031699033011,
+          "Halophila": 2.6393404615303835,
+          "Oceana": 2.777311534919437,
+          "Phyllospadix": 0.9430414549888129,
+          "Posidonia": 2.6458889345328016,
+          "Syringodium": 2.8540890527149996,
+          "Thalassia": 2.147644495680219,
+          "Thalassodendron": 2.3073284682773414,
+          "Zostera": 2.0269342375180086
+        }
+      },
+      "('all_range', 1.0, False)": {
+        "species": 54,
+        "genera": 11,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 16,
+            "mean_sst": 26.046374440193176,
+            "seasonality": 4.6886462569236755,
+            "cold_month": 23.66000923514366
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 11,
+            "mean_sst": 17.590220147913154,
+            "seasonality": 8.291015603325583,
+            "cold_month": 13.550800561904907
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 6,
+            "species": 40,
+            "seasonality_q": [
+              4.33453568816185,
+              5.368642896413803,
+              7.73042158647017
+            ],
+            "mean_sst_q": [
+              19.387091806440644,
+              25.412040611108146,
+              26.363406091928482
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.7653002019740462,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.4177984529071388,
+          "Hydrocharitaceae": 1.1336424946784973,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.788763283436089,
+          "Cymodocea": 2.9392854692615984,
+          "Enhalus": 2.6572995173380667,
+          "Halodule": 3.3057136100608036,
+          "Halophila": 3.2112841250576496,
+          "Phyllospadix": 1.1757253172077657,
+          "Posidonia": 3.072414371401373,
+          "Syringodium": 3.468982434479188,
+          "Thalassia": 2.5741699325487906,
+          "Thalassodendron": 2.7338539051459128,
+          "Zostera": 2.4908102557772693
+        }
+      },
+      "('all_range', 1.0, True)": {
+        "species": 55,
+        "genera": 12,
+        "genus_rows": [
+          {
+            "genus": "Amphibolis",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 17.63855743408203,
+            "seasonality": 4.24711799621582,
+            "cold_month": 15.329426050186157
+          },
+          {
+            "genus": "Cymodocea",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 3,
+            "mean_sst": 24.777706782023113,
+            "seasonality": 6.048639535903931,
+            "cold_month": 21.662185033162434
+          },
+          {
+            "genus": "Enhalus",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 1,
+            "mean_sst": 28.0809268951416,
+            "seasonality": 3.7212629318237305,
+            "cold_month": 25.807477951049805
+          },
+          {
+            "genus": "Halodule",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 6,
+            "mean_sst": 26.469083309173584,
+            "seasonality": 4.216498831907908,
+            "cold_month": 24.30290873845418
+          },
+          {
+            "genus": "Halophila",
+            "family": "Hydrocharitaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 16,
+            "mean_sst": 26.046374440193176,
+            "seasonality": 4.6886462569236755,
+            "cold_month": 23.66000923514366
+          },
+          {
+            "genus": "Oceana",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 1,
+            "mean_sst": 27.903809547424316,
+            "seasonality": 3.8608198165893555,
+            "cold_month": 25.66264247894287
+          },
+          {
+            "genus": "Phyllospadix",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": "transient",
+            "species": 2,
+            "mean_sst": 13.982247829437256,
+            "seasonality": 14.866440296173096,
+            "cold_month": 5.909558057785034
+          },
+          {
+            "genus": "Posidonia",
+            "family": "Posidoniaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 7,
+            "mean_sst": 17.952730315072195,
+            "seasonality": 5.3817223480769565,
+            "cold_month": 15.30790546962193
+          },
+          {
+            "genus": "Syringodium",
+            "family": "Cymodoceaceae",
+            "class": "distinct",
+            "bank": "persistent",
+            "species": 2,
+            "mean_sst": 27.588432788848877,
+            "seasonality": 3.400154709815979,
+            "cold_month": 25.864311695098877
+          },
+          {
+            "genus": "Thalassia",
+            "family": "Hydrocharitaceae",
+            "class": "indistinct",
+            "bank": "none",
+            "species": 2,
+            "mean_sst": 27.72627830505371,
+            "seasonality": 3.388744592666626,
+            "cold_month": 25.968505859375
+          },
+          {
+            "genus": "Thalassodendron",
+            "family": "Cymodoceaceae",
+            "class": "viviparous",
+            "bank": "viviparous",
+            "species": 2,
+            "mean_sst": 23.661942958831787,
+            "seasonality": 4.027480483055115,
+            "cold_month": 21.568706274032593
+          },
+          {
+            "genus": "Zostera",
+            "family": "Zosteraceae",
+            "class": "distinct",
+            "bank": null,
+            "species": 11,
+            "mean_sst": 17.590220147913154,
+            "seasonality": 8.291015603325583,
+            "cold_month": 13.550800561904907
+          }
+        ],
+        "class_summary": {
+          "distinct": {
+            "genera": 7,
+            "species": 41,
+            "seasonality_q": [
+              4.038659324248632,
+              4.6886462569236755,
+              7.169827569614757
+            ],
+            "mean_sst_q": [
+              21.183963464968134,
+              26.046374440193176,
+              27.02875804901123
+            ]
+          },
+          "indistinct": {
+            "genera": 3,
+            "species": 10,
+            "seasonality_q": [
+              3.5550037622451782,
+              3.7212629318237305,
+              4.551492639950343
+            ],
+            "mean_sst_q": [
+              22.839504310062953,
+              27.72627830505371,
+              27.903602600097656
+            ]
+          },
+          "viviparous": {
+            "genera": 2,
+            "species": 4,
+            "seasonality_q": [
+              4.082389861345291,
+              4.1372992396354675,
+              4.192208617925644
+            ],
+            "mean_sst_q": [
+              19.14440381526947,
+              20.65025019645691,
+              22.156096577644348
+            ]
+          }
+        },
+        "equal_genus_distinct_minus_other_seasonality": 2.328479336866569,
+        "within_family_contrast": {
+          "Cymodoceaceae": 0.24422898391882608,
+          "Hydrocharitaceae": 1.1336424946784973,
+          "Posidoniaceae": null,
+          "Zosteraceae": null
+        },
+        "leave_genus_out": {
+          "Amphibolis": 2.351942418328612,
+          "Cymodocea": 2.400663582088283,
+          "Enhalus": 2.2204786522305895,
+          "Halodule": 2.7060203660876203,
+          "Halophila": 2.627329128584993,
+          "Oceana": 2.7653002019740462,
+          "Phyllospadix": 0.9310301220434223,
+          "Posidonia": 2.6355935062938958,
+          "Syringodium": 2.842077719769609,
+          "Thalassia": 2.1373490674413134,
+          "Thalassodendron": 2.2970330400384356,
+          "Zostera": 2.0269342375180086
+        }
+      }
+    },
+    "status": "EXECUTED",
+    "range_disagreement_n": 17,
+    "coverage": [
+      {
+        "species": "Phyllospadix scouleri",
+        "coverage": 0.7272727272727273,
+        "missing": [
+          "Oregon",
+          "Washington",
+          "Vancouver Coast and Shelf"
+        ]
+      },
+      {
+        "species": "Phyllospadix serrulatus",
+        "coverage": 0.5,
+        "missing": [
+          "Oregon",
+          "Washington",
+          "Vancouver Coast and Shelf"
+        ]
+      },
+      {
+        "species": "Phyllospadix torreyi",
+        "coverage": 0.7,
+        "missing": [
+          "Oregon",
+          "Washington",
+          "Vancouver Coast and Shelf"
+        ]
+      },
+      {
+        "species": "Zostera japonica",
+        "coverage": 0.8333333333333334,
+        "missing": [
+          "Oregon",
+          "Washington",
+          "Vancouver Coast and Shelf"
+        ]
+      },
+      {
+        "species": "Zostera marina",
+        "coverage": 0.9423076923076923,
+        "missing": [
+          "Oregon",
+          "Washington",
+          "Vancouver Coast and Shelf"
+        ]
+      },
+      {
+        "species": "Zostera pacifica",
+        "coverage": 0.5,
+        "missing": [
+          "Oregon",
+          "Washington",
+          "Vancouver Coast and Shelf"
+        ]
+      }
+    ]
+  },
+  "primary_equal_genus_means": {
+    "distinct": {
+      "genera": 6,
+      "mean_seasonality": 6.843323462883287,
+      "mean_sst": 22.70835533252182
+    },
+    "indistinct": {
+      "genera": 3,
+      "mean_seasonality": 4.163909957522438,
+      "mean_sst": 24.586645171755833
+    },
+    "viviparous": {
+      "genera": 2,
+      "mean_seasonality": 4.1372992396354675,
+      "mean_sst": 20.65025019645691
+    },
+    "other": {
+      "genera": 5,
+      "mean_seasonality": 4.15326567036765,
+      "mean_sst": 23.012087181636264
+    }
+  },
+  "seed_release": {
+    "source_archive": "0cf8d625186ee21c7a6dde61fbc0178c75dade331d1db2bbcb477435610bfb74",
+    "raw_species_rows": 61,
+    "range_matched": 48,
+    "figure_and_basic_label_disagreements": [
+      {
+        "species": "Zostera tasmanica",
+        "genus": "Zostera",
+        "family": "Zosteraceae",
+        "release": "no",
+        "life_year": 1,
+        "life_raw": "1",
+        "potential_seed": 360,
+        "seed_raw": "360",
+        "determination": "reported",
+        "figure_release": "yes"
+      }
+    ],
+    "release_values": {
+      "yes": 50,
+      "no": 9,
+      "na": 2
+    },
+    "range_unmatched": [
+      "Cymodocea serrulata",
+      "Halophila baillonii",
+      "Halophila becarii",
+      "Halophila engelmanii",
+      "Halophila haiwaiiana",
+      "Halophila ovata",
+      "Posidonia coriacea",
+      "Ruppia cirrhosa",
+      "Ruppia maritima",
+      "Ruppia megacarpa",
+      "Ruppia polycarpa",
+      "Ruppia tuberosa",
+      "Zostera noltei"
+    ],
+    "comparison": {
+      "yes": {
+        "n": 38,
+        "genera": 9,
+        "potential_seed_median": 550,
+        "life_year_median": 5,
+        "lat_span_median": 20.30313293
+      },
+      "no": {
+        "n": 7,
+        "genera": 3,
+        "potential_seed_median": 1279,
+        "life_year_median": 1,
+        "lat_span_median": 62.01164268
+      }
+    },
+    "within_genus": {
+      "Zostera": {
+        "yes": {
+          "n": 8,
+          "genera": 1,
+          "potential_seed_median": 25697.5,
+          "life_year_median": 1,
+          "lat_span_median": 30.39060226
+        },
+        "no": {
+          "n": 1,
+          "genera": 1,
+          "potential_seed_median": null,
+          "life_year_median": null,
+          "lat_span_median": 7.26681679
+        }
+      }
+    },
+    "limits": [
+      "Original 2021 compilation, potential maximum or calculated seed production rather than actual demographic rate. Strict numeric values only; inequalities/ranges left missing. No forced taxonomic synonyms, footnote labels or imputed traits. Figure and basic release label inconsistencies excluded from comparison.",
+      "Seed release position is not dispersal mode, animal consumption rate, dormancy, or realized gene flow. Cross-species distributions are descriptive; shared ancestry and sparse within-genus variation limit inference. Source paper already evaluates these traits for restoration."
+    ]
+  }
+}
