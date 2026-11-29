@@ -1,8 +1,5 @@
 name: Global reproductive strategies and irregular ocean disturbance
 on:
-  push:
-    branches: [analysis/clonal-mate-access-20261129]
-    paths: ['analysis/246_seed_disturbance.py','.github/workflows/seed-disturbance.yml']
   workflow_dispatch:
 permissions:
   contents: read

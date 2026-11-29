@@ -36,14 +36,24 @@ def orient(a,lat,lon):
     iy=np.argsort(lat)[::-1];ix=np.argsort(lon)
     return a[...,iy,:][...,ix],lat[iy],lon[ix]
 def climate_monthly():
-    params={'var':'sst','north':89.875,'south':-89.875,'west':0.125,'east':359.875,'horizStride':4,'time_start':'1991-01-01T00:00:00Z','time_end':'2020-12-01T00:00:00Z','timeStride':1,'accept':'netcdf4'}
-    p,meta=fetch(MONTH+'?'+P.urlencode(params),'monthly_1deg_1991_2020.nc',200_000_000)
-    with Dataset(p) as n:
-        t=n.variables['time'];dates=num2date(t[:],t.units,calendar=getattr(t,'calendar','standard'))
-        assert [(x.year,x.month) for x in dates]==[(y,m) for y in range(Y0,Y1+1) for m in range(1,13)]
-        a=np.ma.filled(n.variables['sst'][:],np.nan).astype('float32')
-        lat=np.asarray(n.variables['lat'][:]);lon=np.asarray(n.variables['lon'][:])
-        assert a.shape==(360,len(lat),len(lon)) and n.variables['sst'].units.lower() in ('degc','degree_c','degrees_c','degree_celsius','degrees_celsius')
+    from concurrent.futures import ThreadPoolExecutor
+    def chunk(y):
+        params={'var':'sst','north':89.875,'south':-89.875,'west':0.125,'east':359.875,'horizStride':4,'time_start':f'{y}-01-01T00:00:00Z','time_end':f'{y+4}-12-01T00:00:00Z','timeStride':1,'accept':'netcdf'}
+        p,meta=fetch(MONTH+'?'+P.urlencode(params),f'monthly_1deg_{y}_{y+4}.nc',70_000_000)
+        with p.open('rb') as f:meta['magic_hex']=f.read(8).hex()
+        print('MONTH_CHUNK '+json.dumps(meta),flush=True)
+        with Dataset(p) as n:
+            t=n.variables['time'];dates=num2date(t[:],t.units,calendar=getattr(t,'calendar','standard'))
+            assert [(x.year,x.month) for x in dates]==[(i,m) for i in range(y,y+5) for m in range(1,13)]
+            a=np.ma.filled(n.variables['sst'][:],np.nan).astype('float32')
+            lat=np.asarray(n.variables['lat'][:]);lon=np.asarray(n.variables['lon'][:])
+            assert a.shape==(60,len(lat),len(lon)) and n.variables['sst'].units.lower() in ('degc','degree_c','degrees_c','degree_celsius','degrees_celsius')
+        return a,lat,lon,dates,meta
+    with ThreadPoolExecutor(max_workers=3) as pool:chunks=list(pool.map(chunk,range(1991,2021,5)))
+    lat,lon=chunks[0][1:3]
+    assert all(np.array_equal(lat,z[1]) and np.array_equal(lon,z[2]) for z in chunks)
+    a=np.concatenate([z[0] for z in chunks],axis=0);dates=[x for z in chunks for x in z[3]]
+    meta={'chunks':[z[4] for z in chunks]}
     a,lat,lon=orient(a,lat,lon);assert np.allclose(np.diff(lat),-1) and np.allclose(np.diff(lon),1)
     assert len(lat)>=179 and len(lon)>=359
     ok=np.isfinite(a).all(0)&(a>=-3).all(0)&(a<=45).all(0)
