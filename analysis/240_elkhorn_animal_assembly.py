@@ -36,15 +36,18 @@ def build(w):
     a=rows(w['Macrofaunal_Diversity_Data_withReadMe.xlsx']['All Data'])
     assert len(a)==5480
     d=C.defaultdict(lambda:C.defaultdict(list));tot=C.Counter();audit=C.Counter();size=C.defaultdict(list)
+    raw_categories=C.Counter((str(x['strata']).strip(),str(x['habitat']).strip(),str(x['gear_type']).strip().lower(),str(x['fish_invert']).strip().lower()) for x in a)
+    print('ELKHORN_CATEGORY_QC '+json.dumps({str(k):v for k,v in raw_categories.items()}))
     for x in a:
-        k=(date(x['deployment_date']).isoformat(),str(x['strata']),str(x['plot']),str(x['habitat']).strip())
-        g=str(x['gear_type']).strip().lower();typ=str(x['fish_invert']).strip().lower();assert g in GEARS and typ in ('fish','invert')
-        assert k[3] in HABS and k[1] in ('A','B','C')
+        k=(date(x['deployment_date']).isoformat(),str(x['strata']).strip(),str(x['plot']).strip(),str(x['habitat']).strip())
+        g=str(x['gear_type']).strip().lower();typ=str(x['fish_invert']).strip().lower();assert g in GEARS and typ in ('fish','invert'),(g,typ)
+        assert k[3] in HABS and k[1] in ('A','B','C','D','E'),k
+        if k[1] not in ('A','B','C'):audit['outside_reference_strata_rows']+=1;continue
         n=int(x['n']);assert n in (0,1) and float(x['n'])==n
         sp=str(x['Species']).strip();v=x['size_mm']
-        if n==0:assert sp in ('0','0.0','None','')
+        if n==0:assert sp in ('0','0.0','None',''),(k,sp)
         else:
-            assert sp not in ('0','0.0','None','');tot[(typ,sp)]+=1
+            assert sp not in ('0','0.0','None',''),(k,sp);tot[(typ,sp)]+=1
             try:
                 v=float(v);assert math.isfinite(v) and v>0
                 size[sp].append(v)
