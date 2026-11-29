@@ -1,0 +1,30 @@
+name: Rottnest reproductive transitions actual data
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/238_rottnest_reproductive_transitions.py', '.github/workflows/rottnest-reproductive-transitions.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy scikit-learn
+      - name: Verify source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15314975436/zip -o source.zip
+          echo '92393580799508138b5f690dd81602948b4a0de29b144c2f63a7a4010163b172  source.zip' | sha256sum -c -
+      - run: python analysis/238_rottnest_reproductive_transitions.py source.zip reproductive.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rottnest-reproductive-transitions
+          path: reproductive.json
+          retention-days: 30
