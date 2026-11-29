@@ -1,0 +1,42 @@
+name: Moreton split-photo and NPS permanent quadrat masking
+on:
+  push:
+    branches: [analysis/cross-region-meadow-identity-20261127]
+    paths: ['analysis/231_moreton_split_photo.py','analysis/232_nps_permanent_masking.py','.github/workflows/seagrass-masking-observation-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  split-photo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - name: Verify pinned Moreton archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15312345336/zip -o source.zip
+          echo '4b8a1611df7d86fca733fb457f3578c0ae4a88e3da7f2a53720045cde571199c  source.zip' | sha256sum -c -
+      - run: python analysis/231_moreton_split_photo.py source.zip split-photo.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: moreton-split-photo
+          path: split-photo.json
+  nps-permanent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas
+      - run: python analysis/232_nps_permanent_masking.py nps-permanent.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nps-permanent-masking
+          path: nps-permanent.json
