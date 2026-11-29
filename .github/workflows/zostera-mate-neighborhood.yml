@@ -1,0 +1,23 @@
+name: Independent Zostera genetic mate-neighborhood analysis
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/233_zostera_mate_neighborhood.py', '.github/workflows/zostera-mate-neighborhood.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  genotypes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - run: python analysis/233_zostera_mate_neighborhood.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zostera-mate-neighborhood
+          path: muelleri_source/
+          retention-days: 30
