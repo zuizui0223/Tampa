@@ -14,11 +14,17 @@ def load(out):
     for i,p in enumerate(['Sample label','Plot','Site','Event','Samp pos','Latitude','Longitude']):assert h[i].lower().startswith(p.lower()),(i,h[i])
     assert all(x.lower().startswith('pml') for x in h[7:])
     audit={'sha256':hashlib.sha256(b).hexdigest(),'provider_rows':len(rows),'header':h,'first_row':rows[0],'nonpositive_or_missing':C.Counter(),'invalid_location':0,'duplicate_keys':0}
-    groups=C.defaultdict(list);seen=set()
-    for x in rows:
-        key=(x[3],x[2],x[1],x[0])
-        if key in seen:audit['duplicate_keys']+=1;continue
-        seen.add(key)
+    groups=C.defaultdict(list);bykey=C.defaultdict(list)
+    for x in rows:bykey[(x[3],x[2],x[1],x[0])].append(x)
+    audit['identical_duplicate_rows']=0;audit['conflicting_key_rows']=0;audit['conflicting_key_examples']=[]
+    for key,vs in bykey.items():
+        if len(vs)>1:audit['duplicate_keys']+=1
+        if len({tuple(x) for x in vs})>1:
+            audit['conflicting_key_rows']+=len(vs)
+            if len(audit['conflicting_key_examples'])<5:audit['conflicting_key_examples'].append({'key':key,'n':len(vs),'rows':vs[:3]})
+            continue
+        audit['identical_duplicate_rows']+=len(vs)-1
+        x=vs[0]
         if not all(key):audit['invalid_location']+=1;continue
         try:
             a=np.array([float(y) for y in x[7:]])
@@ -31,10 +37,10 @@ def load(out):
             continue
         g=tuple(np.sort(a.astype(int).reshape(9,2),axis=1).ravel())
         groups[x[3]].append((x[2],x[1],x[0],g))
-    assert audit['duplicate_keys']==0
     audit['nonpositive_or_missing']=dict(audit['nonpositive_or_missing'])
     audit['complete_rows']=sum(map(len,groups.values()));audit['excluded_rows']=len(rows)-audit['complete_rows']
     audit['events']={k:len(v) for k,v in groups.items()}
+    print('QC_JSON '+json.dumps(audit,allow_nan=False))
     assert len(groups)==4 and audit['complete_rows']>=300
     return groups,audit
 def cross_h(g):
