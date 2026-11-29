@@ -51,7 +51,7 @@ def source_tables():
         n=int(num(14))
         if n!=len(ec):audit.append({'species':sp,'reported':n,'listed':len(ec)})
         ranges.append({'species':sp,'genus':sp.split()[0],'family':x[1].strip(),'distribution':x[3],'lat_min':num(6),'lat_max':num(7),'area_km2':num(2),'ecoregion_count_reported':n,'ecoregion_list':ec})
-    assert len(ranges)==57 and len({x['species'] for x in ranges})==57
+    assert len(ranges)==61 and len({x['species'] for x in ranges})==61
     tr=tables['traits'];assert tr[0][:4]==['Species','Min.depth','Max.depth','Generation']
     tv={x[0].replace('_',' '):float(x[3].replace(',','.')) for x in tr[1:] if x and x[0]}
     for x in ranges:x['generation_years']=tv.get(x['species'])
@@ -121,7 +121,7 @@ def main():
     try:
         cl,cm=climate();res['sources']['noaa']=cm
         reg,rm=regions(cl);res['sources']['meow']=rm
-        sp=species(ranges,reg);res['regions']=reg;res['species']=sp;res['comparisons']={str((t,o)):compare(sp,o,t) for t in (.8,1.) for o in (False,True)}
+        sp=species(ranges,reg);res['regions']=reg;res['species']=sp;res['comparisons']={str((panel,t,o)):compare([x for x in sp if panel=='all_range' or x['generation_years'] is not None],o,t) for panel in ('exact_trait_overlap','all_range') for t in (.8,1.) for o in (False,True)}
         res['status']='EXECUTED'
     except Exception as e:
         res['status']='STOP_CLIMATE_OR_JOIN';res['reason']=repr(e)

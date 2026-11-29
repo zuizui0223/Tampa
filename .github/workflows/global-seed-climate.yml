@@ -2,7 +2,7 @@ name: Global seed dormancy and thermal seasonality
 on:
   push:
     branches: [analysis/clonal-mate-access-20261129]
-    paths: ['analysis/243_global_seed_climate.py','analysis/244_reproductive_trait_sources.py','.github/workflows/global-seed-climate.yml']
+    paths: ['analysis/243_global_seed_climate.py','analysis/244_reproductive_trait_sources.py','analysis/245_seed_release_range.py','.github/workflows/global-seed-climate.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,6 +16,13 @@ jobs:
           python-version: '3.11'
       - run: pip install numpy netCDF4 rasterio scipy
       - run: python analysis/243_global_seed_climate.py
+      - name: Verify previously acquired reproductive trait archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15330487989/zip -o traits.zip
+          echo '0cf8d625186ee21c7a6dde61fbc0178c75dade331d1db2bbcb477435610bfb74  traits.zip' | sha256sum -c -
+      - run: python analysis/245_seed_release_range.py traits.zip
       - uses: actions/upload-artifact@v4
         if: always()
         with:
