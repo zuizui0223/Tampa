@@ -1,0 +1,30 @@
+name: Posidonia independent seedling genetic-pool comparison
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/236_posidonia_seedling_pools.py', '.github/workflows/posidonia-seedling-pools.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  seedlings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - name: Retrieve exact verified source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15313562715/zip -o source.zip
+          echo 'd6954e05b2657eae359f047d8f9c4901ae320ccbcd28fd4595b50f4de241df56  source.zip' | sha256sum -c -
+      - run: python analysis/236_posidonia_seedling_pools.py source.zip posidonia-pools.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: posidonia-seedling-pools
+          path: posidonia-pools.json
+          retention-days: 30
