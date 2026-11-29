@@ -1,0 +1,35 @@
+name: Adult gamete pools and observed seed genetics
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/234_seed_gamete_pool_test.py', 'analysis/235_posidonia_zenodo_source.py', '.github/workflows/seed-gamete-pool.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - run: python analysis/234_seed_gamete_pool_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: observed-seed-gamete-pools
+          path: gamete_pools/
+          retention-days: 30
+  posidonia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/235_posidonia_zenodo_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: posidonia-genetic-source
+          path: posidonia_source/
+          retention-days: 30
