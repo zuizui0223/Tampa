@@ -1,0 +1,844 @@
+{
+  "run_id": 46267112520,
+  "job_id": 141359427271,
+  "artifact_id": 15312855192,
+  "artifact_digest": "sha256:8138d8ce120a3ebf22fbed5eae9f605f2d60cb4f923f95f1aeede57f198574f3",
+  "head_sha": "e22c98a3a76bf1ac8be2b26943a763991a77b6c0",
+  "source": "compact workflow log JSON; full matched pair-bin results in artifact",
+  "archive": "4b8a1611df7d86fca733fb457f3578c0ae4a88e3da7f2a53720045cde571199c",
+  "panels": {
+    "(200, 0, 50, (0, 5, 10, 20, 30, 50, 75, 150))": {
+      "units": 424,
+      "coarse_cells": 96,
+      "fine_cells": 236,
+      "matched_cross_pairs": 82788,
+      "cross_pairs_on_eligible_units": 93697,
+      "metrics": {
+        "named_L1": {
+          "between": 56.72778684275088,
+          "within": 38.88788788630996,
+          "ratio": 1.458752067188541,
+          "cells_between_gt_within": 89
+        },
+        "named_squared_L2": {
+          "between": 3209.2877786047816,
+          "within": 1948.3211259846219,
+          "ratio": 1.647206785268987,
+          "cells_between_gt_within": 88
+        },
+        "provider_cover_abs": {
+          "between": 26.125162365684407,
+          "within": 19.206071118518192,
+          "ratio": 1.3602554215523515,
+          "cells_between_gt_within": 84
+        },
+        "provider_cover_squared": {
+          "between": 1166.1211734592046,
+          "within": 739.3648328580101,
+          "ratio": 1.5771931820878882,
+          "cells_between_gt_within": 80
+        },
+        "coordinate_distance": {
+          "between": 19.909187350893408,
+          "within": 18.943322609049456,
+          "ratio": 1.0509870819273566,
+          "cells_between_gt_within": 86
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 103104,
+      "fraction_cross_pairs_in_range_matched": 0.8029562383612663,
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        50,
+        75,
+        150
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 50, (0, 5, 10))": {
+      "units": 236,
+      "coarse_cells": 74,
+      "fine_cells": 154,
+      "matched_cross_pairs": 11168,
+      "cross_pairs_on_eligible_units": 58244,
+      "metrics": {
+        "named_L1": {
+          "between": 50.79422515709961,
+          "within": 30.957471860702174,
+          "ratio": 1.6407743302055124,
+          "cells_between_gt_within": 64
+        },
+        "named_squared_L2": {
+          "between": 2750.0070523218396,
+          "within": 1367.807950685455,
+          "ratio": 2.0105213242427182,
+          "cells_between_gt_within": 58
+        },
+        "provider_cover_abs": {
+          "between": 25.321392601787192,
+          "within": 18.7997560389116,
+          "ratio": 1.3469000634570554,
+          "cells_between_gt_within": 61
+        },
+        "provider_cover_squared": {
+          "between": 1093.257644247343,
+          "within": 729.7607699188044,
+          "ratio": 1.4981041586669321,
+          "cells_between_gt_within": 59
+        },
+        "coordinate_distance": {
+          "between": 7.0172508208281545,
+          "within": 6.416153898964801,
+          "ratio": 1.0936849289042672,
+          "cells_between_gt_within": 68
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 13947,
+      "fraction_cross_pairs_in_range_matched": 0.800745680074568,
+      "edges": [
+        0,
+        5,
+        10
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 50, (0, 5))": {
+      "units": 105,
+      "coarse_cells": 46,
+      "fine_cells": 85,
+      "matched_cross_pairs": 2637,
+      "cross_pairs_on_eligible_units": 30142,
+      "metrics": {
+        "named_L1": {
+          "between": 48.1554742760529,
+          "within": 27.640414088163286,
+          "ratio": 1.7422124763563136,
+          "cells_between_gt_within": 39
+        },
+        "named_squared_L2": {
+          "between": 2643.9653561639607,
+          "within": 1175.3643280435142,
+          "ratio": 2.249485791835326,
+          "cells_between_gt_within": 38
+        },
+        "provider_cover_abs": {
+          "between": 24.125251105661935,
+          "within": 18.039030049396537,
+          "ratio": 1.3373918131739573,
+          "cells_between_gt_within": 36
+        },
+        "provider_cover_squared": {
+          "between": 1000.3385584102983,
+          "within": 707.8569356200767,
+          "ratio": 1.4131931299564229,
+          "cells_between_gt_within": 35
+        },
+        "coordinate_distance": {
+          "between": 3.282248796964664,
+          "within": 3.0719431409495725,
+          "ratio": 1.0684601395161513,
+          "cells_between_gt_within": 27
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 3536,
+      "fraction_cross_pairs_in_range_matched": 0.7457579185520362,
+      "edges": [
+        0,
+        5
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 50, (0, 10, 20, 40, 80, 160))": {
+      "units": 448,
+      "coarse_cells": 100,
+      "fine_cells": 250,
+      "matched_cross_pairs": 87036,
+      "cross_pairs_on_eligible_units": 95637,
+      "metrics": {
+        "named_L1": {
+          "between": 57.30124389413481,
+          "within": 37.56464868532183,
+          "ratio": 1.525403428477289,
+          "cells_between_gt_within": 93
+        },
+        "named_squared_L2": {
+          "between": 3267.337932592368,
+          "within": 1847.68756758115,
+          "ratio": 1.7683389713282072,
+          "cells_between_gt_within": 93
+        },
+        "provider_cover_abs": {
+          "between": 25.70287895353912,
+          "within": 19.11399944597713,
+          "ratio": 1.3447148529110549,
+          "cells_between_gt_within": 85
+        },
+        "provider_cover_squared": {
+          "between": 1131.0279112451942,
+          "within": 731.4877167386211,
+          "ratio": 1.5462021922773297,
+          "cells_between_gt_within": 84
+        },
+        "coordinate_distance": {
+          "between": 19.656698866341493,
+          "within": 18.34638424080239,
+          "ratio": 1.0714208646423615,
+          "cells_between_gt_within": 91
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 103104,
+      "fraction_cross_pairs_in_range_matched": 0.8441573556797021,
+      "edges": [
+        0,
+        10,
+        20,
+        40,
+        80,
+        160
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 100, 50, (0, 5, 10, 20, 30, 50, 75, 150))": {
+      "units": 424,
+      "coarse_cells": 93,
+      "fine_cells": 236,
+      "matched_cross_pairs": 82788,
+      "cross_pairs_on_eligible_units": 93697,
+      "metrics": {
+        "named_L1": {
+          "between": 59.74664487184158,
+          "within": 41.55065041735545,
+          "ratio": 1.4379232159236135,
+          "cells_between_gt_within": 86
+        },
+        "named_squared_L2": {
+          "between": 3387.572468396634,
+          "within": 2138.855329180248,
+          "ratio": 1.5838249657095684,
+          "cells_between_gt_within": 82
+        },
+        "provider_cover_abs": {
+          "between": 26.211878886014155,
+          "within": 19.610206688691086,
+          "ratio": 1.3366447025328987,
+          "cells_between_gt_within": 79
+        },
+        "provider_cover_squared": {
+          "between": 1146.0990279736561,
+          "within": 756.9489446289197,
+          "ratio": 1.5141034756782838,
+          "cells_between_gt_within": 75
+        },
+        "coordinate_distance": {
+          "between": 20.304276233748777,
+          "within": 19.31551835906782,
+          "ratio": 1.0511898182746298,
+          "cells_between_gt_within": 85
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 103104,
+      "fraction_cross_pairs_in_range_matched": 0.8029562383612663,
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        50,
+        75,
+        150
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 100, 50, (0, 5, 10))": {
+      "units": 236,
+      "coarse_cells": 68,
+      "fine_cells": 154,
+      "matched_cross_pairs": 11168,
+      "cross_pairs_on_eligible_units": 58244,
+      "metrics": {
+        "named_L1": {
+          "between": 52.26975852850566,
+          "within": 31.84916511215651,
+          "ratio": 1.6411657368235004,
+          "cells_between_gt_within": 63
+        },
+        "named_squared_L2": {
+          "between": 2838.040413270957,
+          "within": 1413.4777644934186,
+          "ratio": 2.007842277086044,
+          "cells_between_gt_within": 59
+        },
+        "provider_cover_abs": {
+          "between": 26.168420198005336,
+          "within": 19.01283928983535,
+          "ratio": 1.3763551986680655,
+          "cells_between_gt_within": 61
+        },
+        "provider_cover_squared": {
+          "between": 1135.1890563582933,
+          "within": 735.8124104870253,
+          "ratio": 1.5427696518558656,
+          "cells_between_gt_within": 59
+        },
+        "coordinate_distance": {
+          "between": 7.13509569610119,
+          "within": 6.50066921138573,
+          "ratio": 1.0975940267202462,
+          "cells_between_gt_within": 63
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 13947,
+      "fraction_cross_pairs_in_range_matched": 0.800745680074568,
+      "edges": [
+        0,
+        5,
+        10
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 100, 50, (0, 5))": {
+      "units": 105,
+      "coarse_cells": 45,
+      "fine_cells": 85,
+      "matched_cross_pairs": 2637,
+      "cross_pairs_on_eligible_units": 30142,
+      "metrics": {
+        "named_L1": {
+          "between": 45.77898534908321,
+          "within": 27.654778059718,
+          "ratio": 1.6553734493991459,
+          "cells_between_gt_within": 40
+        },
+        "named_squared_L2": {
+          "between": 2404.746382362622,
+          "within": 1142.9873254647844,
+          "ratio": 2.1039134282479957,
+          "cells_between_gt_within": 35
+        },
+        "provider_cover_abs": {
+          "between": 25.60206585601553,
+          "within": 18.734851272296375,
+          "ratio": 1.3665475900453958,
+          "cells_between_gt_within": 37
+        },
+        "provider_cover_squared": {
+          "between": 1086.0685380222546,
+          "within": 732.0727264269835,
+          "ratio": 1.483552793071548,
+          "cells_between_gt_within": 35
+        },
+        "coordinate_distance": {
+          "between": 3.2714553681216083,
+          "within": 3.083446024008301,
+          "ratio": 1.0609737750067394,
+          "cells_between_gt_within": 27
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 3536,
+      "fraction_cross_pairs_in_range_matched": 0.7457579185520362,
+      "edges": [
+        0,
+        5
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 100, 50, (0, 10, 20, 40, 80, 160))": {
+      "units": 448,
+      "coarse_cells": 96,
+      "fine_cells": 250,
+      "matched_cross_pairs": 87036,
+      "cross_pairs_on_eligible_units": 95637,
+      "metrics": {
+        "named_L1": {
+          "between": 60.691492627303425,
+          "within": 40.11920914412318,
+          "ratio": 1.512778888768144,
+          "cells_between_gt_within": 92
+        },
+        "named_squared_L2": {
+          "between": 3483.218082550638,
+          "within": 2020.7835428981252,
+          "ratio": 1.7236967783076602,
+          "cells_between_gt_within": 89
+        },
+        "provider_cover_abs": {
+          "between": 25.780013474196267,
+          "within": 19.50610013863763,
+          "ratio": 1.321638527997264,
+          "cells_between_gt_within": 84
+        },
+        "provider_cover_squared": {
+          "between": 1115.0247778972705,
+          "within": 746.9146241338022,
+          "ratio": 1.4928410046735476,
+          "cells_between_gt_within": 79
+        },
+        "coordinate_distance": {
+          "between": 20.222688208092,
+          "within": 18.950744830357813,
+          "ratio": 1.06711838448147,
+          "cells_between_gt_within": 87
+        }
+      },
+      "candidate_units": 559,
+      "candidate_pairs": 103104,
+      "candidate_pairs_in_range": 103104,
+      "fraction_cross_pairs_in_range_matched": 0.8441573556797021,
+      "edges": [
+        0,
+        10,
+        20,
+        40,
+        80,
+        160
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 25, (0, 5, 10, 20, 30, 50, 75, 150))": {
+      "units": 281,
+      "coarse_cells": 64,
+      "fine_cells": 202,
+      "matched_cross_pairs": 17504,
+      "cross_pairs_on_eligible_units": 22119,
+      "metrics": {
+        "named_L1": {
+          "between": 54.14929854087335,
+          "within": 32.45169318900587,
+          "ratio": 1.6686124272621403,
+          "cells_between_gt_within": 56
+        },
+        "named_squared_L2": {
+          "between": 3000.4888358476323,
+          "within": 1502.2886243626854,
+          "ratio": 1.9972785436756717,
+          "cells_between_gt_within": 51
+        },
+        "provider_cover_abs": {
+          "between": 25.456789034792926,
+          "within": 19.257782123911987,
+          "ratio": 1.321896201286012,
+          "cells_between_gt_within": 53
+        },
+        "provider_cover_squared": {
+          "between": 1073.612394339218,
+          "within": 763.6654577367177,
+          "ratio": 1.4058674298574312,
+          "cells_between_gt_within": 47
+        },
+        "coordinate_distance": {
+          "between": 12.141747906101836,
+          "within": 11.574364570245832,
+          "ratio": 1.049020689854074,
+          "cells_between_gt_within": 51
+        }
+      },
+      "candidate_units": 490,
+      "candidate_pairs": 29834,
+      "candidate_pairs_in_range": 29834,
+      "fraction_cross_pairs_in_range_matched": 0.5867131460749481,
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        50,
+        75,
+        150
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 25, (0, 5, 10))": {
+      "units": 167,
+      "coarse_cells": 52,
+      "fine_cells": 128,
+      "matched_cross_pairs": 6245,
+      "cross_pairs_on_eligible_units": 14655,
+      "metrics": {
+        "named_L1": {
+          "between": 49.346718100615945,
+          "within": 30.28454385876891,
+          "ratio": 1.6294357389281784,
+          "cells_between_gt_within": 43
+        },
+        "named_squared_L2": {
+          "between": 2621.2644257116754,
+          "within": 1363.9775784688452,
+          "ratio": 1.9217797030463049,
+          "cells_between_gt_within": 41
+        },
+        "provider_cover_abs": {
+          "between": 25.23866929323057,
+          "within": 18.839463028251007,
+          "ratio": 1.3396703109522565,
+          "cells_between_gt_within": 44
+        },
+        "provider_cover_squared": {
+          "between": 1068.971626995053,
+          "within": 736.4404640398363,
+          "ratio": 1.451538419183372,
+          "cells_between_gt_within": 41
+        },
+        "coordinate_distance": {
+          "between": 6.55959323164724,
+          "within": 6.023557573224404,
+          "ratio": 1.088989878806105,
+          "cells_between_gt_within": 44
+        }
+      },
+      "candidate_units": 490,
+      "candidate_pairs": 29834,
+      "candidate_pairs_in_range": 10490,
+      "fraction_cross_pairs_in_range_matched": 0.5953288846520496,
+      "edges": [
+        0,
+        5,
+        10
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 25, (0, 5))": {
+      "units": 90,
+      "coarse_cells": 36,
+      "fine_cells": 78,
+      "matched_cross_pairs": 1824,
+      "cross_pairs_on_eligible_units": 8452,
+      "metrics": {
+        "named_L1": {
+          "between": 44.71671485112827,
+          "within": 25.349297811649862,
+          "ratio": 1.7640218353731938,
+          "cells_between_gt_within": 32
+        },
+        "named_squared_L2": {
+          "between": 2352.6101042523096,
+          "within": 1047.9945937355112,
+          "ratio": 2.2448685501960255,
+          "cells_between_gt_within": 29
+        },
+        "provider_cover_abs": {
+          "between": 24.396116061407934,
+          "within": 17.92577619666473,
+          "ratio": 1.3609517263719422,
+          "cells_between_gt_within": 30
+        },
+        "provider_cover_squared": {
+          "between": 999.7376478237024,
+          "within": 691.4897496367055,
+          "ratio": 1.445773633447125,
+          "cells_between_gt_within": 29
+        },
+        "coordinate_distance": {
+          "between": 3.232781740505092,
+          "within": 2.9302273340781286,
+          "ratio": 1.1032528783375606,
+          "cells_between_gt_within": 26
+        }
+      },
+      "candidate_units": 490,
+      "candidate_pairs": 29834,
+      "candidate_pairs_in_range": 3034,
+      "fraction_cross_pairs_in_range_matched": 0.6011865524060646,
+      "edges": [
+        0,
+        5
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 25, (0, 10, 20, 40, 80, 160))": {
+      "units": 330,
+      "coarse_cells": 71,
+      "fine_cells": 241,
+      "matched_cross_pairs": 19930,
+      "cross_pairs_on_eligible_units": 24060,
+      "metrics": {
+        "named_L1": {
+          "between": 52.70851146643298,
+          "within": 31.041410981354012,
+          "ratio": 1.6980063019072809,
+          "cells_between_gt_within": 66
+        },
+        "named_squared_L2": {
+          "between": 2882.043268083806,
+          "within": 1387.8122330503934,
+          "ratio": 2.0766809799255856,
+          "cells_between_gt_within": 60
+        },
+        "provider_cover_abs": {
+          "between": 25.25637963294232,
+          "within": 19.068711777736144,
+          "ratio": 1.3244932288729985,
+          "cells_between_gt_within": 61
+        },
+        "provider_cover_squared": {
+          "between": 1069.641780506327,
+          "within": 752.3936811493596,
+          "ratio": 1.4216517327369602,
+          "cells_between_gt_within": 56
+        },
+        "coordinate_distance": {
+          "between": 10.479746219652197,
+          "within": 9.443388162802734,
+          "ratio": 1.1097443035256829,
+          "cells_between_gt_within": 65
+        }
+      },
+      "candidate_units": 490,
+      "candidate_pairs": 29834,
+      "candidate_pairs_in_range": 29834,
+      "fraction_cross_pairs_in_range_matched": 0.6680297646979956,
+      "edges": [
+        0,
+        10,
+        20,
+        40,
+        80,
+        160
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 100, (0, 5, 10, 20, 30, 50, 75, 150))": {
+      "units": 387,
+      "coarse_cells": 101,
+      "fine_cells": 158,
+      "matched_cross_pairs": 256275,
+      "cross_pairs_on_eligible_units": 272015,
+      "metrics": {
+        "named_L1": {
+          "between": 59.54057087506904,
+          "within": 41.461542153698915,
+          "ratio": 1.4360433255075447,
+          "cells_between_gt_within": 93
+        },
+        "named_squared_L2": {
+          "between": 3484.2565217637607,
+          "within": 2182.2289291185866,
+          "ratio": 1.5966503217291093,
+          "cells_between_gt_within": 89
+        },
+        "provider_cover_abs": {
+          "between": 26.824088556194845,
+          "within": 20.509956419051026,
+          "ratio": 1.307856926077075,
+          "cells_between_gt_within": 84
+        },
+        "provider_cover_squared": {
+          "between": 1226.104264998395,
+          "within": 835.8051452114553,
+          "ratio": 1.4669738180281189,
+          "cells_between_gt_within": 83
+        },
+        "coordinate_distance": {
+          "between": 35.06640260946407,
+          "within": 34.011451704106626,
+          "ratio": 1.0310175206437915,
+          "cells_between_gt_within": 94
+        }
+      },
+      "candidate_units": 473,
+      "candidate_pairs": 286280,
+      "candidate_pairs_in_range": 286280,
+      "fraction_cross_pairs_in_range_matched": 0.8951900237529691,
+      "edges": [
+        0,
+        5,
+        10,
+        20,
+        30,
+        50,
+        75,
+        150
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 100, (0, 5, 10))": {
+      "units": 206,
+      "coarse_cells": 81,
+      "fine_cells": 116,
+      "matched_cross_pairs": 13698,
+      "cross_pairs_on_eligible_units": 168063,
+      "metrics": {
+        "named_L1": {
+          "between": 54.01331009938091,
+          "within": 31.54478040049482,
+          "ratio": 1.7122740882524465,
+          "cells_between_gt_within": 70
+        },
+        "named_squared_L2": {
+          "between": 3062.6275986489204,
+          "within": 1420.679673684924,
+          "ratio": 2.155748164331198,
+          "cells_between_gt_within": 64
+        },
+        "provider_cover_abs": {
+          "between": 25.26419727104193,
+          "within": 18.671900250414367,
+          "ratio": 1.3530597813943048,
+          "cells_between_gt_within": 68
+        },
+        "provider_cover_squared": {
+          "between": 1088.7426376745316,
+          "within": 734.5250321476648,
+          "ratio": 1.4822403458343363,
+          "cells_between_gt_within": 61
+        },
+        "coordinate_distance": {
+          "between": 7.021345191991841,
+          "within": 6.410588647011733,
+          "ratio": 1.0952730831145763,
+          "cells_between_gt_within": 72
+        }
+      },
+      "candidate_units": 473,
+      "candidate_pairs": 286280,
+      "candidate_pairs_in_range": 15497,
+      "fraction_cross_pairs_in_range_matched": 0.8839130154223398,
+      "edges": [
+        0,
+        5,
+        10
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 100, (0, 5))": {
+      "units": 106,
+      "coarse_cells": 53,
+      "fine_cells": 75,
+      "matched_cross_pairs": 3213,
+      "cross_pairs_on_eligible_units": 96800,
+      "metrics": {
+        "named_L1": {
+          "between": 47.79882187699074,
+          "within": 27.61584216515926,
+          "ratio": 1.7308478803986924,
+          "cells_between_gt_within": 45
+        },
+        "named_squared_L2": {
+          "between": 2531.0828191075652,
+          "within": 1156.384820098997,
+          "ratio": 2.188789384913304,
+          "cells_between_gt_within": 39
+        },
+        "provider_cover_abs": {
+          "between": 23.538712548697063,
+          "within": 17.985291553845144,
+          "ratio": 1.3087757003118825,
+          "cells_between_gt_within": 43
+        },
+        "provider_cover_squared": {
+          "between": 977.7623268303038,
+          "within": 718.910819269784,
+          "ratio": 1.3600606648588789,
+          "cells_between_gt_within": 38
+        },
+        "coordinate_distance": {
+          "between": 3.344972531118336,
+          "within": 3.0730556374056897,
+          "ratio": 1.0884842078362764,
+          "cells_between_gt_within": 35
+        }
+      },
+      "candidate_units": 473,
+      "candidate_pairs": 286280,
+      "candidate_pairs_in_range": 3791,
+      "fraction_cross_pairs_in_range_matched": 0.8475336322869955,
+      "edges": [
+        0,
+        5
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    },
+    "(200, 0, 100, (0, 10, 20, 40, 80, 160))": {
+      "units": 397,
+      "coarse_cells": 103,
+      "fine_cells": 162,
+      "matched_cross_pairs": 262015,
+      "cross_pairs_on_eligible_units": 274076,
+      "metrics": {
+        "named_L1": {
+          "between": 58.89947653090067,
+          "within": 40.961346583849384,
+          "ratio": 1.437928228514931,
+          "cells_between_gt_within": 97
+        },
+        "named_squared_L2": {
+          "between": 3442.6428776914,
+          "within": 2151.3475940583894,
+          "ratio": 1.600226242936902,
+          "cells_between_gt_within": 92
+        },
+        "provider_cover_abs": {
+          "between": 27.041727112651667,
+          "within": 20.5990769401137,
+          "ratio": 1.3127640229350201,
+          "cells_between_gt_within": 85
+        },
+        "provider_cover_squared": {
+          "between": 1248.1894558480476,
+          "within": 848.6128427697369,
+          "ratio": 1.4708585504953666,
+          "cells_between_gt_within": 84
+        },
+        "coordinate_distance": {
+          "between": 34.782772465424834,
+          "within": 33.21822914833594,
+          "ratio": 1.0470989380590525,
+          "cells_between_gt_within": 99
+        }
+      },
+      "candidate_units": 473,
+      "candidate_pairs": 286280,
+      "candidate_pairs_in_range": 286280,
+      "fraction_cross_pairs_in_range_matched": 0.9152403241581668,
+      "edges": [
+        0,
+        10,
+        20,
+        40,
+        80,
+        160
+      ],
+      "minimum_pairs": 5,
+      "minimum_distinct_photos": 3
+    }
+  },
+  "limits": [
+    "Same fine cell and adjacent actual campaigns. Within-date unordered pairs and cross-date pairs matched by distance bins; both within-date reference distributions must be estimable. Equal dates within reference; cross pair counts weight common bins; equal subcells then transitions then coarse cells.",
+    "Pairs reuse photos, grids overlap and estimates are descriptive; no p-values. Distance matching controls radial separation, not direction, true permanent plot identity, exact sampling locations, systematic survey routes, detection or seasonal confounding. GPS uncertainty makes <5m not exact repeated quadrats.",
+    "Single-photo differences not directly comparable to split means or previous path quantities. Common-support restrictions change target population. Not an error correction or causal mechanism."
+  ]
+}
