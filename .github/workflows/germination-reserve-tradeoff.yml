@@ -1,0 +1,29 @@
+name: Animal dispersal germination versus dormant reserve
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/241_germination_reserve_tradeoff.py','analysis/242_tol_public_source.py','.github/workflows/germination-reserve-tradeoff.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scenarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/241_germination_reserve_tradeoff.py tradeoff.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: germination-reserve-tradeoff
+          path: tradeoff.json
+          retention-days: 30
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/242_tol_public_source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tol-public-source
+          path: tol_source/
+          retention-days: 30
