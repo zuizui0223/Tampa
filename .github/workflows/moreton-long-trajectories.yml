@@ -1,0 +1,23 @@
+name: Moreton nine-campaign common-support trajectories
+on:
+  push:
+    branches: [analysis/cross-region-meadow-identity-20261127]
+    paths: ['analysis/229_moreton_long_trajectories.py', '.github/workflows/moreton-long-trajectories.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trajectories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - run: python analysis/229_moreton_long_trajectories.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: moreton-long-trajectories
+          path: moreton_long/
+          retention-days: 30
