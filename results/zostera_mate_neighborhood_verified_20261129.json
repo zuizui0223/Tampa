@@ -1,0 +1,432 @@
+{
+  "run_id": 46268905282,
+  "job_id": 141365096949,
+  "artifact_id": 15313725825,
+  "artifact_digest": "sha256:65783f0cf179ca477be9dd0371eee5394ca6e6ad2f147255781536ea3e4f783d",
+  "head_sha": "b30621b29c19f7152b5b6fe8ccf6aeb4b75b6920",
+  "source": {
+    "sha256": "4835c0515c31b78d795681c645afebdfb20aee795fc6aafca244ee57d94dd1ca",
+    "provider_rows": 708,
+    "header": [
+      "Sample label",
+      "Plot",
+      "Site",
+      "Event (Meadow location)",
+      "Samp pos (Meadow GPS coordinates)",
+      "Latitude (Meadow location)",
+      "Longitude (Meadow location)",
+      "PML (ZosNSW25)",
+      "PML",
+      "PML (ZosNSW19)",
+      "PML",
+      "PML (ZosNSW29)",
+      "PML",
+      "PML (ZosNSW02)",
+      "PML",
+      "PML (ZosNSW38)",
+      "PML",
+      "PML (ZosNSW46)",
+      "PML",
+      "PML (ZosNSW18)",
+      "PML",
+      "PML (ZosNSW23)",
+      "PML",
+      "PML (ZosNSW15)",
+      "PML"
+    ],
+    "first_row": [
+      "P1A1",
+      "P1A",
+      "P1",
+      "Pt_Wolstoncroft",
+      "33°07'07.61'' S, 151°35'20.95'' E",
+      "-33.11878",
+      "151.58915",
+      "156",
+      "156",
+      "180",
+      "188",
+      "223",
+      "223",
+      "173",
+      "173",
+      "357",
+      "375",
+      "289",
+      "301",
+      "121",
+      "121",
+      "155",
+      "155",
+      "224",
+      "224"
+    ],
+    "nonpositive_or_missing": {
+      "2:": 2,
+      "3:": 2,
+      "10:": 1,
+      "11:": 1,
+      "16:": 1,
+      "17:": 1,
+      "8:": 2,
+      "9:": 2
+    },
+    "invalid_location": 1,
+    "duplicate_keys": 1,
+    "identical_duplicate_rows": 230,
+    "conflicting_key_rows": 0,
+    "conflicting_key_examples": [],
+    "complete_rows": 472,
+    "excluded_rows": 236,
+    "events": {
+      "Pt_Wolstoncroft": 120,
+      "Sunshine": 119,
+      "Valentine": 118,
+      "Wangi": 115
+    }
+  },
+  "meadows": {
+    "Pt_Wolstoncroft": {
+      "ramets": 120,
+      "exact_genets": 33,
+      "sites": 5,
+      "plots": 15,
+      "max_clone_size": 17,
+      "scope": {
+        "plot": {
+          "focals": 120,
+          "with_other_genet": 104,
+          "no_other_genet": 16,
+          "mean_clone_fraction": 0.4619047619047619,
+          "mean_distinct_other_genets": 2,
+          "mean_expected_marker_H_all": 0.21666666666666665,
+          "mean_expected_marker_H_other_equal_genet": 0.27918002136752135
+        },
+        "site": {
+          "focals": 120,
+          "with_other_genet": 120,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.28188405797101446,
+          "mean_distinct_other_genets": 6.2,
+          "mean_expected_marker_H_all": 0.2532608695652174,
+          "mean_expected_marker_H_other_equal_genet": 0.2889197530864198
+        },
+        "meadow": {
+          "focals": 120,
+          "with_other_genet": 120,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.06274509803921569,
+          "mean_distinct_other_genets": 32,
+          "mean_expected_marker_H_all": 0.3233932461873637,
+          "mean_expected_marker_H_other_equal_genet": 0.33549623842592585
+        }
+      },
+      "comparison": {
+        "plot__site": {
+          "matched_all_focals": 120,
+          "all_H_delta": 0.03659420289855072,
+          "eligible_other_both": 104,
+          "same_support_delta": 0.03246934225195093,
+          "clone_share_component": 0.020944040439029508,
+          "other_genet_component": 0.011525301812921432,
+          "other_equal_genet_delta": 0.01572738603988605,
+          "other_equal_genet_delta_focal_genet_weight": 0.010150413783747116,
+          "other_equal_genet_positive_fraction": 0.625,
+          "eligible_genets": 33
+        },
+        "site__meadow": {
+          "matched_all_focals": 120,
+          "all_H_delta": 0.07013237662214644,
+          "eligible_other_both": 120,
+          "same_support_delta": 0.07013237662214644,
+          "clone_share_component": 0.03729848165405833,
+          "other_genet_component": 0.03283389496808811,
+          "other_equal_genet_delta": 0.046576485339506174,
+          "other_equal_genet_delta_focal_genet_weight": 0.01884274847237811,
+          "other_equal_genet_positive_fraction": 0.8083333333333333,
+          "eligible_genets": 33
+        },
+        "plot__meadow": {
+          "matched_all_focals": 120,
+          "all_H_delta": 0.10672657952069715,
+          "eligible_other_both": 104,
+          "same_support_delta": 0.09087930043812396,
+          "clone_share_component": 0.05117515819517903,
+          "other_genet_component": 0.03970414224294493,
+          "other_equal_genet_delta": 0.05471254006410256,
+          "other_equal_genet_delta_focal_genet_weight": 0.026677455569122238,
+          "other_equal_genet_positive_fraction": 0.7307692307692307,
+          "eligible_genets": 33
+        }
+      },
+      "fixed_clone_geometry_marker_shuffle": {
+        "observed": 0.026677455569122238,
+        "reference_mean": 0.006069133104086346,
+        "reference_2.5_97.5": [
+          -0.012774734771401432,
+          0.02555550671550671
+        ],
+        "draws": 499,
+        "genets_in_nontrivial_size_strata": 28
+      }
+    },
+    "Sunshine": {
+      "ramets": 119,
+      "exact_genets": 54,
+      "sites": 5,
+      "plots": 15,
+      "max_clone_size": 14,
+      "scope": {
+        "plot": {
+          "focals": 119,
+          "with_other_genet": 119,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.2689075630252101,
+          "mean_distinct_other_genets": 3.0756302521008405,
+          "mean_expected_marker_H_all": 0.25877017473656133,
+          "mean_expected_marker_H_other_equal_genet": 0.28945300342359176
+        },
+        "site": {
+          "focals": 119,
+          "with_other_genet": 119,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.11857707509881422,
+          "mean_distinct_other_genets": 10.058823529411764,
+          "mean_expected_marker_H_all": 0.2952008207762682,
+          "mean_expected_marker_H_other_equal_genet": 0.3099173430055784
+        },
+        "meadow": {
+          "focals": 119,
+          "with_other_genet": 119,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.02905569007263923,
+          "mean_distinct_other_genets": 53,
+          "mean_expected_marker_H_all": 0.3320752029625409,
+          "mean_expected_marker_H_other_equal_genet": 0.33815161284639644
+        }
+      },
+      "comparison": {
+        "plot__site": {
+          "matched_all_focals": 119,
+          "all_H_delta": 0.03643064603970705,
+          "eligible_other_both": 119,
+          "same_support_delta": 0.03643064603970705,
+          "clone_share_component": 0.01852127784404519,
+          "other_genet_component": 0.01790936819566187,
+          "other_equal_genet_delta": 0.02046433958198663,
+          "other_equal_genet_delta_focal_genet_weight": 0.021616762010280524,
+          "other_equal_genet_positive_fraction": 0.773109243697479,
+          "eligible_genets": 54
+        },
+        "site__meadow": {
+          "matched_all_focals": 119,
+          "all_H_delta": 0.0368743821862726,
+          "eligible_other_both": 119,
+          "same_support_delta": 0.0368743821862726,
+          "clone_share_component": 0.013517882864942354,
+          "other_genet_component": 0.023356499321330257,
+          "other_equal_genet_delta": 0.02823426984081812,
+          "other_equal_genet_delta_focal_genet_weight": 0.020325385413173677,
+          "other_equal_genet_positive_fraction": 0.8319327731092437,
+          "eligible_genets": 54
+        },
+        "plot__meadow": {
+          "matched_all_focals": 119,
+          "all_H_delta": 0.07330502822597967,
+          "eligible_other_both": 119,
+          "same_support_delta": 0.07330502822597967,
+          "clone_share_component": 0.0329040357155498,
+          "other_genet_component": 0.040400992510429855,
+          "other_equal_genet_delta": 0.04869860942280476,
+          "other_equal_genet_delta_focal_genet_weight": 0.04194214742345417,
+          "other_equal_genet_positive_fraction": 0.9243697478991597,
+          "eligible_genets": 54
+        }
+      },
+      "fixed_clone_geometry_marker_shuffle": {
+        "observed": 0.04194214742345417,
+        "reference_mean": 0.0019410890653113132,
+        "reference_2.5_97.5": [
+          -0.0101143634525011,
+          0.016267115579440883
+        ],
+        "draws": 499,
+        "genets_in_nontrivial_size_strata": 52
+      }
+    },
+    "Valentine": {
+      "ramets": 118,
+      "exact_genets": 27,
+      "sites": 5,
+      "plots": 15,
+      "max_clone_size": 20,
+      "scope": {
+        "plot": {
+          "focals": 118,
+          "with_other_genet": 103,
+          "no_other_genet": 15,
+          "mean_clone_fraction": 0.5084745762711864,
+          "mean_distinct_other_genets": 1.61864406779661,
+          "mean_expected_marker_H_all": 0.3921845574387947,
+          "mean_expected_marker_H_other_equal_genet": 0.5262270765911542
+        },
+        "site": {
+          "focals": 118,
+          "with_other_genet": 118,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.33375762041937435,
+          "mean_distinct_other_genets": 5.033898305084746,
+          "mean_expected_marker_H_all": 0.44671475253641785,
+          "mean_expected_marker_H_other_equal_genet": 0.5088568289839477
+        },
+        "meadow": {
+          "focals": 118,
+          "with_other_genet": 118,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.0744603795451253,
+          "mean_distinct_other_genets": 26,
+          "mean_expected_marker_H_all": 0.6146924847489819,
+          "mean_expected_marker_H_other_equal_genet": 0.6472457627118644
+        }
+      },
+      "comparison": {
+        "plot__site": {
+          "matched_all_focals": 118,
+          "all_H_delta": 0.054530195097623226,
+          "eligible_other_both": 103,
+          "same_support_delta": 0.05294662539280519,
+          "clone_share_component": 0.054664269400716926,
+          "other_genet_component": -0.0017176440079117417,
+          "other_equal_genet_delta": 0.006249678943853697,
+          "other_equal_genet_delta_focal_genet_weight": 0.011172659650279863,
+          "other_equal_genet_positive_fraction": 0.39805825242718446,
+          "eligible_genets": 27
+        },
+        "site__meadow": {
+          "matched_all_focals": 118,
+          "all_H_delta": 0.1679777322125639,
+          "eligible_other_both": 118,
+          "same_support_delta": 0.1679777322125639,
+          "clone_share_component": 0.07171192253373541,
+          "other_genet_component": 0.09626580967882853,
+          "other_equal_genet_delta": 0.13838893372791677,
+          "other_equal_genet_delta_focal_genet_weight": 0.09715834576945687,
+          "other_equal_genet_positive_fraction": 0.9067796610169492,
+          "eligible_genets": 27
+        },
+        "plot__meadow": {
+          "matched_all_focals": 118,
+          "all_H_delta": 0.2225079273101872,
+          "eligible_other_both": 103,
+          "same_support_delta": 0.20602485731935571,
+          "clone_share_component": 0.12250439248250844,
+          "other_genet_component": 0.08352046483684725,
+          "other_equal_genet_delta": 0.12487034271014856,
+          "other_equal_genet_delta_focal_genet_weight": 0.10275389684601283,
+          "other_equal_genet_positive_fraction": 0.7961165048543689,
+          "eligible_genets": 27
+        }
+      },
+      "fixed_clone_geometry_marker_shuffle": {
+        "observed": 0.10275389684601283,
+        "reference_mean": 0.012342908845268164,
+        "reference_2.5_97.5": [
+          -0.029597409803190016,
+          0.05825025144495124
+        ],
+        "draws": 499,
+        "genets_in_nontrivial_size_strata": 19
+      }
+    },
+    "Wangi": {
+      "ramets": 115,
+      "exact_genets": 50,
+      "sites": 5,
+      "plots": 15,
+      "max_clone_size": 16,
+      "scope": {
+        "plot": {
+          "focals": 115,
+          "with_other_genet": 108,
+          "no_other_genet": 7,
+          "mean_clone_fraction": 0.2740372670807453,
+          "mean_distinct_other_genets": 3.4260869565217393,
+          "mean_expected_marker_H_all": 0.4094870025304808,
+          "mean_expected_marker_H_other_equal_genet": 0.4729650450715266
+        },
+        "site": {
+          "focals": 115,
+          "with_other_genet": 115,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.1842568269789442,
+          "mean_distinct_other_genets": 9.8,
+          "mean_expected_marker_H_all": 0.4715146332348601,
+          "mean_expected_marker_H_other_equal_genet": 0.516888998682477
+        },
+        "meadow": {
+          "focals": 115,
+          "with_other_genet": 115,
+          "no_other_genet": 0,
+          "mean_clone_fraction": 0.04607170099160946,
+          "mean_distinct_other_genets": 49,
+          "mean_expected_marker_H_all": 0.626820069497415,
+          "mean_expected_marker_H_other_equal_genet": 0.6331953071083505
+        }
+      },
+      "comparison": {
+        "plot__site": {
+          "matched_all_focals": 115,
+          "all_H_delta": 0.0620276307043793,
+          "eligible_other_both": 108,
+          "same_support_delta": 0.0611377268583388,
+          "clone_share_component": 0.017984786938801987,
+          "other_genet_component": 0.043152939919536816,
+          "other_equal_genet_delta": 0.0453186795200684,
+          "other_equal_genet_delta_focal_genet_weight": 0.05328368212983596,
+          "other_equal_genet_positive_fraction": 0.7314814814814815,
+          "eligible_genets": 50
+        },
+        "site__meadow": {
+          "matched_all_focals": 115,
+          "all_H_delta": 0.15530543626255489,
+          "eligible_other_both": 115,
+          "same_support_delta": 0.15530543626255489,
+          "clone_share_component": 0.04396398825629281,
+          "other_genet_component": 0.11134144800626213,
+          "other_equal_genet_delta": 0.11630630842587365,
+          "other_equal_genet_delta_focal_genet_weight": 0.10210139287520242,
+          "other_equal_genet_positive_fraction": 0.9478260869565217,
+          "eligible_genets": 50
+        },
+        "plot__meadow": {
+          "matched_all_focals": 115,
+          "all_H_delta": 0.2173330669669342,
+          "eligible_other_both": 108,
+          "same_support_delta": 0.20870901533669564,
+          "clone_share_component": 0.05767731432166719,
+          "other_genet_component": 0.15103170101502847,
+          "other_equal_genet_delta": 0.15824453752694492,
+          "other_equal_genet_delta_focal_genet_weight": 0.15479929561776676,
+          "other_equal_genet_positive_fraction": 0.9074074074074074,
+          "eligible_genets": 50
+        }
+      },
+      "fixed_clone_geometry_marker_shuffle": {
+        "observed": 0.15479929561776676,
+        "reference_mean": 0.006455034833381228,
+        "reference_2.5_97.5": [
+          -0.020443382295501022,
+          0.03822323686782542
+        ],
+        "draws": 499,
+        "genets_in_nontrivial_size_strata": 43
+      }
+    }
+  },
+  "limits": [
+    "Zostera muelleri is monoecious; not the Enhalus dioecious sex scenario. Exact marker MLG working clone labels; no parentage or Psex estimation. Nine neutral markers, Mendelian random gamete draws, not fitness, compatibility, seed set or actual gene flow.",
+    "Nested plot/site/meadow are sampled neighborhoods, not exact dispersal radii. Equal sampled donor ramet or genotype weighting, no flowering synchrony/pollen production measured. Focal sample excluded. Complete 9-locus records only.",
+    "Conditional different-genet comparisons use same focal shoots with distinct candidates in both neighborhoods. Same-genet crosses can still yield heterozygous offspring, and different genets may share alleles. Shuffles preserve clone geometry and size classes and are not biological randomization or population confidence intervals. Four meadows from one study; no inference from shoot count as independent geographic replication.",
+    "Original authors already reported nested genetic structure and local clonal spread; new narrow estimand is predicted marker heterozygosity of candidate crosses conditional on different genets, and arithmetic composition of clone vs distinct-genet contribution."
+  ]
+}
