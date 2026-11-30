@@ -1,0 +1,30 @@
+name: Burial treatment joint reproductive stock trajectories
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/261_burial_reproductive_stocks.py','.github/workflows/burial-reproductive-stocks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - name: Verify original source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15393893383/zip -o source.zip
+          echo '599ff58a059764ecd50297b2b9f96a3890efd85f54e41db78368417c848efbd8  source.zip' | sha256sum -c -
+      - run: python analysis/261_burial_reproductive_stocks.py source.zip burial.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: burial-reproductive-stocks
+          path: burial.json
+          retention-days: 30
