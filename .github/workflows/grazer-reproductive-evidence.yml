@@ -1,0 +1,30 @@
+name: Independent fish grazing nutrient trial and reproductive evidence audit
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/264_grazer_reproductive_evidence.py','.github/workflows/grazer-reproductive-evidence.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy openpyxl
+      - name: Verify exact public source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15394649891/zip -o source.zip
+          echo '17c37e4550e129e9eef685499ef68a764b84e52400f381df57bdd3e517be3fcb  source.zip' | sha256sum -c -
+      - run: python analysis/264_grazer_reproductive_evidence.py source.zip evidence.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grazer-reproductive-evidence
+          path: evidence.json
+          retention-days: 30
