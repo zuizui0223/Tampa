@@ -1,0 +1,1277 @@
+{
+  "run_id": 46452641462,
+  "job_id": 141966992341,
+  "artifact_id": 15394483277,
+  "artifact_digest": "sha256:b3f81c7a63e12f64913abcd8a5ff7644f1b96b51eecab339ff7c827ea4c5c1a6",
+  "head_sha": "b129889a27661511f8e0899b15076ca6652d1ba2",
+  "source": "verified compact workflow log; unit ledger in artifact",
+  "source_archive": "599ff58a059764ecd50297b2b9f96a3890efd85f54e41db78368417c848efbd8",
+  "source_sha256": "e77629f1d7c6df9ad11ac442c28192a5ef3b400acb96c860bf4a879e2976955e",
+  "audit": {
+    "rows": 384,
+    "units": 48,
+    "recorded": 238,
+    "missing": 146,
+    "unit_counts": {
+      "control": 14,
+      "5 cm burial": 15,
+      "10 cm burial": 15,
+      "20 cm burial": 4
+    },
+    "dates": [
+      "2014-05-07",
+      "2014-05-15",
+      "2014-06-12",
+      "2014-06-26",
+      "2014-07-16",
+      "2014-07-29",
+      "2014-08-14",
+      "2014-08-26"
+    ],
+    "duration_vs_calendar_days": [
+      {
+        "date": "2014-05-07",
+        "duration": 0,
+        "calendar_days": 0
+      },
+      {
+        "date": "2014-05-15",
+        "duration": 7,
+        "calendar_days": 8
+      },
+      {
+        "date": "2014-06-12",
+        "duration": 35,
+        "calendar_days": 36
+      },
+      {
+        "date": "2014-06-26",
+        "duration": 49,
+        "calendar_days": 50
+      },
+      {
+        "date": "2014-07-16",
+        "duration": 70,
+        "calendar_days": 70
+      },
+      {
+        "date": "2014-07-29",
+        "duration": 98,
+        "calendar_days": 83
+      },
+      {
+        "date": "2014-08-14",
+        "duration": 114,
+        "calendar_days": 99
+      },
+      {
+        "date": "2014-08-26",
+        "duration": 126,
+        "calendar_days": 111
+      }
+    ],
+    "qc": {
+      "flower_exceeds_recorded_shoot": 0
+    }
+  },
+  "available_by_date": {
+    "2014-05-07": {
+      "control": {
+        "n": 14,
+        "mean_S": 24.5,
+        "mean_F": 0.21428571428571427
+      },
+      "5 cm burial": {
+        "n": 15,
+        "mean_S": 24.866666666666667,
+        "mean_F": 0.13333333333333333
+      },
+      "10 cm burial": {
+        "n": 15,
+        "mean_S": 25.533333333333335,
+        "mean_F": 0
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 31,
+        "mean_F": 0
+      }
+    },
+    "2014-05-15": {
+      "control": {
+        "n": 14,
+        "mean_S": 26.5,
+        "mean_F": 0.42857142857142855
+      },
+      "5 cm burial": {
+        "n": 15,
+        "mean_S": 28.4,
+        "mean_F": 0.6
+      },
+      "10 cm burial": {
+        "n": 15,
+        "mean_S": 24.733333333333334,
+        "mean_F": 0.2
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 18.25,
+        "mean_F": 0
+      }
+    },
+    "2014-06-12": {
+      "control": {
+        "n": 9,
+        "mean_S": 26.333333333333332,
+        "mean_F": 1.5555555555555556
+      },
+      "5 cm burial": {
+        "n": 10,
+        "mean_S": 28.9,
+        "mean_F": 1
+      },
+      "10 cm burial": {
+        "n": 10,
+        "mean_S": 23,
+        "mean_F": 0.4
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 9,
+        "mean_F": 0
+      }
+    },
+    "2014-06-26": {
+      "control": {
+        "n": 9,
+        "mean_S": 29.77777777777778,
+        "mean_F": 1.5555555555555556
+      },
+      "5 cm burial": {
+        "n": 10,
+        "mean_S": 27.7,
+        "mean_F": 1
+      },
+      "10 cm burial": {
+        "n": 10,
+        "mean_S": 22.8,
+        "mean_F": 0.6
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 6.75,
+        "mean_F": 0
+      }
+    },
+    "2014-07-16": {
+      "control": {
+        "n": 5,
+        "mean_S": 30.8,
+        "mean_F": 1.6
+      },
+      "5 cm burial": {
+        "n": 5,
+        "mean_S": 38.8,
+        "mean_F": 0.6
+      },
+      "10 cm burial": {
+        "n": 5,
+        "mean_S": 21.8,
+        "mean_F": 0.6
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 8.25,
+        "mean_F": 0
+      }
+    },
+    "2014-07-29": {
+      "control": {
+        "n": 5,
+        "mean_S": 18,
+        "mean_F": 0.4
+      },
+      "5 cm burial": {
+        "n": 5,
+        "mean_S": 33.6,
+        "mean_F": 1
+      },
+      "10 cm burial": {
+        "n": 5,
+        "mean_S": 17.8,
+        "mean_F": 0.4
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 1,
+        "mean_F": 0
+      }
+    },
+    "2014-08-14": {
+      "control": {
+        "n": 5,
+        "mean_S": 23.8,
+        "mean_F": 0.4
+      },
+      "5 cm burial": {
+        "n": 5,
+        "mean_S": 34.8,
+        "mean_F": 0.6
+      },
+      "10 cm burial": {
+        "n": 5,
+        "mean_S": 22,
+        "mean_F": 0.2
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 1,
+        "mean_F": 0
+      }
+    },
+    "2014-08-26": {
+      "control": {
+        "n": 5,
+        "mean_S": 29.6,
+        "mean_F": 0.6
+      },
+      "5 cm burial": {
+        "n": 5,
+        "mean_S": 34.2,
+        "mean_F": 0.4
+      },
+      "10 cm burial": {
+        "n": 5,
+        "mean_S": 20.4,
+        "mean_F": 0.2
+      },
+      "20 cm burial": {
+        "n": 4,
+        "mean_S": 3.25,
+        "mean_F": 0
+      }
+    }
+  },
+  "panels": {
+    "2": {
+      "dates": [
+        "2014-05-07",
+        "2014-05-15",
+        "2014-06-12"
+      ],
+      "arm": {
+        "control": {
+          "n": 9,
+          "mean_S_by_date": [
+            24.444444444444443,
+            26.88888888888889,
+            26.333333333333332
+          ],
+          "mean_F_by_date": [
+            0.1111111111111111,
+            0.4444444444444444,
+            1.5555555555555556
+          ],
+          "last_S": 26.333333333333332,
+          "last_F": 1.5555555555555556,
+          "net_S": 1.1056764471515428,
+          "mean_S": 26.401234567901234,
+          "mean_F": 0.8395061728395061,
+          "mean_S_per_initial": 1.1050686538128003,
+          "mean_F_per_initial": 0.03282273538233521,
+          "alt_mean_V_per_initial": 1.075932897692157
+        },
+        "5 cm burial": {
+          "n": 10,
+          "mean_S_by_date": [
+            25.5,
+            29.5,
+            28.9
+          ],
+          "mean_F_by_date": [
+            0.2,
+            0.7,
+            1
+          ],
+          "last_S": 28.9,
+          "last_F": 1,
+          "net_S": 1.1316392184978052,
+          "mean_S": 28.822222222222223,
+          "mean_F": 0.7611111111111111,
+          "mean_S_per_initial": 1.1323474617264213,
+          "mean_F_per_initial": 0.02992186409552323,
+          "alt_mean_V_per_initial": 1.1101255111150163
+        },
+        "10 cm burial": {
+          "n": 10,
+          "mean_S_by_date": [
+            26.5,
+            24.3,
+            23
+          ],
+          "mean_F_by_date": [
+            0,
+            0.2,
+            0.4
+          ],
+          "last_S": 23,
+          "last_F": 0.4,
+          "net_S": 0.8398725455217605,
+          "mean_S": 24.038888888888884,
+          "mean_F": 0.25555555555555554,
+          "mean_S_per_initial": 0.9010965841031483,
+          "mean_F_per_initial": 0.009816542413525172,
+          "alt_mean_V_per_initial": 0.891280041689623
+        },
+        "20 cm burial": {
+          "n": 4,
+          "mean_S_by_date": [
+            31,
+            18.25,
+            9
+          ],
+          "mean_F_by_date": [
+            0,
+            0,
+            0
+          ],
+          "last_S": 9,
+          "last_F": 0,
+          "net_S": 0.2721901953881359,
+          "mean_S": 16.069444444444443,
+          "mean_F": 0,
+          "mean_S_per_initial": 0.5026849977507872,
+          "mean_F_per_initial": 0,
+          "alt_mean_V_per_initial": 0.5026849977507872
+        }
+      },
+      "contrasts": {
+        "5 cm burial": {
+          "last_S": {
+            "delta": 2.5666666666666664,
+            "ratio": 1.0974683544303798,
+            "conditional_ci95_delta": [
+              -2.4447222222222202,
+              7.433333333333334
+            ]
+          },
+          "last_F": {
+            "delta": -0.5555555555555556,
+            "ratio": 0.6428571428571428,
+            "conditional_ci95_delta": [
+              -1.4,
+              0.4111111111111112
+            ]
+          },
+          "net_S": {
+            "delta": 0.02596277134626246,
+            "ratio": 1.023481346114542,
+            "conditional_ci95_delta": [
+              -0.16855355131713412,
+              0.21619619550558483
+            ]
+          },
+          "mean_S": {
+            "delta": 2.4209876543209887,
+            "ratio": 1.09169978957213,
+            "conditional_ci95_delta": [
+              -1.2500462962962928,
+              6.263657407407401
+            ]
+          },
+          "mean_F": {
+            "delta": -0.07839506172839505,
+            "ratio": 0.9066176470588235,
+            "conditional_ci95_delta": [
+              -0.7555555555555554,
+              0.7080246913580247
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": 0.027278807913621028,
+            "ratio": 1.0246851703009594,
+            "conditional_ci95_delta": [
+              -0.111724480306746,
+              0.1700964255697803
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.0029008712868119797,
+            "ratio": 0.9116200629526693,
+            "conditional_ci95_delta": [
+              -0.03033702960997376,
+              0.028803275818462114
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": 0.0341926134228594,
+            "ratio": 1.031779503625367,
+            "conditional_ci95_delta": [
+              -0.10763385271861736,
+              0.17918937282350889
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.1130651073482899,
+            "ci95_conditional": [
+              -0.7779618763831371,
+              1.1665265370168612
+            ],
+            "valid_draws": 20000
+          }
+        },
+        "10 cm burial": {
+          "last_S": {
+            "delta": -3.333333333333332,
+            "ratio": 0.8734177215189873,
+            "conditional_ci95_delta": [
+              -10.911111111111111,
+              4.988888888888891
+            ]
+          },
+          "last_F": {
+            "delta": -1.1555555555555554,
+            "ratio": 0.2571428571428572,
+            "conditional_ci95_delta": [
+              -1.7888888888888888,
+              -0.5111111111111112
+            ]
+          },
+          "net_S": {
+            "delta": -0.2658039016297823,
+            "ratio": 0.759600647807458,
+            "conditional_ci95_delta": [
+              -0.5327910587962472,
+              -0.00790174486384977
+            ]
+          },
+          "mean_S": {
+            "delta": -2.36234567901235,
+            "ratio": 0.9105213935001167,
+            "conditional_ci95_delta": [
+              -7.058765432098769,
+              2.5691666666666624
+            ]
+          },
+          "mean_F": {
+            "delta": -0.5839506172839506,
+            "ratio": 0.3044117647058823,
+            "conditional_ci95_delta": [
+              -1.0413580246913579,
+              -0.15615740740740874
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.20397206970965198,
+            "ratio": 0.8154213595635977,
+            "conditional_ci95_delta": [
+              -0.34392361739261357,
+              -0.06410640594151118
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.02300619296881004,
+            "ratio": 0.29907752352682687,
+            "conditional_ci95_delta": [
+              -0.04193611400680899,
+              -0.005713011401469257
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.1846528560025339,
+            "ratio": 0.8283788362651532,
+            "conditional_ci95_delta": [
+              -0.3242181038480183,
+              -0.046176558418631615
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.5163438360367707,
+            "ci95_conditional": [
+              -0.7851761735808136,
+              -0.07413262923726507
+            ],
+            "valid_draws": 20000
+          }
+        },
+        "20 cm burial": {
+          "last_S": {
+            "delta": -17.333333333333332,
+            "ratio": 0.34177215189873417,
+            "conditional_ci95_delta": [
+              -23.305555555555557,
+              -11.693750000000058
+            ]
+          },
+          "last_F": {
+            "delta": -1.5555555555555556,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -2.111111111111111,
+              -1
+            ]
+          },
+          "net_S": {
+            "delta": -0.833486251763407,
+            "ratio": 0.24617526771901094,
+            "conditional_ci95_delta": [
+              -1.035115560120862,
+              -0.6528344186075355
+            ]
+          },
+          "mean_S": {
+            "delta": -10.331790123456791,
+            "ratio": 0.6086626139817629,
+            "conditional_ci95_delta": [
+              -17.066396604938266,
+              -3.9165509259259337
+            ]
+          },
+          "mean_F": {
+            "delta": -0.8395061728395061,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -1.259259259259259,
+              -0.47530864197530875
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.602383656062013,
+            "ratio": 0.45489028760012457,
+            "conditional_ci95_delta": [
+              -0.7653651565981281,
+              -0.45064500552999304
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.03282273538233521,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -0.04981729814105293,
+              -0.018937257655861316
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.5732478999413697,
+            "ratio": 0.4672085023415783,
+            "conditional_ci95_delta": [
+              -0.7345214560568484,
+              -0.42163545524443446
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.4548902876001245,
+            "ci95_conditional": [
+              -0.5585477803617466,
+              -0.33701163600670425
+            ],
+            "valid_draws": 20000
+          }
+        }
+      }
+    },
+    "4": {
+      "dates": [
+        "2014-05-07",
+        "2014-05-15",
+        "2014-06-12",
+        "2014-06-26",
+        "2014-07-16"
+      ],
+      "arm": {
+        "control": {
+          "n": 5,
+          "mean_S_by_date": [
+            23.2,
+            26.2,
+            25.2,
+            27.8,
+            30.8
+          ],
+          "mean_F_by_date": [
+            0,
+            0.4,
+            1.2,
+            1.4,
+            1.6
+          ],
+          "last_S": 30.8,
+          "last_F": 1.6,
+          "net_S": 1.4655393457117598,
+          "mean_S": 26.774285714285714,
+          "mean_F": 1.0314285714285714,
+          "mean_S_per_initial": 1.2305001894657068,
+          "mean_F_per_initial": 0.04288651004168245,
+          "alt_mean_V_per_initial": 1.1876136794240244
+        },
+        "5 cm burial": {
+          "n": 5,
+          "mean_S_by_date": [
+            26.6,
+            31.8,
+            32,
+            30.4,
+            38.8
+          ],
+          "mean_F_by_date": [
+            0,
+            1,
+            1.6,
+            1.2,
+            0.6
+          ],
+          "last_S": 38.8,
+          "last_F": 0.6,
+          "net_S": 1.476657824933687,
+          "mean_S": 32.222857142857144,
+          "mean_F": 1.1142857142857143,
+          "mean_S_per_initial": 1.2217356321839081,
+          "mean_F_per_initial": 0.04200637867879247,
+          "alt_mean_V_per_initial": 1.1797292535051154
+        },
+        "10 cm burial": {
+          "n": 5,
+          "mean_S_by_date": [
+            23.8,
+            24.2,
+            19.8,
+            18.8,
+            21.8
+          ],
+          "mean_F_by_date": [
+            0,
+            0.2,
+            0.4,
+            0.6,
+            0.6
+          ],
+          "last_S": 21.8,
+          "last_F": 0.6,
+          "net_S": 0.8958072263993317,
+          "mean_S": 21.202857142857145,
+          "mean_F": 0.40285714285714286,
+          "mean_S_per_initial": 0.8657854457572502,
+          "mean_F_per_initial": 0.015267857142857144,
+          "alt_mean_V_per_initial": 0.8505175886143931
+        },
+        "20 cm burial": {
+          "n": 4,
+          "mean_S_by_date": [
+            31,
+            18.25,
+            9,
+            6.75,
+            8.25
+          ],
+          "mean_F_by_date": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "last_S": 8.25,
+          "last_F": 0,
+          "net_S": 0.26278384087308576,
+          "mean_S": 11.982142857142858,
+          "mean_F": 0,
+          "mean_S_per_initial": 0.37427973675828363,
+          "mean_F_per_initial": 0,
+          "alt_mean_V_per_initial": 0.37427973675828363
+        }
+      },
+      "contrasts": {
+        "5 cm burial": {
+          "last_S": {
+            "delta": 7.9999999999999964,
+            "ratio": 1.2597402597402596,
+            "conditional_ci95_delta": [
+              2,
+              14.199999999999996
+            ]
+          },
+          "last_F": {
+            "delta": -1,
+            "ratio": 0.37499999999999994,
+            "conditional_ci95_delta": [
+              -1.8,
+              -0.19999999999999996
+            ]
+          },
+          "net_S": {
+            "delta": 0.011118479221927213,
+            "ratio": 1.007586612569946,
+            "conditional_ci95_delta": [
+              -0.6554133510167994,
+              0.5318965517241376
+            ]
+          },
+          "mean_S": {
+            "delta": 5.44857142857143,
+            "ratio": 1.203500160068296,
+            "conditional_ci95_delta": [
+              2.085714285714289,
+              8.82
+            ]
+          },
+          "mean_F": {
+            "delta": 0.08285714285714296,
+            "ratio": 1.0803324099722993,
+            "conditional_ci95_delta": [
+              -0.72,
+              0.9885714285714284
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.008764557281798702,
+            "ratio": 0.9928772402013165,
+            "conditional_ci95_delta": [
+              -0.3490775546292788,
+              0.2904085796387517
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.0008801313628899812,
+            "ratio": 0.9794776641411352,
+            "conditional_ci95_delta": [
+              -0.030008336491095116,
+              0.033972464317291916
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.007884425918909033,
+            "ratio": 0.9933611189770626,
+            "conditional_ci95_delta": [
+              -0.37553829101932573,
+              0.3121316786661614
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.013399576060181273,
+            "ci95_conditional": [
+              -0.8405420251545845,
+              0.9839398857904835
+            ],
+            "valid_draws": 20000
+          }
+        },
+        "10 cm burial": {
+          "last_S": {
+            "delta": -9,
+            "ratio": 0.7077922077922078,
+            "conditional_ci95_delta": [
+              -19.199999999999996,
+              -0.3999999999999986
+            ]
+          },
+          "last_F": {
+            "delta": -1,
+            "ratio": 0.37499999999999994,
+            "conditional_ci95_delta": [
+              -1.8,
+              -0.19999999999999996
+            ]
+          },
+          "net_S": {
+            "delta": -0.5697321193124281,
+            "ratio": 0.6112474762417726,
+            "conditional_ci95_delta": [
+              -1.2659111721611724,
+              0.001667132021033746
+            ]
+          },
+          "mean_S": {
+            "delta": -5.571428571428569,
+            "ratio": 0.7919112154519262,
+            "conditional_ci95_delta": [
+              -13.22285714285714,
+              2.0172857142857095
+            ]
+          },
+          "mean_F": {
+            "delta": -0.6285714285714286,
+            "ratio": 0.3905817174515236,
+            "conditional_ci95_delta": [
+              -1.1771428571428573,
+              -0.042857142857142816
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.3647147437084566,
+            "ratio": 0.7036044798442341,
+            "conditional_ci95_delta": [
+              -0.7544508336491093,
+              -0.04058240930219667
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.027618652898825306,
+            "ratio": 0.35600605243975175,
+            "conditional_ci95_delta": [
+              -0.04610079575596816,
+              -0.0075892857142857185
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.3370960908096313,
+            "ratio": 0.7161567800624206,
+            "conditional_ci95_delta": [
+              -0.7202559956369466,
+              -0.011639715288600416
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.3475984274044824,
+            "ci95_conditional": [
+              -0.7514395503710969,
+              0.11059599939556893
+            ],
+            "valid_draws": 20000
+          }
+        },
+        "20 cm burial": {
+          "last_S": {
+            "delta": -22.55,
+            "ratio": 0.26785714285714285,
+            "conditional_ci95_delta": [
+              -29.299999999999997,
+              -16.5
+            ]
+          },
+          "last_F": {
+            "delta": -1.6,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -2,
+              -1.2
+            ]
+          },
+          "net_S": {
+            "delta": -1.202755504838674,
+            "ratio": 0.17930862220929394,
+            "conditional_ci95_delta": [
+              -1.8516898433374407,
+              -0.728126624946636
+            ]
+          },
+          "mean_S": {
+            "delta": -14.792142857142856,
+            "ratio": 0.44752427702486397,
+            "conditional_ci95_delta": [
+              -20.52357142857143,
+              -9.65428571428572
+            ]
+          },
+          "mean_F": {
+            "delta": -1.0314285714285714,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -1.3914285714285712,
+              -0.6714285714285715
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.8562204527074232,
+            "ratio": 0.30416877621189065,
+            "conditional_ci95_delta": [
+              -1.1969024725274724,
+              -0.5812338011156364
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.04288651004168245,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -0.052943349753694566,
+              -0.03282967032967033
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.8133339426657408,
+            "ratio": 0.3151527666301418,
+            "conditional_ci95_delta": [
+              -1.1657723164516647,
+              -0.5298372741044169
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.30416877621189065,
+            "ci95_conditional": [
+              -0.4287293011303932,
+              -0.19186244725554158
+            ],
+            "valid_draws": 20000
+          }
+        }
+      }
+    },
+    "7": {
+      "dates": [
+        "2014-05-07",
+        "2014-05-15",
+        "2014-06-12",
+        "2014-06-26",
+        "2014-07-16",
+        "2014-07-29",
+        "2014-08-14",
+        "2014-08-26"
+      ],
+      "arm": {
+        "control": {
+          "n": 5,
+          "mean_S_by_date": [
+            23.2,
+            26.2,
+            25.2,
+            27.8,
+            30.8,
+            18,
+            23.8,
+            29.6
+          ],
+          "mean_F_by_date": [
+            0,
+            0.4,
+            1.2,
+            1.4,
+            1.6,
+            0.4,
+            0.4,
+            0.6
+          ],
+          "last_S": 29.6,
+          "last_F": 0.6,
+          "net_S": 1.3685676392572943,
+          "mean_S": 25.64144144144144,
+          "mean_F": 0.8792792792792794,
+          "mean_S_per_initial": 1.1874545965063206,
+          "mean_F_per_initial": 0.036391895874654495,
+          "alt_mean_V_per_initial": 1.1510627006316663
+        },
+        "5 cm burial": {
+          "n": 5,
+          "mean_S_by_date": [
+            26.6,
+            31.8,
+            32,
+            30.4,
+            38.8,
+            33.6,
+            34.8,
+            34.2
+          ],
+          "mean_F_by_date": [
+            0,
+            1,
+            1.6,
+            1.2,
+            0.6,
+            1,
+            0.6,
+            0.4
+          ],
+          "last_S": 34.2,
+          "last_F": 0.4,
+          "net_S": 1.3043545534924845,
+          "mean_S": 33.21981981981982,
+          "mean_F": 0.9657657657657659,
+          "mean_S_per_initial": 1.2630672449637967,
+          "mean_F_per_initial": 0.036417246158625474,
+          "alt_mean_V_per_initial": 1.2266499988051711
+        },
+        "10 cm burial": {
+          "n": 5,
+          "mean_S_by_date": [
+            23.8,
+            24.2,
+            19.8,
+            18.8,
+            21.8,
+            17.8,
+            22,
+            20.4
+          ],
+          "mean_F_by_date": [
+            0,
+            0.2,
+            0.4,
+            0.6,
+            0.6,
+            0.4,
+            0.2,
+            0.2
+          ],
+          "last_S": 20.4,
+          "last_F": 0.2,
+          "net_S": 0.8101019594440647,
+          "mean_S": 20.85045045045045,
+          "mean_F": 0.3774774774774775,
+          "mean_S_per_initial": 0.8508689418228892,
+          "mean_F_per_initial": 0.014381142506142508,
+          "alt_mean_V_per_initial": 0.8364877993167467
+        },
+        "20 cm burial": {
+          "n": 4,
+          "mean_S_by_date": [
+            31,
+            18.25,
+            9,
+            6.75,
+            8.25,
+            1,
+            1,
+            3.25
+          ],
+          "mean_F_by_date": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "last_S": 3.25,
+          "last_F": 0,
+          "net_S": 0.13520213577421814,
+          "mean_S": 8.471846846846846,
+          "mean_F": 0,
+          "mean_S_per_initial": 0.26983494782407824,
+          "mean_F_per_initial": 0,
+          "alt_mean_V_per_initial": 0.26983494782407824
+        }
+      },
+      "contrasts": {
+        "5 cm burial": {
+          "last_S": {
+            "delta": 4.600000000000001,
+            "ratio": 1.1554054054054055,
+            "conditional_ci95_delta": [
+              -1.3999999999999986,
+              11.199999999999996
+            ]
+          },
+          "last_F": {
+            "delta": -0.19999999999999996,
+            "ratio": 0.6666666666666667,
+            "conditional_ci95_delta": [
+              -0.8,
+              0.4
+            ]
+          },
+          "net_S": {
+            "delta": -0.06421308576480977,
+            "ratio": 0.9530800788190071,
+            "conditional_ci95_delta": [
+              -0.5200077365163576,
+              0.3839113616268788
+            ]
+          },
+          "mean_S": {
+            "delta": 7.578378378378378,
+            "ratio": 1.295551964022205,
+            "conditional_ci95_delta": [
+              3.9206081081081003,
+              11.685630630630623
+            ]
+          },
+          "mean_F": {
+            "delta": 0.08648648648648649,
+            "ratio": 1.0983606557377048,
+            "conditional_ci95_delta": [
+              -0.5945945945945947,
+              0.8711711711711712
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": 0.07561264845747617,
+            "ratio": 1.063676243858031,
+            "conditional_ci95_delta": [
+              -0.3162884037884037,
+              0.4232373537330431
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": 0.00002535028397097905,
+            "ratio": 1.0006965914625139,
+            "conditional_ci95_delta": [
+              -0.024962883141762458,
+              0.029218701460080786
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": 0.07558729817350485,
+            "ratio": 1.0656674029416686,
+            "conditional_ci95_delta": [
+              -0.32132769374148684,
+              0.4286266040576383
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.06297965239551706,
+            "ci95_conditional": [
+              -0.9541029400986603,
+              0.9046589063466763
+            ],
+            "valid_draws": 20000
+          }
+        },
+        "10 cm burial": {
+          "last_S": {
+            "delta": -9.200000000000003,
+            "ratio": 0.6891891891891891,
+            "conditional_ci95_delta": [
+              -20.804999999999996,
+              2.1999999999999993
+            ]
+          },
+          "last_F": {
+            "delta": -0.39999999999999997,
+            "ratio": 0.33333333333333337,
+            "conditional_ci95_delta": [
+              -1,
+              0.2
+            ]
+          },
+          "net_S": {
+            "delta": -0.5584656798132296,
+            "ratio": 0.5919341771691297,
+            "conditional_ci95_delta": [
+              -1.1129066766566769,
+              -0.03911719462479447
+            ]
+          },
+          "mean_S": {
+            "delta": -4.790990990990991,
+            "ratio": 0.8131543812803035,
+            "conditional_ci95_delta": [
+              -13.202725225225228,
+              3.056013513513504
+            ]
+          },
+          "mean_F": {
+            "delta": -0.5018018018018019,
+            "ratio": 0.4293032786885246,
+            "conditional_ci95_delta": [
+              -0.9540540540540541,
+              0.009009009009009028
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.3365856546834314,
+            "ratio": 0.7165486110595557,
+            "conditional_ci95_delta": [
+              -0.773019041440094,
+              0.04047087386838899
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.022010753368511986,
+            "ratio": 0.39517431451430374,
+            "conditional_ci95_delta": [
+              -0.03798002246278108,
+              -0.0043927857505443695
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.3145749013149196,
+            "ratio": 0.726709152210135,
+            "conditional_ci95_delta": [
+              -0.7528721510374189,
+              0.06422515982407084
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.32137429654525196,
+            "ci95_conditional": [
+              -0.8448972441972529,
+              0.2266491850260426
+            ],
+            "valid_draws": 20000
+          }
+        },
+        "20 cm burial": {
+          "last_S": {
+            "delta": -26.35,
+            "ratio": 0.10979729729729729,
+            "conditional_ci95_delta": [
+              -30.5,
+              -21.95
+            ]
+          },
+          "last_F": {
+            "delta": -0.6,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -1,
+              -0.2
+            ]
+          },
+          "net_S": {
+            "delta": -1.2333655034830762,
+            "ratio": 0.09879097817013323,
+            "conditional_ci95_delta": [
+              -1.6296000279212624,
+              -0.8842073902320094
+            ]
+          },
+          "mean_S": {
+            "delta": -17.169594594594592,
+            "ratio": 0.33039666924320144,
+            "conditional_ci95_delta": [
+              -21.148423423423424,
+              -13.812612612612615
+            ]
+          },
+          "mean_F": {
+            "delta": -0.8792792792792794,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -1.0954954954954954,
+              -0.5738738738738739
+            ]
+          },
+          "mean_S_per_initial": {
+            "delta": -0.9176196486822423,
+            "ratio": 0.22723811808718866,
+            "conditional_ci95_delta": [
+              -1.2812524195282815,
+              -0.6413023001666179
+            ]
+          },
+          "mean_F_per_initial": {
+            "delta": -0.036391895874654495,
+            "ratio": 0,
+            "conditional_ci95_delta": [
+              -0.04100612548888411,
+              -0.029417879417879423
+            ]
+          },
+          "alt_mean_V_per_initial": {
+            "delta": -0.881227752807588,
+            "ratio": 0.23442245819971536,
+            "conditional_ci95_delta": [
+              -1.2451800671909368,
+              -0.6029079145458457
+            ]
+          },
+          "relative_F_minus_S": {
+            "point": -0.22723811808718866,
+            "ci95_conditional": [
+              -0.3314604612416202,
+              -0.13855302319562615
+            ],
+            "valid_draws": 20000
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Original paper reports vegetative and fertile density separately. Raw S label is number of shoots, not explicit vegetative; retain source S, sensitivity S-F where possible. Standing shoots, not verified clonal births, seed output or allocation.",
+    "Original randomized interspersed 50 units; deposited 48. Destructive harvest at 4/8/16wk, blank later rows not dead, 20cm treatment removed after 10wk then recovery, not continuing same exposure. Fixed complete-window units, one field site, unknown assigned duration labels. No independent replication across sites.",
+    "Use actual dates for trapezoidal time-average, not inconsistent Duration field. Primary through July16 (nominal day70); May7-Jun12 and full observation window separate different cohort support. No arbitrary peak selection. Plot bootstrap conditional on complete units, not a design-exact test or correction for selective sampling.",
+    "Source already reports reduced flowering despite shoot proliferation under 5cm burial. Novel calculation is joint common-unit/time stock ratios and baseline adjustment, not a discovery of the burial mechanism. No fauna manipulated, no evidence of terminal investment or resource transfer."
+  ]
+}
