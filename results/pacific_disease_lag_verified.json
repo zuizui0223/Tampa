@@ -1,0 +1,2111 @@
+{
+  "run_id": 46444747420,
+  "job_id": 141939023472,
+  "artifact_id": 15390977636,
+  "artifact_digest": "sha256:692dea3281fc36436201f43e381b2efba2dcd513c62f7b9523ddbd64c0b05f34",
+  "head_sha": "14c503bebf7c5dff7336ba0be0f3ef4878fe08ad",
+  "source_archive": "e02d92178a19089d3b3fe6d0ff7fa870a4524f5222aa7ccb23b2a3a446312891",
+  "panels": {
+    "15": {
+      "n": 29,
+      "sites": 15,
+      "regions": 4,
+      "region_counts": {
+        "BB": 7,
+        "WA": 8,
+        "SD": 8,
+        "BC": 6
+      },
+      "year_counts": {
+        "2019": 14,
+        "2020": 15
+      },
+      "qc": {
+        "no_season_match": 2
+      },
+      "correlations": {
+        "dseverity0__dlog_flower_density1": 0.26318733910231445,
+        "dlog_flower_density0__dseverity1": 0.2745400994622434,
+        "dseverity0__dseverity1": 0.2858939808719399,
+        "dlog_flower_density0__dlog_flower_density1": 0.06801708632879377,
+        "dseverity0__dlog_flower_density0": 0.4134368970812239,
+        "dseverity1__dlog_flower_density1": 0.36100267299930316
+      },
+      "cv": {
+        "disease_to_flower|3|False": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.1258733556476463,
+            1.1778390411684476
+          ],
+          "skill": -0.04615588890182809,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 3.953005776764549,
+              "mse": [
+                0.9410748234013775,
+                0.6430855839229602
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 3.364612816314195,
+              "mse": [
+                1.6012814442547658,
+                1.4412666095387614
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 14.593017013868847,
+              "mse": [
+                0.9475525837493732,
+                1.4826758931653834
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 5.095938994669212,
+              "mse": [
+                1.1324365933368492,
+                1.210184970139264
+              ]
+            }
+          }
+        },
+        "disease_to_flower|3|True": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.3031265883264742,
+            1.1991627014631203
+          ],
+          "skill": 0.07978034351740793,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 6.059444165296251,
+              "mse": [
+                0.9581913510890332,
+                0.5570547144340069
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 7.044823257825146,
+              "mse": [
+                1.6880239895869442,
+                1.6231629624657167
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 12.433011513952014,
+              "mse": [
+                1.5649577609460494,
+                1.6287429754918756
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 6.85898551029284,
+              "mse": [
+                1.0975576019989879,
+                1.0936902187115318
+              ]
+            }
+          }
+        },
+        "disease_to_flower|1|False": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.2333032519244287,
+            1.4669469431556013
+          ],
+          "skill": -0.18944545136534607,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 4.512670500110369,
+              "mse": [
+                1.0760892425752806,
+                0.648059039728757
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 3.742598370696487,
+              "mse": [
+                1.6995935992656177,
+                1.4825766713334583
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 18.478684100636492,
+              "mse": [
+                0.9617172040095922,
+                2.216277427492956
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 6.330790315801664,
+              "mse": [
+                1.3123855486825213,
+                1.524782066111698
+              ]
+            }
+          }
+        },
+        "disease_to_flower|1|True": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.5835984783558708,
+            1.5961211703638905
+          ],
+          "skill": -0.007907744405653228,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 7.438160448656891,
+              "mse": [
+                1.0557478410805374,
+                0.4900763666586661
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 9.356841936993684,
+              "mse": [
+                1.85106911427442,
+                1.915754048088958
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 15.08007266068825,
+              "mse": [
+                2.2062659386859713,
+                2.6082276426778805
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 8.95695723809822,
+              "mse": [
+                1.288178678362191,
+                1.450334843461324
+              ]
+            }
+          }
+        },
+        "disease_to_flower|10|False": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.005121776066098,
+            0.9057557781532729
+          ],
+          "skill": 0.09885966086788933,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 2.9367625835040974,
+              "mse": [
+                0.9293950013330655,
+                0.7463707836926515
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.5800319745475164,
+              "mse": [
+                1.3641223749423823,
+                1.2686314911648031
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 9.124258273743516,
+              "mse": [
+                0.9156726602383448,
+                0.8493299045287418
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 2.960322123919551,
+              "mse": [
+                0.90104721746967,
+                0.8494098614797773
+              ]
+            }
+          }
+        },
+        "disease_to_flower|10|True": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.060876393269828,
+            0.8686989742337917
+          ],
+          "skill": 0.18114967988278818,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 4.000608981519629,
+              "mse": [
+                0.94787420367678,
+                0.7071803155691424
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 4.251747236995981,
+              "mse": [
+                1.381102897455218,
+                1.2854089486186686
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 8.21205456448086,
+              "mse": [
+                1.138583758187653,
+                0.8342176222051382
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 3.781676043357344,
+              "mse": [
+                0.8560013398060076,
+                0.7521665041384368
+              ]
+            }
+          }
+        },
+        "flower_to_disease|3|False": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.002542059296077711,
+            0.00254324288863942
+          ],
+          "skill": -0.00046560383683225126,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": -0.00028511657476969514,
+              "mse": [
+                0.005439466693225403,
+                0.005468476735774436
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004216376459286185,
+              "mse": [
+                0.0009953878378053717,
+                0.0009016216276026629
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.005591405946522665,
+              "mse": [
+                0.003024555737008419,
+                0.002976856081290459
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.008261288907614066,
+              "mse": [
+                0.0003221590517035664,
+                0.00041561179463093026
+              ]
+            }
+          }
+        },
+        "flower_to_disease|3|True": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.0025726854510296723,
+            0.0025584061865581878
+          ],
+          "skill": 0.005550334365893583,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": -0.000013194333103155078,
+              "mse": [
+                0.00591464655174168,
+                0.005915962631115173
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004414533021258665,
+              "mse": [
+                0.0007961785682711633,
+                0.000695634463168834
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.006140364471847225,
+              "mse": [
+                0.0028098326834091964,
+                0.0027295045154329418
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.009534761222865293,
+              "mse": [
+                0.0003259572800070248,
+                0.0004268302056684672
+              ]
+            }
+          }
+        },
+        "flower_to_disease|1|False": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.0028733182587634084,
+            0.0028776133653295793
+          ],
+          "skill": -0.001494824512763726,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": -0.0007786979170569662,
+              "mse": [
+                0.006466116954722725,
+                0.006553762666049244
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004143188080494994,
+              "mse": [
+                0.0009989062248811633,
+                0.0009233497406992692
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.007176826859017351,
+              "mse": [
+                0.00326195459264425,
+                0.003223721422792641
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.005406392286928516,
+              "mse": [
+                0.00029769225433493143,
+                0.0003210537256195831
+              ]
+            }
+          }
+        },
+        "flower_to_disease|1|True": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.003123864048995062,
+            0.003113949002673514
+          ],
+          "skill": 0.0031739685741886126,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": -0.0004108968707126352,
+              "mse": [
+                0.007796086583894783,
+                0.00783771988212431
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004161214497396919,
+              "mse": [
+                0.0008806632202054354,
+                0.0007948758076980858
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.008256725734154379,
+              "mse": [
+                0.0029764732665120085,
+                0.0029002762806614466
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.008365437727157275,
+              "mse": [
+                0.00028143291817061416,
+                0.00034315574146635684
+              ]
+            }
+          }
+        },
+        "flower_to_disease|10|False": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.0019569146760763877,
+            0.001959362273542352
+          ],
+          "skill": -0.001250743068099247,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 0.00036155727113515565,
+              "mse": [
+                0.003600794865959416,
+                0.003572107718889905
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.003989986697463596,
+              "mse": [
+                0.0007162467155100135,
+                0.0006375021570529445
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.003818629152253609,
+              "mse": [
+                0.002871719950101487,
+                0.0028449576783623996
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.008584650757541303,
+              "mse": [
+                0.0003287301825930391,
+                0.0004524165107418076
+              ]
+            }
+          }
+        },
+        "flower_to_disease|10|True": {
+          "status": "DESCRIPTIVE",
+          "n": 29,
+          "sites": 15,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.0018943239313312492,
+            0.0018852147108416077
+          ],
+          "skill": 0.004808692082161392,
+          "folds": {
+            "BB": {
+              "n": 7,
+              "coefficient": 0.0004557532814735331,
+              "mse": [
+                0.0036304500709794345,
+                0.0035939008751154546
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.00394389126897972,
+              "mse": [
+                0.0005279761846507989,
+                0.00045249623682702976
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.0039827749241866835,
+              "mse": [
+                0.0027436275996074156,
+                0.002700069115227463
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.008504375280363217,
+              "mse": [
+                0.0003336549334172348,
+                0.00043621299769283785
+              ]
+            }
+          }
+        }
+      }
+    },
+    "30": {
+      "n": 31,
+      "sites": 16,
+      "regions": 4,
+      "region_counts": {
+        "BB": 9,
+        "WA": 8,
+        "SD": 8,
+        "BC": 6
+      },
+      "year_counts": {
+        "2019": 16,
+        "2020": 15
+      },
+      "qc": {},
+      "correlations": {
+        "dseverity0__dlog_flower_density1": 0.23663135962943416,
+        "dlog_flower_density0__dseverity1": 0.2719540079446794,
+        "dseverity0__dseverity1": 0.3370224608967438,
+        "dlog_flower_density0__dlog_flower_density1": 0.051255005175302286,
+        "dseverity0__dlog_flower_density0": 0.40908329878918653,
+        "dseverity1__dlog_flower_density1": 0.2584990092025259
+      },
+      "cv": {
+        "disease_to_flower|3|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.122740551130952,
+            1.0453607511594467
+          ],
+          "skill": 0.06892046421015041,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 3.953005776764549,
+              "mse": [
+                0.8334231543400495,
+                0.5950175045616756
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.1317588036822976,
+              "mse": [
+                1.523398264856156,
+                1.3928670394804896
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 10.550093441586258,
+              "mse": [
+                1.2168589482562429,
+                1.340901518109524
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 3.683542055891528,
+              "mse": [
+                1.0897756147003874,
+                1.0521193262158015
+              ]
+            }
+          }
+        },
+        "disease_to_flower|3|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.210226715013477,
+            0.9948894860525865
+          ],
+          "skill": 0.17793131343864976,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 6.059444165296251,
+              "mse": [
+                0.8181442189344871,
+                0.54879960657764
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 3.660222943602088,
+              "mse": [
+                1.5263792156539697,
+                1.3216491838549196
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 9.642407523627934,
+              "mse": [
+                1.6375365805400919,
+                1.4044356491919068
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 4.52345268787502,
+              "mse": [
+                1.035905594105229,
+                0.8978858989051992
+              ]
+            }
+          }
+        },
+        "disease_to_flower|1|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.2091020106076544,
+            1.2271867050226577
+          ],
+          "skill": -0.014957128725569202,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 4.512670500110369,
+              "mse": [
+                0.9562149275075329,
+                0.6164961042706315
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.1641873201261115,
+              "mse": [
+                1.6451659513987866,
+                1.4938361203800898
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 12.819490735169328,
+              "mse": [
+                1.2378300899538854,
+                1.8479506550648592
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 4.2985633596256605,
+              "mse": [
+                1.1694348295432262,
+                1.1697989444024144
+              ]
+            }
+          }
+        },
+        "disease_to_flower|1|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.3514166994545111,
+            1.187429428716046
+          ],
+          "skill": 0.12134471240784372,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 7.438160448656891,
+              "mse": [
+                0.9115903995387779,
+                0.5648218373279876
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 3.9135161937954877,
+              "mse": [
+                1.6651000239886489,
+                1.4253396087012138
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 11.482443008541093,
+              "mse": [
+                1.8804368475958364,
+                1.9668944136575113
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 5.206633504086723,
+              "mse": [
+                1.1369169328072495,
+                1.0077912980207782
+              ]
+            }
+          }
+        },
+        "disease_to_flower|10|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.0174770397807695,
+            0.8844172475453053
+          ],
+          "skill": 0.13077424554379524,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 2.9367625835040974,
+              "mse": [
+                0.8181925722396615,
+                0.6801891918183768
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 1.847193233879289,
+              "mse": [
+                1.3199117172652886,
+                1.232523601285594
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 6.5355365985664635,
+              "mse": [
+                1.122191436295376,
+                0.8879738673199687
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 2.38378350101327,
+              "mse": [
+                0.9350422195791585,
+                0.8750659321240858
+              ]
+            }
+          }
+        },
+        "disease_to_flower|10|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.0524219211968273,
+            0.8447923247968555
+          ],
+          "skill": 0.1972874112730879,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 4.000608981519629,
+              "mse": [
+                0.8047387938921853,
+                0.6323526686875904
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.866786482239348,
+              "mse": [
+                1.3023179249579775,
+                1.1694774585146863
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 6.164502341787854,
+              "mse": [
+                1.3548328539084165,
+                0.9490423614566298
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 3.0006794176305522,
+              "mse": [
+                0.872192894795178,
+                0.7625780079852901
+              ]
+            }
+          }
+        },
+        "flower_to_disease|3|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.00329068796267269,
+            0.0032645734985118384
+          ],
+          "skill": 0.007935867653535045,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.00028511657476969514,
+              "mse": [
+                0.0060559062531476485,
+                0.0060764451050848226
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004909127528501306,
+              "mse": [
+                0.0012070070316859513,
+                0.0010890948907998287
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.005551390714515474,
+              "mse": [
+                0.004464045865534719,
+                0.004434238446314442
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0066849721687525406,
+              "mse": [
+                0.00022356789495701554,
+                0.00021167799827700973
+              ]
+            }
+          }
+        },
+        "flower_to_disease|3|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.003465538023639043,
+            0.0034221212125939886
+          ],
+          "skill": 0.012528158903148956,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.000013194333103155078,
+              "mse": [
+                0.006818659987572211,
+                0.0068195255857086395
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004914786095980969,
+              "mse": [
+                0.0010372005295543295,
+                0.0009312485976822566
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.005065671519712778,
+              "mse": [
+                0.004305761299675318,
+                0.004254523768054252
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.005588307165174256,
+              "mse": [
+                0.0002551654132498432,
+                0.0002111176519242088
+              ]
+            }
+          }
+        },
+        "flower_to_disease|1|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.0038294335866235476,
+            0.003828845945531546
+          ],
+          "skill": 0.00015345378858488967,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.0007786979170569662,
+              "mse": [
+                0.006964449217364804,
+                0.007023685981010272
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004608439846193692,
+              "mse": [
+                0.0013877112425080163,
+                0.001267347922760876
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.007739173188312831,
+              "mse": [
+                0.005255290694055058,
+                0.0052612695542573786
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0068127393861545345,
+              "mse": [
+                0.00031609869885211627,
+                0.0003239958095353088
+              ]
+            }
+          }
+        },
+        "flower_to_disease|1|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.004290247409988932,
+            0.004263123933937726
+          ],
+          "skill": 0.006322123984750738,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.0004108968707126352,
+              "mse": [
+                0.008724156486676406,
+                0.008748613139133133
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004613521608118144,
+              "mse": [
+                0.0012801093766532975,
+                0.00116370279594652
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.007016333908704191,
+              "mse": [
+                0.004922937543005216,
+                0.004901581169551709
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0060389725978196645,
+              "mse": [
+                0.00037277445611503233,
+                0.00034237104532289274
+              ]
+            }
+          }
+        },
+        "flower_to_disease|10|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.0025780518791845355,
+            0.0025499029085040825
+          ],
+          "skill": 0.01091869830383585,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 0.00036155727113515565,
+              "mse": [
+                0.00456445595313215,
+                0.004541892682062356
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004995214266236962,
+              "mse": [
+                0.0008521384448961477,
+                0.0007560677904299358
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.004252456059547541,
+              "mse": [
+                0.00380978376937372,
+                0.003795049356091139
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0076133905582298975,
+              "mse": [
+                0.00015774997227712757,
+                0.0001601455825247908
+              ]
+            }
+          }
+        },
+        "flower_to_disease|10|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.0025803335250216383,
+            0.002544512105118793
+          ],
+          "skill": 0.013882476647101183,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 0.0004557532814735331,
+              "mse": [
+                0.004721130442746593,
+                0.004693306717045115
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.0048981507701074106,
+              "mse": [
+                0.0006564383659598162,
+                0.0005794618035392003
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.004160078358816806,
+              "mse": [
+                0.0037584772529427623,
+                0.0037371967094459984
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.006592502678827027,
+              "mse": [
+                0.00016911501924068737,
+                0.0001396219620683803
+              ]
+            }
+          }
+        }
+      }
+    },
+    "60": {
+      "n": 31,
+      "sites": 16,
+      "regions": 4,
+      "region_counts": {
+        "BB": 9,
+        "WA": 8,
+        "SD": 8,
+        "BC": 6
+      },
+      "year_counts": {
+        "2019": 16,
+        "2020": 15
+      },
+      "qc": {},
+      "correlations": {
+        "dseverity0__dlog_flower_density1": 0.23663135962943416,
+        "dlog_flower_density0__dseverity1": 0.2719540079446794,
+        "dseverity0__dseverity1": 0.3370224608967438,
+        "dlog_flower_density0__dlog_flower_density1": 0.051255005175302286,
+        "dseverity0__dlog_flower_density0": 0.40908329878918653,
+        "dseverity1__dlog_flower_density1": 0.2584990092025259
+      },
+      "cv": {
+        "disease_to_flower|3|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.122740551130952,
+            1.0453607511594467
+          ],
+          "skill": 0.06892046421015041,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 3.953005776764549,
+              "mse": [
+                0.8334231543400495,
+                0.5950175045616756
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.1317588036822976,
+              "mse": [
+                1.523398264856156,
+                1.3928670394804896
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 10.550093441586258,
+              "mse": [
+                1.2168589482562429,
+                1.340901518109524
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 3.683542055891528,
+              "mse": [
+                1.0897756147003874,
+                1.0521193262158015
+              ]
+            }
+          }
+        },
+        "disease_to_flower|3|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.210226715013477,
+            0.9948894860525865
+          ],
+          "skill": 0.17793131343864976,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 6.059444165296251,
+              "mse": [
+                0.8181442189344871,
+                0.54879960657764
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 3.660222943602088,
+              "mse": [
+                1.5263792156539697,
+                1.3216491838549196
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 9.642407523627934,
+              "mse": [
+                1.6375365805400919,
+                1.4044356491919068
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 4.52345268787502,
+              "mse": [
+                1.035905594105229,
+                0.8978858989051992
+              ]
+            }
+          }
+        },
+        "disease_to_flower|1|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.2091020106076544,
+            1.2271867050226577
+          ],
+          "skill": -0.014957128725569202,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 4.512670500110369,
+              "mse": [
+                0.9562149275075329,
+                0.6164961042706315
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.1641873201261115,
+              "mse": [
+                1.6451659513987866,
+                1.4938361203800898
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 12.819490735169328,
+              "mse": [
+                1.2378300899538854,
+                1.8479506550648592
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 4.2985633596256605,
+              "mse": [
+                1.1694348295432262,
+                1.1697989444024144
+              ]
+            }
+          }
+        },
+        "disease_to_flower|1|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.3514166994545111,
+            1.187429428716046
+          ],
+          "skill": 0.12134471240784372,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 7.438160448656891,
+              "mse": [
+                0.9115903995387779,
+                0.5648218373279876
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 3.9135161937954877,
+              "mse": [
+                1.6651000239886489,
+                1.4253396087012138
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 11.482443008541093,
+              "mse": [
+                1.8804368475958364,
+                1.9668944136575113
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 5.206633504086723,
+              "mse": [
+                1.1369169328072495,
+                1.0077912980207782
+              ]
+            }
+          }
+        },
+        "disease_to_flower|10|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            1.0174770397807695,
+            0.8844172475453053
+          ],
+          "skill": 0.13077424554379524,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 2.9367625835040974,
+              "mse": [
+                0.8181925722396615,
+                0.6801891918183768
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 1.847193233879289,
+              "mse": [
+                1.3199117172652886,
+                1.232523601285594
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 6.5355365985664635,
+              "mse": [
+                1.122191436295376,
+                0.8879738673199687
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 2.38378350101327,
+              "mse": [
+                0.9350422195791585,
+                0.8750659321240858
+              ]
+            }
+          }
+        },
+        "disease_to_flower|10|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dlog_flower_density0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            1.0524219211968273,
+            0.8447923247968555
+          ],
+          "skill": 0.1972874112730879,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 4.000608981519629,
+              "mse": [
+                0.8047387938921853,
+                0.6323526686875904
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 2.866786482239348,
+              "mse": [
+                1.3023179249579775,
+                1.1694774585146863
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 6.164502341787854,
+              "mse": [
+                1.3548328539084165,
+                0.9490423614566298
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 3.0006794176305522,
+              "mse": [
+                0.872192894795178,
+                0.7625780079852901
+              ]
+            }
+          }
+        },
+        "flower_to_disease|3|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.00329068796267269,
+            0.0032645734985118384
+          ],
+          "skill": 0.007935867653535045,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.00028511657476969514,
+              "mse": [
+                0.0060559062531476485,
+                0.0060764451050848226
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004909127528501306,
+              "mse": [
+                0.0012070070316859513,
+                0.0010890948907998287
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.005551390714515474,
+              "mse": [
+                0.004464045865534719,
+                0.004434238446314442
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0066849721687525406,
+              "mse": [
+                0.00022356789495701554,
+                0.00021167799827700973
+              ]
+            }
+          }
+        },
+        "flower_to_disease|3|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.003465538023639043,
+            0.0034221212125939886
+          ],
+          "skill": 0.012528158903148956,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.000013194333103155078,
+              "mse": [
+                0.006818659987572211,
+                0.0068195255857086395
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004914786095980969,
+              "mse": [
+                0.0010372005295543295,
+                0.0009312485976822566
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.005065671519712778,
+              "mse": [
+                0.004305761299675318,
+                0.004254523768054252
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.005588307165174256,
+              "mse": [
+                0.0002551654132498432,
+                0.0002111176519242088
+              ]
+            }
+          }
+        },
+        "flower_to_disease|1|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.0038294335866235476,
+            0.003828845945531546
+          ],
+          "skill": 0.00015345378858488967,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.0007786979170569662,
+              "mse": [
+                0.006964449217364804,
+                0.007023685981010272
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004608439846193692,
+              "mse": [
+                0.0013877112425080163,
+                0.001267347922760876
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.007739173188312831,
+              "mse": [
+                0.005255290694055058,
+                0.0052612695542573786
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0068127393861545345,
+              "mse": [
+                0.00031609869885211627,
+                0.0003239958095353088
+              ]
+            }
+          }
+        },
+        "flower_to_disease|1|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.004290247409988932,
+            0.004263123933937726
+          ],
+          "skill": 0.006322123984750738,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": -0.0004108968707126352,
+              "mse": [
+                0.008724156486676406,
+                0.008748613139133133
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004613521608118144,
+              "mse": [
+                0.0012801093766532975,
+                0.00116370279594652
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.007016333908704191,
+              "mse": [
+                0.004922937543005216,
+                0.004901581169551709
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0060389725978196645,
+              "mse": [
+                0.00037277445611503233,
+                0.00034237104532289274
+              ]
+            }
+          }
+        },
+        "flower_to_disease|10|False": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year"
+          ],
+          "mse": [
+            0.0025780518791845355,
+            0.0025499029085040825
+          ],
+          "skill": 0.01091869830383585,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 0.00036155727113515565,
+              "mse": [
+                0.00456445595313215,
+                0.004541892682062356
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.004995214266236962,
+              "mse": [
+                0.0008521384448961477,
+                0.0007560677904299358
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.004252456059547541,
+              "mse": [
+                0.00380978376937372,
+                0.003795049356091139
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.0076133905582298975,
+              "mse": [
+                0.00015774997227712757,
+                0.0001601455825247908
+              ]
+            }
+          }
+        },
+        "flower_to_disease|10|True": {
+          "status": "DESCRIPTIVE",
+          "n": 31,
+          "sites": 16,
+          "regions": 4,
+          "baseline_features": [
+            "dseverity0",
+            "dlog_vegetative_density0",
+            "dcover0",
+            "dlog_leaf0",
+            "dlog_sheath0",
+            "lat",
+            "doy",
+            "year",
+            "dlog_vegetative_density1",
+            "dcover1"
+          ],
+          "mse": [
+            0.0025803335250216383,
+            0.002544512105118793
+          ],
+          "skill": 0.013882476647101183,
+          "folds": {
+            "BB": {
+              "n": 9,
+              "coefficient": 0.0004557532814735331,
+              "mse": [
+                0.004721130442746593,
+                0.004693306717045115
+              ]
+            },
+            "BC": {
+              "n": 6,
+              "coefficient": 0.0048981507701074106,
+              "mse": [
+                0.0006564383659598162,
+                0.0005794618035392003
+              ]
+            },
+            "SD": {
+              "n": 8,
+              "coefficient": 0.004160078358816806,
+              "mse": [
+                0.0037584772529427623,
+                0.0037371967094459984
+              ]
+            },
+            "WA": {
+              "n": 8,
+              "coefficient": 0.006592502678827027,
+              "mse": [
+                0.00016911501924068737,
+                0.0001396219620683803
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "limits": [
+    "Same sampled tidal-zone site-date contrasts, not followed individuals. Annual pairs are nearest calendar day within fixed window, one per site-year, no outcome selection. Surveys may sample different transects/individuals across years. One-year lag may miss weeks-to-months stress induction; null result cannot refute mechanism.",
+    "Baseline target and previous vegetation/cover/morphology, latitude/date/year fixed. Model comparison held region; few regions/years; no p-value or causal direction, no cross-lag structural model. Current vegetation sensitivity may condition on consequences of disease.",
+    "Previous contemporaneous effect was opened; exploratory follow-up, no independent validation. Do not compare raw MSE between outcomes or treat predictive improvement as directional causal strength."
+  ]
+}

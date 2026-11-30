@@ -1,0 +1,30 @@
+name: Inoculation and vegetative endpoint contrasts
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/257_infection_vegetative_endpoints.py','.github/workflows/infection-vegetative-endpoints.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - name: Verify original experiment archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15390469069/zip -o source.zip
+          echo '1094111230fabe705c517394d79252ec69dd249b0a854a44e4316ad184ce784c  source.zip' | sha256sum -c -
+      - run: python analysis/257_infection_vegetative_endpoints.py source.zip infection.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: infection-vegetative-endpoints
+          path: infection.json
+          retention-days: 30
