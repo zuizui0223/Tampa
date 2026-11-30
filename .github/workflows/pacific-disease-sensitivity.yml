@@ -1,0 +1,30 @@
+name: Disease-only and host-size sensitivity
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/254_pacific_disease_sensitivity.py','.github/workflows/pacific-disease-sensitivity.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sensitivity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scikit-learn
+      - name: Verify original source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15389043216/zip -o source.zip
+          echo '8abceb5ed337d4853287a875b7106329ea4cd96e59c63c4d4cefccb64fc18937  source.zip' | sha256sum -c -
+      - run: python analysis/254_pacific_disease_sensitivity.py source.zip disease-check.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pacific-disease-sensitivity
+          path: disease-check.json
+          retention-days: 30
