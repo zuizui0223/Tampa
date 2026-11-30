@@ -1,0 +1,35 @@
+name: Joint clonal and sexual reproduction under stress
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/258_joint_reproductive_entry.py','analysis/259_brant_factorial_source.py','.github/workflows/joint-reproductive-entry.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  warming:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy
+      - run: python analysis/258_joint_reproductive_entry.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: joint-reproductive-entry
+          path: joint_reproduction/
+          retention-days: 30
+  brant:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/259_brant_factorial_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: brant-factorial-source
+          path: brant_source/
+          retention-days: 30
