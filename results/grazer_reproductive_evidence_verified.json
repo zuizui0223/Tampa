@@ -1,0 +1,2053 @@
+{
+  "run_id": 46454651685,
+  "job_id": 141974193761,
+  "artifact_id": 15395871464,
+  "artifact_digest": "sha256:827735ed1b312c39c00f3d5dae50213af211f05386b7d777015564a8ff0e39c2",
+  "head_sha": "78fa7b8922a57420a2a1c1a8ab2d7f383c957b77",
+  "source": "verified compact workflow log; full plot ledger in artifact",
+  "turtle_meta_audit": {
+    "source_rows": 598,
+    "source_references": 33,
+    "numeric_positive_mean_valid_uncertainty_rows": 592,
+    "valid_reference_n": 32,
+    "qc": {
+      "mean_nonpositive": 5,
+      "invalid_uncertainty_or_n": 1
+    },
+    "category_coverage": {
+      "Aboveground Biomass": {
+        "rows": 114,
+        "references": 26,
+        "valid": 113,
+        "variables": {
+          "ss density": 11,
+          "leaf mass per ss": 2,
+          "leaf mass (% total of mass)": 2,
+          "standing crop": 5,
+          "aboveground biomass": 20,
+          "shoot density": 27,
+          "leaf density": 1,
+          "foliar shoot density": 8,
+          "total green foliar biomass": 2,
+          "green foliar biomass": 6,
+          "aboveground/total biomass": 6,
+          "leaf biomass": 13,
+          "green leaf biomass": 2,
+          "cover": 6,
+          "sheath biomass": 1,
+          "shoot weight": 2
+        }
+      },
+      "Belowground Biomass": {
+        "rows": 29,
+        "references": 10,
+        "valid": 29,
+        "variables": {
+          "belowground biomass": 16,
+          "belowground necromass": 2,
+          "total belowground biomass": 2,
+          "rhizome biomass": 9
+        }
+      },
+      "Diversity": {
+        "rows": 6,
+        "references": 2,
+        "valid": 6,
+        "variables": {
+          "species of seagrass": 2,
+          "simpson's diversity index": 3,
+          "total infaunal abundance": 1
+        }
+      },
+      "Epiphyte": {
+        "rows": 10,
+        "references": 2,
+        "valid": 10,
+        "variables": {
+          "epiphyte load": 1,
+          "epiphyte organic": 1,
+          "epiphyte biomass": 2,
+          "nitrogen content of epiphyte": 2,
+          "carbon content of epiphyte": 2,
+          "﻿d 15N of epiphyte": 2
+        }
+      },
+      "Isotope": {
+        "rows": 5,
+        "references": 2,
+        "valid": 5,
+        "variables": {
+          "leaf d 15N": 1,
+          "﻿d 15N of leaf": 2,
+          "﻿d 15N of rhizome": 2
+        }
+      },
+      "Metabolic Rate": {
+        "rows": 23,
+        "references": 2,
+        "valid": 23,
+        "variables": {
+          "gross primary production": 7,
+          "ecosystem respiration": 7,
+          "net ecosystem production": 7,
+          "production to respiration ratio": 2
+        }
+      },
+      "Morphology": {
+        "rows": 118,
+        "references": 23,
+        "valid": 118,
+        "variables": {
+          "leaf length": 24,
+          "leaf width": 26,
+          "leaf area index": 3,
+          "blade length": 9,
+          "blade width": 10,
+          "blades per shoot": 6,
+          "length rhizome": 6,
+          "leaf diameter": 2,
+          "leaves per shoot": 3,
+          "canopy height": 9,
+          "blade surface area": 5,
+          "sheath length": 8,
+          "shoot height": 3,
+          "root:shoot": 2,
+          "leaf tip presence": 2
+        }
+      },
+      "Nutrient": {
+        "rows": 155,
+        "references": 13,
+        "valid": 155,
+        "variables": {
+          "carbon content": 2,
+          "nitrogen content": 7,
+          "phosphorus content": 7,
+          "C:N": 2,
+          "C:P": 2,
+          "N:P": 2,
+          "soluble carbohydrate": 2,
+          "P:B": 3,
+          "rhizome soluble carbohydrates": 3,
+          "leaf N": 1,
+          "leaf P": 1,
+          "leaf N:P": 4,
+          "rhizome carbohydrates": 1,
+          "carbon content of leaf": 6,
+          "nitrogen content of leaf": 6,
+          "phosphorus content of leaf": 6,
+          "C:N of leaf": 6,
+          "C:P of leaf": 4,
+          "N:P of leaf": 6,
+          "whole plant soluble carbohydrate": 2,
+          "leaf soluble carbohydrate": 4,
+          "rhizome soluble carbohydrate": 12,
+          "rhizome starch": 2,
+          "C:N ratio": 2,
+          "blade organic matter": 1,
+          "blade nitrogen": 1,
+          "blade phosphorus": 1,
+          "blade cell wall constituents": 1,
+          "blade ligno-cellulose-cutin fraction": 1,
+          "blade lignin": 1,
+          "blade cutin": 1,
+          "blade fermentability": 1,
+          "rhizome organic matter": 1,
+          "rhizome nitrogen": 2,
+          "rhizome phosphorus": 1,
+          "rhizome cell wal constituents": 1,
+          "rhizome ligno-cellulose-cutin fraction": 1,
+          "rhizome lignin": 1,
+          "leaf nitrogen": 15,
+          "leaf carbon": 6,
+          "leaf C:N": 12,
+          "leaf phosphorus": 3,
+          "nitrogen uptake rate": 1,
+          "C:N of rhizome": 2,
+          "N:P of rhizome": 2,
+          "nitrogen content of rhizome": 2,
+          "phosphorus content of rhizome": 2,
+          "carbon content of rhizome": 2
+        }
+      },
+      "Photosynthesis": {
+        "rows": 2,
+        "references": 1,
+        "valid": 2,
+        "variables": {
+          "photosynthetic yield": 2
+        }
+      },
+      "Productivity": {
+        "rows": 64,
+        "references": 14,
+        "valid": 61,
+        "variables": {
+          "ss productivity": 2,
+          "relative growth rate": 2,
+          "areal productivity": 4,
+          "blade linear growth": 3,
+          "blade area growth": 4,
+          "mass growth": 4,
+          "shoot elongation rate": 2,
+          "net population growth rate": 4,
+          "turnover rate": 4,
+          "shoot-specific growth rate": 1,
+          "area-specific growth rate": 1,
+          "total foliar productivity": 2,
+          "foliar productivity": 6,
+          "elongation rate": 8,
+          "primary productivity": 3,
+          "blade energy": 1,
+          "linear growth": 1,
+          "specific mass growth": 1,
+          "productivity": 2,
+          "new growth area": 2,
+          "shoot productivity": 2,
+          "new leaf production": 2,
+          "production": 3
+        }
+      },
+      "Reproductive Fitness": {
+        "rows": 18,
+        "references": 1,
+        "valid": 17,
+        "variables": {
+          "density pollen-bearing male flowers": 2,
+          "density female flowers": 2,
+          "fruit-set proportion": 2,
+          "fruit-set diameter": 2,
+          "seed-set": 4,
+          "fruit diameter": 2,
+          "sheath-peduncle female": 1,
+          "sheath-peduncle male": 1,
+          "style length female": 1,
+          "stalk length male": 1
+        }
+      },
+      "Sediment": {
+        "rows": 42,
+        "references": 7,
+        "valid": 41,
+        "variables": {
+          "sediment organic matter": 4,
+          "sediment organic carbon": 2,
+          "detrital layer": 1,
+          "fine sediments": 3,
+          "sediment NH4": 3,
+          "dry bulk density": 2,
+          "total carbon": 2,
+          "organic carbon": 2,
+          "organic matter": 2,
+          "depth of unconsolidated surface layer": 1,
+          "cumulative elevation change": 1,
+          "total sediment flux": 1,
+          "primary sediment flux": 1,
+          "resuspended sediment flux": 1,
+          "resuspension": 1,
+          "total sediment flux total carbon": 1,
+          "total sediment flux organic carbon": 1,
+          "total sediment flux organic matter": 1,
+          "primary sediment flux total carbon": 1,
+          "primary sediment flux organic carbon": 1,
+          "primary sediment flux organic matter": 1,
+          "pore water NH4": 2,
+          "pore water NO3": 2,
+          "pore water o-PO4": 2,
+          "sediment N": 3
+        }
+      },
+      "Total Biomass": {
+        "rows": 12,
+        "references": 2,
+        "valid": 12,
+        "variables": {
+          "plant biomass": 6,
+          "total biomass": 6
+        }
+      }
+    },
+    "reproductive_rows": [
+      {
+        "Unique.ID": "367",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "367",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density pollen-bearing male flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "20.2",
+        "Response.Mean_Ungrazed": "25.6",
+        "Response.SD_Grazed": "12.9",
+        "Response.SD_Ungrazed": "16.8",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "368",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "368",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density pollen-bearing male flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "21.2",
+        "Response.Mean_Ungrazed": "25.6",
+        "Response.SD_Grazed": "12.6",
+        "Response.SD_Ungrazed": "16.8",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "369",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "369",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density female flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "9.8",
+        "Response.Mean_Ungrazed": "8.4",
+        "Response.SD_Grazed": "4.9",
+        "Response.SD_Ungrazed": "4.6",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "370",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "370",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density female flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "12",
+        "Response.Mean_Ungrazed": "8.4",
+        "Response.SD_Grazed": "4.8",
+        "Response.SD_Ungrazed": "4.6",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "371",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "371",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set proportion",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.32",
+        "Response.Mean_Ungrazed": "0.52",
+        "Response.SD_Grazed": "0.26",
+        "Response.SD_Ungrazed": "0.32",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "372",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "372",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set proportion",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.5",
+        "Response.Mean_Ungrazed": "0.52",
+        "Response.SD_Grazed": "0.15",
+        "Response.SD_Ungrazed": "0.32",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "373",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "373",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "9.7",
+        "Response.Mean_Ungrazed": "11.1",
+        "Response.SD_Grazed": "2.3",
+        "Response.SD_Ungrazed": "1.7",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "374",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "374",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "10.6",
+        "Response.Mean_Ungrazed": "11.1",
+        "Response.SD_Grazed": "2.7",
+        "Response.SD_Ungrazed": "1.7",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "375",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "375",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.59",
+        "Response.Mean_Ungrazed": "0.49",
+        "Response.SD_Grazed": "0.25",
+        "Response.SD_Ungrazed": "0.25",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "376",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "376",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.6",
+        "Response.Mean_Ungrazed": "0.49",
+        "Response.SD_Grazed": "0.25",
+        "Response.SD_Ungrazed": "0.25",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "377",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "377",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "18.1",
+        "Response.Mean_Ungrazed": "18.4",
+        "Response.SD_Grazed": "2.9",
+        "Response.SD_Ungrazed": "4.3",
+        "Response.N_Grazed": "14",
+        "Response.N_Ungrazed": "12",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "378",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "378",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.68",
+        "Response.Mean_Ungrazed": "0.62",
+        "Response.SD_Grazed": "0.2",
+        "Response.SD_Ungrazed": "0.27",
+        "Response.N_Grazed": "14",
+        "Response.N_Ungrazed": "12",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "379",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "379",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "15.3",
+        "Response.Mean_Ungrazed": "18.4",
+        "Response.SD_Grazed": "2.9",
+        "Response.SD_Ungrazed": "3",
+        "Response.N_Grazed": "10",
+        "Response.N_Ungrazed": "13",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "380",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "380",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.62",
+        "Response.Mean_Ungrazed": "0.58",
+        "Response.SD_Grazed": "0.22",
+        "Response.SD_Ungrazed": "0.28",
+        "Response.N_Grazed": "10",
+        "Response.N_Ungrazed": "13",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "381",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "381",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "sheath-peduncle female",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "12.8",
+        "Response.Mean_Ungrazed": "3.8",
+        "Response.SD_Grazed": "3.9",
+        "Response.SD_Ungrazed": "4.5",
+        "Response.N_Grazed": "29",
+        "Response.N_Ungrazed": "24",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "382",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "382",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "sheath-peduncle male",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "6.8",
+        "Response.Mean_Ungrazed": "-1.9",
+        "Response.SD_Grazed": "10.3",
+        "Response.SD_Ungrazed": "6.5",
+        "Response.N_Grazed": "50",
+        "Response.N_Ungrazed": "60",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "383",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "383",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "style length female",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "47.8",
+        "Response.Mean_Ungrazed": "75.2",
+        "Response.SD_Grazed": "13.8",
+        "Response.SD_Ungrazed": "19.5",
+        "Response.N_Grazed": "43",
+        "Response.N_Ungrazed": "24",
+        "Comments": "NA"
+      },
+      {
+        "Unique.ID": "384",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "384",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "stalk length male",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "67.1",
+        "Response.Mean_Ungrazed": "83.8",
+        "Response.SD_Grazed": "18.8",
+        "Response.SD_Ungrazed": "34.61",
+        "Response.N_Grazed": "104",
+        "Response.N_Ungrazed": "68",
+        "Comments": "NA"
+      }
+    ],
+    "reproductive_reference_n": 1,
+    "valid_reproductive_rows": [
+      {
+        "Unique.ID": "367",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "367",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density pollen-bearing male flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "20.2",
+        "Response.Mean_Ungrazed": "25.6",
+        "Response.SD_Grazed": "12.9",
+        "Response.SD_Ungrazed": "16.8",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": 0.23690974707835774,
+        "sampling_variance": 0.16769834529090286
+      },
+      {
+        "Unique.ID": "368",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "368",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density pollen-bearing male flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "21.2",
+        "Response.Mean_Ungrazed": "25.6",
+        "Response.SD_Grazed": "12.6",
+        "Response.SD_Ungrazed": "16.8",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": 0.18859116980755017,
+        "sampling_variance": 0.15678072990833036
+      },
+      {
+        "Unique.ID": "369",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "369",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density female flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "9.8",
+        "Response.Mean_Ungrazed": "8.4",
+        "Response.SD_Grazed": "4.9",
+        "Response.SD_Ungrazed": "4.6",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": -0.15415067982725836,
+        "sampling_variance": 0.10997732426303854
+      },
+      {
+        "Unique.ID": "370",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "370",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "density female flowers",
+        "Response.Units": "no m-2",
+        "Response.Mean_Grazed": "12",
+        "Response.Mean_Ungrazed": "8.4",
+        "Response.SD_Grazed": "4.8",
+        "Response.SD_Ungrazed": "4.6",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": -0.3566749439387323,
+        "sampling_variance": 0.09197732426303853
+      },
+      {
+        "Unique.ID": "371",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "371",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set proportion",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.32",
+        "Response.Mean_Ungrazed": "0.52",
+        "Response.SD_Grazed": "0.26",
+        "Response.SD_Ungrazed": "0.32",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": 0.4855078157817008,
+        "sampling_variance": 0.20777089497041423
+      },
+      {
+        "Unique.ID": "372",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "372",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set proportion",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.5",
+        "Response.Mean_Ungrazed": "0.52",
+        "Response.SD_Grazed": "0.15",
+        "Response.SD_Ungrazed": "0.32",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": 0.03922071315328133,
+        "sampling_variance": 0.0937396449704142
+      },
+      {
+        "Unique.ID": "373",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "373",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "9.7",
+        "Response.Mean_Ungrazed": "11.1",
+        "Response.SD_Grazed": "2.3",
+        "Response.SD_Ungrazed": "1.7",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": 0.13481922280895145,
+        "sampling_variance": 0.01593573075162008
+      },
+      {
+        "Unique.ID": "374",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "374",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit-set diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "10.6",
+        "Response.Mean_Ungrazed": "11.1",
+        "Response.SD_Grazed": "2.7",
+        "Response.SD_Ungrazed": "1.7",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": 0.04609110720026709,
+        "sampling_variance": 0.017667325759558258
+      },
+      {
+        "Unique.ID": "375",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "375",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "113",
+        "Initiation.Month": "February",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.59",
+        "Response.Mean_Ungrazed": "0.49",
+        "Response.SD_Grazed": "0.25",
+        "Response.SD_Ungrazed": "0.25",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": -0.18571714579509283,
+        "sampling_variance": 0.08797086247100191
+      },
+      {
+        "Unique.ID": "376",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "376",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Simulated",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.6",
+        "Response.Mean_Ungrazed": "0.49",
+        "Response.SD_Grazed": "0.25",
+        "Response.SD_Ungrazed": "0.25",
+        "Response.N_Grazed": "5",
+        "Response.N_Ungrazed": "5",
+        "Comments": "NA",
+        "LRR": -0.2025242641114741,
+        "sampling_variance": 0.086783863205146
+      },
+      {
+        "Unique.ID": "377",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "377",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "18.1",
+        "Response.Mean_Ungrazed": "18.4",
+        "Response.SD_Grazed": "2.9",
+        "Response.SD_Ungrazed": "4.3",
+        "Response.N_Grazed": "14",
+        "Response.N_Ungrazed": "12",
+        "Comments": "NA",
+        "LRR": 0.01643872634315972,
+        "sampling_variance": 0.006384764373077944
+      },
+      {
+        "Unique.ID": "378",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "378",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.68",
+        "Response.Mean_Ungrazed": "0.62",
+        "Response.SD_Grazed": "0.2",
+        "Response.SD_Ungrazed": "0.27",
+        "Response.N_Grazed": "14",
+        "Response.N_Ungrazed": "12",
+        "Comments": "NA",
+        "LRR": -0.09237332013101517,
+        "sampling_variance": 0.021982792321188747
+      },
+      {
+        "Unique.ID": "379",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "379",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "fruit diameter",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "15.3",
+        "Response.Mean_Ungrazed": "18.4",
+        "Response.SD_Grazed": "2.9",
+        "Response.SD_Ungrazed": "3",
+        "Response.N_Grazed": "10",
+        "Response.N_Ungrazed": "13",
+        "Comments": "NA",
+        "LRR": 0.1844978362165501,
+        "sampling_variance": 0.005637494988389911
+      },
+      {
+        "Unique.ID": "380",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "380",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "184",
+        "Initiation.Month": "December",
+        "Finish.Month": "June",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "seed-set",
+        "Response.Units": "NA",
+        "Response.Mean_Grazed": "0.62",
+        "Response.Mean_Ungrazed": "0.58",
+        "Response.SD_Grazed": "0.22",
+        "Response.SD_Ungrazed": "0.28",
+        "Response.N_Grazed": "10",
+        "Response.N_Ungrazed": "13",
+        "Comments": "NA",
+        "LRR": -0.06669137449867228,
+        "sampling_variance": 0.030518426823182704
+      },
+      {
+        "Unique.ID": "381",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "381",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "sheath-peduncle female",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "12.8",
+        "Response.Mean_Ungrazed": "3.8",
+        "Response.SD_Grazed": "3.9",
+        "Response.SD_Ungrazed": "4.5",
+        "Response.N_Grazed": "29",
+        "Response.N_Ungrazed": "24",
+        "Comments": "NA",
+        "LRR": -1.2144441041932317,
+        "sampling_variance": 0.06163262915549779
+      },
+      {
+        "Unique.ID": "383",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "383",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "style length female",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "47.8",
+        "Response.Mean_Ungrazed": "75.2",
+        "Response.SD_Grazed": "13.8",
+        "Response.SD_Ungrazed": "19.5",
+        "Response.N_Grazed": "43",
+        "Response.N_Ungrazed": "24",
+        "Comments": "NA",
+        "LRR": 0.45312559145838394,
+        "sampling_variance": 0.004740062021284202
+      },
+      {
+        "Unique.ID": "384",
+        "Reference": "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+        "Reference2": "van Tussenbroek et al. 2017",
+        "Study.Location": "Mexican Caribbean",
+        "Group": "384",
+        "Focal.Species": "Thalassia testudinum",
+        "Focal.Type": "Late successional",
+        "Experiment.Duration": "8",
+        "Initiation.Month": "May",
+        "Finish.Month": "May",
+        "Grazing.Type": "Natural",
+        "Response.Cat": "Reproductive Fitness",
+        "Response.Var": "stalk length male",
+        "Response.Units": "mm",
+        "Response.Mean_Grazed": "67.1",
+        "Response.Mean_Ungrazed": "83.8",
+        "Response.SD_Grazed": "18.8",
+        "Response.SD_Ungrazed": "34.61",
+        "Response.N_Grazed": "104",
+        "Response.N_Ungrazed": "68",
+        "Comments": "NA",
+        "LRR": 0.22224896351040124,
+        "sampling_variance": 0.0032632640524228006
+      }
+    ],
+    "candidate_same_context_groups": [
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "367",
+          "Thalassia testudinum",
+          "Simulated",
+          "113",
+          "February",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "368",
+          "Thalassia testudinum",
+          "Simulated",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "369",
+          "Thalassia testudinum",
+          "Simulated",
+          "113",
+          "February",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "370",
+          "Thalassia testudinum",
+          "Simulated",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "371",
+          "Thalassia testudinum",
+          "Simulated",
+          "113",
+          "February",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "372",
+          "Thalassia testudinum",
+          "Simulated",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "373",
+          "Thalassia testudinum",
+          "Simulated",
+          "113",
+          "February",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "374",
+          "Thalassia testudinum",
+          "Simulated",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "375",
+          "Thalassia testudinum",
+          "Simulated",
+          "113",
+          "February",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "376",
+          "Thalassia testudinum",
+          "Simulated",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "377",
+          "Thalassia testudinum",
+          "Natural",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "378",
+          "Thalassia testudinum",
+          "Natural",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "379",
+          "Thalassia testudinum",
+          "Natural",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "380",
+          "Thalassia testudinum",
+          "Natural",
+          "184",
+          "December",
+          "June"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "381",
+          "Thalassia testudinum",
+          "Natural",
+          "8",
+          "May",
+          "May"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "382",
+          "Thalassia testudinum",
+          "Natural",
+          "8",
+          "May",
+          "May"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "383",
+          "Thalassia testudinum",
+          "Natural",
+          "8",
+          "May",
+          "May"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      },
+      {
+        "key": [
+          "﻿Grazing by green sea-turtles does not affect reproductive fitness in Thalassia testudinum",
+          "Mexican Caribbean",
+          "384",
+          "Thalassia testudinum",
+          "Natural",
+          "8",
+          "May",
+          "May"
+        ],
+        "response_categories": {
+          "Reproductive Fitness": 1
+        },
+        "other_labels": []
+      }
+    ],
+    "group_metadata": [
+      {
+        "Column.Name": "Group",
+        "Interpretation Units": "XXX",
+        "_empty2": null,
+        "_empty3": null,
+        "_empty4": null,
+        "_empty5": null,
+        "_empty6": null,
+        "_empty7": null
+      }
+    ]
+  },
+  "fish_trial": {
+    "source_rows": 180,
+    "complete_plot_keys": 56,
+    "plot_label_ambiguous_across_treatments": [],
+    "qc": {
+      "invalid_days_or_shoots": 4
+    },
+    "cell_summaries": {
+      "('Aruba', 'Open', 'Clip', 'NP')": {
+        "n": 5,
+        "days": [
+          33
+        ],
+        "rate": 0.11699691703267052,
+        "final_count_per_day": 0.22424242424242427,
+        "early_count_per_day": 0.15789473684210525,
+        "late_net_count_per_day": 0.3142857142857143,
+        "mass_per_recorded_shoot": 0.009592446396971592,
+        "zero_final_shoots": 2
+      },
+      "('Aruba', 'Open', 'Clip', 'ambient')": {
+        "n": 5,
+        "days": [
+          33
+        ],
+        "rate": 0.379449460646499,
+        "final_count_per_day": 0.7272727272727273,
+        "early_count_per_day": 0.8210526315789473,
+        "late_net_count_per_day": 0.6,
+        "mass_per_recorded_shoot": 0.009592446396971592,
+        "zero_final_shoots": 0
+      },
+      "('Aruba', 'Open', 'No clip', 'NP')": {
+        "n": 4,
+        "days": [
+          33
+        ],
+        "rate": 0.6047475779053577,
+        "final_count_per_day": 1.1590909090909092,
+        "early_count_per_day": 0.5,
+        "late_net_count_per_day": 2.0535714285714284,
+        "mass_per_recorded_shoot": 0.009592446396971592,
+        "zero_final_shoots": 0
+      },
+      "('Aruba', 'Open', 'No clip', 'ambient')": {
+        "n": 4,
+        "days": [
+          33
+        ],
+        "rate": 0.5454585996793422,
+        "final_count_per_day": 1.0454545454545454,
+        "early_count_per_day": 0.9868421052631579,
+        "late_net_count_per_day": 1.125,
+        "mass_per_recorded_shoot": 0.009592446396971592,
+        "zero_final_shoots": 0
+      },
+      "('Bonaire', 'Cage', 'Clip', 'NP')": {
+        "n": 4,
+        "days": [
+          31
+        ],
+        "rate": 0.1599375006546063,
+        "final_count_per_day": 0.4596774193548387,
+        "early_count_per_day": 1.3235294117647058,
+        "late_net_count_per_day": -0.5892857142857143,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 0
+      },
+      "('Bonaire', 'Cage', 'Clip', 'ambient')": {
+        "n": 4,
+        "days": [
+          31
+        ],
+        "rate": 0.1178486846928678,
+        "final_count_per_day": 0.3387096774193548,
+        "early_count_per_day": 1.1911764705882355,
+        "late_net_count_per_day": -0.6964285714285714,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 0
+      },
+      "('Bonaire', 'Cage', 'No clip', 'NP')": {
+        "n": 5,
+        "days": [
+          31
+        ],
+        "rate": 0.14815263218531952,
+        "final_count_per_day": 0.4258064516129032,
+        "early_count_per_day": 0.7294117647058823,
+        "late_net_count_per_day": 0.05714285714285712,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 0
+      },
+      "('Bonaire', 'Cage', 'No clip', 'ambient')": {
+        "n": 5,
+        "days": [
+          31
+        ],
+        "rate": 0.264878948452541,
+        "final_count_per_day": 0.7612903225806452,
+        "early_count_per_day": 1.4823529411764707,
+        "late_net_count_per_day": -0.11428571428571428,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 0
+      },
+      "('Bonaire', 'Open', 'Clip', 'NP')": {
+        "n": 5,
+        "days": [
+          31
+        ],
+        "rate": 0.05162894757973256,
+        "final_count_per_day": 0.14838709677419354,
+        "early_count_per_day": 0.6470588235294118,
+        "late_net_count_per_day": -0.45714285714285713,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 3
+      },
+      "('Bonaire', 'Open', 'Clip', 'ambient')": {
+        "n": 5,
+        "days": [
+          31
+        ],
+        "rate": 0.09652368460558695,
+        "final_count_per_day": 0.2774193548387097,
+        "early_count_per_day": 1.188235294117647,
+        "late_net_count_per_day": -0.8285714285714286,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 1
+      },
+      "('Bonaire', 'Open', 'No clip', 'NP')": {
+        "n": 5,
+        "days": [
+          31
+        ],
+        "rate": 0.10101315830817241,
+        "final_count_per_day": 0.2903225806451613,
+        "early_count_per_day": 0.7176470588235295,
+        "late_net_count_per_day": -0.22857142857142856,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 2
+      },
+      "('Bonaire', 'Open', 'No clip', 'ambient')": {
+        "n": 5,
+        "days": [
+          31
+        ],
+        "rate": 0.10325789515946511,
+        "final_count_per_day": 0.2967741935483871,
+        "early_count_per_day": 0.6588235294117647,
+        "late_net_count_per_day": -0.14285714285714285,
+        "mass_per_recorded_shoot": 0.00639690465256509,
+        "zero_final_shoots": 2
+      }
+    },
+    "nutrient_simple_effects": {
+      "('Aruba', 'Open', 'Clip')": {
+        "rate": {
+          "NP": 0.11699691703267052,
+          "ambient": 0.379449460646499,
+          "delta": -0.26245254361382847,
+          "conditional_ci95": [
+            -0.49328429884044867,
+            -0.08221404980674146
+          ]
+        },
+        "final_count_per_day": {
+          "NP": 0.22424242424242427,
+          "ambient": 0.7272727272727273,
+          "delta": -0.503030303030303,
+          "conditional_ci95": [
+            -0.9333333333333333,
+            -0.1575757575757576
+          ]
+        },
+        "early_count_per_day": {
+          "NP": 0.15789473684210525,
+          "ambient": 0.8210526315789473,
+          "delta": -0.663157894736842,
+          "conditional_ci95": [
+            -1.2736842105263158,
+            -0.09473684210526317
+          ]
+        },
+        "late_net_count_per_day": {
+          "NP": 0.3142857142857143,
+          "ambient": 0.6,
+          "delta": -0.2857142857142857,
+          "conditional_ci95": [
+            -1,
+            0.5285714285714285
+          ]
+        },
+        "mass_per_recorded_shoot": {
+          "NP": 0.009592446396971592,
+          "ambient": 0.009592446396971592,
+          "delta": 0,
+          "conditional_ci95": [
+            -1.734723475976807e-18,
+            0
+          ]
+        }
+      },
+      "('Aruba', 'Open', 'No clip')": {
+        "rate": {
+          "NP": 0.6047475779053577,
+          "ambient": 0.5454585996793422,
+          "delta": 0.05928897822601553,
+          "conditional_ci95": [
+            -0.39525985484010295,
+            0.517790409840535
+          ]
+        },
+        "final_count_per_day": {
+          "NP": 1.1590909090909092,
+          "ambient": 1.0454545454545454,
+          "delta": 0.11363636363636376,
+          "conditional_ci95": [
+            -0.7575757575757575,
+            1
+          ]
+        },
+        "early_count_per_day": {
+          "NP": 0.5,
+          "ambient": 0.9868421052631579,
+          "delta": -0.48684210526315785,
+          "conditional_ci95": [
+            -1.236842105263158,
+            0.26315789473684226
+          ]
+        },
+        "late_net_count_per_day": {
+          "NP": 2.0535714285714284,
+          "ambient": 1.125,
+          "delta": 0.9285714285714284,
+          "conditional_ci95": [
+            -0.125,
+            2.053571428571429
+          ]
+        },
+        "mass_per_recorded_shoot": {
+          "NP": 0.009592446396971592,
+          "ambient": 0.009592446396971592,
+          "delta": 0,
+          "conditional_ci95": [
+            0,
+            0
+          ]
+        }
+      },
+      "('Bonaire', 'Cage', 'Clip')": {
+        "rate": {
+          "NP": 0.1599375006546063,
+          "ambient": 0.1178486846928678,
+          "delta": 0.042088815961738496,
+          "conditional_ci95": [
+            -0.07014802660289748,
+            0.1627434217187222
+          ]
+        },
+        "final_count_per_day": {
+          "NP": 0.4596774193548387,
+          "ambient": 0.3387096774193548,
+          "delta": 0.12096774193548387,
+          "conditional_ci95": [
+            -0.20161290322580638,
+            0.46774193548387094
+          ]
+        },
+        "early_count_per_day": {
+          "NP": 1.3235294117647058,
+          "ambient": 1.1911764705882355,
+          "delta": 0.13235294117647034,
+          "conditional_ci95": [
+            -0.48529411764705876,
+            0.7058823529411764
+          ]
+        },
+        "late_net_count_per_day": {
+          "NP": -0.5892857142857143,
+          "ambient": -0.6964285714285714,
+          "delta": 0.1071428571428571,
+          "conditional_ci95": [
+            -0.6785714285714287,
+            0.8392857142857142
+          ]
+        },
+        "mass_per_recorded_shoot": {
+          "NP": 0.00639690465256509,
+          "ambient": 0.00639690465256509,
+          "delta": 0,
+          "conditional_ci95": [
+            -8.673617379884035e-19,
+            0
+          ]
+        }
+      },
+      "('Bonaire', 'Open', 'Clip')": {
+        "rate": {
+          "NP": 0.05162894757973256,
+          "ambient": 0.09652368460558695,
+          "delta": -0.04489473702585439,
+          "conditional_ci95": [
+            -0.13019473737497778,
+            0.05611842128231801
+          ]
+        },
+        "final_count_per_day": {
+          "NP": 0.14838709677419354,
+          "ambient": 0.2774193548387097,
+          "delta": -0.12903225806451618,
+          "conditional_ci95": [
+            -0.3806451612903226,
+            0.16129032258064518
+          ]
+        },
+        "early_count_per_day": {
+          "NP": 0.6470588235294118,
+          "ambient": 1.188235294117647,
+          "delta": -0.5411764705882353,
+          "conditional_ci95": [
+            -1.0823529411764703,
+            0.011764705882353121
+          ]
+        },
+        "late_net_count_per_day": {
+          "NP": -0.45714285714285713,
+          "ambient": -0.8285714285714286,
+          "delta": 0.3714285714285715,
+          "conditional_ci95": [
+            -0.4571428571428571,
+            1.1857142857142855
+          ]
+        }
+      },
+      "('Bonaire', 'Cage', 'No clip')": {
+        "rate": {
+          "NP": 0.14815263218531952,
+          "ambient": 0.264878948452541,
+          "delta": -0.11672631626722149,
+          "conditional_ci95": [
+            -0.21100526402151568,
+            -0.017957894810341768
+          ]
+        },
+        "final_count_per_day": {
+          "NP": 0.4258064516129032,
+          "ambient": 0.7612903225806452,
+          "delta": -0.335483870967742,
+          "conditional_ci95": [
+            -0.6064516129032258,
+            -0.05161290322580636
+          ]
+        },
+        "early_count_per_day": {
+          "NP": 0.7294117647058823,
+          "ambient": 1.4823529411764707,
+          "delta": -0.7529411764705883,
+          "conditional_ci95": [
+            -1.2470588235294118,
+            -0.21176470588235308
+          ]
+        },
+        "late_net_count_per_day": {
+          "NP": 0.05714285714285712,
+          "ambient": -0.11428571428571428,
+          "delta": 0.1714285714285714,
+          "conditional_ci95": [
+            -0.4714285714285714,
+            1.0142857142857145
+          ]
+        },
+        "mass_per_recorded_shoot": {
+          "NP": 0.00639690465256509,
+          "ambient": 0.00639690465256509,
+          "delta": 0,
+          "conditional_ci95": [
+            0,
+            8.673617379884035e-19
+          ]
+        }
+      },
+      "('Bonaire', 'Open', 'No clip')": {
+        "rate": {
+          "NP": 0.10101315830817241,
+          "ambient": 0.10325789515946511,
+          "delta": -0.0022447368512927,
+          "conditional_ci95": [
+            -0.14366315848273406,
+            0.14147454005271884
+          ]
+        },
+        "final_count_per_day": {
+          "NP": 0.2903225806451613,
+          "ambient": 0.2967741935483871,
+          "delta": -0.006451612903225767,
+          "conditional_ci95": [
+            -0.4064516129032258,
+            0.4193548387096774
+          ]
+        },
+        "early_count_per_day": {
+          "NP": 0.7176470588235295,
+          "ambient": 0.6588235294117647,
+          "delta": 0.05882352941176483,
+          "conditional_ci95": [
+            -0.48235294117647065,
+            0.5764705882352941
+          ]
+        },
+        "late_net_count_per_day": {
+          "NP": -0.22857142857142856,
+          "ambient": -0.14285714285714285,
+          "delta": -0.08571428571428572,
+          "conditional_ci95": [
+            -0.7428571428571428,
+            0.5142857142857143
+          ]
+        },
+        "mass_per_recorded_shoot": {
+          "NP": 0.00639690465256509,
+          "ambient": 0.00639690465256509,
+          "delta": 0,
+          "conditional_ci95": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "structure_nutrient_interactions": {
+      "('Bonaire', 'Clip', 'Cage')": {
+        "rate": {
+          "open_N_effect": -0.04489473702585439,
+          "cage_N_effect": 0.042088815961738496,
+          "open_minus_cage_interaction": -0.08698355298759289,
+          "conditional_ci95": [
+            -0.23794210623702833,
+            0.06341381604901933
+          ]
+        },
+        "final_count_per_day": {
+          "open_N_effect": -0.12903225806451618,
+          "cage_N_effect": 0.12096774193548387,
+          "open_minus_cage_interaction": -0.25000000000000006,
+          "conditional_ci95": [
+            -0.6919354838709677,
+            0.18229838709677065
+          ]
+        },
+        "early_count_per_day": {
+          "open_N_effect": -0.5411764705882353,
+          "cage_N_effect": 0.13235294117647034,
+          "open_minus_cage_interaction": -0.6735294117647057,
+          "conditional_ci95": [
+            -1.45,
+            0.1441911764705822
+          ]
+        },
+        "late_net_count_per_day": {
+          "open_N_effect": 0.3714285714285715,
+          "cage_N_effect": 0.1071428571428571,
+          "open_minus_cage_interaction": 0.26428571428571446,
+          "conditional_ci95": [
+            -0.8464285714285713,
+            1.3821428571428571
+          ]
+        }
+      },
+      "('Bonaire', 'No clip', 'Cage')": {
+        "rate": {
+          "open_N_effect": -0.0022447368512927,
+          "cage_N_effect": -0.11672631626722149,
+          "open_minus_cage_interaction": 0.11448157941592879,
+          "conditional_ci95": [
+            -0.053873684431025276,
+            0.2873263169654682
+          ]
+        },
+        "final_count_per_day": {
+          "open_N_effect": -0.006451612903225767,
+          "cage_N_effect": -0.335483870967742,
+          "open_minus_cage_interaction": 0.32903225806451625,
+          "conditional_ci95": [
+            -0.16129032258064524,
+            0.832258064516129
+          ]
+        },
+        "early_count_per_day": {
+          "open_N_effect": 0.05882352941176483,
+          "cage_N_effect": -0.7529411764705883,
+          "open_minus_cage_interaction": 0.8117647058823532,
+          "conditional_ci95": [
+            0.04705882352941204,
+            1.5411764705882351
+          ]
+        },
+        "late_net_count_per_day": {
+          "open_N_effect": -0.08571428571428572,
+          "cage_N_effect": 0.1714285714285714,
+          "open_minus_cage_interaction": -0.2571428571428571,
+          "conditional_ci95": [
+            -1.3285714285714285,
+            0.6714285714285715
+          ]
+        },
+        "mass_per_recorded_shoot": {
+          "open_N_effect": 0,
+          "cage_N_effect": 0,
+          "open_minus_cage_interaction": 0,
+          "conditional_ci95": [
+            -8.673617379884035e-19,
+            0
+          ]
+        }
+      }
+    },
+    "chemistry": {
+      "('Aruba', 't0', 'H. stipulacea', 'No clip', 'ambient', 'Open')": {
+        "n": 5,
+        "mean_N": 1.3456622025586253,
+        "mean_CN": 21.641117196867746
+      },
+      "('Aruba', 'tE', 'H. stipulacea', 'Clip', 'NP', 'Open')": {
+        "n": 3,
+        "mean_N": 1.6940685482077151,
+        "mean_CN": 15.951762622440882
+      },
+      "('Aruba', 'tE', 'H. stipulacea', 'Clip', 'ambient', 'Open')": {
+        "n": 5,
+        "mean_N": 1.584793003364164,
+        "mean_CN": 17.918130660635985
+      },
+      "('Aruba', 'tE', 'H. stipulacea', 'No clip', 'NP', 'Open')": {
+        "n": 4,
+        "mean_N": 1.6711110701314886,
+        "mean_CN": 17.177344250360697
+      },
+      "('Aruba', 'tE', 'H. stipulacea', 'No clip', 'ambient', 'Open')": {
+        "n": 5,
+        "mean_N": 1.4013035390463546,
+        "mean_CN": 20.617035960288437
+      },
+      "('Bonaire', 't0', 'H. stipulacea', 'No clip', 'ambient', 'Open')": {
+        "n": 5,
+        "mean_N": 0.8184063155023313,
+        "mean_CN": 25.831902056359837
+      },
+      "('Bonaire', 'tE', 'H. stipulacea', 'Clip', 'NP', 'Open')": {
+        "n": 4,
+        "mean_N": 1.6227091694625657,
+        "mean_CN": 17.49452256931227
+      },
+      "('Bonaire', 'tE', 'H. stipulacea', 'Clip', 'ambient', 'Open')": {
+        "n": 5,
+        "mean_N": 1.5239373783078227,
+        "mean_CN": 18.001692866491986
+      },
+      "('Bonaire', 'tE', 'H. stipulacea', 'No clip', 'NP', 'Cage')": {
+        "n": 4,
+        "mean_N": 1.7655183434383817,
+        "mean_CN": 15.491821405165155
+      },
+      "('Bonaire', 'tE', 'H. stipulacea', 'No clip', 'NP', 'Open')": {
+        "n": 4,
+        "mean_N": 1.6206174415121715,
+        "mean_CN": 16.795324899893366
+      },
+      "('Bonaire', 'tE', 'H. stipulacea', 'No clip', 'ambient', 'Cage')": {
+        "n": 5,
+        "mean_N": 1.3497795738979868,
+        "mean_CN": 20.373849570561948
+      },
+      "('Bonaire', 'tE', 'H. stipulacea', 'No clip', 'ambient', 'Open')": {
+        "n": 5,
+        "mean_N": 1.417239451494254,
+        "mean_CN": 19.169480597465373
+      }
+    },
+    "metadata_bare_patch": [
+      "Exp_bare_patch,Date,Date of sampling",
+      ",Shoots_Hs,Number of shoots of the seagrass H. stipulacea (NA are excluded because of bioturbation)",
+      ",Biomass,Total biomass of the of H. stipulacea shoots recovered within the bare patch at each date",
+      ",Biomass_m2,Total biomass caculated to m2",
+      ",Biomass_m2_d,Biomass_m2 calculated to biomass per day",
+      ",Biomass_m2,Biomass per m2  of H. stipulacea shoots recovered either outside of its transplant into the surrounding 0.25 plot OR inside the 16 cm T. testudinum transplant",
+      ",Biomass_m2_day,Biomass_m2 calculated to biomass per day",
+      ",Shoots_Hs,Number of shoots of the seagrass H. stipulacea within transplant"
+    ],
+    "limits": [
+      "One invasive species in two island experiments, only Bonaire has open/cage comparison. Original paper already reports nutrient-stimulated fish grazing and reduced clonal expansion. Here separate final dry biomass rate and shoot counts over fixed complete plot support; no measured seed production, no actual per capita clonal birth rate or mortality.",
+      "Within-cell plot bootstrap conditional on observed plots; allocation/blocking unknown in public workbook, intervals not design-exact or multiplicity-adjusted. Fish access also differs from caging artifacts; no proof of actual mediated nutrient consumption.",
+      "Count per day is net shoot stock increment, not production. Mass per recorded shoot conditional on positive count; not individual size measurement. Chemistry from separate samples, not linked individual mediation.",
+      "Turtle workbook assembled by previous meta-analysis authors, not new systematic search. Reproductive counts and candidate matching only; no effect pooling or assumed covariance."
+    ]
+  },
+  "source_archive": "17c37e4550e129e9eef685499ef68a764b84e52400f381df57bdd3e517be3fcb",
+  "derived_mass_warning": "Fish expansion biomass is explicitly calculated from shoot counts and location-specific average shoot mass, not an independent observed biomass outcome. Use counts only as primary independent response.",
+  "turtle_sex_supply_descriptive": [
+    {
+      "duration": 113,
+      "grazed_male_per_female": 2.061224489795918,
+      "ungrazed_male_per_female": 3.0476190476190474,
+      "fruit_set": [
+        0.32,
+        0.52
+      ],
+      "seed_set": [
+        0.59,
+        0.49
+      ],
+      "source_ids": [
+        "367",
+        "369",
+        "371",
+        "375"
+      ]
+    },
+    {
+      "duration": 184,
+      "grazed_male_per_female": 1.7666666666666666,
+      "ungrazed_male_per_female": 3.0476190476190474,
+      "fruit_set": [
+        0.5,
+        0.52
+      ],
+      "seed_set": [
+        0.6,
+        0.49
+      ],
+      "source_ids": [
+        "368",
+        "370",
+        "372",
+        "376"
+      ]
+    }
+  ]
+}
