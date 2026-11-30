@@ -1,0 +1,43 @@
+name: Independent phenology reference and storm recovery
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/249_storm_phenology.py','analysis/250_kiel_field_source.py','.github/workflows/storm-phenology.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  growth:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy scikit-learn
+      - name: Verify previous raw and full event archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15331941780/zip -o field.zip
+          echo '1973ea3d22266d8b239a33a3e74ead0e0fab677f2cf5ce99af87ef57e5e9f132  field.zip' | sha256sum -c -
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15331477317/zip -o events.zip
+          echo '2da2d81a3895f7f1441b5313f2f21fd3579d92a0931fbd6d481359b7db7cb970  events.zip' | sha256sum -c -
+      - run: python analysis/249_storm_phenology.py field.zip events.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: storm-phenology
+          path: storm_phenology/
+          retention-days: 30
+  kiel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/250_kiel_field_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kiel-field-source
+          path: kiel_field/
+          retention-days: 30
