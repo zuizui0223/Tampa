@@ -1,0 +1,41 @@
+name: Disease and flowering temporal ordering
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/255_pacific_disease_lag.py','analysis/256_infection_sources.py','.github/workflows/disease-temporal-order.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  lag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scikit-learn
+      - name: Verify full previous paired data archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15388624734/zip -o source.zip
+          echo 'e02d92178a19089d3b3fe6d0ff7fa870a4524f5222aa7ccb23b2a3a446312891  source.zip' | sha256sum -c -
+      - run: python analysis/255_pacific_disease_lag.py source.zip lag.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pacific-disease-lag
+          path: lag.json
+          retention-days: 30
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/256_infection_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: infection-experiment-sources
+          path: infection_experiments/
+          retention-days: 30
