@@ -1,0 +1,644 @@
+{
+  "2013": {
+    "plants": 72,
+    "design": {
+      "5": {
+        "n": 12,
+        "nutrient": [
+          "57"
+        ],
+        "inoc_counts": {
+          "yes": 6,
+          "no": 6
+        }
+      },
+      "6": {
+        "n": 12,
+        "nutrient": [
+          "6"
+        ],
+        "inoc_counts": {
+          "no": 6,
+          "yes": 6
+        }
+      },
+      "8": {
+        "n": 12,
+        "nutrient": [
+          "57"
+        ],
+        "inoc_counts": {
+          "yes": 6,
+          "no": 6
+        }
+      },
+      "10": {
+        "n": 12,
+        "nutrient": [
+          "6"
+        ],
+        "inoc_counts": {
+          "no": 6,
+          "yes": 6
+        }
+      },
+      "11": {
+        "n": 12,
+        "nutrient": [
+          "57"
+        ],
+        "inoc_counts": {
+          "yes": 6,
+          "no": 6
+        }
+      },
+      "12": {
+        "n": 12,
+        "nutrient": [
+          "6"
+        ],
+        "inoc_counts": {
+          "no": 6,
+          "yes": 6
+        }
+      }
+    },
+    "paired": {
+      "mass": {
+        "tanks": 6,
+        "mean_delta": -0.3345833333333333,
+        "conditional_tank_bootstrap95": [
+          -0.5462499999999998,
+          -0.05455555555555558
+        ],
+        "positive": 1,
+        "negative": 5,
+        "zero": 0,
+        "tank_deltas": {
+          "5": -0.4819999999999993,
+          "6": -0.5191666666666666,
+          "8": -0.21666666666666679,
+          "10": 0.29683333333333306,
+          "11": -0.6706666666666667,
+          "12": -0.4158333333333335
+        }
+      },
+      "shoots": {
+        "tanks": 6,
+        "mean_delta": -0.2222222222222223,
+        "conditional_tank_bootstrap95": [
+          -0.388888888888889,
+          -0.05555555555555558
+        ],
+        "positive": 1,
+        "negative": 5,
+        "zero": 0,
+        "tank_deltas": {
+          "5": -0.16666666666666696,
+          "6": -0.5,
+          "8": 0.16666666666666652,
+          "10": -0.5,
+          "11": -0.16666666666666652,
+          "12": -0.16666666666666674
+        }
+      },
+      "new_leaves": {
+        "tanks": 6,
+        "mean_delta": 0.0833333333333333,
+        "conditional_tank_bootstrap95": [
+          -0.13888888888888892,
+          0.3055555555555555
+        ],
+        "positive": 3,
+        "negative": 2,
+        "zero": 1,
+        "tank_deltas": {
+          "5": -0.16666666666666652,
+          "6": 0.16666666666666652,
+          "8": 0.4999999999999998,
+          "10": -0.3333333333333335,
+          "11": 0.3333333333333335,
+          "12": 0
+        }
+      },
+      "growth": {
+        "tanks": 5,
+        "mean_delta": -0.46566666666666656,
+        "conditional_tank_bootstrap95": [
+          -0.787333333333333,
+          -0.18866666666666668
+        ],
+        "positive": 0,
+        "negative": 5,
+        "zero": 0,
+        "tank_deltas": {
+          "5": -0.44166666666666665,
+          "6": -1.0349999999999997,
+          "8": -0.5966666666666665,
+          "10": -0.020000000000000018,
+          "12": -0.23499999999999988
+        }
+      }
+    },
+    "nutrient_specific": {
+      "6": {
+        "mass": {
+          "tanks": 3,
+          "mean_delta": -0.21272222222222234,
+          "conditional_tank_bootstrap95": null,
+          "positive": 1,
+          "negative": 2,
+          "zero": 0,
+          "tank_deltas": {
+            "6": -0.5191666666666666,
+            "10": 0.29683333333333306,
+            "12": -0.4158333333333335
+          }
+        },
+        "shoots": {
+          "tanks": 3,
+          "mean_delta": -0.3888888888888889,
+          "conditional_tank_bootstrap95": null,
+          "positive": 0,
+          "negative": 3,
+          "zero": 0,
+          "tank_deltas": {
+            "6": -0.5,
+            "10": -0.5,
+            "12": -0.16666666666666674
+          }
+        },
+        "new_leaves": {
+          "tanks": 3,
+          "mean_delta": -0.05555555555555566,
+          "conditional_tank_bootstrap95": null,
+          "positive": 1,
+          "negative": 1,
+          "zero": 1,
+          "tank_deltas": {
+            "6": 0.16666666666666652,
+            "10": -0.3333333333333335,
+            "12": 0
+          }
+        },
+        "growth": {
+          "tanks": 3,
+          "mean_delta": -0.4299999999999999,
+          "conditional_tank_bootstrap95": null,
+          "positive": 0,
+          "negative": 3,
+          "zero": 0,
+          "tank_deltas": {
+            "6": -1.0349999999999997,
+            "10": -0.020000000000000018,
+            "12": -0.23499999999999988
+          }
+        }
+      },
+      "57": {
+        "mass": {
+          "tanks": 3,
+          "mean_delta": -0.45644444444444426,
+          "conditional_tank_bootstrap95": null,
+          "positive": 0,
+          "negative": 3,
+          "zero": 0,
+          "tank_deltas": {
+            "5": -0.4819999999999993,
+            "8": -0.21666666666666679,
+            "11": -0.6706666666666667
+          }
+        },
+        "shoots": {
+          "tanks": 3,
+          "mean_delta": -0.05555555555555566,
+          "conditional_tank_bootstrap95": null,
+          "positive": 1,
+          "negative": 2,
+          "zero": 0,
+          "tank_deltas": {
+            "5": -0.16666666666666696,
+            "8": 0.16666666666666652,
+            "11": -0.16666666666666652
+          }
+        },
+        "new_leaves": {
+          "tanks": 3,
+          "mean_delta": 0.22222222222222224,
+          "conditional_tank_bootstrap95": null,
+          "positive": 2,
+          "negative": 1,
+          "zero": 0,
+          "tank_deltas": {
+            "5": -0.16666666666666652,
+            "8": 0.4999999999999998,
+            "11": 0.3333333333333335
+          }
+        },
+        "growth": {
+          "tanks": 2,
+          "mean_delta": -0.5191666666666666,
+          "conditional_tank_bootstrap95": null,
+          "positive": 0,
+          "negative": 2,
+          "zero": 0,
+          "tank_deltas": {
+            "5": -0.44166666666666665,
+            "8": -0.5966666666666665
+          }
+        }
+      }
+    },
+    "lesions": {
+      "1": {
+        "leaf2": {
+          "yes": {
+            "observed": 36,
+            "mean_observed": 1
+          },
+          "no": {
+            "observed": 36,
+            "mean_observed": 0
+          }
+        },
+        "leaf3": {
+          "yes": {
+            "observed": 36,
+            "mean_observed": 1.25
+          },
+          "no": {
+            "observed": 36,
+            "mean_observed": 0
+          }
+        }
+      },
+      "3": {
+        "leaf2": {
+          "yes": {
+            "observed": 18,
+            "mean_observed": 13.666666666666666
+          },
+          "no": {
+            "observed": 18,
+            "mean_observed": 0
+          }
+        },
+        "leaf3": {
+          "yes": {
+            "observed": 18,
+            "mean_observed": 11.166666666666666
+          },
+          "no": {
+            "observed": 18,
+            "mean_observed": 0
+          }
+        }
+      },
+      "7": {
+        "leaf2": {
+          "yes": {
+            "observed": 17,
+            "mean_observed": 36.470588235294116
+          },
+          "no": {
+            "observed": 18,
+            "mean_observed": 0.05555555555555555
+          }
+        },
+        "leaf3": {
+          "yes": {
+            "observed": 18,
+            "mean_observed": 36.666666666666664
+          },
+          "no": {
+            "observed": 18,
+            "mean_observed": 0
+          }
+        }
+      },
+      "20": {
+        "leaf2": {
+          "yes": {
+            "observed": 17,
+            "mean_observed": 66.17647058823529
+          },
+          "no": {
+            "observed": 17,
+            "mean_observed": 0.058823529411764705
+          }
+        },
+        "leaf3": {
+          "yes": {
+            "observed": 14,
+            "mean_observed": 71.42857142857143
+          },
+          "no": {
+            "observed": 18,
+            "mean_observed": 0
+          }
+        }
+      }
+    },
+    "missing_outcomes": {
+      "mass": 0,
+      "shoots": 0,
+      "new_leaves": 0,
+      "growth": 26
+    }
+  },
+  "2015": {
+    "end_rows": 144,
+    "design": {
+      "1": {
+        "heat": "no_heatwave",
+        "sal": "12",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "1A",
+          "1B"
+        ]
+      },
+      "2": {
+        "heat": "no_heatwave",
+        "sal": "25",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "2A",
+          "2B"
+        ]
+      },
+      "3": {
+        "heat": "heat_wave",
+        "sal": "12",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "3A",
+          "3B"
+        ]
+      },
+      "4": {
+        "heat": "heat_wave",
+        "sal": "25",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "4A",
+          "4B"
+        ]
+      },
+      "5": {
+        "heat": "no_heatwave",
+        "sal": "25",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "5A",
+          "5B"
+        ]
+      },
+      "6": {
+        "heat": "no_heatwave",
+        "sal": "12",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "6A",
+          "6B"
+        ]
+      },
+      "7": {
+        "heat": "heat_wave",
+        "sal": "25",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "7A",
+          "7B"
+        ]
+      },
+      "8": {
+        "heat": "heat_wave",
+        "sal": "12",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "8A",
+          "8B"
+        ]
+      },
+      "9": {
+        "heat": "no_heatwave",
+        "sal": "12",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "9A",
+          "9B"
+        ]
+      },
+      "10": {
+        "heat": "no_heatwave",
+        "sal": "25",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "10A",
+          "10B"
+        ]
+      },
+      "11": {
+        "heat": "heat_wave",
+        "sal": "12",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "11A",
+          "11B"
+        ]
+      },
+      "12": {
+        "heat": "heat_wave",
+        "sal": "25",
+        "n": 12,
+        "pot_count": 4,
+        "tank_labels": [
+          "12A",
+          "12B"
+        ]
+      }
+    },
+    "paired": {
+      "shoots": {
+        "tanks": 12,
+        "mean_delta": 0.05555555555555561,
+        "conditional_tank_bootstrap95": [
+          -0.28472222222222215,
+          0.41666666666666674
+        ],
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "tank_deltas": {
+          "1": 0.16666666666666674,
+          "2": -0.33333333333333337,
+          "3": 0.41666666666666674,
+          "4": -0.41666666666666674,
+          "5": 1.3333333333333335,
+          "6": 0.41666666666666674,
+          "7": -0.8333333333333333,
+          "8": -0.6666666666666665,
+          "9": 1.1102230246251565e-16,
+          "10": -0.33333333333333337,
+          "11": 1,
+          "12": -0.08333333333333337
+        }
+      },
+      "ag": {
+        "tanks": 12,
+        "mean_delta": -0.03360347222222223,
+        "conditional_tank_bootstrap95": [
+          -0.1274409027777778,
+          0.04252463541666664
+        ],
+        "positive": 6,
+        "negative": 6,
+        "zero": 0,
+        "tank_deltas": {
+          "1": 0.07866666666666672,
+          "2": -0.01450000000000004,
+          "3": -0.08908333333333332,
+          "4": 0.028749999999999998,
+          "5": 0.12766666666666668,
+          "6": 0.1253333333333333,
+          "7": -0.4349166666666667,
+          "8": -0.0546666666666667,
+          "9": 0.04403333333333334,
+          "10": -0.22178333333333333,
+          "11": -0.03107500000000002,
+          "12": 0.038333333333333316
+        }
+      },
+      "bg": {
+        "tanks": 12,
+        "mean_delta": 0.06315069444444445,
+        "conditional_tank_bootstrap95": [
+          -0.011023246527777761,
+          0.1440905555555555
+        ],
+        "positive": 7,
+        "negative": 5,
+        "zero": 0,
+        "tank_deltas": {
+          "1": 0.19783333333333336,
+          "2": 0.03983333333333333,
+          "3": -0.07874999999999999,
+          "4": -0.0019166666666666499,
+          "5": 0.14250000000000002,
+          "6": -0.0661666666666666,
+          "7": -0.10091666666666665,
+          "8": 0.35199999999999987,
+          "9": 0.03866666666666668,
+          "10": -0.06586666666666664,
+          "11": 0.05509166666666668,
+          "12": 0.2455
+        }
+      },
+      "rhizome_starch": {
+        "tanks": 11,
+        "mean_delta": 0.000015151515151515148,
+        "conditional_tank_bootstrap95": [
+          -0.0005075757575757576,
+          0.0004696969696969697
+        ],
+        "positive": 4,
+        "negative": 7,
+        "zero": 0,
+        "tank_deltas": {
+          "1": -0.00016666666666666653,
+          "2": -1.0842021724855044e-19,
+          "3": -0.002,
+          "4": 0.0011666666666666665,
+          "5": 0.0011666666666666668,
+          "6": 0.00008333333333333337,
+          "7": 0.0006666666666666665,
+          "8": -0.0004999999999999996,
+          "9": -2.168404344971009e-19,
+          "11": -2.168404344971009e-19,
+          "12": -0.00025
+        }
+      },
+      "leaf_starch": {
+        "tanks": 6,
+        "mean_delta": 0.0017083333333333332,
+        "conditional_tank_bootstrap95": [
+          0.00020833333333333237,
+          0.0030833333333333325
+        ],
+        "positive": 5,
+        "negative": 1,
+        "zero": 0,
+        "tank_deltas": {
+          "1": 0.0015000000000000013,
+          "2": 0.0027500000000000024,
+          "3": 0.0010000000000000009,
+          "10": 0.004499999999999997,
+          "11": -0.0015000000000000013,
+          "12": 0.0019999999999999983
+        }
+      },
+      "sucrose": {
+        "tanks": 11,
+        "mean_delta": -0.035833333333333335,
+        "conditional_tank_bootstrap95": [
+          -0.1906676136363637,
+          0.10544886363636348
+        ],
+        "positive": 5,
+        "negative": 6,
+        "zero": 0,
+        "tank_deltas": {
+          "1": 0.34016666666666673,
+          "2": -0.2660833333333334,
+          "3": 0.022750000000000048,
+          "4": 0.21849999999999992,
+          "5": -0.1405,
+          "6": -0.1995,
+          "7": -0.0605,
+          "9": 0.21000000000000008,
+          "10": -0.5860000000000001,
+          "11": 0.10850000000000004,
+          "12": -0.04149999999999998
+        }
+      }
+    },
+    "missing_outcomes": {
+      "shoots": 18,
+      "ag": 9,
+      "bg": 9,
+      "rhizome_starch": 29,
+      "leaf_starch": 70,
+      "sucrose": 52
+    }
+  },
+  "run_id": 46445217280,
+  "job_id": 141940721620,
+  "artifact_id": 15391497221,
+  "artifact_digest": "sha256:3f3504b90bf3437b1e25447ba01538771a264cc7d2ec87a067f5415fca45a69d",
+  "head_sha": "7df127972c8fd3db0277d161765abc022090e351",
+  "source": "verified compact workflow log, complete per-stratum ledger in artifact",
+  "source_archive": "1094111230fabe705c517394d79252ec69dd249b0a854a44e4316ad184ce784c",
+  "source_sha256": {
+    "869862": "2a6e8301387cd932f0918228720c35e917bcb4a7410cdf1cc6c525bfd5ebc1a8",
+    "869863": "3fd92cb58ee213743ef239f02f447c35a1677ecec286ecf975af6cbc10d3de2f",
+    "897184": "b9d2f11ff3b86a2d20c411950f247f26b07ff99c90e674c6f9785859c4cdc249"
+  },
+  "limits": [
+    "Two separate experiments on eelgrass, nutrient treatments (2013) and temperature/salinity/light (2015), not independent sites or a meta-analysis. Inoculation and controls within same tank; waterborne spillover possible. Contrasts are observed group endpoints, not a claim of randomized allocation of individual shoots or verified infection-free controls.",
+    "Final shoot counts are vegetative standing stocks (initial plants already may have side shoots), not new clonal output unless baseline recorded. Neither dataset measures flowering, fruit or seed production. No tradeoff estimate or mediation.",
+    "Equal paired tank means; in 2015 first pair within light then average available light contrasts. Missing values not zero, require >=2 recorded plants per condition. Conditional tank bootstrap within observed tanks descriptive (6/12 tanks); not multiple-outcome adjusted tests. Negative concentrations and ?4 are excluded rather than silently corrected.",
+    "Original papers already report growth effects under nutrient limitation and limited multivariate inoculation response under environmental stress. This reanalysis separates final shoot stock from other endpoints, not a discovery of infection effects."
+  ]
+}
