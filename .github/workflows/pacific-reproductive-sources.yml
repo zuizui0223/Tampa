@@ -1,0 +1,21 @@
+name: Eastern Pacific reproductive and biotic field data
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/252_pacific_reproductive_sources.py','.github/workflows/pacific-reproductive-sources.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl
+      - run: python analysis/252_pacific_reproductive_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pacific-reproductive-sources
+          path: pacific_reproduction/
+          retention-days: 30
