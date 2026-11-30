@@ -1,0 +1,30 @@
+name: Eastern Pacific flowering and biotic exposure contrasts
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/253_pacific_flowering_exposure.py','.github/workflows/pacific-flowering-exposure.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scikit-learn
+      - name: Verify original field source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15389043216/zip -o source.zip
+          echo '8abceb5ed337d4853287a875b7106329ea4cd96e59c63c4d4cefccb64fc18937  source.zip' | sha256sum -c -
+      - run: python analysis/253_pacific_flowering_exposure.py source.zip pacific.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pacific-flowering-exposure
+          path: pacific.json
+          retention-days: 30
