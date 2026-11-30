@@ -1,0 +1,39 @@
+name: Grazing morphology relative floral exposure and flow data
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/265_relative_floral_exposure.py','analysis/266_flow_fields_source.py','.github/workflows/relative-floral-exposure.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  morphology:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy openpyxl
+      - name: Verify source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15394649891/zip -o source.zip
+          echo '17c37e4550e129e9eef685499ef68a764b84e52400f381df57bdd3e517be3fcb  source.zip' | sha256sum -c -
+      - run: python analysis/265_relative_floral_exposure.py source.zip exposure.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: relative-floral-exposure
+          path: exposure.json
+          retention-days: 30
+  flow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install netCDF4
+      - run: python analysis/266_flow_fields_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seagrass-flow-source
+          path: flow_source/
+          retention-days: 30
