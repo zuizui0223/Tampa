@@ -1,0 +1,21 @@
+name: Public original ADV flow measurements
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/267_adv_original_source.py','.github/workflows/adv-original-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy netCDF4
+      - run: python analysis/267_adv_original_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adv-original-source
+          path: flow_adv/
+          retention-days: 30
