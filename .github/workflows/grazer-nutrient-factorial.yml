@@ -1,0 +1,31 @@
+name: Grazing nutrient factorial and independent evidence sources
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/262_grazing_nutrient_factorial.py','analysis/263_grazer_evidence_sources.py','.github/workflows/grazer-nutrient-factorial.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  published:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/262_grazing_nutrient_factorial.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grazer-nutrient-contrasts
+          path: grazer_nutrient/
+          retention-days: 30
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl
+      - run: python analysis/263_grazer_evidence_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grazer-evidence-sources
+          path: grazer_sources/
+          retention-days: 30
