@@ -1,0 +1,1875 @@
+{
+  "run_id": 46618496554,
+  "job_id": 142541726859,
+  "artifact_id": 15472040691,
+  "artifact_digest": "sha256:16be9780630b1f21f79471154935a32c3d50eeaee06a06d0675c146c339669d4",
+  "head_sha": "d20d4d967eb11819857464db079854c021d24a7f",
+  "source_commit": "79a729cd6acc6fdb8ec16a1254be7cd26baff3f7",
+  "sources": {
+    "seine": {
+      "url": "https://raw.githubusercontent.com/jennmchenry1/Modeling-the-Biodiversity-Enhancement-Value-of-Seagrass-Beds/79a729cd6acc6fdb8ec16a1254be7cd26baff3f7/final_datasets/FWCC_FIM_faunal_richness_seine_survey_data.csv",
+      "git_blob": "28a723062633febd246df972fba1b05244e1b529",
+      "sha256": "a5a9c029ba082435ec3b2ccc7bb0480ef29e5b74435ba300364562617c8b2f1c",
+      "bytes": 1673393,
+      "rows": 6897,
+      "header": [
+        "",
+        "X.1",
+        "Longitude",
+        "Latitude",
+        "Reference",
+        "Gear_Type",
+        "month",
+        "year",
+        "Sand",
+        "Mud",
+        "Rocks",
+        "Seagrass_PA",
+        "TH_PA",
+        "SY_PA",
+        "HA_PA",
+        "Depth",
+        "Dist_To_Shore",
+        "Dist_To_River",
+        "Primary.productivity.Max",
+        "Temperature.Min",
+        "Salinity.Min",
+        "Dissolved.oxygen.Min",
+        "BottomVegCover",
+        "Hill0_raw",
+        "SeagrassCover",
+        "ID",
+        "X",
+        "Y",
+        "thinning",
+        "Effort"
+      ],
+      "first": {
+        "Reference": "ANM2004100106",
+        "Gear_Type": "SmallSeine",
+        "Seagrass_PA": "0",
+        "SeagrassCover": "0",
+        "TH_PA": "0",
+        "SY_PA": "0",
+        "HA_PA": "0",
+        "Hill0_raw": "6",
+        "month": "10",
+        "year": "2004"
+      }
+    },
+    "trawl": {
+      "url": "https://raw.githubusercontent.com/jennmchenry1/Modeling-the-Biodiversity-Enhancement-Value-of-Seagrass-Beds/79a729cd6acc6fdb8ec16a1254be7cd26baff3f7/final_datasets/FWCC_FIM_faunal_richness_ottertrawl_survey_data.csv",
+      "git_blob": "ea6d5b0a2dffda3b1a825a6919476c19592c5ca4",
+      "sha256": "9b4897fb667d904e5be91322ab9152e6fc5309dbd5a0cc7ba39f822a7ac157ae",
+      "bytes": 695539,
+      "rows": 2896,
+      "header": [
+        "",
+        "X.1",
+        "Longitude",
+        "Latitude",
+        "Reference",
+        "Gear_Type",
+        "month",
+        "year",
+        "Sand",
+        "Mud",
+        "Rocks",
+        "Seagrass_PA",
+        "TH_PA",
+        "SY_PA",
+        "HA_PA",
+        "Depth",
+        "Dist_To_Shore",
+        "Dist_To_River",
+        "Primary.productivity.Max",
+        "Temperature.Min",
+        "Salinity.Min",
+        "Dissolved.oxygen.Min",
+        "BottomVegCover",
+        "Hill0_raw",
+        "SeagrassCover",
+        "ID",
+        "X",
+        "Y",
+        "thinning",
+        "Effort"
+      ],
+      "first": {
+        "Reference": "ANM2005050209",
+        "Gear_Type": "OtterTrawl",
+        "Seagrass_PA": "0",
+        "SeagrassCover": "0",
+        "TH_PA": "0",
+        "SY_PA": "0",
+        "HA_PA": "0",
+        "Hill0_raw": "2",
+        "month": "5",
+        "year": "2005"
+      }
+    },
+    "plants": {
+      "url": "https://raw.githubusercontent.com/jennmchenry1/Modeling-the-Biodiversity-Enhancement-Value-of-Seagrass-Beds/79a729cd6acc6fdb8ec16a1254be7cd26baff3f7/final_datasets/FWCC_FIM_seagrass_data.csv",
+      "git_blob": "b5a4680eea6a0cc394f315e0e5660932b716f597",
+      "sha256": "b6a8d53c50ea0cf2af8818b11f0e37153753b0f7f373ae08dc6dd4cfae197430",
+      "bytes": 2098620,
+      "rows": 10931,
+      "header": [
+        "",
+        "X.1",
+        "Longitude",
+        "Latitude",
+        "Reference",
+        "Region",
+        "month",
+        "year",
+        "Sand",
+        "Mud",
+        "Rocks",
+        "Depth",
+        "Dist_To_Shore",
+        "Dist_To_River",
+        "Primary.productivity.Max",
+        "Temperature.Min",
+        "Nitrate.Range",
+        "Salinity.Min",
+        "BottomVegCover",
+        "Seagrass_PA",
+        "TH_PA",
+        "SY_PA",
+        "HA_PA",
+        "SeagrassCover",
+        "ID",
+        "X",
+        "Y",
+        "thinning",
+        "Light.bottom.min.calculated"
+      ],
+      "first": {
+        "Reference": "ANM2004100106",
+        "Gear_Type": null,
+        "Seagrass_PA": "0",
+        "SeagrassCover": "0",
+        "TH_PA": "0",
+        "SY_PA": "0",
+        "HA_PA": "0",
+        "Hill0_raw": null,
+        "month": "10",
+        "year": "2004"
+      }
+    }
+  },
+  "panels": {
+    "seine": {
+      "source_rows": 6897,
+      "valid_focal_occupied": 4341,
+      "gear_labels": {
+        "SmallSeine": 4341
+      },
+      "prefixes": {
+        "ANM": 6,
+        "APM": 557,
+        "CHM": 1801,
+        "CKM": 304,
+        "EBM": 71,
+        "FBM": 303,
+        "FWM": 13,
+        "LBM": 26,
+        "PBM": 4,
+        "SAM": 15,
+        "SBM": 304,
+        "SJM": 31,
+        "TBM": 906
+      },
+      "year_range": [
+        1997,
+        2017
+      ],
+      "qc": {
+        "identical_analysis_field_duplicate": 0,
+        "presence_cover_mismatch": 0,
+        "named_species_without_seagrass_flag": 0,
+        "outside_focal_occupied_panel": 2556
+      },
+      "plant_join_audit": {
+        "shared_reference": 4546,
+        "unique_joined": 4546,
+        "ambiguous_plant_reference": 0,
+        "field_disagreements": {
+          "Latitude": 176,
+          "Longitude": 180
+        },
+        "note": "Different independently thinned source model subsets; no inferred missing plants or fauna."
+      },
+      "composition_descriptive": {
+        "(0, 0, 1)": {
+          "n": 1873,
+          "mean_richness": 8.604378003203417,
+          "mean_cover": 58.326748531767215
+        },
+        "(0, 1, 0)": {
+          "n": 147,
+          "mean_richness": 7.360544217687075,
+          "mean_cover": 75.93877551020408
+        },
+        "(0, 1, 1)": {
+          "n": 35,
+          "mean_richness": 10.142857142857142,
+          "mean_cover": 84.42857142857143
+        },
+        "(1, 0, 0)": {
+          "n": 1461,
+          "mean_richness": 8.225188227241615,
+          "mean_cover": 83.93018480492813
+        },
+        "(1, 0, 1)": {
+          "n": 589,
+          "mean_richness": 10.230899830220713,
+          "mean_cover": 83.33106960950764
+        },
+        "(1, 1, 0)": {
+          "n": 233,
+          "mean_richness": 8.330472103004292,
+          "mean_cover": 95.12875536480686
+        },
+        "(1, 1, 1)": {
+          "n": 3,
+          "mean_richness": 8.666666666666666,
+          "mean_cover": 91.66666666666667
+        }
+      },
+      "matched": {
+        "primary": {
+          "pairs": 154,
+          "prefixes": 8,
+          "pair_equal": {
+            "delta": 0.8246753246753247,
+            "log_delta": 0.08607820667932141,
+            "cover_delta": -0.5714285714285714,
+            "depth_delta": 0.025324675324675326,
+            "single_y": 9.363636363636363,
+            "mixed_y": 10.188311688311689,
+            "single_cover": 92.06493506493507,
+            "mixed_cover": 91.49350649350649,
+            "distance_km": 5.09769651435771
+          },
+          "prefix_equal": {
+            "delta": 1.652815139057,
+            "log_delta": 0.15674052841397915,
+            "cover_delta": -0.1976018928168955,
+            "depth_delta": -0.0019505544193552824,
+            "single_y": 8.545323869248856,
+            "mixed_y": 10.198139008305855,
+            "single_cover": 87.45867071524967,
+            "mixed_cover": 87.26106882243278,
+            "distance_km": 5.346302264500213
+          },
+          "prefix_deltas": {
+            "APM": {
+              "n": 2,
+              "delta": 1.5,
+              "log_delta": 0.13118213223374542,
+              "cover_delta": -4,
+              "depth_delta": 0
+            },
+            "CHM": {
+              "n": 97,
+              "delta": 0.7731958762886598,
+              "log_delta": 0.0769904869726084,
+              "cover_delta": -0.8247422680412371,
+              "depth_delta": 0.03608247422680412
+            },
+            "CKM": {
+              "n": 2,
+              "delta": -0.5,
+              "log_delta": -0.08563586030368497,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            },
+            "EBM": {
+              "n": 2,
+              "delta": 7.5,
+              "log_delta": 0.6420077559997361,
+              "cover_delta": 5,
+              "depth_delta": 2.7755575615628914e-17
+            },
+            "FBM": {
+              "n": 13,
+              "delta": 0.6923076923076923,
+              "log_delta": 0.11809735656371109,
+              "cover_delta": -0.7692307692307693,
+              "depth_delta": 0.030769230769230778
+            },
+            "LBM": {
+              "n": 4,
+              "delta": 2.25,
+              "log_delta": 0.2601471121379331,
+              "cover_delta": -1.25,
+              "depth_delta": 0
+            },
+            "SBM": {
+              "n": 19,
+              "delta": 0.47368421052631576,
+              "log_delta": 0.042493949229039825,
+              "cover_delta": 0.2631578947368421,
+              "depth_delta": -0.015789473684210548
+            },
+            "TBM": {
+              "n": 15,
+              "delta": 0.5333333333333333,
+              "log_delta": 0.06864129447874391,
+              "cover_delta": 0,
+              "depth_delta": 0.03333333333333334
+            }
+          },
+          "pairs_by_single_species": {
+            "TH_PA": 106,
+            "HA_PA": 47,
+            "SY_PA": 1
+          },
+          "positive_prefixes": 7,
+          "negative_prefixes": 1,
+          "conditional_prefix_bootstrap95": {
+            "delta": [
+              0.4100266775185386,
+              3.48125
+            ],
+            "log_delta": [
+              0.037986483115418586,
+              0.3148176015788686
+            ],
+            "cover_delta": [
+              -1.6971686657414753,
+              1.5625
+            ],
+            "depth_delta": [
+              -0.03343454790823211,
+              0.021864261168384885
+            ],
+            "single_y": [
+              7.394230769230769,
+              9.541879182492314
+            ],
+            "mixed_y": [
+              8.524038461538462,
+              12.093685567010308
+            ],
+            "single_cover": [
+              77.45833333333333,
+              96.126012145749
+            ],
+            "mixed_cover": [
+              76.51315789473684,
+              96.1510205802969
+            ],
+            "distance_km": [
+              4.528030758126491,
+              6.034849785851121
+            ]
+          },
+          "leave_prefix_out_delta_range": [
+            0.817503016065143,
+            1.9603601589222859
+          ]
+        },
+        "tight": {
+          "pairs": 47,
+          "prefixes": 6,
+          "pair_equal": {
+            "delta": 0.7872340425531915,
+            "log_delta": 0.0793611242097344,
+            "cover_delta": 0.2127659574468085,
+            "depth_delta": 0.019148936170212766,
+            "single_y": 9.170212765957446,
+            "mixed_y": 9.957446808510639,
+            "single_cover": 94.46808510638297,
+            "mixed_cover": 94.68085106382979,
+            "distance_km": 2.398457597596846
+          },
+          "prefix_equal": {
+            "delta": 0.19280303030303028,
+            "log_delta": 0.03275653457709418,
+            "cover_delta": 0.12121212121212122,
+            "depth_delta": 0.0038636363636363647,
+            "single_y": 8.58030303030303,
+            "mixed_y": 8.77310606060606,
+            "single_cover": 86.75757575757575,
+            "mixed_cover": 86.87878787878788,
+            "distance_km": 2.5991366288810656
+          },
+          "prefix_deltas": {
+            "CHM": {
+              "n": 22,
+              "delta": 0.18181818181818182,
+              "log_delta": 0.018373931743311256,
+              "cover_delta": 0.22727272727272727,
+              "depth_delta": 0.018181818181818177
+            },
+            "CKM": {
+              "n": 1,
+              "delta": -5,
+              "log_delta": -0.5389965007326871,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            },
+            "FBM": {
+              "n": 4,
+              "delta": -2,
+              "log_delta": -0.22391786116785495,
+              "cover_delta": 0,
+              "depth_delta": 0
+            },
+            "LBM": {
+              "n": 2,
+              "delta": 3.5,
+              "log_delta": 0.50580045583924,
+              "cover_delta": 0,
+              "depth_delta": 0.04999999999999999
+            },
+            "SBM": {
+              "n": 10,
+              "delta": 1.6,
+              "log_delta": 0.13328995949292466,
+              "cover_delta": 0.5,
+              "depth_delta": 0.02999999999999998
+            },
+            "TBM": {
+              "n": 8,
+              "delta": 2.875,
+              "log_delta": 0.3019892222876312,
+              "cover_delta": 0,
+              "depth_delta": 0.025000000000000022
+            }
+          },
+          "pairs_by_single_species": {
+            "TH_PA": 34,
+            "HA_PA": 12,
+            "SY_PA": 1
+          },
+          "positive_prefixes": 4,
+          "negative_prefixes": 2,
+          "conditional_prefix_bootstrap95": {
+            "delta": [
+              -2.3238636363636362,
+              2.421969696969697
+            ],
+            "log_delta": [
+              -0.2534240348891623,
+              0.29454054124832973
+            ],
+            "cover_delta": [
+              0,
+              0.2878787878787879
+            ],
+            "depth_delta": [
+              -0.040909090909090895,
+              0.03416666666666666
+            ],
+            "single_y": [
+              7.3,
+              9.95530303030303
+            ],
+            "mixed_y": [
+              6.716666666666666,
+              10.629166666666666
+            ],
+            "single_cover": [
+              63.42424242424243,
+              99.75
+            ],
+            "mixed_cover": [
+              63.54545454545454,
+              99.83333333333333
+            ],
+            "distance_km": [
+              2.280294130263428,
+              2.9600064804951214
+            ]
+          },
+          "leave_prefix_out_delta_range": [
+            -0.46863636363636363,
+            1.2313636363636362
+          ]
+        },
+        "broad": {
+          "pairs": 366,
+          "prefixes": 9,
+          "pair_equal": {
+            "delta": 0.6502732240437158,
+            "log_delta": 0.0604116689735942,
+            "cover_delta": -0.4453551912568306,
+            "depth_delta": 0.038524590163934426,
+            "single_y": 9.543715846994536,
+            "mixed_y": 10.193989071038251,
+            "single_cover": 88.73770491803279,
+            "mixed_cover": 88.29234972677595,
+            "distance_km": 9.21020865336358
+          },
+          "prefix_equal": {
+            "delta": 2.248048443700617,
+            "log_delta": 0.24160923449809538,
+            "cover_delta": -1.6402291619682923,
+            "depth_delta": -0.03880809663418359,
+            "single_y": 8.234060938408767,
+            "mixed_y": 10.482109382109382,
+            "single_cover": 87.39771194119021,
+            "mixed_cover": 85.7574827792219,
+            "distance_km": 8.23966532904216
+          },
+          "prefix_deltas": {
+            "APM": {
+              "n": 2,
+              "delta": 1.5,
+              "log_delta": 0.13118213223374542,
+              "cover_delta": -4,
+              "depth_delta": 0
+            },
+            "CHM": {
+              "n": 253,
+              "delta": 0.6521739130434783,
+              "log_delta": 0.05368559359552383,
+              "cover_delta": -0.37549407114624506,
+              "depth_delta": 0.0466403162055336
+            },
+            "CKM": {
+              "n": 6,
+              "delta": -0.16666666666666666,
+              "log_delta": -0.03314327952103313,
+              "cover_delta": 0,
+              "depth_delta": 0.033333333333333326
+            },
+            "EBM": {
+              "n": 3,
+              "delta": 5,
+              "log_delta": 0.3928849987805488,
+              "cover_delta": -6.666666666666667,
+              "depth_delta": -0.26666666666666666
+            },
+            "FBM": {
+              "n": 22,
+              "delta": 0.4090909090909091,
+              "log_delta": 0.09141799469289173,
+              "cover_delta": -0.9090909090909091,
+              "depth_delta": 0.013636363636363643
+            },
+            "LBM": {
+              "n": 5,
+              "delta": 1,
+              "log_delta": 0.12702466808871357,
+              "cover_delta": 3,
+              "depth_delta": -0.06
+            },
+            "SAM": {
+              "n": 1,
+              "delta": 11,
+              "log_delta": 1.3217558399823195,
+              "cover_delta": -5,
+              "depth_delta": -0.19999999999999996
+            },
+            "SBM": {
+              "n": 37,
+              "delta": 0.24324324324324326,
+              "log_delta": 0.02829350984005332,
+              "cover_delta": -1.2162162162162162,
+              "depth_delta": 0.03513513513513512
+            },
+            "TBM": {
+              "n": 37,
+              "delta": 0.5945945945945946,
+              "log_delta": 0.061381652790095435,
+              "cover_delta": 0.40540540540540543,
+              "depth_delta": 0.04864864864864863
+            }
+          },
+          "pairs_by_single_species": {
+            "TH_PA": 238,
+            "HA_PA": 123,
+            "SY_PA": 5
+          },
+          "positive_prefixes": 8,
+          "negative_prefixes": 1,
+          "conditional_prefix_bootstrap95": {
+            "delta": [
+              0.48567737698172486,
+              4.766157461809636
+            ],
+            "log_delta": [
+              0.05290870665077213,
+              0.53661339496881
+            ],
+            "cover_delta": [
+              -3.5472270689661993,
+              0.16958064784151736
+            ],
+            "depth_delta": [
+              -0.11751023751023751,
+              0.025819970167796247
+            ],
+            "single_y": [
+              6.532659932659933,
+              9.661124365472192
+            ],
+            "mixed_y": [
+              8.811029211029211,
+              12.279644644644643
+            ],
+            "single_cover": [
+              79.55286709634535,
+              93.95777200125026
+            ],
+            "mixed_cover": [
+              76.46428048601962,
+              93.31256740930654
+            ],
+            "distance_km": [
+              6.843161451607854,
+              10.068823392416975
+            ]
+          },
+          "leave_prefix_out_delta_range": [
+            1.1540544991631942,
+            2.5498878324965277
+          ]
+        },
+        "without_sediment": {
+          "pairs": 222,
+          "prefixes": 8,
+          "pair_equal": {
+            "delta": 0.8513513513513513,
+            "log_delta": 0.1014261664797665,
+            "cover_delta": -0.8243243243243243,
+            "depth_delta": 0.021621621621621626,
+            "single_y": 9.198198198198199,
+            "mixed_y": 10.04954954954955,
+            "single_cover": 91.99549549549549,
+            "mixed_cover": 91.17117117117117,
+            "distance_km": 5.246233659700652
+          },
+          "prefix_equal": {
+            "delta": 1.3655296696057564,
+            "log_delta": 0.14513139486290635,
+            "cover_delta": -0.7670088064109802,
+            "depth_delta": 0.0055847051499225454,
+            "single_y": 8.765361902590163,
+            "mixed_y": 10.130891572195921,
+            "single_cover": 90.22964354486095,
+            "mixed_cover": 89.46263473844996,
+            "distance_km": 4.993539040973087
+          },
+          "prefix_deltas": {
+            "APM": {
+              "n": 2,
+              "delta": 1.5,
+              "log_delta": 0.13118213223374542,
+              "cover_delta": -4,
+              "depth_delta": 0
+            },
+            "CHM": {
+              "n": 143,
+              "delta": 0.951048951048951,
+              "log_delta": 0.10652835297184739,
+              "cover_delta": -1.2587412587412588,
+              "depth_delta": 0.03146853146853147
+            },
+            "CKM": {
+              "n": 5,
+              "delta": -0.4,
+              "log_delta": -0.00563417539333928,
+              "cover_delta": 0,
+              "depth_delta": -0.039999999999999966
+            },
+            "EBM": {
+              "n": 3,
+              "delta": 5.333333333333333,
+              "log_delta": 0.4470579752798069,
+              "cover_delta": 0,
+              "depth_delta": 0.03333333333333335
+            },
+            "FBM": {
+              "n": 21,
+              "delta": 1.0952380952380953,
+              "log_delta": 0.16971730686615835,
+              "cover_delta": -0.9523809523809523,
+              "depth_delta": 0.02857142857142858
+            },
+            "LBM": {
+              "n": 4,
+              "delta": 2.25,
+              "log_delta": 0.2601471121379331,
+              "cover_delta": -1.25,
+              "depth_delta": 0
+            },
+            "SBM": {
+              "n": 23,
+              "delta": -0.043478260869565216,
+              "log_delta": 0.0049668632518178905,
+              "cover_delta": 1.0869565217391304,
+              "depth_delta": -0.008695652173913066
+            },
+            "TBM": {
+              "n": 21,
+              "delta": 0.23809523809523808,
+              "log_delta": 0.04708559155528112,
+              "cover_delta": 0.23809523809523808,
+              "depth_delta": 0
+            }
+          },
+          "pairs_by_single_species": {
+            "TH_PA": 155,
+            "HA_PA": 65,
+            "SY_PA": 2
+          },
+          "positive_prefixes": 6,
+          "negative_prefixes": 2,
+          "conditional_prefix_bootstrap95": {
+            "delta": [
+              0.356136978963066,
+              2.6676552614052613
+            ],
+            "log_delta": [
+              0.05666382638043201,
+              0.24922121813080933
+            ],
+            "cover_delta": [
+              -1.8631211180124223,
+              0.1312184192618975
+            ],
+            "depth_delta": [
+              -0.011428571428571415,
+              0.02080792396009782
+            ],
+            "single_y": [
+              7.494463869463869,
+              9.862920593898853
+            ],
+            "mixed_y": [
+              8.411809024309026,
+              12.175007352249194
+            ],
+            "single_cover": [
+              82.26473214285714,
+              96.52251552795032
+            ],
+            "mixed_cover": [
+              80.55641595723117,
+              96.22007521464043
+            ],
+            "distance_km": [
+              4.18182539349034,
+              5.75838951207323
+            ]
+          },
+          "leave_prefix_out_delta_range": [
+            0.7987005747875312,
+            1.6177481938351501
+          ]
+        },
+        "anchor_TH_PA": {
+          "pairs": 107,
+          "prefixes": 7,
+          "pair_equal": {
+            "delta": 1.5327102803738317,
+            "log_delta": 0.14946405977167515,
+            "cover_delta": -0.7757009345794392,
+            "depth_delta": 0.028971962616822427,
+            "single_y": 8.794392523364486,
+            "mixed_y": 10.327102803738319,
+            "single_cover": 95.07476635514018,
+            "mixed_cover": 94.29906542056075,
+            "distance_km": 5.2815535231855515
+          },
+          "prefix_equal": {
+            "delta": 2.391309880595595,
+            "log_delta": 0.22999029309868707,
+            "cover_delta": -0.1961609818752676,
+            "depth_delta": 0.00640859140859141,
+            "single_y": 8.421653346653347,
+            "mixed_y": 10.812963227248941,
+            "single_cover": 98.2857499643214,
+            "mixed_cover": 98.08958898244612,
+            "distance_km": 5.293998598877844
+          },
+          "prefix_deltas": {
+            "APM": {
+              "n": 1,
+              "delta": 3,
+              "log_delta": 0.26236426446749084,
+              "cover_delta": 2,
+              "depth_delta": 0
+            },
+            "CHM": {
+              "n": 70,
+              "delta": 1.4142857142857144,
+              "log_delta": 0.1366005681375954,
+              "cover_delta": -0.7857142857142857,
+              "depth_delta": 0.029999999999999995
+            },
+            "CKM": {
+              "n": 1,
+              "delta": 4,
+              "log_delta": 0.3677247801253172,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            },
+            "FBM": {
+              "n": 13,
+              "delta": 0.6923076923076923,
+              "log_delta": 0.11809735656371109,
+              "cover_delta": -0.7692307692307693,
+              "depth_delta": 0.030769230769230778
+            },
+            "LBM": {
+              "n": 3,
+              "delta": 3.6666666666666665,
+              "log_delta": 0.40763666844856233,
+              "cover_delta": 0,
+              "depth_delta": 0
+            },
+            "SBM": {
+              "n": 11,
+              "delta": 2.090909090909091,
+              "log_delta": 0.16742754302858806,
+              "cover_delta": -1.8181818181818181,
+              "depth_delta": 0.00909090909090906
+            },
+            "TBM": {
+              "n": 8,
+              "delta": 1.875,
+              "log_delta": 0.15008087091954436,
+              "cover_delta": 0,
+              "depth_delta": 0.07500000000000001
+            }
+          },
+          "pairs_by_single_species": {
+            "TH_PA": 107
+          },
+          "positive_prefixes": 7,
+          "negative_prefixes": 0,
+          "conditional_prefix_bootstrap95": {
+            "delta": [
+              1.570283288140431,
+              3.2150278293135437
+            ],
+            "log_delta": [
+              0.15368403214804105,
+              0.31372060041399485
+            ],
+            "cover_delta": [
+              -0.9637505351791066,
+              0.6373626373626374
+            ],
+            "depth_delta": [
+              -0.03417582417582417,
+              0.03902597402597402
+            ],
+            "single_y": [
+              7.533466533466533,
+              9.217857142857143
+            ],
+            "mixed_y": [
+              9.276057276057275,
+              12.194805194805195
+            ],
+            "single_cover": [
+              96.39203385899815,
+              99.56168831168831
+            ],
+            "mixed_cover": [
+              95.85343228200371,
+              99.6103896103896
+            ],
+            "distance_km": [
+              4.18637304854187,
+              6.552186058490294
+            ]
+          },
+          "leave_prefix_out_delta_range": [
+            2.1231948606948605,
+            2.6744769119769116
+          ]
+        },
+        "anchor_SY_PA": {
+          "pairs": 1,
+          "prefixes": 1,
+          "pair_equal": {
+            "delta": -5,
+            "log_delta": -0.5389965007326871,
+            "cover_delta": 0,
+            "depth_delta": -0.09999999999999998,
+            "single_y": 11,
+            "mixed_y": 6,
+            "single_cover": 30,
+            "mixed_cover": 30,
+            "distance_km": 3.3681304974814568
+          },
+          "prefix_equal": {
+            "delta": -5,
+            "log_delta": -0.5389965007326871,
+            "cover_delta": 0,
+            "depth_delta": -0.09999999999999998,
+            "single_y": 11,
+            "mixed_y": 6,
+            "single_cover": 30,
+            "mixed_cover": 30,
+            "distance_km": 3.3681304974814568
+          },
+          "prefix_deltas": {
+            "CKM": {
+              "n": 1,
+              "delta": -5,
+              "log_delta": -0.5389965007326871,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            }
+          },
+          "pairs_by_single_species": {
+            "SY_PA": 1
+          },
+          "positive_prefixes": 0,
+          "negative_prefixes": 1
+        },
+        "anchor_HA_PA": {
+          "pairs": 54,
+          "prefixes": 7,
+          "pair_equal": {
+            "delta": -0.7962962962962963,
+            "log_delta": -0.06479606172973733,
+            "cover_delta": 0.2777777777777778,
+            "depth_delta": 0.005555555555555559,
+            "single_y": 10.74074074074074,
+            "mixed_y": 9.944444444444445,
+            "single_cover": 87.4074074074074,
+            "mixed_cover": 87.68518518518519,
+            "distance_km": 4.849240948353571
+          },
+          "prefix_equal": {
+            "delta": -0.6919642857142857,
+            "log_delta": -0.10866582484953159,
+            "cover_delta": -0.9955357142857143,
+            "depth_delta": -0.007130102040816322,
+            "single_y": 9.24234693877551,
+            "mixed_y": 8.550382653061224,
+            "single_cover": 84.03571428571429,
+            "mixed_cover": 83.04017857142857,
+            "distance_km": 5.4177978915735645
+          },
+          "prefix_deltas": {
+            "APM": {
+              "n": 1,
+              "delta": 0,
+              "log_delta": 0,
+              "cover_delta": -10,
+              "depth_delta": 0
+            },
+            "CHM": {
+              "n": 32,
+              "delta": -0.84375,
+              "log_delta": -0.07158714925892193,
+              "cover_delta": -0.46875,
+              "depth_delta": 0.03437500000000001
+            },
+            "EBM": {
+              "n": 2,
+              "delta": 7.5,
+              "log_delta": 0.6420077559997361,
+              "cover_delta": 5,
+              "depth_delta": 2.7755575615628914e-17
+            },
+            "FBM": {
+              "n": 1,
+              "delta": -7,
+              "log_delta": -1.01160091167848,
+              "cover_delta": 0,
+              "depth_delta": 0
+            },
+            "LBM": {
+              "n": 1,
+              "delta": -2,
+              "log_delta": -0.18232155679395445,
+              "cover_delta": -5,
+              "depth_delta": 0
+            },
+            "SBM": {
+              "n": 10,
+              "delta": -1.5,
+              "log_delta": -0.11272640504721561,
+              "cover_delta": 3.5,
+              "depth_delta": -0.07
+            },
+            "TBM": {
+              "n": 7,
+              "delta": -1,
+              "log_delta": -0.02443250716788519,
+              "cover_delta": 0,
+              "depth_delta": -0.014285714285714282
+            }
+          },
+          "pairs_by_single_species": {
+            "HA_PA": 54
+          },
+          "positive_prefixes": 1,
+          "negative_prefixes": 5,
+          "conditional_prefix_bootstrap95": {
+            "delta": [
+              -3.4776785714285716,
+              2.59375
+            ],
+            "log_delta": [
+              -0.47330627832231453,
+              0.22517789859672577
+            ],
+            "cover_delta": [
+              -4.566964285714286,
+              2.2142857142857144
+            ],
+            "depth_delta": [
+              -0.03204081632653061,
+              0.01269132653061225
+            ],
+            "single_y": [
+              7,
+              10.849489795918368
+            ],
+            "mixed_y": [
+              5.714285714285714,
+              11.386479591836734
+            ],
+            "single_cover": [
+              66.35714285714286,
+              95.71428571428571
+            ],
+            "mixed_cover": [
+              62.611607142857146,
+              96.46875
+            ],
+            "distance_km": [
+              4.395364967771102,
+              6.399513919955945
+            ]
+          },
+          "leave_prefix_out_delta_range": [
+            -2.0572916666666665,
+            0.359375
+          ]
+        }
+      },
+      "held_group_cv": {
+        "prefix": {
+          "status": "EXECUTED",
+          "n": 4277,
+          "folds": {
+            "APM": {
+              "n": 557,
+              "mean_y": 7.998204667863555,
+              "mse": {
+                "cover_environment": 22.95805711170197,
+                "plus_named_species_count": 23.661457062037147,
+                "plus_species_identity": 22.688028374375225
+              },
+              "poisson_deviance": {
+                "cover_environment": 2.839020741668832,
+                "plus_named_species_count": 2.954683478965189,
+                "plus_species_identity": 2.812121786796391
+              }
+            },
+            "CHM": {
+              "n": 1801,
+              "mean_y": 9.389783453636868,
+              "mse": {
+                "cover_environment": 14.163852943484127,
+                "plus_named_species_count": 14.04242798929484,
+                "plus_species_identity": 14.096939059743423
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.5815366094571772,
+                "plus_named_species_count": 1.5692252057642246,
+                "plus_species_identity": 1.5811606282561708
+              }
+            },
+            "CKM": {
+              "n": 304,
+              "mean_y": 6.940789473684211,
+              "mse": {
+                "cover_environment": 12.817917117427415,
+                "plus_named_species_count": 12.662929617155948,
+                "plus_species_identity": 12.628526722838307
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.6904225102796968,
+                "plus_named_species_count": 1.6747895379300797,
+                "plus_species_identity": 1.68762466490537
+              }
+            },
+            "EBM": {
+              "n": 71,
+              "mean_y": 11.690140845070422,
+              "mse": {
+                "cover_environment": 23.30409501732166,
+                "plus_named_species_count": 22.73109820606692,
+                "plus_species_identity": 23.046305015747237
+              },
+              "poisson_deviance": {
+                "cover_environment": 2.030635003218341,
+                "plus_named_species_count": 1.9829630951218333,
+                "plus_species_identity": 2.0335710100893856
+              }
+            },
+            "FBM": {
+              "n": 303,
+              "mean_y": 6.217821782178218,
+              "mse": {
+                "cover_environment": 28.14661446506475,
+                "plus_named_species_count": 28.003999639671033,
+                "plus_species_identity": 22.251976656743583
+              },
+              "poisson_deviance": {
+                "cover_environment": 3.3484311774143234,
+                "plus_named_species_count": 3.3444836221063796,
+                "plus_species_identity": 2.8141393759770295
+              }
+            },
+            "SBM": {
+              "n": 304,
+              "mean_y": 9.914473684210526,
+              "mse": {
+                "cover_environment": 13.644742942857757,
+                "plus_named_species_count": 13.507273766540393,
+                "plus_species_identity": 13.811120088520687
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.4388379464251724,
+                "plus_named_species_count": 1.4253158672173674,
+                "plus_species_identity": 1.4722021154684797
+              }
+            },
+            "SJM": {
+              "n": 31,
+              "mean_y": 4.870967741935484,
+              "mse": {
+                "cover_environment": 15.068057033145632,
+                "plus_named_species_count": 15.954943741647641,
+                "plus_species_identity": 13.173639459945143
+              },
+              "poisson_deviance": {
+                "cover_environment": 2.38552859323893,
+                "plus_named_species_count": 2.4939937935802097,
+                "plus_species_identity": 2.16237884787619
+              }
+            },
+            "TBM": {
+              "n": 906,
+              "mean_y": 8.419426048565121,
+              "mse": {
+                "cover_environment": 14.973147176083481,
+                "plus_named_species_count": 14.890220648144798,
+                "plus_species_identity": 14.429810446587425
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.811901287340623,
+                "plus_named_species_count": 1.8071546961410192,
+                "plus_species_identity": 1.7510225054715634
+              }
+            }
+          },
+          "equal_fold_mse": {
+            "cover_environment": 18.13456047588585,
+            "plus_named_species_count": 18.18179383381984,
+            "plus_species_identity": 17.015793228062627
+          },
+          "equal_fold_deviance": {
+            "cover_environment": 2.140789233630387,
+            "plus_named_species_count": 2.1565761621032875,
+            "plus_species_identity": 2.0392776168550726
+          },
+          "mse_gain": {
+            "cover_environment": 0,
+            "plus_named_species_count": -0.0026046045062297907,
+            "plus_species_identity": 0.06169254828706128
+          },
+          "deviance_gain": {
+            "cover_environment": 0,
+            "plus_named_species_count": -0.007374349714067252,
+            "plus_species_identity": 0.047417847203561014
+          }
+        },
+        "year": {
+          "status": "EXECUTED",
+          "n": 4341,
+          "folds": {
+            "0": {
+              "n": 767,
+              "mean_y": 9.508474576271187,
+              "mse": {
+                "cover_environment": 15.422081145237952,
+                "plus_named_species_count": 15.603971578685348,
+                "plus_species_identity": 15.50409434279201
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.6309641474542025,
+                "plus_named_species_count": 1.6502608010012592,
+                "plus_species_identity": 1.6381075565258647
+              }
+            },
+            "1": {
+              "n": 960,
+              "mean_y": 8.563541666666667,
+              "mse": {
+                "cover_environment": 13.485365915974965,
+                "plus_named_species_count": 13.72114601724203,
+                "plus_species_identity": 13.332675196481599
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.5781452995282697,
+                "plus_named_species_count": 1.5952663569508008,
+                "plus_species_identity": 1.5605182110049474
+              }
+            },
+            "2": {
+              "n": 1346,
+              "mean_y": 8.087667161961367,
+              "mse": {
+                "cover_environment": 11.306188570204544,
+                "plus_named_species_count": 11.215555767055157,
+                "plus_species_identity": 11.195457842762545
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.4443821560718169,
+                "plus_named_species_count": 1.4372014543526053,
+                "plus_species_identity": 1.4346471137698118
+              }
+            },
+            "3": {
+              "n": 1008,
+              "mean_y": 8.870039682539682,
+              "mse": {
+                "cover_environment": 11.161427988914225,
+                "plus_named_species_count": 11.116379193220801,
+                "plus_species_identity": 11.121243961119056
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.3221400701169872,
+                "plus_named_species_count": 1.311743227683792,
+                "plus_species_identity": 1.3116297235502943
+              }
+            },
+            "4": {
+              "n": 260,
+              "mean_y": 8.546153846153846,
+              "mse": {
+                "cover_environment": 13.607729735616235,
+                "plus_named_species_count": 13.5671413609859,
+                "plus_species_identity": 12.814575362090377
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.6274951500572272,
+                "plus_named_species_count": 1.6140683315221083,
+                "plus_species_identity": 1.5425305045424837
+              }
+            }
+          },
+          "equal_fold_mse": {
+            "cover_environment": 12.996558671189584,
+            "plus_named_species_count": 13.044838783437848,
+            "plus_species_identity": 12.793609341049116
+          },
+          "equal_fold_deviance": {
+            "cover_environment": 1.5206253646457006,
+            "plus_named_species_count": 1.521708034302113,
+            "plus_species_identity": 1.4974866218786802
+          },
+          "mse_gain": {
+            "cover_environment": 0,
+            "plus_named_species_count": -0.003714838171376078,
+            "plus_species_identity": 0.01561562066351918
+          },
+          "deviance_gain": {
+            "cover_environment": 0,
+            "plus_named_species_count": -0.0007119897389482599,
+            "plus_species_identity": 0.015216596608864097
+          }
+        }
+      }
+    },
+    "trawl": {
+      "source_rows": 2896,
+      "valid_focal_occupied": 779,
+      "gear_labels": {
+        "OtterTrawl": 779
+      },
+      "prefixes": {
+        "ANM": 1,
+        "APM": 119,
+        "BBM": 287,
+        "CHM": 198,
+        "CKM": 5,
+        "EBM": 1,
+        "FBM": 13,
+        "HIM": 31,
+        "SAM": 42,
+        "SBM": 3,
+        "TBM": 79
+      },
+      "year_range": [
+        2002,
+        2017
+      ],
+      "qc": {
+        "identical_analysis_field_duplicate": 0,
+        "presence_cover_mismatch": 0,
+        "named_species_without_seagrass_flag": 0,
+        "outside_focal_occupied_panel": 2117
+      },
+      "plant_join_audit": {
+        "shared_reference": 2632,
+        "unique_joined": 2632,
+        "ambiguous_plant_reference": 0,
+        "field_disagreements": {
+          "Latitude": 251,
+          "Longitude": 229
+        },
+        "note": "Different independently thinned source model subsets; no inferred missing plants or fauna."
+      },
+      "composition_descriptive": {
+        "(0, 0, 1)": {
+          "n": 113,
+          "mean_richness": 14.336283185840708,
+          "mean_cover": 64.20353982300885
+        },
+        "(0, 1, 0)": {
+          "n": 112,
+          "mean_richness": 14.883928571428571,
+          "mean_cover": 81.77678571428571
+        },
+        "(0, 1, 1)": {
+          "n": 14,
+          "mean_richness": 12.428571428571429,
+          "mean_cover": 81.07142857142857
+        },
+        "(1, 0, 0)": {
+          "n": 247,
+          "mean_richness": 14.931174089068826,
+          "mean_cover": 90.23886639676114
+        },
+        "(1, 0, 1)": {
+          "n": 22,
+          "mean_richness": 15.545454545454545,
+          "mean_cover": 82.5
+        },
+        "(1, 1, 0)": {
+          "n": 270,
+          "mean_richness": 14.559259259259258,
+          "mean_cover": 93.84444444444445
+        },
+        "(1, 1, 1)": {
+          "n": 1,
+          "mean_richness": 12,
+          "mean_cover": 100
+        }
+      },
+      "matched": {
+        "primary": {
+          "pairs": 25,
+          "prefixes": 4,
+          "pair_equal": {
+            "delta": 2.56,
+            "log_delta": 0.16146690439801817,
+            "cover_delta": 1.32,
+            "depth_delta": -0.02400000000000001,
+            "single_y": 12.68,
+            "mixed_y": 15.24,
+            "single_cover": 96.28,
+            "mixed_cover": 97.6,
+            "distance_km": 4.24344143932999
+          },
+          "prefix_equal": {
+            "delta": 2.0845238095238097,
+            "log_delta": 0.1381183153852792,
+            "cover_delta": 2.9785714285714286,
+            "depth_delta": -0.012142857142857124,
+            "single_y": 14.902380952380952,
+            "mixed_y": 16.98690476190476,
+            "single_cover": 91.06904761904762,
+            "mixed_cover": 94.04761904761905,
+            "distance_km": 5.383422842197406
+          },
+          "prefix_deltas": {
+            "BBM": {
+              "n": 15,
+              "delta": 1.2666666666666666,
+              "log_delta": 0.10187551156061886,
+              "cover_delta": 1.2,
+              "depth_delta": -0.020000000000000025
+            },
+            "CHM": {
+              "n": 7,
+              "delta": 5.571428571428571,
+              "log_delta": 0.29351649884100317,
+              "cover_delta": 0.7142857142857143,
+              "depth_delta": -0.02857142857142858
+            },
+            "HIM": {
+              "n": 1,
+              "delta": -3,
+              "log_delta": -0.13976194237515882,
+              "cover_delta": 10,
+              "depth_delta": 0.10000000000000009
+            },
+            "TBM": {
+              "n": 2,
+              "delta": 4.5,
+              "log_delta": 0.2968431935146536,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            }
+          },
+          "pairs_by_single_species": {
+            "SY_PA": 9,
+            "TH_PA": 16
+          },
+          "positive_prefixes": 3,
+          "negative_prefixes": 1,
+          "leave_prefix_out_delta_range": [
+            0.9222222222222225,
+            3.7793650793650797
+          ]
+        },
+        "tight": {
+          "pairs": 16,
+          "prefixes": 3,
+          "pair_equal": {
+            "delta": 2.0625,
+            "log_delta": 0.1310667583537342,
+            "cover_delta": -0.125,
+            "depth_delta": -0.06250000000000003,
+            "single_y": 12.3125,
+            "mixed_y": 14.375,
+            "single_cover": 99.1875,
+            "mixed_cover": 99.0625,
+            "distance_km": 2.9095031122116097
+          },
+          "prefix_equal": {
+            "delta": 3.5277777777777772,
+            "log_delta": 0.21975170636181887,
+            "cover_delta": -0.47222222222222227,
+            "depth_delta": -0.10555555555555556,
+            "single_y": 12.472222222222223,
+            "mixed_y": 16,
+            "single_cover": 98.80555555555556,
+            "mixed_cover": 98.33333333333333,
+            "distance_km": 3.4525851575814492
+          },
+          "prefix_deltas": {
+            "BBM": {
+              "n": 12,
+              "delta": 1.25,
+              "log_delta": 0.08557195303029252,
+              "cover_delta": 0.25,
+              "depth_delta": -0.05000000000000004
+            },
+            "CHM": {
+              "n": 3,
+              "delta": 4.333333333333333,
+              "log_delta": 0.2482607656205363,
+              "cover_delta": -1.6666666666666667,
+              "depth_delta": -0.06666666666666665
+            },
+            "TBM": {
+              "n": 1,
+              "delta": 5,
+              "log_delta": 0.3254224004346278,
+              "cover_delta": 0,
+              "depth_delta": -0.19999999999999996
+            }
+          },
+          "pairs_by_single_species": {
+            "SY_PA": 6,
+            "TH_PA": 10
+          },
+          "positive_prefixes": 3,
+          "negative_prefixes": 0,
+          "leave_prefix_out_delta_range": [
+            2.791666666666666,
+            4.666666666666666
+          ]
+        },
+        "broad": {
+          "pairs": 54,
+          "prefixes": 4,
+          "pair_equal": {
+            "delta": 0.8703703703703703,
+            "log_delta": 0.07729838404056386,
+            "cover_delta": -0.5370370370370371,
+            "depth_delta": 0.0037037037037036865,
+            "single_y": 14.666666666666666,
+            "mixed_y": 15.537037037037036,
+            "single_cover": 96.37037037037037,
+            "mixed_cover": 95.83333333333333,
+            "distance_km": 7.427630605158555
+          },
+          "prefix_equal": {
+            "delta": 0.27,
+            "log_delta": 0.08239337026064206,
+            "cover_delta": 2.19219696969697,
+            "depth_delta": -0.03615909090909089,
+            "single_y": 15.414090909090909,
+            "mixed_y": 15.684090909090909,
+            "single_cover": 93.38886363636364,
+            "mixed_cover": 95.5810606060606,
+            "distance_km": 8.149161308095199
+          },
+          "prefix_deltas": {
+            "BBM": {
+              "n": 25,
+              "delta": 0.08,
+              "log_delta": 0.007585017514482892,
+              "cover_delta": -0.36,
+              "depth_delta": 0.04399999999999998
+            },
+            "CHM": {
+              "n": 22,
+              "delta": 2,
+              "log_delta": 0.13391432236534648,
+              "cover_delta": -2.9545454545454546,
+              "depth_delta": -0.013636363636363663
+            },
+            "HIM": {
+              "n": 3,
+              "delta": -5,
+              "log_delta": -0.2860756436397979,
+              "cover_delta": 3.3333333333333335,
+              "depth_delta": -0.09999999999999994
+            },
+            "TBM": {
+              "n": 4,
+              "delta": 4,
+              "log_delta": 0.4741497848025368,
+              "cover_delta": 8.75,
+              "depth_delta": -0.07499999999999996
+            }
+          },
+          "pairs_by_single_species": {
+            "SY_PA": 16,
+            "TH_PA": 37,
+            "HA_PA": 1
+          },
+          "positive_prefixes": 3,
+          "negative_prefixes": 1,
+          "leave_prefix_out_delta_range": [
+            -0.9733333333333333,
+            2.026666666666667
+          ]
+        },
+        "without_sediment": {
+          "pairs": 32,
+          "prefixes": 4,
+          "pair_equal": {
+            "delta": 1.875,
+            "log_delta": 0.1215102416715638,
+            "cover_delta": 1.03125,
+            "depth_delta": -0.02187500000000001,
+            "single_y": 13.03125,
+            "mixed_y": 14.90625,
+            "single_cover": 95.84375,
+            "mixed_cover": 96.875,
+            "distance_km": 4.236530968820112
+          },
+          "prefix_equal": {
+            "delta": 1.9480994152046782,
+            "log_delta": 0.12670239999348537,
+            "cover_delta": 1.6257309941520468,
+            "depth_delta": -0.023318713450292388,
+            "single_y": 14.180555555555555,
+            "mixed_y": 16.128654970760234,
+            "single_cover": 94.01754385964912,
+            "mixed_cover": 95.64327485380117,
+            "distance_km": 4.640994994018382
+          },
+          "prefix_deltas": {
+            "BBM": {
+              "n": 19,
+              "delta": 0.7368421052631579,
+              "log_delta": 0.06898920660325895,
+              "cover_delta": 0.9473684210526315,
+              "depth_delta": -0.021052631578947382
+            },
+            "CHM": {
+              "n": 9,
+              "delta": 4.555555555555555,
+              "log_delta": 0.24312743161239384,
+              "cover_delta": 0.5555555555555556,
+              "depth_delta": -0.02222222222222224
+            },
+            "HIM": {
+              "n": 2,
+              "delta": -2,
+              "log_delta": -0.10215023175636495,
+              "cover_delta": 5,
+              "depth_delta": 0.050000000000000044
+            },
+            "TBM": {
+              "n": 2,
+              "delta": 4.5,
+              "log_delta": 0.2968431935146536,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            }
+          },
+          "pairs_by_single_species": {
+            "SY_PA": 12,
+            "TH_PA": 20
+          },
+          "positive_prefixes": 3,
+          "negative_prefixes": 1,
+          "leave_prefix_out_delta_range": [
+            1.0789473684210524,
+            3.2641325536062378
+          ]
+        },
+        "anchor_TH_PA": {
+          "pairs": 17,
+          "prefixes": 4,
+          "pair_equal": {
+            "delta": 2.8823529411764706,
+            "log_delta": 0.20216557488212675,
+            "cover_delta": 1.0588235294117647,
+            "depth_delta": 0.017647058823529408,
+            "single_y": 13.117647058823529,
+            "mixed_y": 16,
+            "single_cover": 96.29411764705883,
+            "mixed_cover": 97.3529411764706,
+            "distance_km": 5.019294564469615
+          },
+          "prefix_equal": {
+            "delta": 2.0805555555555557,
+            "log_delta": 0.1503811611899303,
+            "cover_delta": 2.7222222222222223,
+            "depth_delta": 0.017777777777777795,
+            "single_y": 14.994444444444444,
+            "mixed_y": 17.075,
+            "single_cover": 91.58333333333333,
+            "mixed_cover": 94.30555555555556,
+            "distance_km": 5.761916946549188
+          },
+          "prefix_deltas": {
+            "BBM": {
+              "n": 9,
+              "delta": 2.2222222222222223,
+              "log_delta": 0.19016834006021857,
+              "cover_delta": 0.8888888888888888,
+              "depth_delta": 0.011111111111111108
+            },
+            "CHM": {
+              "n": 5,
+              "delta": 4.6,
+              "log_delta": 0.2542750535600079,
+              "cover_delta": 0,
+              "depth_delta": 0.05999999999999996
+            },
+            "HIM": {
+              "n": 1,
+              "delta": -3,
+              "log_delta": -0.13976194237515882,
+              "cover_delta": 10,
+              "depth_delta": 0.10000000000000009
+            },
+            "TBM": {
+              "n": 2,
+              "delta": 4.5,
+              "log_delta": 0.2968431935146536,
+              "cover_delta": 0,
+              "depth_delta": -0.09999999999999998
+            }
+          },
+          "pairs_by_single_species": {
+            "TH_PA": 17
+          },
+          "positive_prefixes": 3,
+          "negative_prefixes": 1,
+          "leave_prefix_out_delta_range": [
+            1.2407407407407411,
+            3.774074074074074
+          ]
+        },
+        "anchor_SY_PA": {
+          "pairs": 9,
+          "prefixes": 2,
+          "pair_equal": {
+            "delta": 1.4444444444444444,
+            "log_delta": 0.05738624755724975,
+            "cover_delta": 1.6666666666666667,
+            "depth_delta": -0.08888888888888893,
+            "single_y": 13.11111111111111,
+            "mixed_y": 14.555555555555555,
+            "single_cover": 96.66666666666667,
+            "mixed_cover": 98.33333333333333,
+            "distance_km": 3.0816289365127156
+          },
+          "prefix_equal": {
+            "delta": 2.25,
+            "log_delta": 0.10136123693026497,
+            "cover_delta": 1.6666666666666667,
+            "depth_delta": -0.10000000000000003,
+            "single_y": 14.166666666666666,
+            "mixed_y": 16.416666666666668,
+            "single_cover": 95.83333333333333,
+            "mixed_cover": 97.5,
+            "distance_km": 3.343354013759811
+          },
+          "prefix_deltas": {
+            "BBM": {
+              "n": 6,
+              "delta": -0.16666666666666666,
+              "log_delta": -0.030563731188780714,
+              "cover_delta": 1.6666666666666667,
+              "depth_delta": -0.06666666666666672
+            },
+            "CHM": {
+              "n": 3,
+              "delta": 4.666666666666667,
+              "log_delta": 0.23328620504931066,
+              "cover_delta": 1.6666666666666667,
+              "depth_delta": -0.13333333333333333
+            }
+          },
+          "pairs_by_single_species": {
+            "SY_PA": 9
+          },
+          "positive_prefixes": 1,
+          "negative_prefixes": 1,
+          "leave_prefix_out_delta_range": [
+            -0.16666666666666696,
+            4.666666666666667
+          ]
+        },
+        "anchor_HA_PA": {
+          "pairs": 0,
+          "prefixes": 0
+        }
+      },
+      "held_group_cv": {
+        "prefix": {
+          "status": "EXECUTED",
+          "n": 756,
+          "folds": {
+            "APM": {
+              "n": 119,
+              "mean_y": 15.411764705882353,
+              "mse": {
+                "cover_environment": 26.40420242629362,
+                "plus_named_species_count": 26.346682863801476,
+                "plus_species_identity": 31.008867798838263
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.8450739270792902,
+                "plus_named_species_count": 1.8536829438029905,
+                "plus_species_identity": 2.1881525267150295
+              }
+            },
+            "BBM": {
+              "n": 287,
+              "mean_y": 13.787456445993032,
+              "mse": {
+                "cover_environment": 36.68666922166515,
+                "plus_named_species_count": 29.796179235851984,
+                "plus_species_identity": 36.81471370269619
+              },
+              "poisson_deviance": {
+                "cover_environment": 2.5098715421294466,
+                "plus_named_species_count": 2.125313308821217,
+                "plus_species_identity": 2.522571502764554
+              }
+            },
+            "CHM": {
+              "n": 198,
+              "mean_y": 15.752525252525253,
+              "mse": {
+                "cover_environment": 24.53755500321239,
+                "plus_named_species_count": 24.380016742585305,
+                "plus_species_identity": 24.40235048101651
+              },
+              "poisson_deviance": {
+                "cover_environment": 1.620227852353611,
+                "plus_named_species_count": 1.613107212934724,
+                "plus_species_identity": 1.6130914669442535
+              }
+            },
+            "HIM": {
+              "n": 31,
+              "mean_y": 17.258064516129032,
+              "mse": {
+                "cover_environment": 35.03247475643864,
+                "plus_named_species_count": 39.142066640193576,
+                "plus_species_identity": 38.66556252774915
+              },
+              "poisson_deviance": {
+                "cover_environment": 2.365016296808563,
+                "plus_named_species_count": 2.65117025875123,
+                "plus_species_identity": 2.640947996089767
+              }
+            },
+            "SAM": {
+              "n": 42,
+              "mean_y": 13.404761904761905,
+              "mse": {
+                "cover_environment": 40.59464878564718,
+                "plus_named_species_count": 38.136477469094004,
+                "plus_species_identity": 42.23277452930082
+              },
+              "poisson_deviance": {
+                "cover_environment": 3.1298974709742655,
+                "plus_named_species_count": 2.9567326449977798,
+                "plus_species_identity": 3.199130871004153
+              }
+            },
+            "TBM": {
+              "n": 79,
+              "mean_y": 15.012658227848101,
+              "mse": {
+                "cover_environment": 29.86716647327683,
+                "plus_named_species_count": 27.28693600797817,
+                "plus_species_identity": 28.70775486894238
+              },
+              "poisson_deviance": {
+                "cover_environment": 2.0570717606927387,
+                "plus_named_species_count": 1.8767628611811789,
+                "plus_species_identity": 1.9663041081994426
+              }
+            }
+          },
+          "equal_fold_mse": {
+            "cover_environment": 32.1871194444223,
+            "plus_named_species_count": 30.84805982658408,
+            "plus_species_identity": 33.63867065142389
+          },
+          "equal_fold_deviance": {
+            "cover_environment": 2.254526475006319,
+            "plus_named_species_count": 2.1794615384148535,
+            "plus_species_identity": 2.3550330786195333
+          },
+          "mse_gain": {
+            "cover_environment": 0,
+            "plus_named_species_count": 0.041602344072770525,
+            "plus_species_identity": -0.04509726971709882
+          },
+          "deviance_gain": {
+            "cover_environment": 0,
+            "plus_named_species_count": 0.03329521184321205,
+            "plus_species_identity": -0.04457991721429333
+          }
+        },
+        "year": {
+          "status": "INSUFFICIENT_GROUPS",
+          "n": 766,
+          "folds": 3
+        }
+      }
+    }
+  },
+  "limits": [
+    "Large regional FWC survey observations, not global data, not a pollination/grazing/seed-fate study. Hill0_raw is detected fish plus invertebrate taxon richness per net survey. Plant flags for three dominant taxa only, mixed means >=2 of three recorded, not full plant richness or true monoculture. No interaction of individual animal with a named plant inferred.",
+    "Author data are analysis-ready spatially thinned subsets, not all original FWC catches. Use original co-sampled plant fields in fauna tables; exact ID plant-table audit only, no reconstructed observations. Gear types analyzed separately; actual depth variable retained rather than impose nominal bin boundaries.",
+    "Matched contemporaneous samples with same survey-ID prefix, month/year, sediment flags, shared named taxon and cover/depth/distance calipers. Prefix is source code, not independently verified geographic estuary. Each sample used once per contrast; anchor-specific panels overlap and are not independent. No randomization, habitat confounding and detectability remain.",
+    "Equal prefix mean and conditional prefix bootstrap are exploratory; few regional units, not nationwide probability sample or causal mixture effect. Held-prefix/year fixed models compare same occupied support; predictive information is not mechanism. No new p-value or meta-analysis.",
+    "Prior McHenry et al. DOI 10.1111/ddi.13379 established positive effects of cover/presence and spatial heterogeneity. Here conditional mixed/one-named-species contrasts and identity versus count on matched cover are new calculations, not claimed first biodiversity enhancement discovery."
+  ]
+}
