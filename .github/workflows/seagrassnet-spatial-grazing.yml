@@ -1,0 +1,30 @@
+name: SeagrassNet fixed-count spatial grazing pattern
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/271_seagrassnet_spatial_grazing.py','.github/workflows/seagrassnet-spatial-grazing.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - name: Verify full original quadrat ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15452768060/zip -o source.zip
+          echo 'c85175d323cecc371328e930a3c84cb4abe1c0f78a4b839aaea97bfdc43a0ed6  source.zip' | sha256sum -c -
+      - run: python analysis/271_seagrassnet_spatial_grazing.py source.zip spatial.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seagrassnet-spatial-grazing
+          path: spatial.json
+          retention-days: 30
