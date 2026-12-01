@@ -1,0 +1,288 @@
+{
+  "source": "s3://aodn-cloud-optimised/aggregated_seagrass_nonqc.parquet/",
+  "audit": {
+    "raw_rows": 3286273,
+    "source_datasets": 43,
+    "source_names": {
+      "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": 1139418,
+      "NSW Estuarine Macrophytes 2023": 717685,
+      "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": 626724,
+      "South Australia State Marine Benthic Habitats (DEWNR)": 219720,
+      "Changes in seagrass coverage in Cockburn Sound, Western Australia between 1967 and 1999": 145280,
+      "Satellite Mapping of Bathymetry and Habitats of Ashmore Reef and Cartier Island Marine Parks": 87850,
+      "Habitat Map for Lizard Island reef, Australia derived from a photo-transect survey field data collected in December 2011 and September/October 2012\n\n": 74689,
+      "Victorian Statewide Marine Habitat Map 2023": 59722,
+      "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": 44840,
+      "Habitat map of seagrass cover derived from a supervised moderate-spatial-resolution multi-spectral satellite image, integrated with manual delineation and coincident field data, Moreton Bay, 2011": 40558,
+      "Habitat map of seagrass cover derived from a supervised moderate-spatial-resolution multi-spectral satellite image, integrated with manual delineation and coincident field data, Moreton Bay, 2004": 27216,
+      "Benthic habitats of Marra Sea Country - Gulf of Carpentaria - 2021 (JCU, Mabunji, CDU)": 27193,
+      "Jurien Bay benthic habitat mapping": 14476,
+      "Subtidal benthic habitats of Yanyuwa Sea Country, Barni-Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia": 9819,
+      "Estuarine Habitats of South Australia": 8438,
+      "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": 6295,
+      "Torres Strait seagrass mapping consolidation 2002-2014": 4275,
+      "Seagrass meadows of Arnhem Land, Kakadu and Gulf of Carpentaria": 2835,
+      "Oyster Harbour Seagrass Survey - Cover (DWER-109)": 2400,
+      "Seagrass cover map for the optically complex waters of Moreton Bay, Queensland": 2067,
+      "Seagrass baseline survey for Orman Reef, Torres Strait, 2017 (TropWATER, JCU)": 2007,
+      "Dungeness Reef Seagrass Survey, Torres Strait, February 2021 (TropWATER, James Cook University)": 1833,
+      "Leschenault Estuary Seagrass Survey - Cover (DWER-105)": 1768,
+      "Seagrass meadows of Hervey Bay and the Great Sandy Strait, Queensland, derived from field surveys conducted 6-14 December, 1998": 1752,
+      "Wilson Inlet Seagrass Survey - Cover (DWER-114)": 1733,
+      "Seagrass meadow extents derived from field to spaceborne earth observation at Green Island (Wunyami), a reef habitat in the Cairns section of the Great Barrier Reef, November 2020": 1530,
+      "Princess Royal Harbour Seagrass Survey - Cover (DWER-131)": 1330,
+      "Mapping of subtidal temperate seagrass beds in Tayaritja (Furneaux group of islands), north-eastern Tasmania (NESP MaC 3.6)": 1315,
+      "Very High Resolution Seafloor Classification and Satellite Derived Bathymetry of Swanbourne, Australia (IMSA)": 1237,
+      "Orman Reef Seagrass Survey, Torres Strait, September 2019 (TropWATER, James Cook University)": 1141,
+      "Dungeness Reef Seagrass Survey, Torres Strait, February 2019 (TropWATER, James Cook University)": 1140,
+      "Very High Resolution Seafloor Classification and Satellite Derived Bathymetry of Lancelin, Australia (IMSA)": 1134,
+      "Hardy Inlet Seagrass Survey - Cover (DWER-112)": 1124,
+      "Dungeness Reef Seagrass Survey, Torres Strait,2016": 1113,
+      "Mapping of selected areas of Cockburn Sound, Western Australia": 960,
+      "Dungeness Reef Seagrass Survey, Torres Strait, 2017 (Site-Surveys)": 910,
+      "Orman Reef Seagrass Survey, Torres Strait, November 2018 (TropWATER, JCU)": 882,
+      "Bindjareb Djilba (Peel Harvey) Seagrass Survey - Cover (DWER-128)": 539,
+      "Seagrass and associated benthic community data derived from field surveys at Low Isles, Great Barrier Reef 1997": 515,
+      "Seagrass meadow extents derived from field to spaceborne earth observation at Yule Point, Great Barrier Reef, October 2017 to July 2020": 488,
+      "Eastern Torres Strait Seagrass Survey, Torres Strait, 2020 ": 162,
+      "Dungeness Reef Seagrass Survey, Torres Strait, 2017 (Community Type)": 88,
+      "Seagrass meadows extents derived from field to spaceborne earth observation at Midge Point, Great Barrier Reef, September/October 2017": 72
+    },
+    "ranks": {
+      "Species": 2027699,
+      "Genus": 642493,
+      "Phylum (Division)": 616081
+    },
+    "statuses": {
+      "absent": 2862901,
+      "present": 423372
+    },
+    "taxonomic_status": {
+      "accepted": 3092802,
+      "unaccepted": 193471
+    },
+    "geometry": {
+      "POINT": 1863283,
+      "POLYGON": 1389443,
+      "GEOMETRYCOLLECTION": 15439,
+      "MULTIPOLYGON": 10051,
+      "LINESTRING": 6655,
+      "MULTILINESTRING": 1402
+    },
+    "point_rows": 1863283,
+    "accepted_species_point_explicit_rows": 1587140,
+    "eligible_calendar_rows": 1558420,
+    "point_coordinate_agreement_rows": 1558420,
+    "source_id_date_coordinate_conflict_rows": 0,
+    "species_names": [
+      {
+        "taxon": 145713,
+        "scientificName": "Halophila decipiens"
+      },
+      {
+        "taxon": 208921,
+        "scientificName": "Cymodocea rotundata"
+      },
+      {
+        "taxon": 208924,
+        "scientificName": "Halodule uninervis"
+      },
+      {
+        "taxon": 208930,
+        "scientificName": "Halophila ovalis"
+      },
+      {
+        "taxon": 208931,
+        "scientificName": "Thalassia hemprichii"
+      },
+      {
+        "taxon": 208932,
+        "scientificName": "Enhalus acoroides"
+      },
+      {
+        "taxon": 220228,
+        "scientificName": "Thalassodendron ciliatum"
+      },
+      {
+        "taxon": 374712,
+        "scientificName": "Posidonia australis"
+      },
+      {
+        "taxon": 374714,
+        "scientificName": "Posidonia sinuosa"
+      },
+      {
+        "taxon": 374716,
+        "scientificName": "Syringodium isoetifolium"
+      },
+      {
+        "taxon": 374725,
+        "scientificName": "Halophila spinulosa"
+      },
+      {
+        "taxon": 374726,
+        "scientificName": "Halophila tricostata"
+      },
+      {
+        "taxon": 374889,
+        "scientificName": "Halophila australis"
+      },
+      {
+        "taxon": 495079,
+        "scientificName": "Zostera capricorni"
+      },
+      {
+        "taxon": 495081,
+        "scientificName": "Zostera muelleri"
+      },
+      {
+        "taxon": 823803,
+        "scientificName": "Halophila capricorni"
+      }
+    ],
+    "source_id_date_samples": 134870,
+    "internally_discordant_samples": 1441,
+    "conflicting_point_month_visits": 1848,
+    "visits_two_or_more_explicit_species": 123266,
+    "distinct_points_with_eligible_visit": 123124,
+    "datasets_with_eligible_visits": 14
+  },
+  "primary_annual": {
+    "pairs": 28,
+    "points": 19,
+    "sources": 2,
+    "focal_present_transitions": 39,
+    "source_counts": {
+      "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+        "pairs": 27,
+        "points": 18,
+        "any_species_loss": 3,
+        "species_loss_with_other_recorded_species_retained_or_gained": 3,
+        "species_loss_with_original_species_remaining": 3,
+        "species_loss_with_gain": 0,
+        "complete_recorded_panel_loss": 0,
+        "any_gain": 3
+      },
+      "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+        "pairs": 1,
+        "points": 1,
+        "any_species_loss": 1,
+        "species_loss_with_other_recorded_species_retained_or_gained": 0,
+        "species_loss_with_original_species_remaining": 0,
+        "species_loss_with_gain": 0,
+        "complete_recorded_panel_loss": 1,
+        "any_gain": 0
+      }
+    },
+    "pooled_counts": {
+      "any_species_loss": 4,
+      "species_loss_with_other_recorded_species_retained_or_gained": 3,
+      "species_loss_with_original_species_remaining": 3,
+      "species_loss_with_gain": 0,
+      "complete_recorded_panel_loss": 1,
+      "any_gain": 3
+    },
+    "gain_given_loss_contrast": {
+      "sources": 1,
+      "source_results": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "strata": 1,
+          "n0": 8,
+          "n1": 3,
+          "weighted_risk_difference": 0
+        }
+      },
+      "equal_source_risk_difference": 0,
+      "positive_sources": 0
+    },
+    "focal_retention_cooccurrence_contrast": {
+      "sources": 1,
+      "source_results": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "strata": 1,
+          "n0": 6,
+          "n1": 11,
+          "weighted_risk_difference": 0
+        }
+      },
+      "equal_source_risk_difference": 0,
+      "positive_sources": 0
+    }
+  },
+  "sensitivity_1_to_3_years": {
+    "pairs": 41,
+    "points": 28,
+    "sources": 2,
+    "focal_present_transitions": 56,
+    "source_counts": {
+      "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+        "pairs": 33,
+        "points": 20,
+        "any_species_loss": 3,
+        "species_loss_with_other_recorded_species_retained_or_gained": 3,
+        "species_loss_with_original_species_remaining": 3,
+        "species_loss_with_gain": 0,
+        "complete_recorded_panel_loss": 0,
+        "any_gain": 4
+      },
+      "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+        "pairs": 8,
+        "points": 8,
+        "any_species_loss": 3,
+        "species_loss_with_other_recorded_species_retained_or_gained": 0,
+        "species_loss_with_original_species_remaining": 0,
+        "species_loss_with_gain": 0,
+        "complete_recorded_panel_loss": 3,
+        "any_gain": 1
+      }
+    },
+    "pooled_counts": {
+      "any_species_loss": 6,
+      "species_loss_with_other_recorded_species_retained_or_gained": 3,
+      "species_loss_with_original_species_remaining": 3,
+      "species_loss_with_gain": 0,
+      "complete_recorded_panel_loss": 3,
+      "any_gain": 5
+    },
+    "gain_given_loss_contrast": {
+      "sources": 1,
+      "source_results": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "strata": 1,
+          "n0": 8,
+          "n1": 3,
+          "weighted_risk_difference": 0
+        }
+      },
+      "equal_source_risk_difference": 0,
+      "positive_sources": 0
+    },
+    "focal_retention_cooccurrence_contrast": {
+      "sources": 1,
+      "source_results": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "strata": 1,
+          "n0": 6,
+          "n1": 11,
+          "weighted_risk_difference": 0
+        }
+      },
+      "equal_source_risk_difference": 0,
+      "positive_sources": 0
+    }
+  },
+  "limits": [
+    "Only explicitly assessed accepted species, point geometries, known month, no ranged dates; exact point and month revisits with identical observed taxon panel, no implied absence. Survey/site detection and effort not controlled; no biological extinction, recruitment, or true whole-meadow disappearance claim.",
+    "Initial occupation defined only among retained named species. Excluded Ruppia, unaccepted names and polygons. Conflict visits excluded, no centroid matching.",
+    "Conditional association of co-occurrence and retention, and synchronous loss/gain, cannot distinguish shared environment, detection or interaction. Multiple visits and taxa are dependent; source-level bootstrap conditional on observed datasets, not random global replication.",
+    "No pollination, animal abundance, biomass, or reproductive pathway identification. No source raw files distributed."
+  ],
+  "verified_run": {
+    "run_id": 46620152824,
+    "job_id": 142547452747,
+    "head_sha": "9c2c49022d7a56ba3bb17be15bf6d87df593a5e7",
+    "artifact_id": 15472317049,
+    "artifact_digest": "sha256:c0c2e976bf808d5cc4f4164efbb7f6c0af67b51f42ce68920fa8274c2c9fcb57",
+    "verification": "Parsed completed successful job TURNOVER_JSON; artifact digest from API and log. Archive bytes not independently downloaded."
+  }
+}
