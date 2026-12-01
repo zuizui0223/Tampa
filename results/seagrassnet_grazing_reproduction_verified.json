@@ -1,0 +1,5360 @@
+{
+  "run_id": 46577787204,
+  "job_id": 142404524259,
+  "artifact_id": 15452768060,
+  "artifact_digest": "sha256:c85175d323cecc371328e930a3c84cb4abe1c0f78a4b839aaea97bfdc43a0ed6",
+  "head_sha": "249d12307da045c417694c19715177cb0d11f169",
+  "source_archive": "46b87019eba2e9338733a03ddb470f2b483ba0a319eb8a17aff1c013f3c30327",
+  "source_sha256": "4555d9db45e46da004cd74a0cd04b176434793df87459392b8e458f8f616959a",
+  "qc": {
+    "dominant_tie": 313,
+    "mixed_positive_taxon_reproduction_labels": 56,
+    "grazing_missing": 626,
+    "height_missing": 265,
+    "reproduction_missing": 12,
+    "conflicting_quadrat_height_or_grazing": 4,
+    "no_positive_seagrass_cover": 27,
+    "duplicate_taxon": 12,
+    "invalid_cover": 1
+  },
+  "coverage": {
+    "quadrats": 7354,
+    "complete": 6666,
+    "sites": 27,
+    "countries": {
+      "Antigua and Barbuda": 71,
+      "Belize": 5746,
+      "Colombia": 805,
+      "Mexico": 44
+    },
+    "positive": 80,
+    "grazed": 4994,
+    "dominant_counts": {
+      "Thalassia testudinum": 6069,
+      "Syringodium filiforme": 552,
+      "Halodule wrightii": 44,
+      "Halophila decipiens": 1
+    },
+    "positive_by_site": {
+      "AB59.1": 3,
+      "BB65.2": 3,
+      "BH64.1": 5,
+      "BL28.1": 7,
+      "BP22.1": 16,
+      "BP22.2": 9,
+      "BR27.2": 6,
+      "BT26.1": 21,
+      "BT26.2": 1,
+      "CR62.1": 5,
+      "CR62.2": 4
+    },
+    "positive_by_taxon": {
+      "Thalassia testudinum": 70,
+      "Syringodium filiforme": 10
+    }
+  },
+  "panels": {
+    "all_dominant": {
+      "coverage": {
+        "quadrats": 6666,
+        "complete": 6666,
+        "sites": 27,
+        "countries": {
+          "Antigua and Barbuda": 71,
+          "Belize": 5746,
+          "Colombia": 805,
+          "Mexico": 44
+        },
+        "positive": 80,
+        "grazed": 4994,
+        "dominant_counts": {
+          "Thalassia testudinum": 6069,
+          "Syringodium filiforme": 552,
+          "Halodule wrightii": 44,
+          "Halophila decipiens": 1
+        },
+        "positive_by_site": {
+          "AB59.1": 3,
+          "BB65.2": 3,
+          "BH64.1": 5,
+          "BL28.1": 7,
+          "BP22.1": 16,
+          "BP22.2": 9,
+          "BR27.2": 6,
+          "BT26.1": 21,
+          "BT26.2": 1,
+          "CR62.1": 5,
+          "CR62.2": 4
+        },
+        "positive_by_taxon": {
+          "Thalassia testudinum": 70,
+          "Syringodium filiforme": 10
+        }
+      },
+      "crude": {
+        "0": {
+          "n": 1672,
+          "height_cm": 17.254784688995215,
+          "repro_n": 18,
+          "repro_risk": 0.01076555023923445
+        },
+        "1": {
+          "n": 4994,
+          "height_cm": 18.897677212655186,
+          "repro_n": 62,
+          "repro_risk": 0.012414897877452943
+        }
+      },
+      "matched": {
+        "same_survey": {
+          "n_groups": 131,
+          "sites": 18,
+          "n_quadrats": 1433,
+          "positive_quadrats": 15,
+          "positive_groups": 6,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.9947499465555022,
+            "logheight": 0.037962081759500416,
+            "repro": 0.007996632996632997,
+            "cover": 2.8893808872454705,
+            "cover_sum": 3.190231130751965,
+            "richness": 0.0522821051119662
+          },
+          "geometric_height_ratio": 1.0386918467645259,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.53966924536369,
+              "repro": 0.00992063492063492,
+              "cover": 43.02874437162632
+            },
+            "ungrazed": {
+              "height": 18.54491929880819,
+              "repro": 0.001924001924001924,
+              "cover": 40.139363484380844
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 68,
+              "negative": 59,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 4,
+              "negative": 2,
+              "tie": 125
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 14
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.1544756710624767,
+              2.335146918924698
+            ],
+            "logheight": [
+              -0.025857367712050456,
+              0.09617416909970057
+            ],
+            "repro": [
+              -0.0025012025012025015,
+              0.025180375180375178
+            ],
+            "cover": [
+              -0.5533159759800382,
+              6.275600545801936
+            ],
+            "cover_sum": [
+              -0.45223350318662864,
+              6.792758965314523
+            ],
+            "richness": [
+              -0.024542200067807707,
+              0.1463733572079926
+            ]
+          },
+          "height_ratio_ci": [
+            0.9744740711632027,
+            1.1009507989058058
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.5091470022352376,
+              1.3009537249243133
+            ],
+            "logheight": [
+              0.02453628958607957,
+              0.06032118161777634
+            ],
+            "repro": [
+              0.00006366182836771183,
+              0.00979118920295391
+            ],
+            "cover": [
+              2.1591343848145317,
+              3.648910295178677
+            ],
+            "cover_sum": [
+              2.4222195165945175,
+              4.043157891944658
+            ],
+            "richness": [
+              0.018592817177375976,
+              0.06796256507653564
+            ]
+          }
+        },
+        "cover10": {
+          "n_groups": 124,
+          "sites": 17,
+          "n_quadrats": 846,
+          "positive_quadrats": 6,
+          "positive_groups": 4,
+          "positive_sites": 3,
+          "mean_delta": {
+            "height": 0.8197473686444275,
+            "logheight": 0.01709228856299841,
+            "repro": 0.0005347593582887703,
+            "cover": 0.5153788409303113,
+            "cover_sum": 0.3917767485782192,
+            "richness": 0.016736959935489345
+          },
+          "geometric_height_ratio": 1.0172391975371362,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.716286817757407,
+              "repro": 0.0026737967914438505,
+              "cover": 39.06561916433241
+            },
+            "ungrazed": {
+              "height": 18.896539449112975,
+              "repro": 0.0021390374331550803,
+              "cover": 38.55024032340208
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 56,
+              "negative": 56,
+              "tie": 12
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 2,
+              "tie": 120
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 14
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 9,
+              "negative": 7,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 5,
+              "negative": 4,
+              "tie": 8
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -1.518140318627451,
+              3.5711335386427314
+            ],
+            "logheight": [
+              -0.08940283312202603,
+              0.11698800839786828
+            ],
+            "repro": [
+              -0.003297682709447415,
+              0.00445632798573975
+            ],
+            "cover": [
+              -0.3807365275655718,
+              1.4329348832335969
+            ],
+            "cover_sum": [
+              -1.142447684566252,
+              1.889642538833716
+            ],
+            "richness": [
+              -0.024439649912995492,
+              0.0691622103386809
+            ]
+          },
+          "height_ratio_ci": [
+            0.9144771176939762,
+            1.1241059497784105
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              -0.2540184208152957,
+              1.4959815791847042
+            ],
+            "logheight": [
+              -0.013960646000962522,
+              0.054559059447331255
+            ],
+            "repro": [
+              -0.0008522727272727271,
+              0.001893939393939394
+            ],
+            "cover": [
+              0.271548351821789,
+              0.7121733518217891
+            ],
+            "cover_sum": [
+              0.020429462031024415,
+              0.873294045364358
+            ],
+            "richness": [
+              -0.0030503134018758996,
+              0.024033019931457428
+            ]
+          }
+        },
+        "cover20": {
+          "n_groups": 129,
+          "sites": 18,
+          "n_quadrats": 902,
+          "positive_quadrats": 7,
+          "positive_groups": 5,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.8141448212281548,
+            "logheight": 0.015251205194319058,
+            "repro": 0.005808080808080808,
+            "cover": 1.133567320025653,
+            "cover_sum": 1.1918214886964884,
+            "richness": 0.04995415464165463
+          },
+          "geometric_height_ratio": 1.0153680983219262,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.34550229477313,
+              "repro": 0.007828282828282828,
+              "cover": 42.243930375180376
+            },
+            "ungrazed": {
+              "height": 18.531357473544976,
+              "repro": 0.00202020202020202,
+              "cover": 41.11036305515472
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 59,
+              "negative": 57,
+              "tie": 13
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 124
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 8,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 14
+            },
+            "cover": {
+              "positive": 9,
+              "negative": 9,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 11,
+              "negative": 6,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 6,
+              "negative": 5,
+              "tie": 7
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -1.3755621342392175,
+              3.432381368245953
+            ],
+            "logheight": [
+              -0.08891664047350252,
+              0.1128453635836923
+            ],
+            "repro": [
+              -0.0023569023569023568,
+              0.018350168350168353
+            ],
+            "cover": [
+              -0.3426610474787564,
+              2.6378429007335265
+            ],
+            "cover_sum": [
+              -0.6029881653839982,
+              2.9698347437670374
+            ],
+            "richness": [
+              -0.00795835963804714,
+              0.12472793410293409
+            ]
+          },
+          "height_ratio_ci": [
+            0.9149218378469162,
+            1.1194588104647565
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              -0.19678783634665967,
+              1.4502709871827522
+            ],
+            "logheight": [
+              -0.014083385181684132,
+              0.050405749357886484
+            ],
+            "repro": [
+              0.00026737967914438514,
+              0.007397504456327986
+            ],
+            "cover": [
+              0.7090712800271621,
+              1.5531889270859855
+            ],
+            "cover_sum": [
+              0.7325168703845172,
+              1.7031051056786348
+            ],
+            "richness": [
+              0.023480869620575495,
+              0.05824022790934555
+            ]
+          }
+        },
+        "same_survey_min1": {
+          "n_groups": 189,
+          "sites": 22,
+          "n_quadrats": 1959,
+          "positive_quadrats": 19,
+          "positive_groups": 8,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.6412113347111327,
+            "logheight": 0.0379305054836521,
+            "repro": 0.004823504983388704,
+            "cover": 2.1841435018227506,
+            "cover_sum": 3.640251454485525,
+            "richness": 0.0065738303938398905
+          },
+          "geometric_height_ratio": 1.038659049262065,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.87860082431226,
+              "repro": 0.006448265881405416,
+              "cover": 42.66161694155314
+            },
+            "ungrazed": {
+              "height": 18.237389489601124,
+              "repro": 0.0016247608980167118,
+              "cover": 40.47747343973039
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 101,
+              "negative": 84,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 5,
+              "negative": 3,
+              "tie": 181
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 13,
+              "negative": 9,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 18
+            },
+            "cover": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 6,
+              "tie": 8
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.15518824337933426,
+              1.491502427929712
+            ],
+            "logheight": [
+              -0.015186876201525331,
+              0.09210733927083349
+            ],
+            "repro": [
+              -0.001137622067854626,
+              0.014160563273935486
+            ],
+            "cover": [
+              -0.8141907919498552,
+              5.269254967503492
+            ],
+            "cover_sum": [
+              0.3927953886893018,
+              6.98044658242145
+            ],
+            "richness": [
+              -0.0294124053030303,
+              0.042313996207987335
+            ]
+          },
+          "height_ratio_ci": [
+            0.9849278628260325,
+            1.0964825113976164
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.4205827899635307,
+              0.8340326227586016
+            ],
+            "logheight": [
+              0.02507378680331575,
+              0.05283277219033898
+            ],
+            "repro": [
+              0.000801495016611295,
+              0.005875850340136054
+            ],
+            "cover": [
+              1.4051085470990525,
+              2.740531287623834
+            ],
+            "cover_sum": [
+              2.926117008035694,
+              4.341967200926703
+            ],
+            "richness": [
+              -0.0016543243190762754,
+              0.016704433325395656
+            ]
+          }
+        },
+        "cover10_min1": {
+          "n_groups": 183,
+          "sites": 22,
+          "n_quadrats": 964,
+          "positive_quadrats": 7,
+          "positive_groups": 5,
+          "positive_sites": 3,
+          "mean_delta": {
+            "height": 1.0989544905935125,
+            "logheight": 0.046994579280632116,
+            "repro": 0.0014921851404409543,
+            "cover": 0.2882928591333169,
+            "cover_sum": 0.7245380446047339,
+            "richness": -0.005936554325747215
+          },
+          "geometric_height_ratio": 1.0481163275197802,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.292219658476498,
+              "repro": 0.0027606840833585018,
+              "cover": 41.68860554645866
+            },
+            "ungrazed": {
+              "height": 18.193265167882984,
+              "repro": 0.0012684989429175475,
+              "cover": 41.40031268732534
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 87,
+              "negative": 76,
+              "tie": 20
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 178
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 12,
+              "negative": 9,
+              "tie": 1
+            },
+            "logheight": {
+              "positive": 12,
+              "negative": 9,
+              "tie": 1
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 19
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 7,
+              "tie": 3
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 10,
+              "tie": 2
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.3544369168753359,
+              3.124975245100097
+            ],
+            "logheight": [
+              -0.009233485885719976,
+              0.11189670890600463
+            ],
+            "repro": [
+              -0.0014799154334038055,
+              0.005275974025974026
+            ],
+            "cover": [
+              -0.36219847051018084,
+              0.9960936087348967
+            ],
+            "cover_sum": [
+              -1.082118062649655,
+              3.091088090759561
+            ],
+            "richness": [
+              -0.0633122126581429,
+              0.03565041167982344
+            ]
+          },
+          "height_ratio_ci": [
+            0.9908090118437689,
+            1.1183973341945508
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2941427996693941,
+              1.3565766621032564
+            ],
+            "logheight": [
+              0.024759119170834922,
+              0.05912000518819767
+            ],
+            "repro": [
+              0.00007514633760480933,
+              0.00233843537414966
+            ],
+            "cover": [
+              0.06392585242537965,
+              0.4200766460761732
+            ],
+            "cover_sum": [
+              -0.19334109612837397,
+              1.0923731895859117
+            ],
+            "richness": [
+              -0.01302196847731341,
+              0.017590276420645774
+            ]
+          }
+        },
+        "same_calendar_day": {
+          "n_groups": 131,
+          "sites": 18,
+          "n_quadrats": 1433,
+          "positive_quadrats": 15,
+          "positive_groups": 6,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.9947499465555022,
+            "logheight": 0.037962081759500416,
+            "repro": 0.007996632996632997,
+            "cover": 2.8893808872454705,
+            "cover_sum": 3.190231130751965,
+            "richness": 0.0522821051119662
+          },
+          "geometric_height_ratio": 1.0386918467645259,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.53966924536369,
+              "repro": 0.00992063492063492,
+              "cover": 43.02874437162632
+            },
+            "ungrazed": {
+              "height": 18.54491929880819,
+              "repro": 0.001924001924001924,
+              "cover": 40.139363484380844
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 68,
+              "negative": 59,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 4,
+              "negative": 2,
+              "tie": 125
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 14
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.1544756710624767,
+              2.335146918924698
+            ],
+            "logheight": [
+              -0.025857367712050456,
+              0.09617416909970057
+            ],
+            "repro": [
+              -0.0025012025012025015,
+              0.025180375180375178
+            ],
+            "cover": [
+              -0.5533159759800382,
+              6.275600545801936
+            ],
+            "cover_sum": [
+              -0.45223350318662864,
+              6.792758965314523
+            ],
+            "richness": [
+              -0.024542200067807707,
+              0.1463733572079926
+            ]
+          },
+          "height_ratio_ci": [
+            0.9744740711632027,
+            1.1009507989058058
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.5091470022352376,
+              1.3009537249243133
+            ],
+            "logheight": [
+              0.02453628958607957,
+              0.06032118161777634
+            ],
+            "repro": [
+              0.00006366182836771183,
+              0.00979118920295391
+            ],
+            "cover": [
+              2.1591343848145317,
+              3.648910295178677
+            ],
+            "cover_sum": [
+              2.4222195165945175,
+              4.043157891944658
+            ],
+            "richness": [
+              0.018592817177375976,
+              0.06796256507653564
+            ]
+          }
+        }
+      }
+    },
+    "T_testudinum_dominant": {
+      "coverage": {
+        "quadrats": 6069,
+        "complete": 6069,
+        "sites": 27,
+        "countries": {
+          "Antigua and Barbuda": 71,
+          "Belize": 5215,
+          "Colombia": 769,
+          "Mexico": 14
+        },
+        "positive": 70,
+        "grazed": 4612,
+        "dominant_counts": {
+          "Thalassia testudinum": 6069
+        },
+        "positive_by_site": {
+          "AB59.1": 3,
+          "BB65.2": 1,
+          "BH64.1": 5,
+          "BL28.1": 5,
+          "BP22.1": 13,
+          "BP22.2": 7,
+          "BR27.2": 6,
+          "BT26.1": 21,
+          "CR62.1": 5,
+          "CR62.2": 4
+        },
+        "positive_by_taxon": {
+          "Thalassia testudinum": 70
+        }
+      },
+      "crude": {
+        "0": {
+          "n": 1457,
+          "height_cm": 16.607412491420728,
+          "repro_n": 15,
+          "repro_risk": 0.01029512697323267
+        },
+        "1": {
+          "n": 4612,
+          "height_cm": 18.742194275802255,
+          "repro_n": 55,
+          "repro_risk": 0.011925411968777104
+        }
+      },
+      "matched": {
+        "same_survey": {
+          "n_groups": 120,
+          "sites": 17,
+          "n_quadrats": 1330,
+          "positive_quadrats": 15,
+          "positive_groups": 6,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.6943313663849376,
+            "logheight": 0.03383197999886835,
+            "repro": 0.008537051184110009,
+            "cover": 4.049712544740119,
+            "cover_sum": 4.403942837235905,
+            "richness": 0.08284320167460922
+          },
+          "geometric_height_ratio": 1.0344107904240414,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.19420550227667,
+              "repro": 0.010637891520244462,
+              "cover": 42.80417293811463
+            },
+            "ungrazed": {
+              "height": 17.499874135891734,
+              "repro": 0.0021008403361344537,
+              "cover": 38.754460393374515
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 62,
+              "negative": 55,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 4,
+              "negative": 2,
+              "tie": 114
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 13
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 5,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 5,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 5,
+              "tie": 4
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.43379523343428295,
+              1.9870640325574673
+            ],
+            "logheight": [
+              -0.035821554341949266,
+              0.10067442237760103
+            ],
+            "repro": [
+              -0.00273109243697479,
+              0.026709320091673032
+            ],
+            "cover": [
+              0.25404013480392174,
+              7.974160078441098
+            ],
+            "cover_sum": [
+              0.3946803266761252,
+              8.546021822554781
+            ],
+            "richness": [
+              -0.02071736734466516,
+              0.22427182681784832
+            ]
+          },
+          "height_ratio_ci": [
+            0.9648124447144389,
+            1.105916521471418
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2377270767839963,
+              1.0008967196411391
+            ],
+            "logheight": [
+              0.014654002973550663,
+              0.05733039223824701
+            ],
+            "repro": [
+              0.00014204545454545546,
+              0.01052150974025974
+            ],
+            "cover": [
+              2.9590695787863766,
+              4.929233269262567
+            ],
+            "cover_sum": [
+              3.272939264563149,
+              5.386034502658387
+            ],
+            "richness": [
+              0.025520901779272298,
+              0.10141375892212943
+            ]
+          }
+        },
+        "cover10": {
+          "n_groups": 113,
+          "sites": 15,
+          "n_quadrats": 776,
+          "positive_quadrats": 6,
+          "positive_groups": 4,
+          "positive_sites": 3,
+          "mean_delta": {
+            "height": 0.14756869288119312,
+            "logheight": 0.0123106149744347,
+            "repro": 0.0006520562770562774,
+            "cover": 0.5357254088504085,
+            "cover_sum": 0.23246212121212134,
+            "richness": 0.02467397186147186
+          },
+          "geometric_height_ratio": 1.0123867025024738,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.15384604978355,
+              "repro": 0.003152056277056277,
+              "cover": 39.78154957311208
+            },
+            "ungrazed": {
+              "height": 18.006277356902356,
+              "repro": 0.0025,
+              "cover": 39.24582416426166
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 50,
+              "negative": 51,
+              "tie": 12
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 2,
+              "tie": 109
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 6,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 6,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 12
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 5,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 8,
+              "negative": 6,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 6,
+              "negative": 3,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.9190603054353053,
+              1.1736691468253968
+            ],
+            "logheight": [
+              -0.04340730323050581,
+              0.06623780310585703
+            ],
+            "repro": [
+              -0.0037797619047619047,
+              0.00514069264069264
+            ],
+            "cover": [
+              -0.5158282001563256,
+              1.6034920409451656
+            ],
+            "cover_sum": [
+              -1.8806789772727273,
+              2.0922264835858595
+            ],
+            "richness": [
+              -0.022744047619047615,
+              0.08234092036435788
+            ]
+          },
+          "height_ratio_ci": [
+            0.9575213091093279,
+            1.068480775003769
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              -0.16331925762729307,
+              0.4954109011028657
+            ],
+            "logheight": [
+              -0.0024515051887177364,
+              0.028171448715134717
+            ],
+            "repro": [
+              -0.0009247448979591834,
+              0.00226113172541744
+            ],
+            "cover": [
+              0.2585153190063901,
+              0.762483572974644
+            ],
+            "cover_sum": [
+              -0.20331439393939396,
+              1.0050189393939397
+            ],
+            "richness": [
+              0.002626874613481759,
+              0.033579255565862706
+            ]
+          }
+        },
+        "cover20": {
+          "n_groups": 118,
+          "sites": 16,
+          "n_quadrats": 832,
+          "positive_quadrats": 7,
+          "positive_groups": 5,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.22551184275793662,
+            "logheight": 0.012546152472507042,
+            "repro": 0.006577211850649351,
+            "cover": 1.3752119408369405,
+            "cover_sum": 1.3684701366341994,
+            "richness": 0.06154034767316016
+          },
+          "geometric_height_ratio": 1.0126251856182187,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 17.847399807224026,
+              "repro": 0.008920961850649351,
+              "cover": 43.39497598755412
+            },
+            "ungrazed": {
+              "height": 17.62188796446609,
+              "repro": 0.00234375,
+              "cover": 42.01976404671717
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 53,
+              "negative": 52,
+              "tie": 13
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 113
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 12
+            },
+            "cover": {
+              "positive": 9,
+              "negative": 7,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 5,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 4,
+              "tie": 5
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.6695195932539681,
+              1.1719781358506947
+            ],
+            "logheight": [
+              -0.043768036795396266,
+              0.06786491135695204
+            ],
+            "repro": [
+              -0.002734375,
+              0.020444399350649355
+            ],
+            "cover": [
+              -0.30729396363185457,
+              3.093796517068002
+            ],
+            "cover_sum": [
+              -0.623794262378247,
+              3.34111080109127
+            ],
+            "richness": [
+              -0.002894493202110386,
+              0.14254138764880955
+            ]
+          },
+          "height_ratio_ci": [
+            0.9571759613270476,
+            1.0702207240477635
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              -0.07889847883597868,
+              0.43832374338624347
+            ],
+            "logheight": [
+              -0.0018714168804319494,
+              0.028834840587965403
+            ],
+            "repro": [
+              0.0003490259740259738,
+              0.008474025974025974
+            ],
+            "cover": [
+              0.9102260702260699,
+              1.8668927368927366
+            ],
+            "cover_sum": [
+              0.8597014790764793,
+              1.9597014790764793
+            ],
+            "richness": [
+              0.03230970418470417,
+              0.07189303751803751
+            ]
+          }
+        },
+        "same_survey_min1": {
+          "n_groups": 165,
+          "sites": 20,
+          "n_quadrats": 1768,
+          "positive_quadrats": 19,
+          "positive_groups": 8,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.775614123036726,
+            "logheight": 0.04478260534013755,
+            "repro": 0.005535817357245928,
+            "cover": 2.214440114888931,
+            "cover_sum": 3.897581251566283,
+            "richness": 0.015346930921128776
+          },
+          "geometric_height_ratio": 1.0458004837539818,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.278491633005363,
+              "repro": 0.007519944341372914,
+              "cover": 45.72517529734576
+            },
+            "ungrazed": {
+              "height": 17.502877509968634,
+              "repro": 0.001984126984126984,
+              "cover": 43.51073518245682
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 90,
+              "negative": 72,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 5,
+              "negative": 3,
+              "tie": 157
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 14,
+              "negative": 6,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 12,
+              "negative": 8,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 16
+            },
+            "cover": {
+              "positive": 13,
+              "negative": 7,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 14,
+              "negative": 6,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 6,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.17824987449869747,
+              1.7485292585238872
+            ],
+            "logheight": [
+              -0.016471420589192595,
+              0.1044424924287048
+            ],
+            "repro": [
+              -0.0013469387755102042,
+              0.015995126004947444
+            ],
+            "cover": [
+              -1.3963472894624451,
+              5.815242519446656
+            ],
+            "cover_sum": [
+              0.2422324181724455,
+              7.579376755294921
+            ],
+            "richness": [
+              -0.028423096657166077,
+              0.06050997230848262
+            ]
+          },
+          "height_ratio_ci": [
+            0.9836634915119767,
+            1.110091553361429
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.5388353519117761,
+              0.9958062197379071
+            ],
+            "logheight": [
+              0.03093318468589661,
+              0.061614168534711765
+            ],
+            "repro": [
+              0.001127928045221278,
+              0.006804619774544586
+            ],
+            "cover": [
+              1.3549960393030636,
+              3.07572643672519
+            ],
+            "cover_sum": [
+              3.1218184316522994,
+              4.734296054280298
+            ],
+            "richness": [
+              0.0021195764082057324,
+              0.027005655241652986
+            ]
+          }
+        },
+        "cover10_min1": {
+          "n_groups": 161,
+          "sites": 20,
+          "n_quadrats": 872,
+          "positive_quadrats": 7,
+          "positive_groups": 5,
+          "positive_sites": 3,
+          "mean_delta": {
+            "height": 0.24639795376192458,
+            "logheight": 0.019098882961007296,
+            "repro": 0.0019804778554778557,
+            "cover": 0.3071299550123078,
+            "cover_sum": 0.7491933613771848,
+            "richness": 0.001452500522353462
+          },
+          "geometric_height_ratio": 1.0192824332994894,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 17.90137787008743,
+              "repro": 0.0034804778554778557,
+              "cover": 44.4761083912003
+            },
+            "ungrazed": {
+              "height": 17.654979916325505,
+              "repro": 0.0015,
+              "cover": 44.168978436188
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 74,
+              "negative": 67,
+              "tie": 20
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 156
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 8,
+              "tie": 2
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 9,
+              "tie": 1
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 17
+            },
+            "cover": {
+              "positive": 11,
+              "negative": 6,
+              "tie": 3
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 9,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 8
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.690136795383946,
+              1.1588600819115527
+            ],
+            "logheight": [
+              -0.030293307904369047,
+              0.06798977515429767
+            ],
+            "repro": [
+              -0.0017499999999999998,
+              0.006729895104895104
+            ],
+            "cover": [
+              -0.4489971590909098,
+              1.0920640199261524
+            ],
+            "cover_sum": [
+              -1.2960229721259138,
+              3.332050813769565
+            ],
+            "richness": [
+              -0.06389258664129988,
+              0.051287267501697646
+            ]
+          },
+          "height_ratio_ci": [
+            0.9701609359421628,
+            1.0703543642146018
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.03129609167921886,
+              0.48626685191313695
+            ],
+            "logheight": [
+              0.008642928797796616,
+              0.0310324749472837
+            ],
+            "repro": [
+              0.00009109311740890721,
+              0.003005766163660901
+            ],
+            "cover": [
+              0.060136794749797634,
+              0.4877683736971661
+            ],
+            "cover_sum": [
+              -0.2640069880240159,
+              1.1570456435549314
+            ],
+            "richness": [
+              -0.007242981906294602,
+              0.02784473739195101
+            ]
+          }
+        },
+        "same_calendar_day": {
+          "n_groups": 120,
+          "sites": 17,
+          "n_quadrats": 1330,
+          "positive_quadrats": 15,
+          "positive_groups": 6,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.6943313663849376,
+            "logheight": 0.03383197999886835,
+            "repro": 0.008537051184110009,
+            "cover": 4.049712544740119,
+            "cover_sum": 4.403942837235905,
+            "richness": 0.08284320167460922
+          },
+          "geometric_height_ratio": 1.0344107904240414,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.19420550227667,
+              "repro": 0.010637891520244462,
+              "cover": 42.80417293811463
+            },
+            "ungrazed": {
+              "height": 17.499874135891734,
+              "repro": 0.0021008403361344537,
+              "cover": 38.754460393374515
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 62,
+              "negative": 55,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 4,
+              "negative": 2,
+              "tie": 114
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 13
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 5,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 5,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 5,
+              "tie": 4
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.43379523343428295,
+              1.9870640325574673
+            ],
+            "logheight": [
+              -0.035821554341949266,
+              0.10067442237760103
+            ],
+            "repro": [
+              -0.00273109243697479,
+              0.026709320091673032
+            ],
+            "cover": [
+              0.25404013480392174,
+              7.974160078441098
+            ],
+            "cover_sum": [
+              0.3946803266761252,
+              8.546021822554781
+            ],
+            "richness": [
+              -0.02071736734466516,
+              0.22427182681784832
+            ]
+          },
+          "height_ratio_ci": [
+            0.9648124447144389,
+            1.105916521471418
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2377270767839963,
+              1.0008967196411391
+            ],
+            "logheight": [
+              0.014654002973550663,
+              0.05733039223824701
+            ],
+            "repro": [
+              0.00014204545454545546,
+              0.01052150974025974
+            ],
+            "cover": [
+              2.9590695787863766,
+              4.929233269262567
+            ],
+            "cover_sum": [
+              3.272939264563149,
+              5.386034502658387
+            ],
+            "richness": [
+              0.025520901779272298,
+              0.10141375892212943
+            ]
+          }
+        }
+      }
+    },
+    "single_taxon": {
+      "coverage": {
+        "quadrats": 2483,
+        "complete": 2483,
+        "sites": 26,
+        "countries": {
+          "Antigua and Barbuda": 20,
+          "Belize": 1805,
+          "Colombia": 630,
+          "Mexico": 28
+        },
+        "positive": 23,
+        "grazed": 1850,
+        "dominant_counts": {
+          "Thalassia testudinum": 2287,
+          "Syringodium filiforme": 196
+        },
+        "positive_by_site": {
+          "AB59.1": 3,
+          "BH64.1": 5,
+          "BR27.2": 5,
+          "BT26.1": 5,
+          "CR62.1": 5
+        },
+        "positive_by_taxon": {
+          "Thalassia testudinum": 23
+        }
+      },
+      "crude": {
+        "0": {
+          "n": 633,
+          "height_cm": 17.576619273301738,
+          "repro_n": 3,
+          "repro_risk": 0.004739336492890996
+        },
+        "1": {
+          "n": 1850,
+          "height_cm": 19.29891891891892,
+          "repro_n": 20,
+          "repro_risk": 0.010810810810810811
+        }
+      },
+      "matched": {
+        "same_survey": {
+          "n_groups": 48,
+          "sites": 12,
+          "n_quadrats": 471,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.659380511463845,
+            "logheight": 0.07219679307123689,
+            "repro": 0.0005555555555555556,
+            "cover": 5.0095083774250435,
+            "cover_sum": 5.0095083774250435,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.0748668496002225,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 20.78569995590829,
+              "repro": 0.0005555555555555556,
+              "cover": 36.45940806878308
+            },
+            "ungrazed": {
+              "height": 19.126319444444444,
+              "repro": 0,
+              "cover": 31.449899691358027
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 31,
+              "negative": 14,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 47
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 11
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              0.34432666446208116,
+              3.387752369929454
+            ],
+            "logheight": [
+              0.026328594435128107,
+              0.12474211258745195
+            ],
+            "repro": [
+              0,
+              0.0016666666666666668
+            ],
+            "cover": [
+              1.5474529872134026,
+              8.301287092151677
+            ],
+            "cover_sum": [
+              1.5474529872134026,
+              8.301287092151677
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0266782538129484,
+            1.132856266021532
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.9693241943241944,
+              1.8859908609908609
+            ],
+            "logheight": [
+              0.054560088013380706,
+              0.08214110079459493
+            ],
+            "repro": [
+              0,
+              0.0006060606060606061
+            ],
+            "cover": [
+              4.200877825877825,
+              6.1656758056758045
+            ],
+            "cover_sum": [
+              4.200877825877825,
+              6.1656758056758045
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "cover10": {
+          "n_groups": 44,
+          "sites": 12,
+          "n_quadrats": 280,
+          "positive_quadrats": 0,
+          "positive_groups": 0,
+          "positive_sites": 0,
+          "mean_delta": {
+            "height": 1.8985229276895943,
+            "logheight": 0.06968076106286701,
+            "repro": 0,
+            "cover": 1.1098214285714276,
+            "cover_sum": 1.1098214285714276,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.072165849528082,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 21.06681547619048,
+              "repro": 0,
+              "cover": 33.49191468253969
+            },
+            "ungrazed": {
+              "height": 19.16829254850088,
+              "repro": 0,
+              "cover": 32.38209325396826
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 21,
+              "negative": 16,
+              "tie": 7
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 44
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            },
+            "cover": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.21429370590828892,
+              5.134166391093474
+            ],
+            "logheight": [
+              -0.0021347838770111234,
+              0.16466717556290222
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.018583002645501605,
+              2.2189839616402116
+            ],
+            "cover_sum": [
+              0.018583002645501605,
+              2.2189839616402116
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            0.9978674931534788,
+            1.179000653175222
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.43475228475228467,
+              2.298388648388648
+            ],
+            "logheight": [
+              0.02929362646982098,
+              0.08615826440104626
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.8243506493506484,
+              1.3622294372294368
+            ],
+            "cover_sum": [
+              0.8243506493506484,
+              1.3622294372294368
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "cover20": {
+          "n_groups": 46,
+          "sites": 12,
+          "n_quadrats": 292,
+          "positive_quadrats": 0,
+          "positive_groups": 0,
+          "positive_sites": 0,
+          "mean_delta": {
+            "height": 1.9529210758377424,
+            "logheight": 0.07245194142986174,
+            "repro": 0,
+            "cover": 1.806580687830687,
+            "cover_sum": 1.806580687830687,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.075141135102898,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 21.142625661375664,
+              "repro": 0,
+              "cover": 35.495734126984125
+            },
+            "ungrazed": {
+              "height": 19.189704585537914,
+              "repro": 0,
+              "cover": 33.689153439153436
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 23,
+              "negative": 16,
+              "tie": 7
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 46
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            },
+            "cover": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.10465332892416201,
+              5.163733465608467
+            ],
+            "logheight": [
+              0.0027711918178795593,
+              0.1664023547491302
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.44961061507936345,
+              3.233333333333333
+            ],
+            "cover_sum": [
+              0.44961061507936345,
+              3.233333333333333
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0027750351192803,
+            1.18104820649137
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.4940957190957191,
+              2.357732082732083
+            ],
+            "logheight": [
+              0.032316732324724325,
+              0.08918137025594962
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              1.4102092352092341,
+              2.1223304473304467
+            ],
+            "cover_sum": [
+              1.4102092352092341,
+              2.1223304473304467
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "same_survey_min1": {
+          "n_groups": 83,
+          "sites": 16,
+          "n_quadrats": 739,
+          "positive_quadrats": 5,
+          "positive_groups": 3,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 0.9551069790954658,
+            "logheight": 0.06861317881648474,
+            "repro": 0.0021381578947368422,
+            "cover": 1.7438373000050627,
+            "cover_sum": 1.7438373000050627,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.071021835075364,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.68221374735766,
+              "repro": 0.0036184210526315794,
+              "cover": 36.83212538329725
+            },
+            "ungrazed": {
+              "height": 18.727106768262196,
+              "repro": 0.0014802631578947369,
+              "cover": 35.0882880832922
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 48,
+              "negative": 31,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 80
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 6,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 15
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 6,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 16
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.10786897256161238,
+              2.089226266423635
+            ],
+            "logheight": [
+              0.013461193229921644,
+              0.12784691185075783
+            ],
+            "repro": [
+              0,
+              0.006414473684210527
+            ],
+            "cover": [
+              -3.086209428440103,
+              6.311691218062519
+            ],
+            "cover_sum": [
+              -3.086209428440103,
+              6.311691218062519
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0135522029997046,
+            1.1363790232187998
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.5903247892458416,
+              1.2013565352775877
+            ],
+            "logheight": [
+              0.05422069384965437,
+              0.0794834426139906
+            ],
+            "repro": [
+              0,
+              0.002280701754385965
+            ],
+            "cover": [
+              0.4275005274128077,
+              3.3934264533387335
+            ],
+            "cover_sum": [
+              0.4275005274128077,
+              3.3934264533387335
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "cover10_min1": {
+          "n_groups": 78,
+          "sites": 15,
+          "n_quadrats": 348,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.4301721897335935,
+            "logheight": 0.07550286380920786,
+            "repro": 0.003508771929824561,
+            "cover": 0.2362621832358668,
+            "cover_sum": 0.2362621832358668,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.0784263161208432,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 20.539381091617937,
+              "repro": 0.003508771929824561,
+              "cover": 34.92992202729045
+            },
+            "ungrazed": {
+              "height": 19.109208901884344,
+              "repro": 0,
+              "cover": 34.69365984405458
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 36,
+              "negative": 32,
+              "tie": 10
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 77
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 11,
+              "negative": 4,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 11,
+              "negative": 4,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 14
+            },
+            "cover": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 3
+            },
+            "cover_sum": {
+              "positive": 8,
+              "negative": 4,
+              "tie": 3
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 15
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.84883024691358,
+              4.346299057829761
+            ],
+            "logheight": [
+              0.004964025404599039,
+              0.1576186080083188
+            ],
+            "repro": [
+              0,
+              0.010526315789473684
+            ],
+            "cover": [
+              -0.3740503167641339,
+              0.8167259990253414
+            ],
+            "cover_sum": [
+              -0.3740503167641339,
+              0.8167259990253414
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0049763665909117,
+            1.1707196064680827
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2466130604288502,
+              2.0501844890002787
+            ],
+            "logheight": [
+              0.044185979682267465,
+              0.09284930944933548
+            ],
+            "repro": [
+              0,
+              0.0037593984962406013
+            ],
+            "cover": [
+              0.08647138680033348,
+              0.37218567251461954
+            ],
+            "cover_sum": [
+              0.08647138680033348,
+              0.37218567251461954
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "same_calendar_day": {
+          "n_groups": 48,
+          "sites": 12,
+          "n_quadrats": 471,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.659380511463845,
+            "logheight": 0.07219679307123689,
+            "repro": 0.0005555555555555556,
+            "cover": 5.0095083774250435,
+            "cover_sum": 5.0095083774250435,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.0748668496002225,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 20.78569995590829,
+              "repro": 0.0005555555555555556,
+              "cover": 36.45940806878308
+            },
+            "ungrazed": {
+              "height": 19.126319444444444,
+              "repro": 0,
+              "cover": 31.449899691358027
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 31,
+              "negative": 14,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 47
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 11
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 2,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              0.34432666446208116,
+              3.387752369929454
+            ],
+            "logheight": [
+              0.026328594435128107,
+              0.12474211258745195
+            ],
+            "repro": [
+              0,
+              0.0016666666666666668
+            ],
+            "cover": [
+              1.5474529872134026,
+              8.301287092151677
+            ],
+            "cover_sum": [
+              1.5474529872134026,
+              8.301287092151677
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0266782538129484,
+            1.132856266021532
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.9693241943241944,
+              1.8859908609908609
+            ],
+            "logheight": [
+              0.054560088013380706,
+              0.08214110079459493
+            ],
+            "repro": [
+              0,
+              0.0006060606060606061
+            ],
+            "cover": [
+              4.200877825877825,
+              6.1656758056758045
+            ],
+            "cover_sum": [
+              4.200877825877825,
+              6.1656758056758045
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "single_T_testudinum": {
+      "coverage": {
+        "quadrats": 2287,
+        "complete": 2287,
+        "sites": 26,
+        "countries": {
+          "Antigua and Barbuda": 20,
+          "Belize": 1627,
+          "Colombia": 630,
+          "Mexico": 10
+        },
+        "positive": 23,
+        "grazed": 1761,
+        "dominant_counts": {
+          "Thalassia testudinum": 2287
+        },
+        "positive_by_site": {
+          "AB59.1": 3,
+          "BH64.1": 5,
+          "BR27.2": 5,
+          "BT26.1": 5,
+          "CR62.1": 5
+        },
+        "positive_by_taxon": {
+          "Thalassia testudinum": 23
+        }
+      },
+      "crude": {
+        "0": {
+          "n": 526,
+          "height_cm": 16.79657794676806,
+          "repro_n": 3,
+          "repro_risk": 0.005703422053231939
+        },
+        "1": {
+          "n": 1761,
+          "height_cm": 19.438955139125497,
+          "repro_n": 20,
+          "repro_risk": 0.011357183418512209
+        }
+      },
+      "matched": {
+        "same_survey": {
+          "n_groups": 40,
+          "sites": 10,
+          "n_quadrats": 385,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.126756283068783,
+            "logheight": 0.06155699232675824,
+            "repro": 0.001,
+            "cover": 6.411582010582009,
+            "cover_sum": 6.411582010582009,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.063491105634253,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.19549007936508,
+              "repro": 0.001,
+              "cover": 36.879424603174606
+            },
+            "ungrazed": {
+              "height": 17.068733796296296,
+              "repro": 0,
+              "cover": 30.467842592592593
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 27,
+              "negative": 11,
+              "tie": 2
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 39
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 9
+            },
+            "cover": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              0.3554951140873015,
+              2.2539276455026456
+            ],
+            "logheight": [
+              0.023210793315507305,
+              0.1053684124477477
+            ],
+            "repro": [
+              0,
+              0.003
+            ],
+            "cover": [
+              3.326138062169311,
+              9.488898148148147
+            ],
+            "cover_sum": [
+              3.326138062169311,
+              9.488898148148147
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0234822600291553,
+            1.111119885356779
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.6202053938859495,
+              1.2874838330393885
+            ],
+            "logheight": [
+              0.04473545623859362,
+              0.07194822813268008
+            ],
+            "repro": [
+              0,
+              0.0011111111111111111
+            ],
+            "cover": [
+              5.579041740152849,
+              7.253609641387418
+            ],
+            "cover_sum": [
+              5.579041740152849,
+              7.253609641387418
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "cover10": {
+          "n_groups": 36,
+          "sites": 10,
+          "n_quadrats": 224,
+          "positive_quadrats": 0,
+          "positive_groups": 0,
+          "positive_sites": 0,
+          "mean_delta": {
+            "height": 0.6978472222222225,
+            "logheight": 0.040688870185358404,
+            "repro": 0,
+            "cover": 1.2479398148148142,
+            "cover_sum": 1.2479398148148142,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.0415280047143274,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.514375,
+              "repro": 0,
+              "cover": 33.287453703703704
+            },
+            "ungrazed": {
+              "height": 17.816527777777775,
+              "repro": 0,
+              "cover": 32.03951388888889
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 17,
+              "negative": 12,
+              "tie": 7
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 36
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 10
+            },
+            "cover": {
+              "positive": 6,
+              "negative": 4,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 6,
+              "negative": 4,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.09917013888888862,
+              1.5309079861111117
+            ],
+            "logheight": [
+              0.0008620044449151321,
+              0.07881777609169252
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.09293981481481381,
+              2.4319444444444445
+            ],
+            "cover_sum": [
+              0.09293981481481381,
+              2.4319444444444445
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.000862376077522,
+            1.082007136535665
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.39266975308642005,
+              0.9679783950617286
+            ],
+            "logheight": [
+              0.03044552253841431,
+              0.05314170577443253
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.9143775720164603,
+              1.5717849794238683
+            ],
+            "cover_sum": [
+              0.9143775720164603,
+              1.5717849794238683
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "cover20": {
+          "n_groups": 38,
+          "sites": 10,
+          "n_quadrats": 236,
+          "positive_quadrats": 0,
+          "positive_groups": 0,
+          "positive_sites": 0,
+          "mean_delta": {
+            "height": 0.7631250000000002,
+            "logheight": 0.04401428662575207,
+            "repro": 0,
+            "cover": 2.0840509259259257,
+            "cover_sum": 2.0840509259259257,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.0449972842669106,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.605347222222225,
+              "repro": 0,
+              "cover": 35.69203703703703
+            },
+            "ungrazed": {
+              "height": 17.84222222222222,
+              "repro": 0,
+              "cover": 33.60798611111111
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 19,
+              "negative": 12,
+              "tie": 7
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 38
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 10
+            },
+            "cover": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 7,
+              "negative": 3,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              0.08943923611111142,
+              1.527243055555557
+            ],
+            "logheight": [
+              0.00830637103875561,
+              0.07958570994678033
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.6120370370370356,
+              3.6151851851851844
+            ],
+            "cover_sum": [
+              0.6120370370370356,
+              3.6151851851851844
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0083409646548054,
+            1.0828383655708664
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.46520061728395073,
+              0.9392746913580248
+            ],
+            "logheight": [
+              0.034140429694407275,
+              0.053411952369255035
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              1.6304269547325099,
+              2.500797325102881
+            ],
+            "cover_sum": [
+              1.6304269547325099,
+              2.500797325102881
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "same_survey_min1": {
+          "n_groups": 69,
+          "sites": 13,
+          "n_quadrats": 594,
+          "positive_quadrats": 5,
+          "positive_groups": 3,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.3024963094834894,
+            "logheight": 0.08269785908753269,
+            "repro": 0.0038461538461538464,
+            "cover": 1.3401224962122393,
+            "cover_sum": 1.3401224962122393,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.0862135694045036,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.169694150815946,
+              "repro": 0.006508875739644971,
+              "cover": 42.64414182090464
+            },
+            "ungrazed": {
+              "height": 16.86719784133246,
+              "repro": 0.0026627218934911242,
+              "cover": 41.304019324692405
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 43,
+              "negative": 23,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 66
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 3,
+              "tie": 1
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 4,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 12
+            },
+            "cover": {
+              "positive": 9,
+              "negative": 4,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 9,
+              "negative": 4,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 13
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              0.294352275810609,
+              2.45334881630715
+            ],
+            "logheight": [
+              0.02526725643138468,
+              0.14525642247499024
+            ],
+            "repro": [
+              0,
+              0.01153846153846154
+            ],
+            "cover": [
+              -5.196202606154527,
+              7.285033048622798
+            ],
+            "cover_sum": [
+              -5.196202606154527,
+              7.285033048622798
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.025589179204926,
+            1.1563360428053029
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.8754676830371277,
+              1.567056187125632
+            ],
+            "logheight": [
+              0.06588097623491539,
+              0.09448895585983254
+            ],
+            "repro": [
+              0,
+              0.004166666666666667
+            ],
+            "cover": [
+              -0.3389413698441481,
+              3.368466037563259
+            ],
+            "cover_sum": [
+              -0.3389413698441481,
+              3.368466037563259
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "cover10_min1": {
+          "n_groups": 65,
+          "sites": 12,
+          "n_quadrats": 282,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 0.6159795542148484,
+            "logheight": 0.05099078864093629,
+            "repro": 0.006410256410256411,
+            "cover": 0.7051905270655267,
+            "cover_sum": 0.7051905270655267,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.052313200003827,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 17.93602679319591,
+              "repro": 0.006410256410256411,
+              "cover": 41.529977375565615
+            },
+            "ungrazed": {
+              "height": 17.320047238981065,
+              "repro": 0,
+              "cover": 40.82478684850008
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 29,
+              "negative": 26,
+              "tie": 10
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 64
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 3,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 3,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 11
+            },
+            "cover": {
+              "positive": 8,
+              "negative": 2,
+              "tie": 2
+            },
+            "cover_sum": {
+              "positive": 8,
+              "negative": 2,
+              "tie": 2
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 12
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.5221408371040722,
+              1.5102849264705882
+            ],
+            "logheight": [
+              0.0018940270821228087,
+              0.09366808932751189
+            ],
+            "repro": [
+              0,
+              0.019230769230769232
+            ],
+            "cover": [
+              -0.1027087784900289,
+              1.5346002492877493
+            ],
+            "cover_sum": [
+              -0.1027087784900289,
+              1.5346002492877493
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0018958218843725,
+            1.0981951827176932
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.41440193793134983,
+              1.0729877965172083
+            ],
+            "logheight": [
+              0.042521478679420154,
+              0.06832914174901772
+            ],
+            "repro": [
+              0,
+              0.006993006993006993
+            ],
+            "cover": [
+              0.42838966588966537,
+              0.9208139083139083
+            ],
+            "cover_sum": [
+              0.42838966588966537,
+              0.9208139083139083
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        },
+        "same_calendar_day": {
+          "n_groups": 40,
+          "sites": 10,
+          "n_quadrats": 385,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.126756283068783,
+            "logheight": 0.06155699232675824,
+            "repro": 0.001,
+            "cover": 6.411582010582009,
+            "cover_sum": 6.411582010582009,
+            "richness": 0
+          },
+          "geometric_height_ratio": 1.063491105634253,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.19549007936508,
+              "repro": 0.001,
+              "cover": 36.879424603174606
+            },
+            "ungrazed": {
+              "height": 17.068733796296296,
+              "repro": 0,
+              "cover": 30.467842592592593
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 27,
+              "negative": 11,
+              "tie": 2
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 39
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 9
+            },
+            "cover": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 9,
+              "negative": 1,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              0.3554951140873015,
+              2.2539276455026456
+            ],
+            "logheight": [
+              0.023210793315507305,
+              0.1053684124477477
+            ],
+            "repro": [
+              0,
+              0.003
+            ],
+            "cover": [
+              3.326138062169311,
+              9.488898148148147
+            ],
+            "cover_sum": [
+              3.326138062169311,
+              9.488898148148147
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          },
+          "height_ratio_ci": [
+            1.0234822600291553,
+            1.111119885356779
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.6202053938859495,
+              1.2874838330393885
+            ],
+            "logheight": [
+              0.04473545623859362,
+              0.07194822813268008
+            ],
+            "repro": [
+              0,
+              0.0011111111111111111
+            ],
+            "cover": [
+              5.579041740152849,
+              7.253609641387418
+            ],
+            "cover_sum": [
+              5.579041740152849,
+              7.253609641387418
+            ],
+            "richness": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "strict_complete": {
+      "coverage": {
+        "quadrats": 6321,
+        "complete": 6321,
+        "sites": 27,
+        "countries": {
+          "Antigua and Barbuda": 71,
+          "Belize": 5406,
+          "Colombia": 805,
+          "Mexico": 39
+        },
+        "positive": 80,
+        "grazed": 4722,
+        "dominant_counts": {
+          "Thalassia testudinum": 5805,
+          "Syringodium filiforme": 516
+        },
+        "positive_by_site": {
+          "AB59.1": 3,
+          "BB65.2": 3,
+          "BH64.1": 5,
+          "BL28.1": 7,
+          "BP22.1": 16,
+          "BP22.2": 9,
+          "BR27.2": 6,
+          "BT26.1": 21,
+          "BT26.2": 1,
+          "CR62.1": 5,
+          "CR62.2": 4
+        },
+        "positive_by_taxon": {
+          "Thalassia testudinum": 70,
+          "Syringodium filiforme": 10
+        }
+      },
+      "crude": {
+        "0": {
+          "n": 1599,
+          "height_cm": 17.32082551594747,
+          "repro_n": 18,
+          "repro_risk": 0.01125703564727955
+        },
+        "1": {
+          "n": 4722,
+          "height_cm": 18.98242270224481,
+          "repro_n": 62,
+          "repro_risk": 0.013130029648454045
+        }
+      },
+      "matched": {
+        "same_survey": {
+          "n_groups": 121,
+          "sites": 17,
+          "n_quadrats": 1308,
+          "positive_quadrats": 15,
+          "positive_groups": 6,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.7890214456994921,
+            "logheight": 0.03192696348472058,
+            "repro": 0.00850561815635345,
+            "cover": 1.2547906965816626,
+            "cover_sum": 1.4107042570816204,
+            "richness": 0.007634102883577667
+          },
+          "geometric_height_ratio": 1.0324420965783947,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.4633521855712,
+              "repro": 0.010956598548510313,
+              "cover": 43.46951986286939
+            },
+            "ungrazed": {
+              "height": 18.674330739871703,
+              "repro": 0.002450980392156863,
+              "cover": 42.214729166287725
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 62,
+              "negative": 56,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 4,
+              "negative": 2,
+              "tie": 115
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 8,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 13
+            },
+            "cover": {
+              "positive": 11,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 6,
+              "negative": 5,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.45831839184537443,
+              2.238592691811575
+            ],
+            "logheight": [
+              -0.035677068466542304,
+              0.09534917104685578
+            ],
+            "repro": [
+              -0.003221288515406162,
+              0.02692298510313216
+            ],
+            "cover": [
+              -2.359448772501425,
+              4.85169427430063
+            ],
+            "cover_sum": [
+              -2.5483000695543376,
+              5.417504445101906
+            ],
+            "richness": [
+              -0.03754302412252779,
+              0.052500377518431625
+            ]
+          },
+          "height_ratio_ci": [
+            0.9649518565563955,
+            1.1000428912029692
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2602102860557103,
+              1.1015049289128531
+            ],
+            "logheight": [
+              0.017284864408287186,
+              0.05530631219196501
+            ],
+            "repro": [
+              0.00010864786255411311,
+              0.010748528814935064
+            ],
+            "cover": [
+              0.3767419008323023,
+              2.13529844845135
+            ],
+            "cover_sum": [
+              0.48347148743493573,
+              2.384289939815888
+            ],
+            "richness": [
+              -0.004388765686198726,
+              0.021504091456658415
+            ]
+          }
+        },
+        "cover10": {
+          "n_groups": 116,
+          "sites": 16,
+          "n_quadrats": 782,
+          "positive_quadrats": 6,
+          "positive_groups": 4,
+          "positive_sites": 3,
+          "mean_delta": {
+            "height": 1.4467784710948774,
+            "logheight": 0.052514547469320313,
+            "repro": 0.00023462865259740273,
+            "cover": 0.45192325036075015,
+            "cover_sum": -0.0028015929383118504,
+            "richness": 0.002672371031746032
+          },
+          "geometric_height_ratio": 1.0539178938052445,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 20.154858856421356,
+              "repro": 0.003024807224025974,
+              "cover": 41.45900607638889
+            },
+            "ungrazed": {
+              "height": 18.70808038532648,
+              "repro": 0.0027901785714285715,
+              "cover": 41.00708282602814
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 54,
+              "negative": 53,
+              "tie": 9
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 2,
+              "tie": 112
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 6,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 6,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 13
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 5,
+              "tie": 1
+            },
+            "cover_sum": {
+              "positive": 8,
+              "negative": 8,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 3,
+              "negative": 3,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.455941343541441,
+              4.104215301029268
+            ],
+            "logheight": [
+              -0.020067691702241715,
+              0.1373048222894033
+            ],
+            "repro": [
+              -0.004534040178571428,
+              0.004305752840909091
+            ],
+            "cover": [
+              -0.45478190104166816,
+              1.3797794208829368
+            ],
+            "cover_sum": [
+              -1.595581192082657,
+              1.5840372827042755
+            ],
+            "richness": [
+              -0.02868303571428571,
+              0.036005704365079355
+            ]
+          },
+          "height_ratio_ci": [
+            0.9801323242356902,
+            1.1471777805872987
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.34323036916786925,
+              1.8210081469456472
+            ],
+            "logheight": [
+              0.021752901194850117,
+              0.06836209976466169
+            ],
+            "repro": [
+              -0.0012648809523809522,
+              0.0020359848484848486
+            ],
+            "cover": [
+              0.18760702260702236,
+              0.6576070226070224
+            ],
+            "cover_sum": [
+              -0.42521058802308836,
+              0.4845116341991341
+            ],
+            "richness": [
+              -0.008260582010582008,
+              0.009517195767195766
+            ]
+          }
+        },
+        "cover20": {
+          "n_groups": 120,
+          "sites": 17,
+          "n_quadrats": 830,
+          "positive_quadrats": 7,
+          "positive_groups": 5,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 1.373558086113233,
+            "logheight": 0.047017562207252575,
+            "repro": 0.005835800229182583,
+            "cover": 0.8368515777523124,
+            "cover_sum": 0.6158525910364145,
+            "richness": 0.03994514472455649
+          },
+          "geometric_height_ratio": 1.0481404165772428,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.715476880145996,
+              "repro": 0.00846185064935065,
+              "cover": 43.5180052892369
+            },
+            "ungrazed": {
+              "height": 18.341918794032765,
+              "repro": 0.0026260504201680674,
+              "cover": 42.68115371148459
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 55,
+              "negative": 55,
+              "tie": 10
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 115
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 13
+            },
+            "cover": {
+              "positive": 8,
+              "negative": 8,
+              "tie": 1
+            },
+            "cover_sum": {
+              "positive": 8,
+              "negative": 9,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 5,
+              "negative": 3,
+              "tie": 9
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.3913315010663356,
+              3.880233426704016
+            ],
+            "logheight": [
+              -0.026425579395583987,
+              0.12991694380344918
+            ],
+            "repro": [
+              -0.0031512605042016803,
+              0.019176136363636367
+            ],
+            "cover": [
+              -0.7212933364633736,
+              2.4927622602071136
+            ],
+            "cover_sum": [
+              -1.2798411239495806,
+              2.6036110381652677
+            ],
+            "richness": [
+              -0.012383286647992528,
+              0.10984477124183006
+            ]
+          },
+          "height_ratio_ci": [
+            0.9739205208924264,
+            1.138733800498478
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.3344054664953102,
+              1.6448221331619768
+            ],
+            "logheight": [
+              0.017834957246057534,
+              0.06444267042391638
+            ],
+            "repro": [
+              -0.00004946225649350624,
+              0.007874644886363637
+            ],
+            "cover": [
+              0.367279801361832,
+              1.264154801361832
+            ],
+            "cover_sum": [
+              0.09184337797619047,
+              1.1230933779761905
+            ],
+            "richness": [
+              0.011191716269841272,
+              0.04869171626984127
+            ]
+          }
+        },
+        "same_survey_min1": {
+          "n_groups": 178,
+          "sites": 22,
+          "n_quadrats": 1804,
+          "positive_quadrats": 19,
+          "positive_groups": 8,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.6646357177406237,
+            "logheight": 0.042617407321405315,
+            "repro": 0.0049606152654933155,
+            "cover": 1.5169021617570477,
+            "cover_sum": 2.6255028828600957,
+            "richness": 0.002621217241752953
+          },
+          "geometric_height_ratio": 1.0435385682497231,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.056695467472903,
+              "repro": 0.006681387717973084,
+              "cover": 43.064041587154165
+            },
+            "ungrazed": {
+              "height": 18.392059749732287,
+              "repro": 0.0017207724524797698,
+              "cover": 41.54713942539713
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 92,
+              "negative": 83,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 5,
+              "negative": 3,
+              "tie": 170
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 12,
+              "negative": 10,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 18
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 10,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 10,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 5,
+              "tie": 9
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.22433250927172427,
+              1.5765982754356334
+            ],
+            "logheight": [
+              -0.01396853539468504,
+              0.09953662502189257
+            ],
+            "repro": [
+              -0.0010938654841093861,
+              0.014467476967476968
+            ],
+            "cover": [
+              -1.6502914219046498,
+              4.921952612180088
+            ],
+            "cover_sum": [
+              -1.0432287441294776,
+              6.522525345293674
+            ],
+            "richness": [
+              -0.02532479757571073,
+              0.026350863270252472
+            ]
+          },
+          "height_ratio_ci": [
+            0.9861285719210281,
+            1.1046589281564991
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.4451226198039498,
+              0.8585724525990207
+            ],
+            "logheight": [
+              0.029983874442866737,
+              0.05774285982988997
+            ],
+            "repro": [
+              0.0009451343597685069,
+              0.006087272515843945
+            ],
+            "cover": [
+              0.5678851931073183,
+              2.1014812770435385
+            ],
+            "cover_sum": [
+              1.7293736064689178,
+              3.306082385218513
+            ],
+            "richness": [
+              -0.002015867651496905,
+              0.012563600499399816
+            ]
+          }
+        },
+        "cover10_min1": {
+          "n_groups": 172,
+          "sites": 22,
+          "n_quadrats": 894,
+          "positive_quadrats": 7,
+          "positive_groups": 5,
+          "positive_sites": 3,
+          "mean_delta": {
+            "height": 1.103887358125163,
+            "logheight": 0.04707514400937032,
+            "repro": 0.00143707918098162,
+            "cover": 0.07864112231490243,
+            "cover_sum": 0.38479274198024177,
+            "richness": 0.006108742206303181
+          },
+          "geometric_height_ratio": 1.0482007721289757,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.442985515500762,
+              "repro": 0.002822888493620201,
+              "cover": 42.38248015224387
+            },
+            "ungrazed": {
+              "height": 18.339098157375595,
+              "repro": 0.0013858093126385808,
+              "cover": 42.30383902992897
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 82,
+              "negative": 74,
+              "tie": 16
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 2,
+              "tie": 167
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 13,
+              "negative": 8,
+              "tie": 1
+            },
+            "logheight": {
+              "positive": 13,
+              "negative": 8,
+              "tie": 1
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 1,
+              "tie": 19
+            },
+            "cover": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 4
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 11,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 4,
+              "negative": 3,
+              "tie": 15
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.34048251598785134,
+              3.1169919885613484
+            ],
+            "logheight": [
+              -0.006552690163269183,
+              0.10995851099548638
+            ],
+            "repro": [
+              -0.0016827684510611338,
+              0.005348817848817847
+            ],
+            "cover": [
+              -0.651140499800561,
+              0.8509918893493583
+            ],
+            "cover_sum": [
+              -1.5087482482794992,
+              2.8224092530733156
+            ],
+            "richness": [
+              -0.012432865237743285,
+              0.02538461538461538
+            ]
+          },
+          "height_ratio_ci": [
+            0.9934687318946767,
+            1.1162317581537
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2993105656549326,
+              1.3742312005755675
+            ],
+            "logheight": [
+              0.024843520315227328,
+              0.059204406332590075
+            ],
+            "repro": [
+              -0.000020740003318400362,
+              0.0023765916623059483
+            ],
+            "cover": [
+              -0.15570930043200698,
+              0.22778276306005654
+            ],
+            "cover_sum": [
+              -0.5492647464968895,
+              0.7364495392173962
+            ],
+            "richness": [
+              0.0011086294013123272,
+              0.011509971509971509
+            ]
+          }
+        },
+        "same_calendar_day": {
+          "n_groups": 121,
+          "sites": 17,
+          "n_quadrats": 1308,
+          "positive_quadrats": 15,
+          "positive_groups": 6,
+          "positive_sites": 4,
+          "mean_delta": {
+            "height": 0.7890214456994921,
+            "logheight": 0.03192696348472058,
+            "repro": 0.00850561815635345,
+            "cover": 1.2547906965816626,
+            "cover_sum": 1.4107042570816204,
+            "richness": 0.007634102883577667
+          },
+          "geometric_height_ratio": 1.0324420965783947,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.4633521855712,
+              "repro": 0.010956598548510313,
+              "cover": 43.46951986286939
+            },
+            "ungrazed": {
+              "height": 18.674330739871703,
+              "repro": 0.002450980392156863,
+              "cover": 42.214729166287725
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 62,
+              "negative": 56,
+              "tie": 3
+            },
+            "repro": {
+              "positive": 4,
+              "negative": 2,
+              "tie": 115
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 9,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 9,
+              "negative": 8,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 13
+            },
+            "cover": {
+              "positive": 11,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 6,
+              "negative": 5,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.45831839184537443,
+              2.238592691811575
+            ],
+            "logheight": [
+              -0.035677068466542304,
+              0.09534917104685578
+            ],
+            "repro": [
+              -0.003221288515406162,
+              0.02692298510313216
+            ],
+            "cover": [
+              -2.359448772501425,
+              4.85169427430063
+            ],
+            "cover_sum": [
+              -2.5483000695543376,
+              5.417504445101906
+            ],
+            "richness": [
+              -0.03754302412252779,
+              0.052500377518431625
+            ]
+          },
+          "height_ratio_ci": [
+            0.9649518565563955,
+            1.1000428912029692
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.2602102860557103,
+              1.1015049289128531
+            ],
+            "logheight": [
+              0.017284864408287186,
+              0.05530631219196501
+            ],
+            "repro": [
+              0.00010864786255411311,
+              0.010748528814935064
+            ],
+            "cover": [
+              0.3767419008323023,
+              2.13529844845135
+            ],
+            "cover_sum": [
+              0.48347148743493573,
+              2.384289939815888
+            ],
+            "richness": [
+              -0.004388765686198726,
+              0.021504091456658415
+            ]
+          }
+        }
+      }
+    },
+    "consistent_repro_labels": {
+      "coverage": {
+        "quadrats": 6610,
+        "complete": 6610,
+        "sites": 27,
+        "countries": {
+          "Antigua and Barbuda": 71,
+          "Belize": 5694,
+          "Colombia": 801,
+          "Mexico": 44
+        },
+        "positive": 24,
+        "grazed": 4953,
+        "dominant_counts": {
+          "Thalassia testudinum": 6023,
+          "Syringodium filiforme": 542,
+          "Halodule wrightii": 44,
+          "Halophila decipiens": 1
+        },
+        "positive_by_site": {
+          "AB59.1": 3,
+          "BH64.1": 5,
+          "BL28.1": 1,
+          "BR27.2": 5,
+          "BT26.1": 5,
+          "CR62.1": 5
+        },
+        "positive_by_taxon": {
+          "Thalassia testudinum": 24
+        }
+      },
+      "crude": {
+        "0": {
+          "n": 1657,
+          "height_cm": 17.133977066988532,
+          "repro_n": 3,
+          "repro_risk": 0.0018105009052504525
+        },
+        "1": {
+          "n": 4953,
+          "height_cm": 18.923278820916615,
+          "repro_n": 21,
+          "repro_risk": 0.004239854633555421
+        }
+      },
+      "matched": {
+        "same_survey": {
+          "n_groups": 130,
+          "sites": 18,
+          "n_quadrats": 1414,
+          "positive_quadrats": 2,
+          "positive_groups": 2,
+          "positive_sites": 2,
+          "mean_delta": {
+            "height": 1.0043211045641602,
+            "logheight": 0.03864176765879782,
+            "repro": 0.003872053872053872,
+            "cover": 2.9051873688939662,
+            "cover_sum": 3.1974659291325955,
+            "richness": 0.050149252111057654
+          },
+          "geometric_height_ratio": 1.0393980709446073,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.555379610423014,
+              "repro": 0.003872053872053872,
+              "cover": 43.036960335831864
+            },
+            "ungrazed": {
+              "height": 18.55105850585885,
+              "repro": 0,
+              "cover": 40.131772966937895
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 67,
+              "negative": 59,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 128
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 16
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.1484734343267329,
+              2.3452418192340074
+            ],
+            "logheight": [
+              -0.02540817849901402,
+              0.09719864458577697
+            ],
+            "repro": [
+              0,
+              0.011447811447811448
+            ],
+            "cover": [
+              -0.5425991202325843,
+              6.297028042808209
+            ],
+            "cover_sum": [
+              -0.44616258693081695,
+              6.792588579662364
+            ],
+            "richness": [
+              -0.025715861909438305,
+              0.143848885682219
+            ]
+          },
+          "height_ratio_ci": [
+            0.9749118927293536,
+            1.1020792739594762
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.5192811695385227,
+              1.3110878922275984
+            ],
+            "logheight": [
+              0.025255957008865057,
+              0.061040849040561826
+            ],
+            "repro": [
+              0.00017825311942959034,
+              0.00409982174688057
+            ],
+            "cover": [
+              2.1837137967560762,
+              3.66564656986532
+            ],
+            "cover_sum": [
+              2.438283252695017,
+              4.050818266700619
+            ],
+            "richness": [
+              0.016334502235237514,
+              0.06570425013439718
+            ]
+          }
+        },
+        "cover10": {
+          "n_groups": 123,
+          "sites": 17,
+          "n_quadrats": 838,
+          "positive_quadrats": 0,
+          "positive_groups": 0,
+          "positive_sites": 0,
+          "mean_delta": {
+            "height": 0.8117826107715815,
+            "logheight": 0.01688489256690951,
+            "repro": 0,
+            "cover": 0.5337092033783207,
+            "cover_sum": 0.4061706879721587,
+            "richness": 0.016576346447669973
+          },
+          "geometric_height_ratio": 1.0170282480762953,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.72581129042526,
+              "repro": 0,
+              "cover": 39.104709516382314
+            },
+            "ungrazed": {
+              "height": 18.914028679653683,
+              "repro": 0,
+              "cover": 38.571000313003985
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 55,
+              "negative": 57,
+              "tie": 11
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 123
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 17
+            },
+            "cover": {
+              "positive": 10,
+              "negative": 7,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 9,
+              "negative": 7,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 5,
+              "negative": 4,
+              "tie": 8
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -1.5269184690921822,
+              3.5628604851031325
+            ],
+            "logheight": [
+              -0.08961619372761356,
+              0.1168486993898092
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              -0.36670187961548395,
+              1.4511118604638824
+            ],
+            "cover_sum": [
+              -1.1280659271284272,
+              1.9021060924369744
+            ],
+            "richness": [
+              -0.024701983065953646,
+              0.0690313057040998
+            ]
+          },
+          "height_ratio_ci": [
+            0.9142820251156245,
+            1.123949362600849
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              -0.2624809760551946,
+              1.4875190239448055
+            ],
+            "logheight": [
+              -0.014181004246806975,
+              0.0543387012014868
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.29102436192279907,
+              0.7316493619227992
+            ],
+            "cover_sum": [
+              0.035723022637085156,
+              0.8885876059704187
+            ],
+            "richness": [
+              -0.0032209652326839824,
+              0.023862368100649345
+            ]
+          }
+        },
+        "cover20": {
+          "n_groups": 127,
+          "sites": 18,
+          "n_quadrats": 890,
+          "positive_quadrats": 0,
+          "positive_groups": 0,
+          "positive_sites": 0,
+          "mean_delta": {
+            "height": 0.7543484197130033,
+            "logheight": 0.009122857299430421,
+            "repro": 0,
+            "cover": 1.0116923200256531,
+            "cover_sum": 1.03027898027898,
+            "richness": 0.04398824555074555
+          },
+          "geometric_height_ratio": 1.0091645973951737,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.38275450436909,
+              "repro": 0,
+              "cover": 42.380262445887446
+            },
+            "ungrazed": {
+              "height": 18.62840608465608,
+              "repro": 0,
+              "cover": 41.368570125861794
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 57,
+              "negative": 58,
+              "tie": 12
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 127
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 10,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 10,
+              "negative": 8,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 0,
+              "negative": 0,
+              "tie": 18
+            },
+            "cover": {
+              "positive": 9,
+              "negative": 9,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 11,
+              "negative": 6,
+              "tie": 1
+            },
+            "richness": {
+              "positive": 5,
+              "negative": 5,
+              "tie": 8
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -1.4312295324274489,
+              3.372427940741743
+            ],
+            "logheight": [
+              -0.09370369286227961,
+              0.10669721253776901
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              -0.3653766835016835,
+              2.3817285328483253
+            ],
+            "cover_sum": [
+              -0.6684982012586178,
+              2.661788457491583
+            ],
+            "richness": [
+              -0.013167632425444924,
+              0.1187839518698894
+            ]
+          },
+          "height_ratio_ci": [
+            0.9105525254849763,
+            1.1125973229526769
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              -0.2601016732450554,
+              1.3869571502843565
+            ],
+            "logheight": [
+              -0.020572224129213276,
+              0.043916910410357335
+            ],
+            "repro": [
+              0,
+              0
+            ],
+            "cover": [
+              0.7265957898310835,
+              1.4241448094389266
+            ],
+            "cover_sum": [
+              0.7060797046091161,
+              1.532060096765979
+            ],
+            "richness": [
+              0.017164024700789402,
+              0.0520904952890247
+            ]
+          }
+        },
+        "same_survey_min1": {
+          "n_groups": 188,
+          "sites": 22,
+          "n_quadrats": 1940,
+          "positive_quadrats": 6,
+          "positive_groups": 4,
+          "positive_sites": 2,
+          "mean_delta": {
+            "height": 0.6463003622018136,
+            "logheight": 0.038293316859897966,
+            "repro": 0.002727272727272727,
+            "cover": 2.194180351892823,
+            "cover_sum": 3.645017080064349,
+            "richness": 0.005504345218344448
+          },
+          "geometric_height_ratio": 1.0390359549498793,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 18.88712731189813,
+              "repro": 0.003143939393939394,
+              "cover": 42.66775071369227
+            },
+            "ungrazed": {
+              "height": 18.240826949696313,
+              "repro": 0.0004166666666666667,
+              "cover": 40.473570361799446
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 100,
+              "negative": 84,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 3,
+              "negative": 1,
+              "tie": 184
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 13,
+              "negative": 9,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 20
+            },
+            "cover": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 14,
+              "negative": 8,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 8,
+              "negative": 6,
+              "tie": 8
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.15288427440535451,
+              1.4965562989716088
+            ],
+            "logheight": [
+              -0.015035013732871102,
+              0.09271869317676511
+            ],
+            "repro": [
+              0,
+              0.007348484848484848
+            ],
+            "cover": [
+              -0.8085046547774302,
+              5.280702175288734
+            ],
+            "cover_sum": [
+              0.39790564291889957,
+              6.986508273792757
+            ],
+            "richness": [
+              -0.029786278606943235,
+              0.04026373244430921
+            ]
+          },
+          "height_ratio_ci": [
+            0.9850774477606089,
+            1.0971530552126503
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.42591415209662503,
+              0.839363984891696
+            ],
+            "logheight": [
+              0.0254538749117638,
+              0.05321286029878703
+            ],
+            "repro": [
+              0.000873015873015873,
+              0.002857142857142857
+            ],
+            "cover": [
+              1.415623342410557,
+              2.7510460829353383
+            ],
+            "cover_sum": [
+              2.931109568165891,
+              4.3469597610569
+            ],
+            "richness": [
+              -0.002699151570199993,
+              0.015584020284400429
+            ]
+          }
+        },
+        "cover10_min1": {
+          "n_groups": 182,
+          "sites": 22,
+          "n_quadrats": 956,
+          "positive_quadrats": 1,
+          "positive_groups": 1,
+          "positive_sites": 1,
+          "mean_delta": {
+            "height": 1.0942387283196109,
+            "logheight": 0.04687929242412515,
+            "repro": 0.0011363636363636365,
+            "cover": 0.29956064496505624,
+            "cover_sum": 0.7327646209999149,
+            "richness": -0.006034292504880742
+          },
+          "geometric_height_ratio": 1.0479955004481474,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.297489654952894,
+              "repro": 0.0011363636363636365,
+              "cover": 41.71285447259712
+            },
+            "ungrazed": {
+              "height": 18.203250926633277,
+              "repro": 0,
+              "cover": 41.41329382763206
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 86,
+              "negative": 77,
+              "tie": 19
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 181
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 12,
+              "negative": 9,
+              "tie": 1
+            },
+            "logheight": {
+              "positive": 12,
+              "negative": 9,
+              "tie": 1
+            },
+            "repro": {
+              "positive": 1,
+              "negative": 0,
+              "tie": 21
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 7,
+              "tie": 3
+            },
+            "cover_sum": {
+              "positive": 10,
+              "negative": 10,
+              "tie": 2
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 10
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.3596019424815381,
+              3.1190143469003773
+            ],
+            "logheight": [
+              -0.00933605066288947,
+              0.11180912272659203
+            ],
+            "repro": [
+              0,
+              0.00340909090909091
+            ],
+            "cover": [
+              -0.3530578655073141,
+              1.0070087428910957
+            ],
+            "cover_sum": [
+              -1.0743421478439872,
+              3.096189574314574
+            ],
+            "richness": [
+              -0.06338029454205923,
+              0.03561330213903744
+            ]
+          },
+          "height_ratio_ci": [
+            0.9907073949494978,
+            1.1182993823346605
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.28920247728721143,
+              1.3516363397210738
+            ],
+            "logheight": [
+              0.0246383424640181,
+              0.058999228481380846
+            ],
+            "repro": [
+              0,
+              0.0011904761904761906
+            ],
+            "cover": [
+              0.07573019948720178,
+              0.43188099313799533
+            ],
+            "cover_sum": [
+              -0.18472277800008913,
+              1.1009915077141965
+            ],
+            "richness": [
+              -0.013124360855453295,
+              0.01748788404250589
+            ]
+          }
+        },
+        "same_calendar_day": {
+          "n_groups": 130,
+          "sites": 18,
+          "n_quadrats": 1414,
+          "positive_quadrats": 2,
+          "positive_groups": 2,
+          "positive_sites": 2,
+          "mean_delta": {
+            "height": 1.0043211045641602,
+            "logheight": 0.03864176765879782,
+            "repro": 0.003872053872053872,
+            "cover": 2.9051873688939662,
+            "cover_sum": 3.1974659291325955,
+            "richness": 0.050149252111057654
+          },
+          "geometric_height_ratio": 1.0393980709446073,
+          "site_equal_arm_means": {
+            "grazed": {
+              "height": 19.555379610423014,
+              "repro": 0.003872053872053872,
+              "cover": 43.036960335831864
+            },
+            "ungrazed": {
+              "height": 18.55105850585885,
+              "repro": 0,
+              "cover": 40.131772966937895
+            }
+          },
+          "group_signs": {
+            "height": {
+              "positive": 67,
+              "negative": 59,
+              "tie": 4
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 128
+            }
+          },
+          "site_signs": {
+            "height": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "logheight": {
+              "positive": 11,
+              "negative": 7,
+              "tie": 0
+            },
+            "repro": {
+              "positive": 2,
+              "negative": 0,
+              "tie": 16
+            },
+            "cover": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "cover_sum": {
+              "positive": 12,
+              "negative": 6,
+              "tie": 0
+            },
+            "richness": {
+              "positive": 7,
+              "negative": 5,
+              "tie": 6
+            }
+          },
+          "site_bootstrap95_conditional": {
+            "height": [
+              -0.1484734343267329,
+              2.3452418192340074
+            ],
+            "logheight": [
+              -0.02540817849901402,
+              0.09719864458577697
+            ],
+            "repro": [
+              0,
+              0.011447811447811448
+            ],
+            "cover": [
+              -0.5425991202325843,
+              6.297028042808209
+            ],
+            "cover_sum": [
+              -0.44616258693081695,
+              6.792588579662364
+            ],
+            "richness": [
+              -0.025715861909438305,
+              0.143848885682219
+            ]
+          },
+          "height_ratio_ci": [
+            0.9749118927293536,
+            1.1020792739594762
+          ],
+          "leave_one_site_ranges": {
+            "height": [
+              0.5192811695385227,
+              1.3110878922275984
+            ],
+            "logheight": [
+              0.025255957008865057,
+              0.061040849040561826
+            ],
+            "repro": [
+              0.00017825311942959034,
+              0.00409982174688057
+            ],
+            "cover": [
+              2.1837137967560762,
+              3.66564656986532
+            ],
+            "cover_sum": [
+              2.438283252695017,
+              4.050818266700619
+            ],
+            "richness": [
+              0.016334502235237514,
+              0.06570425013439718
+            ]
+          }
+        }
+      }
+    }
+  },
+  "height_only_cover10": {
+    "n_groups": 124,
+    "sites": 17,
+    "n_quadrats": 846,
+    "mean_delta": {
+      "height": 0.8197473686444275,
+      "logheight": 0.01709228856299841,
+      "cover": 0.5153788409303113,
+      "cover_sum": 0.3917767485782192,
+      "richness": 0.016736959935489345
+    },
+    "geometric_height_ratio": 1.0172391975371362,
+    "site_deltas": {
+      "BB65.1": {
+        "height": 2,
+        "logheight": 0.1436212403028212,
+        "cover": -1.3333333333333321,
+        "cover_sum": 6.333333333333336,
+        "richness": 0
+      },
+      "BC39.1": {
+        "height": 1.6666666666666679,
+        "logheight": 0.10179388318372773,
+        "cover": -1.6666666666666714,
+        "cover_sum": -1.6666666666666714,
+        "richness": 0
+      },
+      "BG23.1": {
+        "height": 1.125,
+        "logheight": 0.03627787986704645,
+        "cover": 2.05,
+        "cover_sum": 2.05,
+        "richness": 0
+      },
+      "BH64.2": {
+        "height": 1,
+        "logheight": 0.05946921915760628,
+        "cover": -1,
+        "cover_sum": 0,
+        "richness": 0.33333333333333326
+      },
+      "BK63.1": {
+        "height": 4.5,
+        "logheight": 0.21898029725856882,
+        "cover": 2.666666666666666,
+        "cover_sum": 3.166666666666668,
+        "richness": 0.16666666666666663
+      },
+      "BL28.1": {
+        "height": 0.8500000000000002,
+        "logheight": 0.06752608148391721,
+        "cover": 4.416666666666667,
+        "cover_sum": 5,
+        "richness": 0
+      },
+      "BL28.2": {
+        "height": -10,
+        "logheight": -0.5823760455863272,
+        "cover": 2.5,
+        "cover_sum": 4,
+        "richness": 0
+      },
+      "BP22.1": {
+        "height": 0.495238095238095,
+        "logheight": 0.01868153140968947,
+        "cover": -0.114285714285714,
+        "cover_sum": 0.9571428571428575,
+        "richness": -0.028571428571428564
+      },
+      "BP22.2": {
+        "height": -2.390909090909091,
+        "logheight": -0.13973579871724412,
+        "cover": 1.0621212121212111,
+        "cover_sum": -1.598484848484848,
+        "richness": 0.030303030303030297
+      },
+      "BP22.3": {
+        "height": -1.6999999999999993,
+        "logheight": -0.12493302291658615,
+        "cover": 2.1000000000000014,
+        "cover_sum": -2.25,
+        "richness": -0.09999999999999998
+      },
+      "BP22.4": {
+        "height": -4.166666666666667,
+        "logheight": -0.18519873696080036,
+        "cover": -1.354166666666666,
+        "cover_sum": -7.312500000000001,
+        "richness": 0
+      },
+      "BR27.1": {
+        "height": -1.4333333333333318,
+        "logheight": -0.05672630269712142,
+        "cover": -2.6333333333333346,
+        "cover_sum": -2.8333333333333304,
+        "richness": -0.09999999999999998
+      },
+      "BR27.2": {
+        "height": -0.17323232323232296,
+        "logheight": -0.013566114593956836,
+        "cover": 0.19444444444444475,
+        "cover_sum": 0.5858585858585861,
+        "richness": 0.05454545454545455
+      },
+      "BR27.3": {
+        "height": 18,
+        "logheight": 0.5139392415863733,
+        "cover": -1.6666666666666714,
+        "cover_sum": -1.6666666666666714,
+        "richness": 0
+      },
+      "BT26.1": {
+        "height": -0.2308080808080807,
+        "logheight": -0.014477251770802037,
+        "cover": 0.48686868686868695,
+        "cover_sum": -0.9020202020202024,
+        "richness": -0.08737373737373735
+      },
+      "BT26.2": {
+        "height": 0.9770833333333337,
+        "logheight": 0.08039391608729886,
+        "cover": 0.5114583333333329,
+        "cover_sum": 0.9218750000000002,
+        "richness": 0.015625
+      },
+      "MC55.2": {
+        "height": 3.416666666666666,
+        "logheight": 0.1668988884767617,
+        "cover": 2.5416666666666714,
+        "cover_sum": 1.875,
+        "richness": 0
+      }
+    },
+    "site_equal_arm_means": {
+      "grazed": {
+        "height": 19.716286817757407,
+        "cover": 39.06561916433241
+      },
+      "ungrazed": {
+        "height": 18.896539449112975,
+        "cover": 38.55024032340208
+      }
+    },
+    "group_signs": {
+      "height": {
+        "positive": 56,
+        "negative": 56,
+        "tie": 12
+      }
+    },
+    "site_signs": {
+      "height": {
+        "positive": 10,
+        "negative": 7,
+        "tie": 0
+      },
+      "logheight": {
+        "positive": 10,
+        "negative": 7,
+        "tie": 0
+      },
+      "cover": {
+        "positive": 10,
+        "negative": 7,
+        "tie": 0
+      },
+      "cover_sum": {
+        "positive": 9,
+        "negative": 7,
+        "tie": 1
+      },
+      "richness": {
+        "positive": 5,
+        "negative": 4,
+        "tie": 8
+      }
+    },
+    "site_bootstrap95_conditional": {
+      "height": [
+        -1.518140318627451,
+        3.5711335386427314
+      ],
+      "logheight": [
+        -0.08940283312202603,
+        0.11698800839786828
+      ],
+      "cover": [
+        -0.3807365275655718,
+        1.4329348832335969
+      ],
+      "cover_sum": [
+        -1.142447684566252,
+        1.889642538833716
+      ],
+      "richness": [
+        -0.024439649912995492,
+        0.0691622103386809
+      ]
+    },
+    "height_ratio_ci": [
+      0.9144771176939762,
+      1.1241059497784105
+    ],
+    "leave_one_site_ranges": {
+      "height": [
+        -0.2540184208152957,
+        1.4959815791847042
+      ],
+      "logheight": [
+        -0.013960646000962522,
+        0.054559059447331255
+      ],
+      "cover": [
+        0.271548351821789,
+        0.7121733518217891
+      ],
+      "cover_sum": [
+        0.020429462031024415,
+        0.873294045364358
+      ],
+      "richness": [
+        -0.0030503134018758996,
+        0.024033019931457428
+      ]
+    }
+  },
+  "positive_group_sensitivity": {
+    "n_groups": 6,
+    "sites": 4,
+    "n_quadrats": 66,
+    "positive_quadrats": 15,
+    "positive_groups": 6,
+    "positive_sites": 4,
+    "mean_delta": {
+      "height": -0.24553571428571463,
+      "logheight": 0.05343564253954952,
+      "repro": 0.16517857142857145,
+      "cover": 11.69107142857143,
+      "cover_sum": 8.12142857142857,
+      "richness": 0.09285714285714286
+    },
+    "geometric_height_ratio": 1.0548890995994238,
+    "site_deltas": {
+      "BL28.1": {
+        "height": 6.142857142857142,
+        "logheight": 0.628255732708245,
+        "repro": 0.7142857142857143,
+        "cover": 30.5,
+        "cover_sum": 33.214285714285715,
+        "richness": 0.8571428571428572
+      },
+      "BP22.2": {
+        "height": -7.171428571428573,
+        "logheight": -0.4231532428420097,
+        "repro": 0.14285714285714285,
+        "cover": 10.857142857142861,
+        "cover_sum": -0.8571428571428612,
+        "richness": -0.2857142857142858
+      },
+      "BR27.2": {
+        "height": 0.375,
+        "logheight": 0.03190655109459528,
+        "repro": 0.175,
+        "cover": 0.75,
+        "cover_sum": 0.5,
+        "richness": 0
+      },
+      "BT26.1": {
+        "height": -0.3285714285714283,
+        "logheight": -0.023266470802632444,
+        "repro": -0.37142857142857144,
+        "cover": 4.657142857142858,
+        "cover_sum": -0.37142857142857366,
+        "richness": -0.19999999999999996
+      }
+    },
+    "site_equal_arm_means": {
+      "grazed": {
+        "height": 12.549107142857142,
+        "repro": 0.3080357142857143,
+        "cover": 47.72678571428571
+      },
+      "ungrazed": {
+        "height": 12.794642857142858,
+        "repro": 0.14285714285714285,
+        "cover": 36.035714285714285
+      }
+    },
+    "group_signs": {
+      "height": {
+        "positive": 3,
+        "negative": 3,
+        "tie": 0
+      },
+      "repro": {
+        "positive": 4,
+        "negative": 2,
+        "tie": 0
+      }
+    },
+    "site_signs": {
+      "height": {
+        "positive": 2,
+        "negative": 2,
+        "tie": 0
+      },
+      "logheight": {
+        "positive": 2,
+        "negative": 2,
+        "tie": 0
+      },
+      "repro": {
+        "positive": 3,
+        "negative": 1,
+        "tie": 0
+      },
+      "cover": {
+        "positive": 4,
+        "negative": 0,
+        "tie": 0
+      },
+      "cover_sum": {
+        "positive": 2,
+        "negative": 2,
+        "tie": 0
+      },
+      "richness": {
+        "positive": 1,
+        "negative": 2,
+        "tie": 1
+      }
+    },
+    "leave_one_site_ranges": {
+      "height": [
+        -2.3750000000000004,
+        2.063095238095238
+      ],
+      "logheight": [
+        -0.13817105418334896,
+        0.2122986043334026
+      ],
+      "repro": [
+        -0.017857142857142832,
+        0.3440476190476191
+      ],
+      "cover": [
+        5.4214285714285735,
+        15.33809523809524
+      ],
+      "cover_sum": [
+        -0.24285714285714496,
+        11.114285714285714
+      ],
+      "richness": [
+        -0.1619047619047619,
+        0.21904761904761907
+      ]
+    }
+  },
+  "limits": [
+    "Taxon records collapsed to one quadrat-visit; flowers/fruits presence defined any positive-cover seagrass taxon Present, all labels explicit. Dominant taxon only defines measured canopy according to protocol; not necessarily reproducing species. Single-positive-taxon sensitivity avoids that ambiguity. No extrapolation to absent host quadrats, no zeros imputed.",
+    "Grazing evidence is visual sign, not herbivore identity, dose, duration, or randomized treatment. Canopy measured for dominant species by straightening leaves, not actual flow-deflected canopy, flower height or water flow. Flowers/fruits presence is observed snapshot, not seed production, recruitment, or pollination.",
+    "Compare within exact station/timestamp and same dominant taxon; minimum two quadrats each grazing status. Primary same-survey, cover10 matched one-to-one sensitivity chosen before outcome inspection. Cover potentially affected by grazing; conditional comparison not total effect. Sampling positions not permanent marked individuals.",
+    "Equal site mean of within-survey contrasts, site-resampled bootstrap conditional on sampled locations, repeated visits and geographically concentrated sites; not randomization inference or population-level sampling CI. Reproductive positives sparse; all-zero surveys kept and reported, positive-group sensitivity response-selected and not confirmatory. No equivalence claim from null intervals.",
+    "Any associations can reflect animal habitat choice, season, prior grazing, species composition or detectability; no causal mediation or animal pollination claim."
+  ]
+}
