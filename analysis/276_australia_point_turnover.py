@@ -65,19 +65,26 @@ def audit_clean(d):
     q['pa']=q.occurrenceStatus.str.lower().eq('present').astype(int)
     q['taxon']=q.scientificNameID.astype('int64')
     a['species_names']=q[['taxon','scientificName']].drop_duplicates().sort_values('taxon').to_dict('records')
-    # Collapse all survey rows sharing exact point and calendar month-year. If a taxon
-    # has discordant records, reject the whole visit, not just the conflicting taxon.
+    # Do not pool complementary taxon lists across different source samples.
+    # A site-month is eligible only if every underlying source-ID/date sample
+    # gives exactly the same explicit species panel and recorded presence set.
+    import itertools
     keys=['datasetName','x','y','year','month']
-    t=q.groupby(keys+['taxon'],sort=False).pa.agg(['min','max']).reset_index()
-    t['bad']=t['min']!=t['max']; badvis=t.groupby(keys,sort=False).bad.transform('any')
-    a['conflicting_point_month_visits']=int(t.loc[badvis,keys].drop_duplicates().shape[0])
-    t=t[~badvis]
-    visits=[]
-    for k,v in t.groupby(keys,sort=False):
-        panel=tuple(sorted(v.taxon.astype(int)))
-        if len(panel)<2:continue
-        pos=tuple(sorted(v.loc[v['min']==1,'taxon'].astype(int)))
-        visits.append((k,panel,pos))
+    q['day']=q.startDay.fillna(0).astype(int)
+    t=q.groupby(keys+['sourceID','day','taxon'],sort=True,dropna=False).pa.agg(['min','max']).reset_index()
+    ledger={};bad=set();sample_n=0;discordant_samples=0
+    for k,rows in itertools.groupby(t.itertuples(index=False,name=None),key=lambda r:r[:7]):
+        site=k[:5];v=list(rows);sample_n+=1
+        if any(r[8]!=r[9] for r in v):
+            bad.add(site);discordant_samples+=1;continue
+        panel=tuple(sorted(int(r[7]) for r in v));pos=tuple(sorted(int(r[7]) for r in v if r[8]==1))
+        state=(panel,pos)
+        if site in ledger and ledger[site]!=state:bad.add(site)
+        else:ledger[site]=state
+    a['source_id_date_samples']=sample_n
+    a['internally_discordant_samples']=discordant_samples
+    a['conflicting_point_month_visits']=len(bad)
+    visits=[(k,p,s) for k,(p,s) in ledger.items() if k not in bad and len(p)>=2]
     a['visits_two_or_more_explicit_species']=len(visits)
     a['distinct_points_with_eligible_visit']=len({k[:3] for k,_,_ in visits})
     a['datasets_with_eligible_visits']=len({k[0] for k,_,_ in visits})
@@ -120,8 +127,10 @@ def panel(visits,maxgap):
             for tax in s:
                 focal.append((d,mo,a,b,p,tax,len(s)>1,tax in t0))
     summary={}
-    for d in sorted({r[0] for r in rows}):
-        rs=[r for r in rows if r[0]==d]; ls=[r for r in rs if r[9]]
+    grouped=C.defaultdict(list)
+    for r in rows:grouped[r[0]].append(r)
+    for d,rs in sorted(grouped.items()):
+        ls=[r for r in rs if r[9]]
         summary[d]={'pairs':len(rs),'points':len({r[1:3] for r in rs}),'any_species_loss':len(ls),'species_loss_with_other_recorded_species_retained_or_gained':sum(r[11] for r in ls),'species_loss_with_original_species_remaining':sum(r[16] for r in ls),'species_loss_with_gain':sum(r[10] for r in ls),'complete_recorded_panel_loss':sum(not r[11] for r in rs),'any_gain':sum(r[10] for r in rs)}
     out={'pairs':len(rows),'points':len({r[:3] for r in rows}),'sources':len(summary),'focal_present_transitions':len(focal),'source_counts':summary}
     out['pooled_counts']={k:sum(v[k] for v in summary.values()) for k in ['any_species_loss','species_loss_with_other_recorded_species_retained_or_gained','species_loss_with_original_species_remaining','species_loss_with_gain','complete_recorded_panel_loss','any_gain']}
