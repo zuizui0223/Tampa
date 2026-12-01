@@ -1,0 +1,20 @@
+name: Global SeagrassNet public download workflow discovery
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/273_seagrassnet_global_portal.py','.github/workflows/seagrassnet-global-portal.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/273_seagrassnet_global_portal.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sgn-global-portal
+          path: sgn_global_portal/
+          retention-days: 30
