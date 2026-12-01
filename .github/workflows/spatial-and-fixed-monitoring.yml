@@ -1,0 +1,42 @@
+name: Spatial associations and fixed meadow monitoring
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/277_australia_local_species_association.py','analysis/278_fixed_monitoring_source_audit.py','.github/workflows/spatial-and-fixed-monitoring.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  australia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 pyarrow==19.0.1 boto3==1.38.27
+      - run: python analysis/277_australia_local_species_association.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: australia-local-association
+          path: |
+            australia_spatial/results.json
+            australia_turnover/manifest.json
+          if-no-files-found: warn
+  fixed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python analysis/278_fixed_monitoring_source_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fixed-monitoring-audit
+          path: fixed_monitoring_audit/audit.json
+          if-no-files-found: error
