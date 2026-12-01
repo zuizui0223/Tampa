@@ -1,0 +1,25 @@
+name: Australia exact-point species turnover
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/276_australia_point_turnover.py', '.github/workflows/australia-point-turnover.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  turnover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 pyarrow==19.0.1 boto3==1.38.27
+      - run: python analysis/276_australia_point_turnover.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: australia-point-turnover
+          path: australia_turnover/*.json
+          if-no-files-found: warn
