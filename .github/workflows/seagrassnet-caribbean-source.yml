@@ -1,0 +1,20 @@
+name: Caribbean SeagrassNet reproduction and grazing source
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/268_seagrassnet_caribbean_source.py','.github/workflows/seagrassnet-caribbean-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/268_seagrassnet_caribbean_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seagrassnet-caribbean-source
+          path: seagrassnet_caribbean/
+          retention-days: 30
