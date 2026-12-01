@@ -1,0 +1,27 @@
+name: Large-scale Florida co-sampled seagrass composition and faunal richness
+on:
+  push:
+    branches: [analysis/clonal-mate-access-20261129]
+    paths: ['analysis/274_florida_plant_fauna_macro.py','.github/workflows/florida-plant-fauna-macro.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy scikit-learn
+      - run: python analysis/274_florida_plant_fauna_macro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: florida-plant-fauna-macro
+          path: florida_plant_fauna/
+          retention-days: 30
