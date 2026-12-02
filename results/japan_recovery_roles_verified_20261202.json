@@ -1,0 +1,951 @@
+{
+  "verified_run": {
+    "run_id": 46853028105,
+    "job_id": 143362350925,
+    "artifact_id": 15590655885,
+    "artifact_digest": "sha256:0fb7393a698dbe53fb37f12f783474112848ba33124dfbd1451d5469b7f137b9",
+    "source_commit": "e2a04e6b05ca548e4b1316ceedcfb9df6b5955ee",
+    "verification": "Successful job summary parsed from log; complete split panels in workflow artifact; artifact bytes not independently downloaded."
+  },
+  "result": {
+    "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b",
+    "panels": {
+      "primary": {
+        "triples": 343,
+        "primary_split": {
+          "accounting": {
+            "decline": {
+              "events": 48,
+              "stations": 31,
+              "regions": 6,
+              "with_positive_gain": 23,
+              "gross_gain": 8.399999999999999,
+              "prior_detected_share": 0.8214285714285714,
+              "prior_declining_share": 0.8214285714285714,
+              "prior_nondetected_share": 0.1785714285714286,
+              "mean_outcome_occupancy_change": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 7,
+                    "events": 13,
+                    "mean": -0.10952380952380951
+                  },
+                  "Akkeshi": {
+                    "stations": 5,
+                    "events": 7,
+                    "mean": -0.07
+                  },
+                  "Futtsu": {
+                    "stations": 7,
+                    "events": 11,
+                    "mean": 0.05714285714285715
+                  },
+                  "Ibusuki": {
+                    "stations": 6,
+                    "events": 10,
+                    "mean": -0.030555555555555558
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 4,
+                    "events": 5,
+                    "mean": 0.45
+                  },
+                  "Otsuchi": {
+                    "stations": 2,
+                    "events": 2,
+                    "mean": -0.05
+                  }
+                },
+                "equal_region_mean": 0.04117724867724868,
+                "n_regions": 6,
+                "n_events": 48,
+                "n_stations": 31
+              },
+              "mean_share_among_gain_events": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 6,
+                    "events": 6,
+                    "mean": 1
+                  },
+                  "Akkeshi": {
+                    "stations": 4,
+                    "events": 4,
+                    "mean": 0.75
+                  },
+                  "Futtsu": {
+                    "stations": 5,
+                    "events": 5,
+                    "mean": 1
+                  },
+                  "Ibusuki": {
+                    "stations": 3,
+                    "events": 3,
+                    "mean": 1
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 4,
+                    "events": 5,
+                    "mean": 0.5541666666666667
+                  }
+                },
+                "equal_region_mean": 0.8608333333333335,
+                "n_regions": 5,
+                "n_events": 23,
+                "n_stations": 22
+              },
+              "per_region": {
+                "Akinada-Ikunoshima": {
+                  "events": 13,
+                  "gross_gain": 1.0999999999999999,
+                  "prior_declining_gain": 1.0999999999999999,
+                  "prior_detected_gain": 1.0999999999999999
+                },
+                "Akkeshi": {
+                  "events": 7,
+                  "gross_gain": 0.8999999999999999,
+                  "prior_declining_gain": 0.7999999999999999,
+                  "prior_detected_gain": 0.7999999999999999
+                },
+                "Futtsu": {
+                  "events": 11,
+                  "gross_gain": 1.6,
+                  "prior_declining_gain": 1.6,
+                  "prior_detected_gain": 1.6
+                },
+                "Ibusuki": {
+                  "events": 10,
+                  "gross_gain": 1.2,
+                  "prior_declining_gain": 1.2,
+                  "prior_detected_gain": 1.2
+                },
+                "Ishigaki-Itona": {
+                  "events": 5,
+                  "gross_gain": 3.6000000000000005,
+                  "prior_declining_gain": 2.2,
+                  "prior_detected_gain": 2.2
+                },
+                "Otsuchi": {
+                  "events": 2,
+                  "gross_gain": 0,
+                  "prior_declining_gain": 0,
+                  "prior_detected_gain": 0
+                }
+              }
+            },
+            "stable": {
+              "events": 240,
+              "stations": 70,
+              "regions": 6,
+              "with_positive_gain": 92,
+              "gross_gain": 33.40000000000002,
+              "prior_detected_share": 0.7215568862275448,
+              "prior_declining_share": 0.25748502994011957,
+              "prior_nondetected_share": 0.2784431137724548,
+              "mean_outcome_occupancy_change": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 11,
+                    "events": 37,
+                    "mean": -0.07606060606060606
+                  },
+                  "Akkeshi": {
+                    "stations": 15,
+                    "events": 55,
+                    "mean": -0.025222222222222226
+                  },
+                  "Futtsu": {
+                    "stations": 13,
+                    "events": 42,
+                    "mean": -0.0458974358974359
+                  },
+                  "Ibusuki": {
+                    "stations": 7,
+                    "events": 23,
+                    "mean": -0.15023809523809523
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 10,
+                    "events": 40,
+                    "mean": -0.025000000000000005
+                  },
+                  "Otsuchi": {
+                    "stations": 14,
+                    "events": 43,
+                    "mean": 0.09464285714285714
+                  }
+                },
+                "equal_region_mean": -0.037962583712583715,
+                "n_regions": 6,
+                "n_events": 240,
+                "n_stations": 70
+              },
+              "mean_share_among_gain_events": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 4,
+                    "events": 6,
+                    "mean": 0.625
+                  },
+                  "Akkeshi": {
+                    "stations": 12,
+                    "events": 26,
+                    "mean": 0.6944444444444443
+                  },
+                  "Futtsu": {
+                    "stations": 10,
+                    "events": 14,
+                    "mean": 0.7166666666666666
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 9,
+                    "events": 29,
+                    "mean": 0.8100626361655774
+                  },
+                  "Otsuchi": {
+                    "stations": 9,
+                    "events": 17,
+                    "mean": 0.41574074074074074
+                  }
+                },
+                "equal_region_mean": 0.6523828976034858,
+                "n_regions": 5,
+                "n_events": 92,
+                "n_stations": 44
+              },
+              "per_region": {
+                "Akinada-Ikunoshima": {
+                  "events": 37,
+                  "gross_gain": 2.2,
+                  "prior_declining_gain": 0.7,
+                  "prior_detected_gain": 1.5999999999999999
+                },
+                "Akkeshi": {
+                  "events": 55,
+                  "gross_gain": 5.3,
+                  "prior_declining_gain": 0.9,
+                  "prior_detected_gain": 4.400000000000001
+                },
+                "Futtsu": {
+                  "events": 42,
+                  "gross_gain": 4.300000000000001,
+                  "prior_declining_gain": 0.5,
+                  "prior_detected_gain": 3.400000000000001
+                },
+                "Ibusuki": {
+                  "events": 23,
+                  "gross_gain": 0,
+                  "prior_declining_gain": 0,
+                  "prior_detected_gain": 0
+                },
+                "Ishigaki-Itona": {
+                  "events": 40,
+                  "gross_gain": 16.8,
+                  "prior_declining_gain": 6.500000000000002,
+                  "prior_detected_gain": 12.300000000000002
+                },
+                "Otsuchi": {
+                  "events": 43,
+                  "gross_gain": 4.8,
+                  "prior_declining_gain": 0,
+                  "prior_detected_gain": 2.4
+                }
+              }
+            }
+          },
+          "trait": {
+            "exact_trait": {
+              "decline": {
+                "regions": {
+                  "Ishigaki-Itona": {
+                    "stations": 1,
+                    "events": 1,
+                    "mean": 0
+                  }
+                },
+                "equal_region_mean": 0,
+                "n_regions": 1,
+                "n_events": 1,
+                "n_stations": 1,
+                "pair_comparisons": 1,
+                "taxon_pair_support": {
+                  "Halophila ovalis | Cymodocea rotundata": 1
+                }
+              },
+              "stable": {
+                "regions": {
+                  "Ishigaki-Itona": {
+                    "stations": 5,
+                    "events": 13,
+                    "mean": -0.12149999999999998
+                  }
+                },
+                "equal_region_mean": -0.12149999999999998,
+                "n_regions": 1,
+                "n_events": 13,
+                "n_stations": 5,
+                "pair_comparisons": 20,
+                "taxon_pair_support": {
+                  "Halophila ovalis | Cymodocea rotundata": 5,
+                  "Cymodocea rotundata | Thalassia hemprichii": 6,
+                  "Halophila ovalis | Thalassia hemprichii": 3,
+                  "Halodule uninervis | Cymodocea serrulata": 1,
+                  "Cymodocea serrulata | Enhalus acoroides": 1,
+                  "Halodule uninervis | Cymodocea rotundata": 1,
+                  "Halodule uninervis | Thalassia hemprichii": 1,
+                  "Halophila ovalis | Enhalus acoroides": 2
+                }
+              }
+            },
+            "genus_trait": {
+              "decline": {
+                "regions": {
+                  "Ishigaki-Itona": {
+                    "stations": 1,
+                    "events": 1,
+                    "mean": 0
+                  }
+                },
+                "equal_region_mean": 0,
+                "n_regions": 1,
+                "n_events": 1,
+                "n_stations": 1,
+                "pair_comparisons": 1,
+                "taxon_pair_support": {
+                  "Halophila ovalis | Cymodocea rotundata": 1
+                }
+              },
+              "stable": {
+                "regions": {
+                  "Akkeshi": {
+                    "stations": 3,
+                    "events": 4,
+                    "mean": -0.05000000000000001
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 5,
+                    "events": 15,
+                    "mean": -0.061277777777777764
+                  }
+                },
+                "equal_region_mean": -0.05563888888888889,
+                "n_regions": 2,
+                "n_events": 19,
+                "n_stations": 8,
+                "pair_comparisons": 30,
+                "taxon_pair_support": {
+                  "Zostera asiatica | Phyllospadix iwatensis": 1,
+                  "Zostera marina | Phyllospadix iwatensis": 1,
+                  "Halophila ovalis | Halodule pinifolia": 1,
+                  "Halophila ovalis | Cymodocea rotundata": 5,
+                  "Cymodocea rotundata | Thalassia hemprichii": 6,
+                  "Zostera japonica | Cymodocea rotundata": 1,
+                  "Halodule pinifolia | Thalassia hemprichii": 1,
+                  "Halophila ovalis | Thalassia hemprichii": 3,
+                  "Halodule uninervis | Cymodocea serrulata": 1,
+                  "Zostera japonica | Cymodocea serrulata": 1,
+                  "Cymodocea serrulata | Enhalus acoroides": 1,
+                  "Halodule uninervis | Cymodocea rotundata": 1,
+                  "Halodule pinifolia | Syringodium isoetifolium": 1,
+                  "Halodule pinifolia | Cymodocea serrulata": 1,
+                  "Halodule uninervis | Thalassia hemprichii": 1,
+                  "Halophila ovalis | Enhalus acoroides": 2,
+                  "Ruppia maritima | Zostera japonica": 1,
+                  "Ruppia maritima | Zostera marina": 1
+                }
+              }
+            }
+          },
+          "history_matched": {
+            "regions": {
+              "Akkeshi": {
+                "stations": 1,
+                "events": 1,
+                "mean": 0
+              },
+              "Futtsu": {
+                "stations": 2,
+                "events": 2,
+                "mean": -0.35000000000000003
+              },
+              "Ishigaki-Itona": {
+                "stations": 1,
+                "events": 1,
+                "mean": 0.1
+              }
+            },
+            "equal_region_mean": -0.08333333333333333,
+            "n_regions": 3,
+            "n_events": 4,
+            "n_stations": 4,
+            "matched_taxon_contrasts": 5,
+            "species_counts": {
+              "Zostera japonica": 3,
+              "Halodule pinifolia": 1,
+              "Halophila ovalis": 1
+            }
+          }
+        },
+        "split_sensitivity": {
+          "20261202": {
+            "decline_events": 48,
+            "decline_with_gain": 23,
+            "prior_detected_share": 0.8214285714285714,
+            "prior_declining_share": 0.8214285714285714,
+            "recovery_union_change": 0.04117724867724868,
+            "exact_trait_decline": 0,
+            "exact_trait_events": 1,
+            "genus_trait_decline": 0,
+            "genus_trait_events": 1,
+            "history_contrast": -0.08333333333333333,
+            "history_events": 4
+          },
+          "20261203": {
+            "decline_events": 51,
+            "decline_with_gain": 32,
+            "prior_detected_share": 0.8602150537634409,
+            "prior_declining_share": 0.8494623655913979,
+            "recovery_union_change": 0.03214285714285715,
+            "exact_trait_decline": 0.13333333333333333,
+            "exact_trait_events": 1,
+            "genus_trait_decline": 0.13333333333333333,
+            "genus_trait_events": 1,
+            "history_contrast": -0.07499999999999998,
+            "history_events": 4
+          },
+          "20261204": {
+            "decline_events": 51,
+            "decline_with_gain": 23,
+            "prior_detected_share": 0.8974358974358974,
+            "prior_declining_share": 0.8461538461538463,
+            "recovery_union_change": 0.010300925925925927,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": 1,
+            "genus_trait_events": 1,
+            "history_contrast": -0.18333333333333335,
+            "history_events": 7
+          },
+          "20261205": {
+            "decline_events": 52,
+            "decline_with_gain": 23,
+            "prior_detected_share": 0.8765432098765431,
+            "prior_declining_share": 0.8271604938271603,
+            "recovery_union_change": 0.03835978835978836,
+            "exact_trait_decline": 0.06666666666666667,
+            "exact_trait_events": 1,
+            "genus_trait_decline": 0.06666666666666667,
+            "genus_trait_events": 1,
+            "history_contrast": -0.05833333333333335,
+            "history_events": 7
+          },
+          "20261202-swap": {
+            "decline_events": 54,
+            "decline_with_gain": 26,
+            "prior_detected_share": 0.8452380952380951,
+            "prior_declining_share": 0.7857142857142856,
+            "recovery_union_change": -0.03131613756613757,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": 0.033333333333333326,
+            "history_events": 3
+          },
+          "20261203-swap": {
+            "decline_events": 57,
+            "decline_with_gain": 29,
+            "prior_detected_share": 0.8842105263157893,
+            "prior_declining_share": 0.7999999999999998,
+            "recovery_union_change": 0.041170634920634934,
+            "exact_trait_decline": 0,
+            "exact_trait_events": 1,
+            "genus_trait_decline": 0,
+            "genus_trait_events": 1,
+            "history_contrast": 0.04999999999999999,
+            "history_events": 2
+          },
+          "20261204-swap": {
+            "decline_events": 53,
+            "decline_with_gain": 27,
+            "prior_detected_share": 0.8452380952380955,
+            "prior_declining_share": 0.7976190476190479,
+            "recovery_union_change": 0.04355158730158731,
+            "exact_trait_decline": 0.03333333333333333,
+            "exact_trait_events": 2,
+            "genus_trait_decline": 0.03333333333333333,
+            "genus_trait_events": 2,
+            "history_contrast": 0.175,
+            "history_events": 3
+          },
+          "20261205-swap": {
+            "decline_events": 51,
+            "decline_with_gain": 25,
+            "prior_detected_share": 0.901098901098901,
+            "prior_declining_share": 0.8131868131868133,
+            "recovery_union_change": 0.003091931216931213,
+            "exact_trait_decline": 0,
+            "exact_trait_events": 1,
+            "genus_trait_decline": 0,
+            "genus_trait_events": 1,
+            "history_contrast": -0.1875,
+            "history_events": 7
+          }
+        }
+      },
+      "exact": {
+        "triples": 240,
+        "primary_split": {
+          "accounting": {
+            "decline": {
+              "events": 37,
+              "stations": 25,
+              "regions": 6,
+              "with_positive_gain": 17,
+              "gross_gain": 6,
+              "prior_detected_share": 0.75,
+              "prior_declining_share": 0.75,
+              "prior_nondetected_share": 0.25,
+              "mean_outcome_occupancy_change": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 7,
+                    "events": 13,
+                    "mean": -0.10952380952380951
+                  },
+                  "Akkeshi": {
+                    "stations": 3,
+                    "events": 4,
+                    "mean": 0.04999999999999999
+                  },
+                  "Futtsu": {
+                    "stations": 5,
+                    "events": 6,
+                    "mean": -0.08
+                  },
+                  "Ibusuki": {
+                    "stations": 6,
+                    "events": 10,
+                    "mean": -0.030555555555555558
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 3,
+                    "events": 3,
+                    "mean": 0.3666666666666667
+                  },
+                  "Otsuchi": {
+                    "stations": 1,
+                    "events": 1,
+                    "mean": -0.1
+                  }
+                },
+                "equal_region_mean": 0.0160978835978836,
+                "n_regions": 6,
+                "n_events": 37,
+                "n_stations": 25
+              },
+              "mean_share_among_gain_events": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 6,
+                    "events": 6,
+                    "mean": 1
+                  },
+                  "Akkeshi": {
+                    "stations": 3,
+                    "events": 3,
+                    "mean": 0.6666666666666666
+                  },
+                  "Futtsu": {
+                    "stations": 2,
+                    "events": 2,
+                    "mean": 1
+                  },
+                  "Ibusuki": {
+                    "stations": 3,
+                    "events": 3,
+                    "mean": 1
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 3,
+                    "events": 3,
+                    "mean": 0.33888888888888885
+                  }
+                },
+                "equal_region_mean": 0.8011111111111111,
+                "n_regions": 5,
+                "n_events": 17,
+                "n_stations": 17
+              },
+              "per_region": {
+                "Akinada-Ikunoshima": {
+                  "events": 13,
+                  "gross_gain": 1.0999999999999999,
+                  "prior_declining_gain": 1.0999999999999999,
+                  "prior_detected_gain": 1.0999999999999999
+                },
+                "Akkeshi": {
+                  "events": 4,
+                  "gross_gain": 0.7999999999999999,
+                  "prior_declining_gain": 0.7,
+                  "prior_detected_gain": 0.7
+                },
+                "Futtsu": {
+                  "events": 6,
+                  "gross_gain": 0.7000000000000001,
+                  "prior_declining_gain": 0.7000000000000001,
+                  "prior_detected_gain": 0.7000000000000001
+                },
+                "Ibusuki": {
+                  "events": 10,
+                  "gross_gain": 1.2,
+                  "prior_declining_gain": 1.2,
+                  "prior_detected_gain": 1.2
+                },
+                "Ishigaki-Itona": {
+                  "events": 3,
+                  "gross_gain": 2.2,
+                  "prior_declining_gain": 0.7999999999999999,
+                  "prior_detected_gain": 0.7999999999999999
+                },
+                "Otsuchi": {
+                  "events": 1,
+                  "gross_gain": 0,
+                  "prior_declining_gain": 0,
+                  "prior_detected_gain": 0
+                }
+              }
+            },
+            "stable": {
+              "events": 165,
+              "stations": 62,
+              "regions": 6,
+              "with_positive_gain": 53,
+              "gross_gain": 19.100000000000016,
+              "prior_detected_share": 0.7853403141361248,
+              "prior_declining_share": 0.2617801047120416,
+              "prior_nondetected_share": 0.2146596858638742,
+              "mean_outcome_occupancy_change": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 11,
+                    "events": 37,
+                    "mean": -0.07606060606060606
+                  },
+                  "Akkeshi": {
+                    "stations": 13,
+                    "events": 31,
+                    "mean": -0.025641025641025647
+                  },
+                  "Futtsu": {
+                    "stations": 11,
+                    "events": 28,
+                    "mean": -0.1209090909090909
+                  },
+                  "Ibusuki": {
+                    "stations": 7,
+                    "events": 23,
+                    "mean": -0.15023809523809523
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 7,
+                    "events": 19,
+                    "mean": -0.01428571428571429
+                  },
+                  "Otsuchi": {
+                    "stations": 13,
+                    "events": 27,
+                    "mean": 0.04807692307692308
+                  }
+                },
+                "equal_region_mean": -0.05650960150960151,
+                "n_regions": 6,
+                "n_events": 165,
+                "n_stations": 62
+              },
+              "mean_share_among_gain_events": {
+                "regions": {
+                  "Akinada-Ikunoshima": {
+                    "stations": 4,
+                    "events": 6,
+                    "mean": 0.625
+                  },
+                  "Akkeshi": {
+                    "stations": 9,
+                    "events": 14,
+                    "mean": 0.7407407407407407
+                  },
+                  "Futtsu": {
+                    "stations": 5,
+                    "events": 8,
+                    "mean": 0.8333333333333333
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 6,
+                    "events": 15,
+                    "mean": 0.8809027777777777
+                  },
+                  "Otsuchi": {
+                    "stations": 9,
+                    "events": 10,
+                    "mean": 0.3333333333333333
+                  }
+                },
+                "equal_region_mean": 0.682662037037037,
+                "n_regions": 5,
+                "n_events": 53,
+                "n_stations": 33
+              },
+              "per_region": {
+                "Akinada-Ikunoshima": {
+                  "events": 37,
+                  "gross_gain": 2.2,
+                  "prior_declining_gain": 0.7,
+                  "prior_detected_gain": 1.5999999999999999
+                },
+                "Akkeshi": {
+                  "events": 31,
+                  "gross_gain": 3.1,
+                  "prior_declining_gain": 0.5,
+                  "prior_detected_gain": 2.7
+                },
+                "Futtsu": {
+                  "events": 28,
+                  "gross_gain": 2.8000000000000003,
+                  "prior_declining_gain": 0.5,
+                  "prior_detected_gain": 2.5000000000000004
+                },
+                "Ibusuki": {
+                  "events": 23,
+                  "gross_gain": 0,
+                  "prior_declining_gain": 0,
+                  "prior_detected_gain": 0
+                },
+                "Ishigaki-Itona": {
+                  "events": 19,
+                  "gross_gain": 9.299999999999999,
+                  "prior_declining_gain": 3.3000000000000007,
+                  "prior_detected_gain": 7.5
+                },
+                "Otsuchi": {
+                  "events": 27,
+                  "gross_gain": 1.7000000000000004,
+                  "prior_declining_gain": 0,
+                  "prior_detected_gain": 0.7
+                }
+              }
+            }
+          },
+          "trait": {
+            "exact_trait": {
+              "decline": {
+                "regions": {},
+                "equal_region_mean": null,
+                "n_regions": 0,
+                "n_events": 0,
+                "n_stations": 0,
+                "pair_comparisons": 0,
+                "taxon_pair_support": {}
+              },
+              "stable": {
+                "regions": {
+                  "Ishigaki-Itona": {
+                    "stations": 4,
+                    "events": 8,
+                    "mean": -0.27812499999999996
+                  }
+                },
+                "equal_region_mean": -0.27812499999999996,
+                "n_regions": 1,
+                "n_events": 8,
+                "n_stations": 4,
+                "pair_comparisons": 13,
+                "taxon_pair_support": {
+                  "Halophila ovalis | Cymodocea rotundata": 4,
+                  "Cymodocea rotundata | Thalassia hemprichii": 5,
+                  "Halodule uninervis | Cymodocea serrulata": 1,
+                  "Halophila ovalis | Thalassia hemprichii": 2,
+                  "Halodule uninervis | Cymodocea rotundata": 1
+                }
+              }
+            },
+            "genus_trait": {
+              "decline": {
+                "regions": {},
+                "equal_region_mean": null,
+                "n_regions": 0,
+                "n_events": 0,
+                "n_stations": 0,
+                "pair_comparisons": 0,
+                "taxon_pair_support": {}
+              },
+              "stable": {
+                "regions": {
+                  "Akkeshi": {
+                    "stations": 2,
+                    "events": 3,
+                    "mean": -0.175
+                  },
+                  "Ishigaki-Itona": {
+                    "stations": 4,
+                    "events": 10,
+                    "mean": -0.2302083333333333
+                  }
+                },
+                "equal_region_mean": -0.20260416666666664,
+                "n_regions": 2,
+                "n_events": 13,
+                "n_stations": 6,
+                "pair_comparisons": 22,
+                "taxon_pair_support": {
+                  "Zostera asiatica | Phyllospadix iwatensis": 1,
+                  "Zostera marina | Phyllospadix iwatensis": 1,
+                  "Halophila ovalis | Halodule pinifolia": 1,
+                  "Halophila ovalis | Cymodocea rotundata": 4,
+                  "Cymodocea rotundata | Thalassia hemprichii": 5,
+                  "Zostera japonica | Cymodocea rotundata": 1,
+                  "Halodule pinifolia | Thalassia hemprichii": 1,
+                  "Halodule uninervis | Cymodocea serrulata": 1,
+                  "Zostera japonica | Cymodocea serrulata": 1,
+                  "Halophila ovalis | Thalassia hemprichii": 2,
+                  "Halodule uninervis | Cymodocea rotundata": 1,
+                  "Halodule pinifolia | Syringodium isoetifolium": 1,
+                  "Halodule pinifolia | Cymodocea serrulata": 1,
+                  "Ruppia maritima | Zostera japonica": 1
+                }
+              }
+            }
+          },
+          "history_matched": {
+            "regions": {
+              "Futtsu": {
+                "stations": 1,
+                "events": 1,
+                "mean": -0.6000000000000001
+              }
+            },
+            "equal_region_mean": -0.6000000000000001,
+            "n_regions": 1,
+            "n_events": 1,
+            "n_stations": 1,
+            "matched_taxon_contrasts": 1,
+            "species_counts": {
+              "Zostera japonica": 1
+            }
+          }
+        },
+        "split_sensitivity": {
+          "20261202": {
+            "decline_events": 37,
+            "decline_with_gain": 17,
+            "prior_detected_share": 0.75,
+            "prior_declining_share": 0.75,
+            "recovery_union_change": 0.0160978835978836,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": -0.6000000000000001,
+            "history_events": 1
+          },
+          "20261203": {
+            "decline_events": 37,
+            "decline_with_gain": 21,
+            "prior_detected_share": 0.7936507936507937,
+            "prior_declining_share": 0.7777777777777779,
+            "recovery_union_change": 0.019940476190476186,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": null,
+            "history_events": 0
+          },
+          "20261204": {
+            "decline_events": 37,
+            "decline_with_gain": 13,
+            "prior_detected_share": 0.8367346938775511,
+            "prior_declining_share": 0.8367346938775511,
+            "recovery_union_change": -0.015046296296296295,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": 1,
+            "genus_trait_events": 1,
+            "history_contrast": -0.2625,
+            "history_events": 3
+          },
+          "20261205": {
+            "decline_events": 40,
+            "decline_with_gain": 14,
+            "prior_detected_share": 0.8076923076923077,
+            "prior_declining_share": 0.7499999999999999,
+            "recovery_union_change": -0.037314814814814815,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": -0.15,
+            "history_events": 2
+          },
+          "20261202-swap": {
+            "decline_events": 37,
+            "decline_with_gain": 17,
+            "prior_detected_share": 0.8235294117647058,
+            "prior_declining_share": 0.7843137254901958,
+            "recovery_union_change": 0.008333333333333331,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": null,
+            "history_events": 0
+          },
+          "20261203-swap": {
+            "decline_events": 45,
+            "decline_with_gain": 21,
+            "prior_detected_share": 0.8484848484848485,
+            "prior_declining_share": 0.7575757575757575,
+            "recovery_union_change": -0.009894179894179893,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": null,
+            "history_events": 0
+          },
+          "20261204-swap": {
+            "decline_events": 39,
+            "decline_with_gain": 18,
+            "prior_detected_share": 0.7755102040816327,
+            "prior_declining_share": 0.6938775510204084,
+            "recovery_union_change": -0.05630952380952381,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": null,
+            "history_events": 0
+          },
+          "20261205-swap": {
+            "decline_events": 36,
+            "decline_with_gain": 16,
+            "prior_detected_share": 0.8545454545454546,
+            "prior_declining_share": 0.7272727272727273,
+            "recovery_union_change": 0.01355820105820106,
+            "exact_trait_decline": null,
+            "exact_trait_events": 0,
+            "genus_trait_decline": null,
+            "genus_trait_events": 0,
+            "history_contrast": -0.4,
+            "history_events": 1
+          }
+        }
+      }
+    },
+    "limits": [
+      "Three contiguous annual visits, same taxon panel and prior position/season/depth eligibility. Classifier uses random half-quadrats A in first two years, outcome uses B in middle and final year; split halves are not necessarily independent under spatial autocorrelation. Decline means >=20pp lower observed union frequency in A, not verified external disturbance. Stable controls <=10pp absolute change in A; B outcome never used for classification.",
+      "Gross positive changes are changes in recorded species frequency, not recruitment, survival, biomass, causal compensation or evidence that one taxon physically replaced another. Prior not detected may reflect rare resident or sampling. No inference of seeds vs clones.",
+      "Matched trait contrast conditions on exact B current frequency and prior A detection; compares faster vs slower strategy within event, then equal station and region; species-level classification primary, genus-level mapping sensitivity, no phylogenetic or habitat correction. Eight overlapping splits and exact subset are sensitivity, not independent experiments. Sparse support may block inference. History contrast matches same taxon and station across nonoverlapping three-year windows; greedy outcome-blind, no causal interpretation. No conventional p-values, regional summary conditional on monitored regions."
+    ]
+  }
+}
