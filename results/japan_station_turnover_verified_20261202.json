@@ -1,0 +1,204 @@
+{
+  "verified_run": {
+    "run_id": 46821762429,
+    "job_id": 143256968589,
+    "artifact_id": 15574684586,
+    "artifact_digest": "sha256:2a9244cdfd852befb0f4ad6db1cdc743da2a8d420ccac997fd43df2daf6347d4",
+    "source_commit": "1b60c5b4836ed04e35cc642aedd84e4d663a6c21",
+    "verification": "Complete successful job summary parsed from log; full record ledger available in workflow artifact. Archive bytes not independently downloaded."
+  },
+  "result": {
+    "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b",
+    "source_audit": {
+      "raw_rows": 190266,
+      "present_missing_cover": 1771,
+      "station_visits_not_20_quadrats": 3,
+      "valid_20_quadrat_station_visits": 640
+    },
+    "taxon_names": {
+      "urn:lsid:marinespecies.org:taxname:374699": "Zostera asiatica",
+      "urn:lsid:marinespecies.org:taxname:495077": "Zostera marina",
+      "urn:lsid:marinespecies.org:taxname:495083": "Zostera caulescens",
+      "urn:lsid:marinespecies.org:taxname:495080": "Zostera japonica",
+      "urn:lsid:marinespecies.org:taxname:374705": "Phyllospadix iwatensis",
+      "urn:lsid:marinespecies.org:taxname:234031": "Ruppia maritima",
+      "urn:lsid:marinespecies.org:taxname:208930": "Halophila ovalis",
+      "urn:lsid:marinespecies.org:taxname:626404": "Halodule pinifolia",
+      "urn:lsid:marinespecies.org:taxname:208924": "Halodule uninervis",
+      "urn:lsid:marinespecies.org:taxname:208921": "Cymodocea rotundata",
+      "urn:lsid:marinespecies.org:taxname:208919": "Cymodocea serrulata",
+      "urn:lsid:marinespecies.org:taxname:374716": "Syringodium isoetifolium",
+      "urn:lsid:marinespecies.org:taxname:208931": "Thalassia hemprichii",
+      "urn:lsid:marinespecies.org:taxname:208932": "Enhalus acoroides",
+      "urn:lsid:marinespecies.org:taxname:495076": "Zostera caespitosa"
+    },
+    "results": {
+      "audit": {
+        "panel_changed": 69,
+        "fails_position_season_depth": 21,
+        "not_adjacent_year": 1
+      },
+      "primary": {
+        "pairs": 476,
+        "sites": 8,
+        "station_keys": 72,
+        "with_loss": 252,
+        "with_loss_and_gain": 108,
+        "stable_recorded_occupancy_within_10pp": 302,
+        "stable_occupancy_and_loss_gain": 81,
+        "strong_balanced_turnover_bh05": 4,
+        "strong_balanced_turnover_and_stable_occupancy": 3,
+        "mean_balanced_turnover": 0.044012605042016796,
+        "mean_sampling_null_balanced_turnover": 0.02305605287876591,
+        "complete_cover_pairs": 242
+      },
+      "exact_position": {
+        "pairs": 369,
+        "sites": 8,
+        "station_keys": 72,
+        "with_loss": 186,
+        "with_loss_and_gain": 77,
+        "stable_recorded_occupancy_within_10pp": 235,
+        "stable_occupancy_and_loss_gain": 57,
+        "strong_balanced_turnover_bh05": 3,
+        "strong_balanced_turnover_and_stable_occupancy": 2,
+        "mean_balanced_turnover": 0.04051490514905149,
+        "mean_sampling_null_balanced_turnover": 0.020472733359491634,
+        "complete_cover_pairs": 198
+      },
+      "within_50m": {
+        "pairs": 476,
+        "sites": 8,
+        "station_keys": 72,
+        "with_loss": 252,
+        "with_loss_and_gain": 108,
+        "stable_recorded_occupancy_within_10pp": 302,
+        "stable_occupancy_and_loss_gain": 81,
+        "strong_balanced_turnover_bh05": 4,
+        "strong_balanced_turnover_and_stable_occupancy": 3,
+        "mean_balanced_turnover": 0.044012605042016796,
+        "mean_sampling_null_balanced_turnover": 0.02305605287876591,
+        "complete_cover_pairs": 242
+      },
+      "by_site": {
+        "Aininkappu, Akkeshi": {
+          "pairs": 40,
+          "sites": 1,
+          "station_keys": 6,
+          "with_loss": 18,
+          "with_loss_and_gain": 8,
+          "stable_recorded_occupancy_within_10pp": 29,
+          "stable_occupancy_and_loss_gain": 7,
+          "strong_balanced_turnover_bh05": 0,
+          "strong_balanced_turnover_and_stable_occupancy": 0,
+          "mean_balanced_turnover": 0.04,
+          "mean_sampling_null_balanced_turnover": 0.01718054513628407,
+          "complete_cover_pairs": 37
+        },
+        "Akinada-Ikunoshima": {
+          "pairs": 82,
+          "sites": 1,
+          "station_keys": 12,
+          "with_loss": 33,
+          "with_loss_and_gain": 5,
+          "stable_recorded_occupancy_within_10pp": 43,
+          "stable_occupancy_and_loss_gain": 1,
+          "strong_balanced_turnover_bh05": 0,
+          "strong_balanced_turnover_and_stable_occupancy": 0,
+          "mean_balanced_turnover": 0.009146341463414637,
+          "mean_sampling_null_balanced_turnover": 0.003951140224080411,
+          "complete_cover_pairs": 31
+        },
+        "Futtsu": {
+          "pairs": 88,
+          "sites": 1,
+          "station_keys": 13,
+          "with_loss": 45,
+          "with_loss_and_gain": 19,
+          "stable_recorded_occupancy_within_10pp": 54,
+          "stable_occupancy_and_loss_gain": 12,
+          "strong_balanced_turnover_bh05": 0,
+          "strong_balanced_turnover_and_stable_occupancy": 0,
+          "mean_balanced_turnover": 0.023295454545454543,
+          "mean_sampling_null_balanced_turnover": 0.014752267612357635,
+          "complete_cover_pairs": 58
+        },
+        "Ibusuki": {
+          "pairs": 54,
+          "sites": 1,
+          "station_keys": 8,
+          "with_loss": 25,
+          "with_loss_and_gain": 0,
+          "stable_recorded_occupancy_within_10pp": 27,
+          "stable_occupancy_and_loss_gain": 0,
+          "strong_balanced_turnover_bh05": 0,
+          "strong_balanced_turnover_and_stable_occupancy": 0,
+          "mean_balanced_turnover": 0,
+          "mean_sampling_null_balanced_turnover": 0,
+          "complete_cover_pairs": 47
+        },
+        "Ishigaki-Itona": {
+          "pairs": 70,
+          "sites": 1,
+          "station_keys": 10,
+          "with_loss": 58,
+          "with_loss_and_gain": 44,
+          "stable_recorded_occupancy_within_10pp": 52,
+          "stable_occupancy_and_loss_gain": 38,
+          "strong_balanced_turnover_bh05": 2,
+          "strong_balanced_turnover_and_stable_occupancy": 2,
+          "mean_balanced_turnover": 0.17285714285714285,
+          "mean_sampling_null_balanced_turnover": 0.08913942771407138,
+          "complete_cover_pairs": 8
+        },
+        "Kirikiri, Otsuchi": {
+          "pairs": 41,
+          "sites": 1,
+          "station_keys": 7,
+          "with_loss": 17,
+          "with_loss_and_gain": 7,
+          "stable_recorded_occupancy_within_10pp": 26,
+          "stable_occupancy_and_loss_gain": 3,
+          "strong_balanced_turnover_bh05": 0,
+          "strong_balanced_turnover_and_stable_occupancy": 0,
+          "mean_balanced_turnover": 0.015853658536585366,
+          "mean_sampling_null_balanced_turnover": 0.009840569898572205,
+          "complete_cover_pairs": 20
+        },
+        "Lake Akkeshi-ko, Akkeshi": {
+          "pairs": 62,
+          "sites": 1,
+          "station_keys": 9,
+          "with_loss": 46,
+          "with_loss_and_gain": 24,
+          "stable_recorded_occupancy_within_10pp": 42,
+          "stable_occupancy_and_loss_gain": 20,
+          "strong_balanced_turnover_bh05": 2,
+          "strong_balanced_turnover_and_stable_occupancy": 1,
+          "mean_balanced_turnover": 0.06048387096774194,
+          "mean_sampling_null_balanced_turnover": 0.02861340335083771,
+          "complete_cover_pairs": 16
+        },
+        "Nebama, Otsuchi": {
+          "pairs": 39,
+          "sites": 1,
+          "station_keys": 7,
+          "with_loss": 10,
+          "with_loss_and_gain": 1,
+          "stable_recorded_occupancy_within_10pp": 29,
+          "stable_occupancy_and_loss_gain": 0,
+          "strong_balanced_turnover_bh05": 0,
+          "strong_balanced_turnover_and_stable_occupancy": 0,
+          "mean_balanced_turnover": 0.001282051282051282,
+          "mean_sampling_null_balanced_turnover": 0.006359282128224363,
+          "complete_cover_pairs": 25
+        }
+      }
+    },
+    "limits": [
+      "20 quadrats are randomly placed each visit, never paired individual quadrats across years. Station identity from source locality/station number plus <=100m coordinate, season <=45 days, depth difference <=1m, same exact taxon panel and consecutive years. Sensitivity exact coordinate/50m.",
+      "Presence of any recorded panel member is quadrat occupancy, not meadow extent or total cover. Stable within 10 percentage points is descriptive tolerance, not equivalence test. Missing cover for present taxa not imputed, cover sum not true total cover. Balanced turnover min(gross gain, gross loss) of species frequencies is arithmetic, not proof of causal replacement.",
+      "Permutation exchanges complete observed quadrats under the sampling-only exchangeability null; spatial autocorrelation or shifting sampling footprint can violate exchangeability. BH q values exploratory; station-year transitions overlap and sites are few. No causal demographic or partner mechanism claim. No raw sample records redistributed."
+    ]
+  }
+}
