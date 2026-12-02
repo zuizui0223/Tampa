@@ -1,0 +1,25 @@
+name: Japan station-level turnover
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/282_japan_station_turnover.py','.github/workflows/japan-station-turnover.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  japan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/282_japan_station_turnover.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-station-turnover
+          path: japan_station_turnover/results.json
+          if-no-files-found: warn
