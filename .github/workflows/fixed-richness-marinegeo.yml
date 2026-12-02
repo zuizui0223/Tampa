@@ -1,0 +1,43 @@
+name: Fixed-richness null and MarineGEO composition
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/279_australia_fixed_richness_null.py','analysis/280_marinegeo_transect_profiles.py','.github/workflows/fixed-richness-marinegeo.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  australia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 pyarrow==19.0.1 boto3==1.38.27
+      - run: python analysis/279_australia_fixed_richness_null.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: australia-fixed-richness-null
+          path: |
+            australia_conditional/results.json
+            australia_turnover/manifest.json
+          if-no-files-found: warn
+  marinegeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/280_marinegeo_transect_profiles.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: marinegeo-transect-profiles
+          path: marinegeo_joint/results.json
+          if-no-files-found: warn
