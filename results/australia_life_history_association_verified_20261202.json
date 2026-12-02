@@ -1,0 +1,155 @@
+{
+  "verified_run": {
+    "run_id": 46842478649,
+    "job_id": 143326312767,
+    "artifact_id": 15585328504,
+    "artifact_digest": "sha256:99cd34070df14edbb5c7ca047340f31732dd0292ab4e5524d8dc249bfdef285c",
+    "source_commit": "43157399c9fa31da9f3a17daab047de4099196a8",
+    "verification": "Successful job log summary parsed; artifact archive bytes not independently downloaded."
+  },
+  "result": {
+    "trait_table": {
+      "145713": [
+        "Halophila decipiens",
+        0
+      ],
+      "208921": [
+        "Cymodocea rotundata",
+        1
+      ],
+      "208924": [
+        "Halodule uninervis",
+        0.5
+      ],
+      "208930": [
+        "Halophila ovalis",
+        0
+      ],
+      "208931": [
+        "Thalassia hemprichii",
+        2
+      ],
+      "208932": [
+        "Enhalus acoroides",
+        2
+      ],
+      "374716": [
+        "Syringodium isoetifolium",
+        1
+      ],
+      "374725": [
+        "Halophila spinulosa",
+        0
+      ],
+      "374726": [
+        "Halophila tricostata",
+        0
+      ],
+      "495081": [
+        "Zostera muelleri",
+        0.5
+      ]
+    },
+    "panels": {
+      "primary": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "pairs": 11,
+          "genera": [
+            "Enhalus",
+            "Halodule",
+            "Halophila",
+            "Syringodium",
+            "Thalassia"
+          ],
+          "species": 6,
+          "slope_pp_per_trait_distance": -2.073704933590856,
+          "label_permutation_n": 60,
+          "descriptive_lower_tail_rank": 0.06666666666666667,
+          "leave_genus_out": {
+            "Enhalus": null,
+            "Halodule": null,
+            "Halophila": null,
+            "Syringodium": null,
+            "Thalassia": null
+          }
+        },
+        "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+          "pairs": 12,
+          "genera": [
+            "Cymodocea",
+            "Halodule",
+            "Halophila",
+            "Syringodium",
+            "Thalassia"
+          ],
+          "species": 8,
+          "slope_pp_per_trait_distance": null
+        }
+      },
+      "fine": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "pairs": 7,
+          "genera": [
+            "Enhalus",
+            "Halodule",
+            "Halophila",
+            "Syringodium",
+            "Thalassia"
+          ],
+          "species": 5,
+          "slope_pp_per_trait_distance": null
+        },
+        "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+          "pairs": 6,
+          "genera": [
+            "Halodule",
+            "Halophila",
+            "Syringodium",
+            "Thalassia"
+          ],
+          "species": 5,
+          "slope_pp_per_trait_distance": null
+        }
+      },
+      "no_exact_overlap": {
+        "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+          "pairs": 11,
+          "genera": [
+            "Enhalus",
+            "Halodule",
+            "Halophila",
+            "Syringodium",
+            "Thalassia"
+          ],
+          "species": 6,
+          "slope_pp_per_trait_distance": -2.0802795626691375,
+          "label_permutation_n": 60,
+          "descriptive_lower_tail_rank": 0.06666666666666667,
+          "leave_genus_out": {
+            "Enhalus": null,
+            "Halodule": null,
+            "Halophila": null,
+            "Syringodium": null,
+            "Thalassia": null
+          }
+        },
+        "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+          "pairs": 12,
+          "genera": [
+            "Cymodocea",
+            "Halodule",
+            "Halophila",
+            "Syringodium",
+            "Thalassia"
+          ],
+          "species": 8,
+          "slope_pp_per_trait_distance": null
+        }
+      }
+    },
+    "limits": [
+      "All directly classified species observed in this source, not all world taxa. C/O midpoint is a descriptive ordinal code, not measured dispersal, dormancy, or growth rate. Within-genus pairs excluded from trait-distance slope; species incidence fixed effects; equal supported pair weight.",
+      "Spatial co-occurrence conditioned on richness and marginal occurrence, not causal facilitation or competition. Species-specific habitats, phylogeny, detection and survey structure unresolved. Trait-label permutations across genera are a descriptive reference, not a valid causal or phylogenetically exchangeable significance test. Two chains may not mix fully; report chain difference. Overlap deletion does not prove source independence."
+    ]
+  }
+}
