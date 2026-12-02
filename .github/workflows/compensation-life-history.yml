@@ -1,0 +1,43 @@
+name: Japan compensation and Australian life history
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/283_japan_compensation_nulls.py','analysis/284_australia_life_history_association.py','.github/workflows/compensation-life-history.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  japan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/283_japan_compensation_nulls.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-compensation-nulls
+          path: japan_compensation/results.json
+          if-no-files-found: warn
+  australia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 pyarrow==19.0.1 boto3==1.38.27
+      - run: python analysis/284_australia_life_history_association.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: australia-life-history-association
+          path: |
+            australia_trait_association/results.json
+            australia_turnover/manifest.json
+          if-no-files-found: warn
