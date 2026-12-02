@@ -1,0 +1,25 @@
+name: Japan post-decline recovery roles
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/285_japan_recovery_roles.py','.github/workflows/japan-recovery-roles.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/285_japan_recovery_roles.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-recovery-roles
+          path: japan_recovery_roles/results.json
+          if-no-files-found: warn
