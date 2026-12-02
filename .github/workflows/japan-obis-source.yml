@@ -1,0 +1,24 @@
+name: Japan official OBIS source archive
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/281_japan_obis_source_archive.py','.github/workflows/japan-obis-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  japan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python analysis/281_japan_obis_source_archive.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-obis-source-audit
+          path: japan_obis_mirror/audit.json
+          if-no-files-found: warn
