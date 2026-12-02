@@ -1,0 +1,764 @@
+{
+  "verified_run": {
+    "run_id": 46842478649,
+    "job_id": 143326313191,
+    "artifact_id": 15584602579,
+    "artifact_digest": "sha256:8814a31cbd8b98feb8215dee22bdbb59f185fd2b0b2cdfd22bce541121da43b1",
+    "source_commit": "43157399c9fa31da9f3a17daab047de4099196a8",
+    "verification": "Successful job summary parsed from log. Artifact archive bytes not independently downloaded."
+  },
+  "result": {
+    "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b",
+    "disjoint_sampling_null": {
+      "primary": {
+        "0": {
+          "regions": {
+            "Akinada-Ikunoshima": {
+              "stations": 12,
+              "pairs": 36,
+              "observed": 0.006944444444444447,
+              "null_mean": 0.0030802839598788588,
+              "null95": [
+                0,
+                0.00972222222222222
+              ],
+              "excess": 0.003864160484565588,
+              "conditional_p": 0.13175
+            },
+            "Akkeshi": {
+              "stations": 15,
+              "pairs": 44,
+              "observed": 0.037777777777777785,
+              "null_mean": 0.022378372370870495,
+              "null95": [
+                0.012222222222222221,
+                0.03444444444444444
+              ],
+              "excess": 0.01539940540690729,
+              "conditional_p": 0.0075
+            },
+            "Futtsu": {
+              "stations": 13,
+              "pairs": 39,
+              "observed": 0.02051282051282051,
+              "null_mean": 0.015987971351812312,
+              "null95": [
+                0.007692307692307692,
+                0.02564102564102564
+              ],
+              "excess": 0.004524849161008197,
+              "conditional_p": 0.2075
+            },
+            "Ibusuki": {
+              "stations": 8,
+              "pairs": 24,
+              "observed": 0,
+              "null_mean": 0,
+              "null95": [
+                0,
+                0
+              ],
+              "excess": 0,
+              "conditional_p": 1
+            },
+            "Ishigaki-Itona": {
+              "stations": 10,
+              "pairs": 30,
+              "observed": 0.1766666666666667,
+              "null_mean": 0.08891431191131116,
+              "null95": [
+                0.06333333333333334,
+                0.11666666666666665
+              ],
+              "excess": 0.08775235475535553,
+              "conditional_p": 0.00025
+            },
+            "Otsuchi": {
+              "stations": 14,
+              "pairs": 42,
+              "observed": 0.0035714285714285726,
+              "null_mean": 0.007755510306147965,
+              "null95": [
+                0.0023809523809523807,
+                0.014285714285714287
+              ],
+              "excess": -0.004184081734719392,
+              "conditional_p": 0.95525
+            }
+          },
+          "equal_region_observed": 0.04091218966218967,
+          "equal_region_null_mean": 0.023019408316670133,
+          "equal_region_excess": 0.01789278134551954,
+          "conditional_p": 0.00025,
+          "null95": [
+            0.017983287545787548,
+            0.028344576719576717
+          ],
+          "leave_one_region_excess": [
+            0.02069850551771033,
+            0.018391456533241986,
+            0.020566367782421803,
+            0.021471337614623446,
+            0.003920866663552337,
+            0.022308153961567323
+          ]
+        },
+        "1": {
+          "regions": {
+            "Akinada-Ikunoshima": {
+              "stations": 12,
+              "pairs": 46,
+              "observed": 0.01041666666666667,
+              "null_mean": 0.004571108054791475,
+              "null95": [
+                0,
+                0.010416666666666666
+              ],
+              "excess": 0.0058455586118751944,
+              "conditional_p": 0.03225
+            },
+            "Akkeshi": {
+              "stations": 15,
+              "pairs": 58,
+              "observed": 0.060833333333333336,
+              "null_mean": 0.024497791114445278,
+              "null95": [
+                0.015000000000000003,
+                0.035
+              ],
+              "excess": 0.03633554221888806,
+              "conditional_p": 0.00025
+            },
+            "Futtsu": {
+              "stations": 13,
+              "pairs": 49,
+              "observed": 0.024358974358974352,
+              "null_mean": 0.013431963760170812,
+              "null95": [
+                0.005769230769230769,
+                0.022756410256410255
+              ],
+              "excess": 0.01092701059880354,
+              "conditional_p": 0.01225
+            },
+            "Ibusuki": {
+              "stations": 8,
+              "pairs": 30,
+              "observed": 0,
+              "null_mean": 0,
+              "null95": [
+                0,
+                0
+              ],
+              "excess": 0,
+              "conditional_p": 1
+            },
+            "Ishigaki-Itona": {
+              "stations": 10,
+              "pairs": 40,
+              "observed": 0.16999999999999998,
+              "null_mean": 0.08894942485621406,
+              "null95": [
+                0.0675,
+                0.1125
+              ],
+              "excess": 0.08105057514378593,
+              "conditional_p": 0.00025
+            },
+            "Otsuchi": {
+              "stations": 14,
+              "pairs": 38,
+              "observed": 0.013095238095238096,
+              "null_mean": 0.007834696769430452,
+              "null95": [
+                0.0023809523809523807,
+                0.014285714285714285
+              ],
+              "excess": 0.0052605413258076435,
+              "conditional_p": 0.07475
+            }
+          },
+          "equal_region_observed": 0.04645070207570207,
+          "equal_region_null_mean": 0.023214164092508684,
+          "equal_region_excess": 0.02323653798319339,
+          "conditional_p": 0.00025,
+          "null95": [
+            0.018841365231990228,
+            0.02791030728530728
+          ],
+          "leave_one_region_excess": [
+            0.026714733857457033,
+            0.020616737136054462,
+            0.025698443460071364,
+            0.027883845579832072,
+            0.011673730551074889,
+            0.026831737314670544
+          ]
+        }
+      },
+      "exact": {
+        "0": {
+          "regions": {
+            "Akinada-Ikunoshima": {
+              "stations": 12,
+              "pairs": 36,
+              "observed": 0.006944444444444447,
+              "null_mean": 0.0030483315273262756,
+              "null95": [
+                0,
+                0.00972222222222222
+              ],
+              "excess": 0.003896112917118171,
+              "conditional_p": 0.126
+            },
+            "Akkeshi": {
+              "stations": 15,
+              "pairs": 33,
+              "observed": 0.03555555555555556,
+              "null_mean": 0.022731655136006227,
+              "null95": [
+                0.01111111111111111,
+                0.036111111111111115
+              ],
+              "excess": 0.012823900419549335,
+              "conditional_p": 0.03275
+            },
+            "Futtsu": {
+              "stations": 13,
+              "pairs": 31,
+              "observed": 0.023076923076923075,
+              "null_mean": 0.017548938516680452,
+              "null95": [
+                0.007692307692307693,
+                0.030769230769230767
+              ],
+              "excess": 0.005527984560242623,
+              "conditional_p": 0.19025
+            },
+            "Ibusuki": {
+              "stations": 8,
+              "pairs": 24,
+              "observed": 0,
+              "null_mean": 0,
+              "null95": [
+                0,
+                0
+              ],
+              "excess": 0,
+              "conditional_p": 1
+            },
+            "Ishigaki-Itona": {
+              "stations": 10,
+              "pairs": 22,
+              "observed": 0.1716666666666667,
+              "null_mean": 0.08614216054013504,
+              "null95": [
+                0.05750000000000001,
+                0.11749999999999998
+              ],
+              "excess": 0.08552450612653165,
+              "conditional_p": 0.00025
+            },
+            "Otsuchi": {
+              "stations": 14,
+              "pairs": 31,
+              "observed": 0.003571428571428572,
+              "null_mean": 0.004020945712618631,
+              "null95": [
+                0,
+                0.008928571428571428
+              ],
+              "excess": -0.0004495171411900592,
+              "conditional_p": 0.57075
+            }
+          },
+          "equal_region_observed": 0.04013583638583639,
+          "equal_region_null_mean": 0.022248671905461107,
+          "equal_region_excess": 0.017887164480375285,
+          "conditional_p": 0.00025,
+          "null95": [
+            0.016495726495726497,
+            0.028068121693121693
+          ],
+          "leave_one_region_excess": [
+            0.02068537479302671,
+            0.018899817292540477,
+            0.020359000464401818,
+            0.02146459737645034,
+            0.004359696151144014,
+            0.021554500804688355
+          ]
+        },
+        "1": {
+          "regions": {
+            "Akinada-Ikunoshima": {
+              "stations": 12,
+              "pairs": 43,
+              "observed": 0.01041666666666667,
+              "null_mean": 0.004560428301519825,
+              "null95": [
+                0,
+                0.010416666666666666
+              ],
+              "excess": 0.005856238365146845,
+              "conditional_p": 0.028
+            },
+            "Akkeshi": {
+              "stations": 15,
+              "pairs": 36,
+              "observed": 0.07333333333333333,
+              "null_mean": 0.02580561807118446,
+              "null95": [
+                0.012499999999999999,
+                0.041666666666666664
+              ],
+              "excess": 0.04752771526214887,
+              "conditional_p": 0.00025
+            },
+            "Futtsu": {
+              "stations": 13,
+              "pairs": 33,
+              "observed": 0.027243589743589744,
+              "null_mean": 0.013775078384980863,
+              "null95": [
+                0.004807692307692308,
+                0.026282051282051282
+              ],
+              "excess": 0.013468511358608881,
+              "conditional_p": 0.0175
+            },
+            "Ibusuki": {
+              "stations": 8,
+              "pairs": 30,
+              "observed": 0,
+              "null_mean": 0,
+              "null95": [
+                0,
+                0
+              ],
+              "excess": 0,
+              "conditional_p": 1
+            },
+            "Ishigaki-Itona": {
+              "stations": 10,
+              "pairs": 24,
+              "observed": 0.1525,
+              "null_mean": 0.08674981245311328,
+              "null95": [
+                0.059937500000000005,
+                0.11749999999999998
+              ],
+              "excess": 0.06575018754688672,
+              "conditional_p": 0.00025
+            },
+            "Otsuchi": {
+              "stations": 14,
+              "pairs": 26,
+              "observed": 0.020833333333333336,
+              "null_mean": 0.009910662189356864,
+              "null95": [
+                0.0029761904761904765,
+                0.019047619047619046
+              ],
+              "excess": 0.010922671143976471,
+              "conditional_p": 0.0115
+            }
+          },
+          "equal_region_observed": 0.047387820512820505,
+          "equal_region_null_mean": 0.023466933233359216,
+          "equal_region_excess": 0.02392088727946129,
+          "conditional_p": 0.00025,
+          "null95": [
+            0.017889861874236874,
+            0.029469996438746437
+          ],
+          "leave_one_region_excess": [
+            0.02753381706232419,
+            0.01919952168292378,
+            0.026011362463631782,
+            0.02870506473535355,
+            0.015555027225976214,
+            0.02652053050655826
+          ]
+        }
+      }
+    },
+    "time_shift": {
+      "primary": {
+        "regions": {
+          "Akinada-Ikunoshima": {
+            "stations": 3,
+            "pairs": 3,
+            "observed": 0.00902795956271892,
+            "null_mean": -0.0024199108180546236,
+            "null95": [
+              -0.4005372163744525,
+              0.34144846000873214
+            ],
+            "excess": 0.011447870380773544,
+            "conditional_p": 0.41275
+          },
+          "Akkeshi": {
+            "stations": 11,
+            "pairs": 11,
+            "observed": 0.23991632586536252,
+            "null_mean": 0.00007500907265012439,
+            "null95": [
+              -0.23568317009602102,
+              0.23432864852343904
+            ],
+            "excess": 0.2398413167927124,
+            "conditional_p": 0.022
+          },
+          "Futtsu": {
+            "stations": 9,
+            "pairs": 9,
+            "observed": 0.01344107331392546,
+            "null_mean": 0.000585955756137373,
+            "null95": [
+              -0.20334315749678053,
+              0.20764783201011833
+            ],
+            "excess": 0.012855117557788088,
+            "conditional_p": 0.45
+          },
+          "Ishigaki-Itona": {
+            "stations": 10,
+            "pairs": 10,
+            "observed": -0.23290276425117612,
+            "null_mean": 0.0007039317225242615,
+            "null95": [
+              -0.293405304892879,
+              0.2702182847103329
+            ],
+            "excess": -0.23360669597370037,
+            "conditional_p": 0.94425
+          },
+          "Otsuchi": {
+            "stations": 8,
+            "pairs": 8,
+            "observed": -0.2069028561638827,
+            "null_mean": 0.0010655776758170434,
+            "null95": [
+              -0.27599042681595676,
+              0.26705311850312735
+            ],
+            "excess": -0.20796843383969976,
+            "conditional_p": 0.9265
+          }
+        },
+        "equal_region_observed": -0.03548405233461038,
+        "equal_region_null_mean": 0.0000021126818148354845,
+        "equal_region_excess": -0.035486165016425215,
+        "conditional_p": 0.70275,
+        "null95": [
+          -0.1284178653066246,
+          0.13300434323660343
+        ],
+        "leave_one_region_excess": [
+          -0.04721967386572491,
+          -0.10431803546870963,
+          -0.047571485659978555,
+          0.014043967722893555,
+          0.007634402189393402
+        ],
+        "segments": 41
+      },
+      "exact": {
+        "regions": {
+          "Akinada-Ikunoshima": {
+            "stations": 3,
+            "pairs": 3,
+            "observed": 0.00902795956271892,
+            "null_mean": 0.001742249170804369,
+            "null95": [
+              -0.4005372163744525,
+              0.47833597732829364
+            ],
+            "excess": 0.007285710391914551,
+            "conditional_p": 0.4315
+          },
+          "Akkeshi": {
+            "stations": 1,
+            "pairs": 1,
+            "observed": 0.724341751746373,
+            "null_mean": -0.013504182063785685,
+            "null95": [
+              -1.1520687802256844,
+              0.7888232133261688
+            ],
+            "excess": 0.7378459338101587,
+            "conditional_p": 0.05325
+          },
+          "Futtsu": {
+            "stations": 3,
+            "pairs": 3,
+            "observed": -0.1515432666265797,
+            "null_mean": -0.0038629418091460895,
+            "null95": [
+              -0.26155358654402033,
+              0.33161042063188373
+            ],
+            "excess": -0.1476803248174336,
+            "conditional_p": 0.75275
+          },
+          "Ishigaki-Itona": {
+            "stations": 2,
+            "pairs": 2,
+            "observed": 0.034321212316639094,
+            "null_mean": 0.008892134064122554,
+            "null95": [
+              -0.8811749025743549,
+              0.6582311643363485
+            ],
+            "excess": 0.02542907825251654,
+            "conditional_p": 0.52475
+          },
+          "Otsuchi": {
+            "stations": 1,
+            "pairs": 1,
+            "observed": -0.5555555555555556,
+            "null_mean": 0.0009030035286599144,
+            "null95": [
+              -0.5555555555555558,
+              0.5555555555555556
+            ],
+            "excess": -0.5564585590842155,
+            "conditional_p": 1
+          }
+        },
+        "equal_region_observed": 0.012118420288719168,
+        "equal_region_null_mean": -0.0011659474218689851,
+        "equal_region_excess": 0.013284367710588153,
+        "conditional_p": 0.4805,
+        "null95": [
+          -0.3414667865016274,
+          0.2934202852335543
+        ],
+        "leave_one_region_excess": [
+          0.01478403204025655,
+          -0.1678560238143045,
+          0.05352554084259356,
+          0.010248190075106023,
+          0.15572009940928902
+        ],
+        "segments": 10
+      }
+    },
+    "locality_species": {
+      "Aininkappu, Akkeshi": {
+        "pairs": 40,
+        "species": {
+          "Zostera asiatica": {
+            "gross_gain": 1.4999999999999998,
+            "gross_loss": 2.6999999999999997,
+            "occupied_station_year_before": 38,
+            "occupied_station_year_after": 38
+          },
+          "Phyllospadix iwatensis": {
+            "gross_gain": 0.45,
+            "gross_loss": 0.7000000000000001,
+            "occupied_station_year_before": 8,
+            "occupied_station_year_after": 8
+          },
+          "Zostera marina": {
+            "gross_gain": 0.5499999999999999,
+            "gross_loss": 0.6499999999999999,
+            "occupied_station_year_before": 7,
+            "occupied_station_year_after": 7
+          }
+        }
+      },
+      "Akinada-Ikunoshima": {
+        "pairs": 82,
+        "species": {
+          "Halophila ovalis": {
+            "gross_gain": 0.75,
+            "gross_loss": 0.8,
+            "occupied_station_year_before": 7,
+            "occupied_station_year_after": 6
+          },
+          "Zostera marina": {
+            "gross_gain": 4.449999999999998,
+            "gross_loss": 8.600000000000001,
+            "occupied_station_year_before": 78,
+            "occupied_station_year_after": 79
+          },
+          "Zostera japonica": {
+            "gross_gain": 0.5,
+            "gross_loss": 0.95,
+            "occupied_station_year_before": 8,
+            "occupied_station_year_after": 7
+          }
+        }
+      },
+      "Futtsu": {
+        "pairs": 88,
+        "species": {
+          "Zostera marina": {
+            "gross_gain": 4.6,
+            "gross_loss": 4.8500000000000005,
+            "occupied_station_year_before": 59,
+            "occupied_station_year_after": 56
+          },
+          "Zostera japonica": {
+            "gross_gain": 2.3500000000000005,
+            "gross_loss": 3.5,
+            "occupied_station_year_before": 25,
+            "occupied_station_year_after": 24
+          },
+          "Zostera caulescens": {
+            "gross_gain": 1.4000000000000001,
+            "gross_loss": 1.3499999999999999,
+            "occupied_station_year_before": 19,
+            "occupied_station_year_after": 19
+          }
+        }
+      },
+      "Ibusuki": {
+        "pairs": 54,
+        "species": {
+          "Zostera marina": {
+            "gross_gain": 2.4499999999999997,
+            "gross_loss": 9.149999999999999,
+            "occupied_station_year_before": 40,
+            "occupied_station_year_after": 33
+          }
+        }
+      },
+      "Ishigaki-Itona": {
+        "pairs": 70,
+        "species": {
+          "Cymodocea serrulata": {
+            "gross_gain": 2.25,
+            "gross_loss": 2.6999999999999993,
+            "occupied_station_year_before": 15,
+            "occupied_station_year_after": 12
+          },
+          "Cymodocea rotundata": {
+            "gross_gain": 5.099999999999999,
+            "gross_loss": 2.1499999999999995,
+            "occupied_station_year_before": 38,
+            "occupied_station_year_after": 41
+          },
+          "Halodule uninervis": {
+            "gross_gain": 2.6999999999999997,
+            "gross_loss": 2.95,
+            "occupied_station_year_before": 24,
+            "occupied_station_year_after": 25
+          },
+          "Halophila ovalis": {
+            "gross_gain": 3.1500000000000004,
+            "gross_loss": 7.3500000000000005,
+            "occupied_station_year_before": 46,
+            "occupied_station_year_after": 43
+          },
+          "Thalassia hemprichii": {
+            "gross_gain": 4.6000000000000005,
+            "gross_loss": 3.1499999999999995,
+            "occupied_station_year_before": 43,
+            "occupied_station_year_after": 45
+          },
+          "Enhalus acoroides": {
+            "gross_gain": 2.5000000000000004,
+            "gross_loss": 2.25,
+            "occupied_station_year_before": 35,
+            "occupied_station_year_after": 35
+          },
+          "Syringodium isoetifolium": {
+            "gross_gain": 0.9,
+            "gross_loss": 0.75,
+            "occupied_station_year_before": 3,
+            "occupied_station_year_after": 4
+          },
+          "Zostera japonica": {
+            "gross_gain": 2.4499999999999997,
+            "gross_loss": 4.1,
+            "occupied_station_year_before": 23,
+            "occupied_station_year_after": 21
+          },
+          "Halodule pinifolia": {
+            "gross_gain": 3.3999999999999995,
+            "gross_loss": 5.499999999999999,
+            "occupied_station_year_before": 39,
+            "occupied_station_year_after": 36
+          }
+        }
+      },
+      "Kirikiri, Otsuchi": {
+        "pairs": 41,
+        "species": {
+          "Zostera asiatica": {
+            "gross_gain": 0.2,
+            "gross_loss": 0.05000000000000002,
+            "occupied_station_year_before": 1,
+            "occupied_station_year_after": 2
+          },
+          "Zostera marina": {
+            "gross_gain": 2.5999999999999996,
+            "gross_loss": 0.75,
+            "occupied_station_year_before": 22,
+            "occupied_station_year_after": 22
+          },
+          "Zostera caulescens": {
+            "gross_gain": 1.45,
+            "gross_loss": 1.2,
+            "occupied_station_year_before": 13,
+            "occupied_station_year_after": 13
+          }
+        }
+      },
+      "Lake Akkeshi-ko, Akkeshi": {
+        "pairs": 62,
+        "species": {
+          "Ruppia maritima": {
+            "gross_gain": 3.6999999999999993,
+            "gross_loss": 3.8499999999999988,
+            "occupied_station_year_before": 40,
+            "occupied_station_year_after": 34
+          },
+          "Zostera asiatica": {
+            "gross_gain": 0.05,
+            "gross_loss": 0,
+            "occupied_station_year_before": 0,
+            "occupied_station_year_after": 1
+          },
+          "Zostera marina": {
+            "gross_gain": 3.949999999999999,
+            "gross_loss": 4.7,
+            "occupied_station_year_before": 55,
+            "occupied_station_year_after": 55
+          },
+          "Zostera japonica": {
+            "gross_gain": 1.7500000000000002,
+            "gross_loss": 2.3499999999999996,
+            "occupied_station_year_before": 23,
+            "occupied_station_year_after": 20
+          }
+        }
+      },
+      "Nebama, Otsuchi": {
+        "pairs": 39,
+        "species": {
+          "Zostera marina": {
+            "gross_gain": 2.6999999999999997,
+            "gross_loss": 0.5500000000000002,
+            "occupied_station_year_before": 18,
+            "occupied_station_year_after": 18
+          },
+          "Zostera caulescens": {
+            "gross_gain": 1.35,
+            "gross_loss": 0.6000000000000001,
+            "occupied_station_year_before": 9,
+            "occupied_station_year_after": 9
+          }
+        }
+      }
+    },
+    "limits": [
+      "Disjoint parity panels within station avoid reusing a station visit in the same simulation; the two panels are not independent confirmation. Whole-quadrat label exchangeability and independent randomization across disjoint pairs assume sampling-only no change; spatially correlated sampling and simultaneous regional shocks are not modeled. Conditional p is not a population-level independent-sites test. Equal region then station weighting; Akkeshi and Otsuchi combine their two localities.",
+      "Circular shifts of centered annual increments within >=5 contiguous visits preserve marginal increments but assume cyclic stationarity; shared environmental drivers and observation errors can induce covariance. Cancellation index >0 means summed fluctuations smaller than independent-species variance, not causal interaction or direct evidence of stability in actual union occupancy.",
+      "Response-open after prior outcomes, no correction for all historical exploratory decisions. Species gain/loss by locality is descriptive, not direct replacements or causal effects. No species trait inferred from these outcomes."
+    ]
+  }
+}
