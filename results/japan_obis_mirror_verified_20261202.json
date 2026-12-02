@@ -1,0 +1,1264 @@
+{
+  "verified_run": {
+    "run_id": 46821427689,
+    "job_id": 143255831067,
+    "artifact_id": 15575803905,
+    "artifact_digest": "sha256:0450843f2603d8f361fbb83ae1dd76d320f6be21d6dec3bc589e436a70890586",
+    "verification": "Successful log parsed; archive digest from provider run output; artifact bytes not independently downloaded."
+  },
+  "result": {
+    "source": "https://obis-open-data.s3.amazonaws.com/dwca/8b13309c-3183-42c7-af95-68a13b4562bc.zip",
+    "sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b",
+    "bytes": 3382272,
+    "files": [
+      {
+        "name": "occurrence.txt",
+        "bytes": 221692308
+      },
+      {
+        "name": "eml.xml",
+        "bytes": 6061
+      },
+      {
+        "name": "meta.xml",
+        "bytes": 14700
+      }
+    ],
+    "tables": {
+      "occurrence.txt": {
+        "row_type": "http://rs.tdwg.org/dwc/terms/Occurrence",
+        "rows": 190266,
+        "malformed_rows": 0,
+        "fields": {
+          "0": "id",
+          "1": "type",
+          "2": "modified",
+          "3": "language",
+          "4": "license",
+          "5": "rightsHolder",
+          "6": "accessRights",
+          "7": "bibliographicCitation",
+          "8": "references",
+          "9": "institutionID",
+          "10": "collectionID",
+          "11": "datasetID",
+          "12": "institutionCode",
+          "13": "collectionCode",
+          "14": "datasetName",
+          "15": "ownerInstitutionCode",
+          "16": "basisOfRecord",
+          "17": "informationWithheld",
+          "18": "dataGeneralizations",
+          "19": "dynamicProperties",
+          "20": "occurrenceID",
+          "21": "catalogNumber",
+          "22": "recordNumber",
+          "23": "recordedBy",
+          "24": "recordedByID",
+          "25": "individualCount",
+          "26": "organismQuantity",
+          "27": "organismQuantityType",
+          "28": "sex",
+          "29": "lifeStage",
+          "30": "reproductiveCondition",
+          "31": "caste",
+          "32": "behavior",
+          "33": "vitality",
+          "34": "establishmentMeans",
+          "35": "degreeOfEstablishment",
+          "36": "pathway",
+          "37": "georeferenceVerificationStatus",
+          "38": "occurrenceStatus",
+          "39": "associatedMedia",
+          "40": "associatedOccurrences",
+          "41": "associatedReferences",
+          "42": "associatedTaxa",
+          "43": "otherCatalogNumbers",
+          "44": "occurrenceRemarks",
+          "45": "organismID",
+          "46": "organismName",
+          "47": "organismScope",
+          "48": "associatedOrganisms",
+          "49": "previousIdentifications",
+          "50": "organismRemarks",
+          "51": "materialEntityID",
+          "52": "preparations",
+          "53": "disposition",
+          "54": "verbatimLabel",
+          "55": "associatedSequences",
+          "56": "materialEntityRemarks",
+          "57": "materialSampleID",
+          "58": "eventID",
+          "59": "parentEventID",
+          "60": "eventType",
+          "61": "fieldNumber",
+          "62": "eventDate",
+          "63": "eventTime",
+          "64": "startDayOfYear",
+          "65": "endDayOfYear",
+          "66": "year",
+          "67": "month",
+          "68": "day",
+          "69": "verbatimEventDate",
+          "70": "habitat",
+          "71": "samplingProtocol",
+          "72": "sampleSizeValue",
+          "73": "sampleSizeUnit",
+          "74": "samplingEffort",
+          "75": "fieldNotes",
+          "76": "eventRemarks",
+          "77": "locationID",
+          "78": "higherGeographyID",
+          "79": "higherGeography",
+          "80": "continent",
+          "81": "waterBody",
+          "82": "islandGroup",
+          "83": "island",
+          "84": "country",
+          "85": "countryCode",
+          "86": "stateProvince",
+          "87": "county",
+          "88": "municipality",
+          "89": "locality",
+          "90": "verbatimLocality",
+          "91": "minimumElevationInMeters",
+          "92": "maximumElevationInMeters",
+          "93": "verbatimElevation",
+          "94": "verticalDatum",
+          "95": "minimumDepthInMeters",
+          "96": "maximumDepthInMeters",
+          "97": "verbatimDepth",
+          "98": "minimumDistanceAboveSurfaceInMeters",
+          "99": "maximumDistanceAboveSurfaceInMeters",
+          "100": "locationAccordingTo",
+          "101": "locationRemarks",
+          "102": "decimalLatitude",
+          "103": "decimalLongitude",
+          "104": "geodeticDatum",
+          "105": "coordinateUncertaintyInMeters",
+          "106": "coordinatePrecision",
+          "107": "pointRadiusSpatialFit",
+          "108": "verbatimCoordinates",
+          "109": "verbatimLatitude",
+          "110": "verbatimLongitude",
+          "111": "verbatimCoordinateSystem",
+          "112": "verbatimSRS",
+          "113": "footprintWKT",
+          "114": "footprintSRS",
+          "115": "footprintSpatialFit",
+          "116": "georeferencedBy",
+          "117": "georeferencedDate",
+          "118": "georeferenceProtocol",
+          "119": "georeferenceSources",
+          "120": "georeferenceRemarks",
+          "121": "geologicalContextID",
+          "122": "earliestEonOrLowestEonothem",
+          "123": "latestEonOrHighestEonothem",
+          "124": "earliestEraOrLowestErathem",
+          "125": "latestEraOrHighestErathem",
+          "126": "earliestPeriodOrLowestSystem",
+          "127": "latestPeriodOrHighestSystem",
+          "128": "earliestEpochOrLowestSeries",
+          "129": "latestEpochOrHighestSeries",
+          "130": "earliestAgeOrLowestStage",
+          "131": "latestAgeOrHighestStage",
+          "132": "lowestBiostratigraphicZone",
+          "133": "highestBiostratigraphicZone",
+          "134": "lithostratigraphicTerms",
+          "135": "group",
+          "136": "formation",
+          "137": "member",
+          "138": "bed",
+          "139": "identificationID",
+          "140": "verbatimIdentification",
+          "141": "identificationQualifier",
+          "142": "typeStatus",
+          "143": "identifiedBy",
+          "144": "identifiedByID",
+          "145": "dateIdentified",
+          "146": "identificationReferences",
+          "147": "identificationVerificationStatus",
+          "148": "identificationRemarks",
+          "149": "taxonID",
+          "150": "scientificNameID",
+          "151": "acceptedNameUsageID",
+          "152": "parentNameUsageID",
+          "153": "originalNameUsageID",
+          "154": "nameAccordingToID",
+          "155": "namePublishedInID",
+          "156": "taxonConceptID",
+          "157": "scientificName",
+          "158": "acceptedNameUsage",
+          "159": "parentNameUsage",
+          "160": "originalNameUsage",
+          "161": "nameAccordingTo",
+          "162": "namePublishedIn",
+          "163": "namePublishedInYear",
+          "164": "higherClassification",
+          "165": "kingdom",
+          "166": "phylum",
+          "167": "class",
+          "168": "order",
+          "169": "superfamily",
+          "170": "family",
+          "171": "subfamily",
+          "172": "tribe",
+          "173": "subtribe",
+          "174": "genus",
+          "175": "genericName",
+          "176": "subgenus",
+          "177": "infragenericEpithet",
+          "178": "specificEpithet",
+          "179": "infraspecificEpithet",
+          "180": "cultivarEpithet",
+          "181": "taxonRank",
+          "182": "verbatimTaxonRank",
+          "183": "scientificNameAuthorship",
+          "184": "vernacularName",
+          "185": "nomenclaturalCode",
+          "186": "taxonomicStatus",
+          "187": "nomenclaturalStatus",
+          "188": "taxonRemarks"
+        },
+        "field_profiles": {
+          "catalogNumber": {
+            "nonnull": 190266,
+            "distinct": 190266,
+            "top_values": [
+              [
+                "AKSA0000001",
+                1
+              ],
+              [
+                "AKSA0000002",
+                1
+              ],
+              [
+                "AKSA0000003",
+                1
+              ],
+              [
+                "AKSA0000004",
+                1
+              ],
+              [
+                "AKSA0000005",
+                1
+              ],
+              [
+                "AKSA0000006",
+                1
+              ],
+              [
+                "AKSA0000007",
+                1
+              ],
+              [
+                "AKSA0000008",
+                1
+              ],
+              [
+                "AKSA0000009",
+                1
+              ],
+              [
+                "AKSA0000010",
+                1
+              ],
+              [
+                "AKSA0000011",
+                1
+              ],
+              [
+                "AKSA0000012",
+                1
+              ]
+            ]
+          },
+          "organismQuantityType": {
+            "nonnull": 8443,
+            "distinct": 1,
+            "top_values": [
+              [
+                "%coverage",
+                8443
+              ]
+            ]
+          },
+          "organismQuantity": {
+            "nonnull": 8443,
+            "distinct": 20,
+            "top_values": [
+              [
+                "5",
+                1252
+              ],
+              [
+                "10",
+                1093
+              ],
+              [
+                "20",
+                776
+              ],
+              [
+                "30",
+                653
+              ],
+              [
+                "40",
+                554
+              ],
+              [
+                "50",
+                515
+              ],
+              [
+                "80",
+                477
+              ],
+              [
+                "60",
+                473
+              ],
+              [
+                "100",
+                431
+              ],
+              [
+                "90",
+                408
+              ],
+              [
+                "70",
+                380
+              ],
+              [
+                "15",
+                375
+              ]
+            ]
+          },
+          "locationID": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "georeferenceRemarks": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "type": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "sampleSizeUnit": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "verbatimEventDate": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "samplingEffort": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "locality": {
+            "nonnull": 190266,
+            "distinct": 8,
+            "top_values": [
+              [
+                "Futtsu",
+                34552
+              ],
+              [
+                "Akinada-Ikunoshima",
+                31640
+              ],
+              [
+                "Ishigaki-Itona",
+                26600
+              ],
+              [
+                "Lake Akkeshi-ko, Akkeshi",
+                23660
+              ],
+              [
+                "Ibusuki",
+                20160
+              ],
+              [
+                "Nebama, Otsuchi",
+                18920
+              ],
+              [
+                "Kirikiri, Otsuchi",
+                18774
+              ],
+              [
+                "Aininkappu, Akkeshi",
+                15960
+              ]
+            ]
+          },
+          "decimalLongitude": {
+            "nonnull": 190266,
+            "distinct": 81,
+            "top_values": [
+              [
+                "132.919",
+                12600
+              ],
+              [
+                "130.5899",
+                10640
+              ],
+              [
+                "144.9061",
+                7980
+              ],
+              [
+                "144.906",
+                7980
+              ],
+              [
+                "130.5895",
+                4760
+              ],
+              [
+                "144.9059",
+                4160
+              ],
+              [
+                "141.904",
+                4160
+              ],
+              [
+                "141.9041",
+                3820
+              ],
+              [
+                "141.9038",
+                3000
+              ],
+              [
+                "141.9457",
+                2814
+              ],
+              [
+                "144.8574",
+                2660
+              ],
+              [
+                "144.856",
+                2660
+              ]
+            ]
+          },
+          "verbatimLocality": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "month": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "recordNumber": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "preparations": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "decimalLatitude": {
+            "nonnull": 190266,
+            "distinct": 84,
+            "top_values": [
+              [
+                "34.2966",
+                17500
+              ],
+              [
+                "34.2965",
+                6860
+              ],
+              [
+                "34.2967",
+                5180
+              ],
+              [
+                "31.1674",
+                4760
+              ],
+              [
+                "24.4887",
+                3820
+              ],
+              [
+                "39.3278",
+                3000
+              ],
+              [
+                "43.0046",
+                2660
+              ],
+              [
+                "43.0047",
+                2660
+              ],
+              [
+                "43.0052",
+                2660
+              ],
+              [
+                "43.0056",
+                2660
+              ],
+              [
+                "43.0057",
+                2660
+              ],
+              [
+                "43.0656",
+                2660
+              ]
+            ]
+          },
+          "occurrenceStatus": {
+            "nonnull": 190266,
+            "distinct": 2,
+            "top_values": [
+              [
+                "Absent",
+                180052
+              ],
+              [
+                "Present",
+                10214
+              ]
+            ]
+          },
+          "samplingProtocol": {
+            "nonnull": 190266,
+            "distinct": 1,
+            "top_values": [
+              [
+                "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+                190266
+              ]
+            ]
+          },
+          "maximumDepthInMeters": {
+            "nonnull": 190266,
+            "distinct": 118,
+            "top_values": [
+              [
+                "0.7",
+                9760
+              ],
+              [
+                "0.8",
+                9280
+              ],
+              [
+                "0.9",
+                6820
+              ],
+              [
+                "0.2",
+                6800
+              ],
+              [
+                "0.5",
+                6200
+              ],
+              [
+                "0",
+                6200
+              ],
+              [
+                "-0.1",
+                5900
+              ],
+              [
+                "-0.3",
+                5900
+              ],
+              [
+                "-0.4",
+                5640
+              ],
+              [
+                "0.6",
+                5620
+              ],
+              [
+                "0.4",
+                5340
+              ],
+              [
+                "-0.2",
+                5340
+              ]
+            ]
+          },
+          "fieldNumber": {
+            "nonnull": 190266,
+            "distinct": 271,
+            "top_values": [
+              [
+                "station_number1_quadrat_number1",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number2",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number3",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number4",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number5",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number6",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number7",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number8",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number9",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number10",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number11",
+                1064
+              ],
+              [
+                "station_number1_quadrat_number12",
+                1064
+              ]
+            ]
+          },
+          "verbatimDepth": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "eventRemarks": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "basisOfRecord": {
+            "nonnull": 190266,
+            "distinct": 1,
+            "top_values": [
+              [
+                "HumanObservation",
+                190266
+              ]
+            ]
+          },
+          "scientificName": {
+            "nonnull": 190266,
+            "distinct": 15,
+            "top_values": [
+              [
+                "Zostera asiatica",
+                12869
+              ],
+              [
+                "Zostera marina",
+                12869
+              ],
+              [
+                "Zostera caulescens",
+                12869
+              ],
+              [
+                "Zostera japonica",
+                12869
+              ],
+              [
+                "Phyllospadix iwatensis",
+                12869
+              ],
+              [
+                "Ruppia maritima",
+                12869
+              ],
+              [
+                "Halophila ovalis",
+                12869
+              ],
+              [
+                "Halodule pinifolia",
+                12869
+              ],
+              [
+                "Halodule uninervis",
+                12869
+              ],
+              [
+                "Cymodocea rotundata",
+                12869
+              ],
+              [
+                "Cymodocea serrulata",
+                12869
+              ],
+              [
+                "Syringodium isoetifolium",
+                12869
+              ]
+            ]
+          },
+          "recordedBy": {
+            "nonnull": 190266,
+            "distinct": 4,
+            "top_values": []
+          },
+          "year": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "taxonRank": {
+            "nonnull": 190266,
+            "distinct": 1,
+            "top_values": [
+              [
+                "species",
+                190266
+              ]
+            ]
+          },
+          "scientificNameID": {
+            "nonnull": 190266,
+            "distinct": 15,
+            "top_values": [
+              [
+                "urn:lsid:marinespecies.org:taxname:374699",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:495077",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:495083",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:495080",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:374705",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:234031",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:208930",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:626404",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:208924",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:208921",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:208919",
+                12869
+              ],
+              [
+                "urn:lsid:marinespecies.org:taxname:374716",
+                12869
+              ]
+            ]
+          },
+          "datasetName": {
+            "nonnull": 190266,
+            "distinct": 1,
+            "top_values": [
+              [
+                "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+                190266
+              ]
+            ]
+          },
+          "dynamicProperties": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "occurrenceID": {
+            "nonnull": 190266,
+            "distinct": 190266,
+            "top_values": [
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000001",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000002",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000003",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000004",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000005",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000006",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000007",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000008",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000009",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000010",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000011",
+                1
+              ],
+              [
+                "urn:catalog:BDCJ:MOT-SB:AKSA0000012",
+                1
+              ]
+            ]
+          },
+          "parentEventID": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "sampleSizeValue": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "minimumDepthInMeters": {
+            "nonnull": 190266,
+            "distinct": 118,
+            "top_values": [
+              [
+                "0.7",
+                9760
+              ],
+              [
+                "0.8",
+                9280
+              ],
+              [
+                "0.9",
+                6820
+              ],
+              [
+                "0.2",
+                6800
+              ],
+              [
+                "0.5",
+                6200
+              ],
+              [
+                "0",
+                6200
+              ],
+              [
+                "-0.1",
+                5900
+              ],
+              [
+                "-0.3",
+                5900
+              ],
+              [
+                "-0.4",
+                5640
+              ],
+              [
+                "0.6",
+                5620
+              ],
+              [
+                "0.4",
+                5340
+              ],
+              [
+                "-0.2",
+                5340
+              ]
+            ]
+          },
+          "individualCount": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "eventID": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "habitat": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "day": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "eventDate": {
+            "nonnull": 190266,
+            "distinct": 80,
+            "top_values": [
+              [
+                "2009-08-11",
+                3920
+              ],
+              [
+                "2011-06-03T09:17+09:00/2011-06-03T12:40+09:00",
+                3900
+              ],
+              [
+                "2014-05-28T09:36+09:00/2014-05-29T10:38+09:00",
+                3900
+              ],
+              [
+                "2017-06-09T08:44+09:00/2017-06-09T12:54+09:00",
+                3900
+              ],
+              [
+                "2010-05-31T10:07+09:00/2010-05-31T12:45+09:00",
+                3640
+              ],
+              [
+                "2011-06-27T10:30+09:00/2011-06-27T14:09+09:00",
+                3600
+              ],
+              [
+                "2012-06-29T10:01+09:00/2012-06-29T11:52+09:00",
+                3600
+              ],
+              [
+                "2013-06-26T09:32+09:00/2013-06-26T11:12+09:00",
+                3600
+              ],
+              [
+                "2014-07-07T11:04+09:00/2014-07-07T12:24+09:00",
+                3600
+              ],
+              [
+                "2015-06-24T09:32+09:00/2015-06-24T12:00+09:00",
+                3600
+              ],
+              [
+                "2016-07-22T12:43+09:00/2016-07-22T14:20+09:00",
+                3600
+              ],
+              [
+                "2017-06-30T09:59+09:00/2017-06-30T12:57+09:00",
+                3600
+              ]
+            ]
+          },
+          "identificationRemarks": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          },
+          "occurrenceRemarks": {
+            "nonnull": 0,
+            "distinct": 0,
+            "top_values": []
+          }
+        },
+        "examples": [
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000001",
+            "catalogNumber": "AKSA0000001",
+            "organismQuantity": "90",
+            "organismQuantityType": "%coverage",
+            "occurrenceStatus": "Present",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:374699",
+            "scientificName": "Zostera asiatica",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000002",
+            "catalogNumber": "AKSA0000002",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:495077",
+            "scientificName": "Zostera marina",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000003",
+            "catalogNumber": "AKSA0000003",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:495083",
+            "scientificName": "Zostera caulescens",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000004",
+            "catalogNumber": "AKSA0000004",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:495080",
+            "scientificName": "Zostera japonica",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000005",
+            "catalogNumber": "AKSA0000005",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:374705",
+            "scientificName": "Phyllospadix iwatensis",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000006",
+            "catalogNumber": "AKSA0000006",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:234031",
+            "scientificName": "Ruppia maritima",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000007",
+            "catalogNumber": "AKSA0000007",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:208930",
+            "scientificName": "Halophila ovalis",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000008",
+            "catalogNumber": "AKSA0000008",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:626404",
+            "scientificName": "Halodule pinifolia",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000009",
+            "catalogNumber": "AKSA0000009",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:208924",
+            "scientificName": "Halodule uninervis",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000010",
+            "catalogNumber": "AKSA0000010",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:208921",
+            "scientificName": "Cymodocea rotundata",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000011",
+            "catalogNumber": "AKSA0000011",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:208919",
+            "scientificName": "Cymodocea serrulata",
+            "taxonRank": "species"
+          },
+          {
+            "datasetName": "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ",
+            "basisOfRecord": "HumanObservation",
+            "occurrenceID": "urn:catalog:BDCJ:MOT-SB:AKSA0000012",
+            "catalogNumber": "AKSA0000012",
+            "occurrenceStatus": "Absent",
+            "fieldNumber": "station_number1_quadrat_number1",
+            "eventDate": "2009-08-11",
+            "samplingProtocol": "Percent seagrass cover measured by 50 cm by 50 cm quadrat",
+            "locality": "Aininkappu, Akkeshi",
+            "minimumDepthInMeters": "1.1",
+            "maximumDepthInMeters": "1.1",
+            "decimalLatitude": "43.0046",
+            "decimalLongitude": "144.8585",
+            "scientificNameID": "urn:lsid:marinespecies.org:taxname:374716",
+            "scientificName": "Syringodium isoetifolium",
+            "taxonRank": "species"
+          }
+        ]
+      }
+    },
+    "http_etag": "\"ac1b2f16a986bc05719f8da09eb014ee\"",
+    "last_modified": "Tue, 25 Mar 2025 15:06:05 GMT",
+    "limits": [
+      "Original occurrence records, not necessarily quantitative cover or fixed quadrat data. No inferred absences, no interpretation of record-number syntax without inspecting fields. Registry and archive row counts may differ."
+    ]
+  }
+}
