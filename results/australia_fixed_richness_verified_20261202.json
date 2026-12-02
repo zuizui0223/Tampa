@@ -1,0 +1,656 @@
+{
+  "verified_run": {
+    "run_id": 46821076125,
+    "job_id": 143254670331,
+    "artifact_id": 15574288945,
+    "artifact_digest": "sha256:0b7da92e2a3a4fa6ee6a2c1ff2a23335abb17ccc59a6653d3479d6c004539ddb",
+    "source_commit": "d5139b628f21506165d9a68aa7debcafa10f2c55",
+    "verification": "Parsed complete successful job log output; archive digest obtained from API, archive bytes not independently retrieved."
+  },
+  "result": {
+    "audit": {
+      "visits": 123266,
+      "shared_exact_location_month_keys": 3246,
+      "source_visits_at_shared_keys": 6492
+    },
+    "panels": {
+      "primary": {
+        "(208924, 208930)": {
+          "sources": {
+            "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+              "strata": 1,
+              "points": 26,
+              "observed": 6,
+              "expected_independent": 6,
+              "expected_occupied_only": 7.8,
+              "expected_fixed_richness": 5.34375,
+              "excess_independent_pp": 0,
+              "occupancy_concentration_component_pp": 6.923076923076922,
+              "residual_within_occupied_pp": -6.923076923076922,
+              "residual_fixed_richness_pp": 2.5240384615384617,
+              "chain_difference_pp": -1.2019230769230769,
+              "blocks": 1,
+              "equal_block": {
+                "excess_independent_pp": 0,
+                "occupancy_concentration_component_pp": 6.923076923076922,
+                "residual_within_occupied_pp": -6.923076923076922,
+                "residual_fixed_richness_pp": 2.5240384615384617,
+                "chain_difference_pp": -1.2019230769230769
+              }
+            },
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 144,
+              "points": 14826,
+              "observed": 3280,
+              "expected_independent": 2308.437713595822,
+              "expected_occupied_only": 2832.4928212143914,
+              "expected_fixed_richness": 2748.9375,
+              "excess_independent_pp": 6.553097844355713,
+              "occupancy_concentration_component_pp": 3.5347032754523764,
+              "residual_within_occupied_pp": 3.0183945689033362,
+              "residual_fixed_richness_pp": 3.5819674895453932,
+              "chain_difference_pp": 0.009274247942803184,
+              "blocks": 10,
+              "equal_block": {
+                "excess_independent_pp": 7.978951957303428,
+                "occupancy_concentration_component_pp": 6.907379427822626,
+                "residual_within_occupied_pp": 1.0715725294808023,
+                "residual_fixed_richness_pp": 2.0063588452138954,
+                "chain_difference_pp": 0.18846266356807057
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                0.8132377702202038,
+                3.1729313095214016
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 185,
+              "points": 24834,
+              "observed": 3071,
+              "expected_independent": 1954.5920181341564,
+              "expected_occupied_only": 3181.429995457102,
+              "expected_fixed_richness": 2534.125,
+              "excess_independent_pp": 4.495481927461721,
+              "occupancy_concentration_component_pp": 4.940154535406884,
+              "residual_within_occupied_pp": -0.4446726079451639,
+              "residual_fixed_richness_pp": 2.1618547153096563,
+              "chain_difference_pp": 0.01912700330192478,
+              "blocks": 16,
+              "equal_block": {
+                "excess_independent_pp": 4.635776911557498,
+                "occupancy_concentration_component_pp": 4.579031527575443,
+                "residual_within_occupied_pp": 0.0567453839820541,
+                "residual_fixed_richness_pp": 2.3952998362070423,
+                "chain_difference_pp": 0.15168594483204562
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                1.3057773059214952,
+                3.547141630928704
+              ]
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 6.307364434430463,
+            "occupancy_concentration_component_pp": 5.743205477699035,
+            "residual_within_occupied_pp": 0.5641589567314282,
+            "residual_fixed_richness_pp": 2.200829340710469,
+            "chain_difference_pp": 0.1700743042000581
+          }
+        },
+        "(208930, 208931)": {
+          "sources": {
+            "Dungeness Reef Seagrass Survey, Torres Strait,2016": {
+              "strata": 2,
+              "points": 146,
+              "observed": 11,
+              "expected_independent": 8.15018315018315,
+              "expected_occupied_only": 13.221153846153847,
+              "expected_fixed_richness": 12,
+              "excess_independent_pp": 1.9519293491896235,
+              "occupancy_concentration_component_pp": 3.4732675999799296,
+              "residual_within_occupied_pp": -1.521338250790306,
+              "residual_fixed_richness_pp": -0.684931506849315,
+              "chain_difference_pp": 0.5136986301369864,
+              "blocks": 1,
+              "equal_block": {
+                "excess_independent_pp": 1.9519293491896235,
+                "occupancy_concentration_component_pp": 3.4732675999799296,
+                "residual_within_occupied_pp": -1.521338250790306,
+                "residual_fixed_richness_pp": -0.684931506849315,
+                "chain_difference_pp": 0.5136986301369864
+              }
+            },
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 93,
+              "points": 10074,
+              "observed": 1120,
+              "expected_independent": 986.7669905502787,
+              "expected_occupied_only": 1262.5264712672267,
+              "expected_fixed_richness": 1233.03125,
+              "excess_independent_pp": 1.3225432742676324,
+              "occupancy_concentration_component_pp": 2.7373385022528094,
+              "residual_within_occupied_pp": -1.414795227985177,
+              "residual_fixed_richness_pp": -1.1220096287472703,
+              "chain_difference_pp": 0.019232678181457217,
+              "blocks": 7,
+              "equal_block": {
+                "excess_independent_pp": 3.4022479158161443,
+                "occupancy_concentration_component_pp": 4.220409850715307,
+                "residual_within_occupied_pp": -0.8181619348991634,
+                "residual_fixed_richness_pp": -0.047270536729033044,
+                "chain_difference_pp": -0.10451557094817719
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -1.5773031696487945,
+                1.2666177147739492
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 25,
+              "points": 3991,
+              "observed": 301,
+              "expected_independent": 255.5951974190078,
+              "expected_occupied_only": 397.15417323953574,
+              "expected_fixed_richness": 374.09375,
+              "excess_independent_pp": 1.1376798441741969,
+              "occupancy_concentration_component_pp": 3.546955044363015,
+              "residual_within_occupied_pp": -2.4092752001888185,
+              "residual_fixed_richness_pp": -1.8314645452267602,
+              "chain_difference_pp": 0.15190428464044098,
+              "blocks": 7,
+              "equal_block": {
+                "excess_independent_pp": 3.6838697941868697,
+                "occupancy_concentration_component_pp": 5.096270560731094,
+                "residual_within_occupied_pp": -1.4124007665442242,
+                "residual_fixed_richness_pp": -1.2301103298589449,
+                "chain_difference_pp": 0.6277074148135604
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -2.5622692671687815,
+                0.05641086798178775
+              ]
+            },
+            "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+              "strata": 1,
+              "points": 34,
+              "observed": 6,
+              "expected_independent": 3.7058823529411766,
+              "expected_occupied_only": 5.478260869565218,
+              "expected_fixed_richness": 5.21875,
+              "excess_independent_pp": 6.747404844290657,
+              "occupancy_concentration_component_pp": 5.21287799007071,
+              "residual_within_occupied_pp": 1.5345268542199477,
+              "residual_fixed_richness_pp": 2.297794117647059,
+              "chain_difference_pp": -1.286764705882353,
+              "blocks": 1,
+              "equal_block": {
+                "excess_independent_pp": 6.747404844290657,
+                "occupancy_concentration_component_pp": 5.21287799007071,
+                "residual_within_occupied_pp": 1.5345268542199477,
+                "residual_fixed_richness_pp": 2.297794117647059,
+                "chain_difference_pp": -1.286764705882353
+              }
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 3.543058855001507,
+            "occupancy_concentration_component_pp": 4.658340205723201,
+            "residual_within_occupied_pp": -1.1152813507216939,
+            "residual_fixed_richness_pp": -0.638690433293989,
+            "chain_difference_pp": 0.2615959219326916
+          }
+        },
+        "(208924, 208931)": {
+          "sources": {
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 79,
+              "points": 9418,
+              "observed": 1631,
+              "expected_independent": 1401.2796829509361,
+              "expected_occupied_only": 1680.6484219374338,
+              "expected_fixed_richness": 1650.8125,
+              "excess_independent_pp": 2.439162423540708,
+              "occupancy_concentration_component_pp": 2.9663276596570145,
+              "residual_within_occupied_pp": -0.5271652361163071,
+              "residual_fixed_richness_pp": -0.21036844340624336,
+              "chain_difference_pp": -0.09954342747929497,
+              "blocks": 8,
+              "equal_block": {
+                "excess_independent_pp": 3.427555903947541,
+                "occupancy_concentration_component_pp": 4.556408542423667,
+                "residual_within_occupied_pp": -1.128852638476126,
+                "residual_fixed_richness_pp": -0.3678913895993433,
+                "chain_difference_pp": -0.16375449885114324
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -0.9286771204346207,
+                0.09358609492268079
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 24,
+              "points": 3520,
+              "observed": 388,
+              "expected_independent": 365.0851716975024,
+              "expected_occupied_only": 533.7944664994111,
+              "expected_fixed_richness": 491,
+              "excess_independent_pp": 0.6509894404118636,
+              "occupancy_concentration_component_pp": 4.792877693236043,
+              "residual_within_occupied_pp": -4.141888252824179,
+              "residual_fixed_richness_pp": -2.9261363636363638,
+              "chain_difference_pp": -0.08522727272727272,
+              "blocks": 6,
+              "equal_block": {
+                "excess_independent_pp": 3.0157403388488646,
+                "occupancy_concentration_component_pp": 5.956729634986963,
+                "residual_within_occupied_pp": -2.9409892961380977,
+                "residual_fixed_richness_pp": -2.284728234467911,
+                "chain_difference_pp": -1.2826549371952651
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -3.9776807839626613,
+                -0.6328514073079291
+              ]
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 3.2216481213982027,
+            "occupancy_concentration_component_pp": 5.256569088705315,
+            "residual_within_occupied_pp": -2.034920967307112,
+            "residual_fixed_richness_pp": -1.3263098120336272,
+            "chain_difference_pp": -0.7232047180232042
+          }
+        }
+      },
+      "fine": {
+        "(208924, 208930)": {
+          "sources": {
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 94,
+              "points": 4998,
+              "observed": 1297,
+              "expected_independent": 940.2723555737737,
+              "expected_occupied_only": 1121.3858552644467,
+              "expected_fixed_richness": 1080.59375,
+              "excess_independent_pp": 7.137407851665192,
+              "occupancy_concentration_component_pp": 3.6237194816061034,
+              "residual_within_occupied_pp": 3.5136883700590893,
+              "residual_fixed_richness_pp": 4.329856942777111,
+              "chain_difference_pp": 0.001250500200080032,
+              "blocks": 6,
+              "equal_block": {
+                "excess_independent_pp": 8.054844538208554,
+                "occupancy_concentration_component_pp": 4.959608126270701,
+                "residual_within_occupied_pp": 3.095236411937853,
+                "residual_fixed_richness_pp": 4.090609425782437,
+                "chain_difference_pp": 0.047703444534201056
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                1.438190626239242,
+                7.261301887399118
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 142,
+              "points": 8442,
+              "observed": 1531,
+              "expected_independent": 1197.196731985869,
+              "expected_occupied_only": 1665.7967998944748,
+              "expected_fixed_richness": 1381.59375,
+              "excess_independent_pp": 3.9540780385469194,
+              "occupancy_concentration_component_pp": 5.550818146275833,
+              "residual_within_occupied_pp": -1.596740107728913,
+              "residual_fixed_richness_pp": 1.769796849087894,
+              "chain_difference_pp": 0.10142738687514807,
+              "blocks": 12,
+              "equal_block": {
+                "excess_independent_pp": 5.477146676075393,
+                "occupancy_concentration_component_pp": 5.278634740684631,
+                "residual_within_occupied_pp": 0.19851193539076228,
+                "residual_fixed_richness_pp": 3.105256625791389,
+                "chain_difference_pp": 0.11488648192056143
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                1.6764845623891622,
+                4.645997518592885
+              ]
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 6.765995607141974,
+            "occupancy_concentration_component_pp": 5.119121433477666,
+            "residual_within_occupied_pp": 1.6468741736643078,
+            "residual_fixed_richness_pp": 3.597933025786913,
+            "chain_difference_pp": 0.08129496322738125
+          }
+        },
+        "(208924, 208931)": {
+          "sources": {
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 60,
+              "points": 3703,
+              "observed": 1136,
+              "expected_independent": 982.7760186098154,
+              "expected_occupied_only": 1130.4406180680478,
+              "expected_fixed_richness": 1107.46875,
+              "excess_independent_pp": 4.137833685935312,
+              "occupancy_concentration_component_pp": 3.9877018487235314,
+              "residual_within_occupied_pp": 0.15013183721177972,
+              "residual_fixed_richness_pp": 0.7704901431271942,
+              "chain_difference_pp": 0.23123143397245477,
+              "blocks": 4,
+              "equal_block": {
+                "excess_independent_pp": 3.881466055631336,
+                "occupancy_concentration_component_pp": 5.243955619177652,
+                "residual_within_occupied_pp": -1.362489563546316,
+                "residual_fixed_richness_pp": -0.19853095040030044,
+                "chain_difference_pp": 0.407341175604569
+              }
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 12,
+              "points": 1724,
+              "observed": 282,
+              "expected_independent": 233.45449186210865,
+              "expected_occupied_only": 320.40193958989596,
+              "expected_fixed_richness": 304.125,
+              "excess_independent_pp": 2.815864741176992,
+              "occupancy_concentration_component_pp": 5.043355436646596,
+              "residual_within_occupied_pp": -2.227490695469603,
+              "residual_fixed_richness_pp": -1.283352668213457,
+              "chain_difference_pp": 0.1812645011600928,
+              "blocks": 3,
+              "equal_block": {
+                "excess_independent_pp": 2.969351520853986,
+                "occupancy_concentration_component_pp": 4.64610408816779,
+                "residual_within_occupied_pp": -1.6767525673138042,
+                "residual_fixed_richness_pp": -0.5382887242643339,
+                "chain_difference_pp": 0.6558278661937199
+              }
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 3.425408788242661,
+            "occupancy_concentration_component_pp": 4.945029853672721,
+            "residual_within_occupied_pp": -1.51962106543006,
+            "residual_fixed_richness_pp": -0.3684098373323172,
+            "chain_difference_pp": 0.5315845208991444
+          }
+        },
+        "(208930, 208931)": {
+          "sources": {
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 54,
+              "points": 3433,
+              "observed": 464,
+              "expected_independent": 499.6820666087149,
+              "expected_occupied_only": 581.0913790968075,
+              "expected_fixed_richness": 575.375,
+              "excess_independent_pp": -1.039384404564954,
+              "occupancy_concentration_component_pp": 2.3713752545322637,
+              "residual_within_occupied_pp": -3.410759659097218,
+              "residual_fixed_richness_pp": -3.2442470142732303,
+              "chain_difference_pp": -0.10195164579085349,
+              "blocks": 3,
+              "equal_block": {
+                "excess_independent_pp": 3.106243611408346,
+                "occupancy_concentration_component_pp": 2.821555070492152,
+                "residual_within_occupied_pp": 0.28468854091619306,
+                "residual_fixed_richness_pp": 0.16682643095072472,
+                "chain_difference_pp": 0.15008619057583275
+              }
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 10,
+              "points": 1552,
+              "observed": 147,
+              "expected_independent": 138.62475195249732,
+              "expected_occupied_only": 178.58143389702707,
+              "expected_fixed_richness": 169.65625,
+              "excess_independent_pp": 0.5396422711019768,
+              "occupancy_concentration_component_pp": 2.574528475807329,
+              "residual_within_occupied_pp": -2.0348862047053524,
+              "residual_fixed_richness_pp": -1.4598099226804124,
+              "chain_difference_pp": 0.06846005154639176,
+              "blocks": 3,
+              "equal_block": {
+                "excess_independent_pp": 2.5301722079951348,
+                "occupancy_concentration_component_pp": 5.325148213035985,
+                "residual_within_occupied_pp": -2.79497600504085,
+                "residual_fixed_richness_pp": -1.0938909039399236,
+                "chain_difference_pp": 0.568683313781353
+              }
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 2.8182079097017403,
+            "occupancy_concentration_component_pp": 4.073351641764068,
+            "residual_within_occupied_pp": -1.2551437320623284,
+            "residual_fixed_richness_pp": -0.46353223649459946,
+            "chain_difference_pp": 0.35938475217859284
+          }
+        }
+      },
+      "primary_remove_exact_overlap": {
+        "(208924, 208930)": {
+          "sources": {
+            "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+              "strata": 1,
+              "points": 26,
+              "observed": 6,
+              "expected_independent": 6,
+              "expected_occupied_only": 7.8,
+              "expected_fixed_richness": 5.34375,
+              "excess_independent_pp": 0,
+              "occupancy_concentration_component_pp": 6.923076923076922,
+              "residual_within_occupied_pp": -6.923076923076922,
+              "residual_fixed_richness_pp": 2.5240384615384617,
+              "chain_difference_pp": -1.2019230769230769,
+              "blocks": 1,
+              "equal_block": {
+                "excess_independent_pp": 0,
+                "occupancy_concentration_component_pp": 6.923076923076922,
+                "residual_within_occupied_pp": -6.923076923076922,
+                "residual_fixed_richness_pp": 2.5240384615384617,
+                "chain_difference_pp": -1.2019230769230769
+              }
+            },
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 137,
+              "points": 13897,
+              "observed": 3151,
+              "expected_independent": 2268.0521118808956,
+              "expected_occupied_only": 2716.557372697239,
+              "expected_fixed_richness": 2642.25,
+              "excess_independent_pp": 6.353514342081775,
+              "occupancy_concentration_component_pp": 3.2273531036651306,
+              "residual_within_occupied_pp": 3.1261612384166444,
+              "residual_fixed_richness_pp": 3.6608620565589693,
+              "chain_difference_pp": 0.013492120601568684,
+              "blocks": 9,
+              "equal_block": {
+                "excess_independent_pp": 8.856765080467065,
+                "occupancy_concentration_component_pp": 8.039942308987111,
+                "residual_within_occupied_pp": 0.8168227714799549,
+                "residual_fixed_richness_pp": 1.7492579018331635,
+                "chain_difference_pp": -0.06238774536354895
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                0.599821515134384,
+                2.9699445067647074
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 185,
+              "points": 24834,
+              "observed": 3071,
+              "expected_independent": 1954.5920181341564,
+              "expected_occupied_only": 3181.429995457102,
+              "expected_fixed_richness": 2531.6875,
+              "excess_independent_pp": 4.495481927461721,
+              "occupancy_concentration_component_pp": 4.940154535406884,
+              "residual_within_occupied_pp": -0.4446726079451639,
+              "residual_fixed_richness_pp": 2.1716698880566963,
+              "chain_difference_pp": -0.024160425223483932,
+              "blocks": 16,
+              "equal_block": {
+                "excess_independent_pp": 4.635776911557498,
+                "occupancy_concentration_component_pp": 4.579031527575443,
+                "residual_within_occupied_pp": 0.0567453839820541,
+                "residual_fixed_richness_pp": 2.4922815395981193,
+                "chain_difference_pp": -0.056695551132845606
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                1.411569072372053,
+                3.652536930414567
+              ]
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 6.7462709960122815,
+            "occupancy_concentration_component_pp": 6.309486918281277,
+            "residual_within_occupied_pp": 0.43678407773100447,
+            "residual_fixed_richness_pp": 2.1207697207156415,
+            "chain_difference_pp": -0.05954164824819728
+          }
+        },
+        "(208924, 208931)": {
+          "sources": {
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 79,
+              "points": 9418,
+              "observed": 1631,
+              "expected_independent": 1401.2796829509361,
+              "expected_occupied_only": 1680.6484219374338,
+              "expected_fixed_richness": 1662.6875,
+              "excess_independent_pp": 2.439162423540708,
+              "occupancy_concentration_component_pp": 2.9663276596570145,
+              "residual_within_occupied_pp": -0.5271652361163071,
+              "residual_fixed_richness_pp": -0.336456784880017,
+              "chain_difference_pp": 0.11945211297515396,
+              "blocks": 8,
+              "equal_block": {
+                "excess_independent_pp": 3.427555903947541,
+                "occupancy_concentration_component_pp": 4.556408542423667,
+                "residual_within_occupied_pp": -1.128852638476126,
+                "residual_fixed_richness_pp": -0.5022913773827266,
+                "chain_difference_pp": -0.025410140686062566
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -1.1150593108888192,
+                0.019988864926016398
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 24,
+              "points": 3520,
+              "observed": 388,
+              "expected_independent": 365.0851716975024,
+              "expected_occupied_only": 533.7944664994111,
+              "expected_fixed_richness": 489.84375,
+              "excess_independent_pp": 0.6509894404118636,
+              "occupancy_concentration_component_pp": 4.792877693236043,
+              "residual_within_occupied_pp": -4.141888252824179,
+              "residual_fixed_richness_pp": -2.893288352272727,
+              "chain_difference_pp": -0.24680397727272727,
+              "blocks": 6,
+              "equal_block": {
+                "excess_independent_pp": 3.0157403388488646,
+                "occupancy_concentration_component_pp": 5.956729634986963,
+                "residual_within_occupied_pp": -2.9409892961380977,
+                "residual_fixed_richness_pp": -2.6606662728857144,
+                "chain_difference_pp": -0.1874179121502898
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -4.648539474881852,
+                -0.6975831130043085
+              ]
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 3.2216481213982027,
+            "occupancy_concentration_component_pp": 5.256569088705315,
+            "residual_within_occupied_pp": -2.034920967307112,
+            "residual_fixed_richness_pp": -1.5814788251342204,
+            "chain_difference_pp": -0.10641402641817618
+          }
+        },
+        "(208930, 208931)": {
+          "sources": {
+            "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+              "strata": 89,
+              "points": 9859,
+              "observed": 1098,
+              "expected_independent": 970.0571435345494,
+              "expected_occupied_only": 1236.1569802319464,
+              "expected_fixed_richness": 1202.375,
+              "excess_independent_pp": 1.2977265084232745,
+              "occupancy_concentration_component_pp": 2.699055043081418,
+              "residual_within_occupied_pp": -1.4013285346581434,
+              "residual_fixed_richness_pp": -1.0586773506440816,
+              "chain_difference_pp": -0.06212597626534131,
+              "blocks": 7,
+              "equal_block": {
+                "excess_independent_pp": 3.425166375126078,
+                "occupancy_concentration_component_pp": 4.235220739111855,
+                "residual_within_occupied_pp": -0.8100543639857777,
+                "residual_fixed_richness_pp": -0.15831628119789895,
+                "chain_difference_pp": 0.6254186317243874
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -1.6242719613672336,
+                1.1314626266738812
+              ]
+            },
+            "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+              "strata": 25,
+              "points": 3991,
+              "observed": 301,
+              "expected_independent": 255.5951974190078,
+              "expected_occupied_only": 397.15417323953574,
+              "expected_fixed_richness": 371.46875,
+              "excess_independent_pp": 1.1376798441741969,
+              "occupancy_concentration_component_pp": 3.546955044363015,
+              "residual_within_occupied_pp": -2.4092752001888185,
+              "residual_fixed_richness_pp": -1.7656915560010022,
+              "chain_difference_pp": 0.03915058882485593,
+              "blocks": 7,
+              "equal_block": {
+                "excess_independent_pp": 3.6838697941868697,
+                "occupancy_concentration_component_pp": 5.096270560731094,
+                "residual_within_occupied_pp": -1.4124007665442242,
+                "residual_fixed_richness_pp": -0.9378549909563432,
+                "chain_difference_pp": 0.1651072249385944
+              },
+              "conditional_block_bootstrap95_fixed_richness": [
+                -2.356826055230617,
+                0.49816174126638785
+              ]
+            }
+          },
+          "eligible_sources": 2,
+          "equal_eligible_source": {
+            "excess_independent_pp": 3.5545180846564737,
+            "occupancy_concentration_component_pp": 4.665745649921474,
+            "residual_within_occupied_pp": -1.111227565265001,
+            "residual_fixed_richness_pp": -0.548085636077121,
+            "chain_difference_pp": 0.3952629283314909
+          }
+        }
+      }
+    },
+    "limits": [
+      "Three pairs selected after previous results, exploratory rather than confirmatory. Exact row richness and column frequencies conserved by Curveball trades; two chains with 16 burn sweeps and 16 draws each, 3 sweeps between draws. Agreement is a diagnostic, not proof of mixing.",
+      "Occupancy-only expectation is n_i*n_j/n_occupied; its difference from n_i*n_j/n is a mechanical concentration term, not causal habitat mediation. Fixed-richness null conditions on observed richness (which may itself be affected by interactions), not a causal estimand.",
+      "Any residual species association may reflect species-specific abiotic habitat, detection or spatial structure. Overlapping source labels not independent evidence. Exact location-month overlap exclusion does not remove all possible shared surveys. Block bootstrap conditional on observed blocks, not independent global replication."
+    ]
+  }
+}
