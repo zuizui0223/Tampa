@@ -1,0 +1,25 @@
+name: Japan first-order transition conditioned spells
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/290_japan_markov_conditioned_spells.py','.github/workflows/japan-markov-spells.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  spells:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/290_japan_markov_conditioned_spells.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-markov-spells
+          path: japan_markov_spells/results.json
+          if-no-files-found: warn
