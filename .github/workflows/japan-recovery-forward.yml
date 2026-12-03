@@ -1,0 +1,29 @@
+name: Japan forward recovery history
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/287_japan_recovery_forward.py','.github/workflows/japan-recovery-forward.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  forward:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.6.1
+      - run: python -m py_compile analysis/287_japan_recovery_forward.py
+      - run: python analysis/287_japan_recovery_forward.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-recovery-forward
+          path: japan_recovery_forward/results.json
+          if-no-files-found: warn
