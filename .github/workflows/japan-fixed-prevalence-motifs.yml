@@ -1,0 +1,29 @@
+name: Japan fixed prevalence temporal motifs
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/289_japan_fixed_prevalence_motifs.py','.github/workflows/japan-fixed-prevalence-motifs.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  motifs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python -m py_compile analysis/289_japan_fixed_prevalence_motifs.py
+      - run: python analysis/289_japan_fixed_prevalence_motifs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-fixed-prevalence-motifs
+          path: japan_prevalence_motifs/results.json
+          if-no-files-found: warn
