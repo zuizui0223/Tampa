@@ -1,0 +1,28 @@
+name: Japan recovery opportunity and local history
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/286_japan_recovery_opportunity.py','.github/workflows/japan-recovery-opportunity.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  opportunity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.6.1
+      - run: python analysis/286_japan_recovery_opportunity.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-recovery-opportunity
+          path: japan_recovery_opportunity/results.json
+          if-no-files-found: warn
