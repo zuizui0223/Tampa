@@ -1,0 +1,1609 @@
+{
+  "verified_run": {
+    "run_id": 47132633940,
+    "job_id": 144346182493,
+    "artifact_id": 15737931043,
+    "artifact_digest": "sha256:ec165343dfa4e27879aed8db187a39e878d06ea048b83519d39200cde0820fcc",
+    "source_commit": "091aa89fa88a25e0db31cd7d08c9a8e7007e581d",
+    "verification": "Complete successful job output summary parsed from log. Full fold audit and region metrics in workflow artifact; archive bytes not independently downloaded."
+  },
+  "result": {
+    "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b",
+    "panels": {
+      "primary": {
+        "20261202": {
+          "region": {
+            "supported_decline_gain": 5.6,
+            "assessed_decline_gain": 8.399999999999999,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.017712569468072658,
+                  "equal_region_mse_hist": 0.018927306318485788,
+                  "gain_pct": -6.858049887130847,
+                  "wins_regions": 2,
+                  "gain_total": 28.700000000000014,
+                  "gain_prior_share": 0.7386759581881533,
+                  "gain_prior_declining_share": 0.28571428571428553,
+                  "pred_gain_base_total": 36.08705045963435,
+                  "pred_gain_base_prior_share": 0.6069249752684447,
+                  "pred_gain_base_prior_declining_share": 0.20824467857629983,
+                  "pred_gain_hist_total": 35.06021871970479,
+                  "pred_gain_hist_prior_share": 0.6902082816477331,
+                  "pred_gain_hist_prior_declining_share": 0.2927512374614661
+                },
+                "post": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.07333629432668609,
+                  "equal_region_mse_hist": 0.07550008964226833,
+                  "gain_pct": -2.9505108424804347,
+                  "wins_regions": 4
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 104,
+                  "equal_region_mse_base": 0.02148625053904731,
+                  "equal_region_mse_hist": 0.028519700808197847,
+                  "gain_pct": -32.73465631599397,
+                  "wins_regions": 3,
+                  "gain_total": 5.6000000000000005,
+                  "gain_prior_share": 0.9107142857142857,
+                  "gain_prior_declining_share": 0.9107142857142857,
+                  "pred_gain_base_total": 8.321740582839341,
+                  "pred_gain_base_prior_share": 0.7072624589396451,
+                  "pred_gain_base_prior_declining_share": 0.6613133821256363,
+                  "pred_gain_hist_total": 8.305099024360405,
+                  "pred_gain_hist_prior_share": 0.9027824058009923,
+                  "pred_gain_hist_prior_declining_share": 0.8761715295623979
+                },
+                "post": {
+                  "rows": 104,
+                  "equal_region_mse_base": 0.08653992037190363,
+                  "equal_region_mse_hist": 0.09208571949613782,
+                  "gain_pct": -6.4083709580517665,
+                  "wins_regions": 2
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 510,
+                  "equal_region_mse_base": 0.01558605191915322,
+                  "equal_region_mse_hist": 0.015889281110988317,
+                  "gain_pct": -1.945516371997117,
+                  "wins_regions": 2,
+                  "gain_total": 16.09999999999999,
+                  "gain_prior_share": 0.7515527950310562,
+                  "gain_prior_declining_share": 0.17391304347826098,
+                  "pred_gain_base_total": 21.549202394282858,
+                  "pred_gain_base_prior_share": 0.5716845914843532,
+                  "pred_gain_base_prior_declining_share": 0.08680217533939602,
+                  "pred_gain_hist_total": 20.616426950434498,
+                  "pred_gain_hist_prior_share": 0.6282478034083485,
+                  "pred_gain_hist_prior_declining_share": 0.1319574674023294
+                },
+                "post": {
+                  "rows": 510,
+                  "equal_region_mse_base": 0.06673731587060669,
+                  "equal_region_mse_hist": 0.06799177971794136,
+                  "gain_pct": -1.879703777369295,
+                  "wins_regions": 4
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.015110445451681137,
+                  "equal_region_mse_hist": 0.016681964464757823,
+                  "gain_pct": -10.40021631461463,
+                  "wins_regions": 3,
+                  "gain_total": 5.300000000000001,
+                  "gain_prior_share": 0.24528301886792447,
+                  "gain_prior_declining_share": 0.16981132075471697,
+                  "pred_gain_base_total": 12.492032339029242,
+                  "pred_gain_base_prior_share": 0.06585741157911498,
+                  "pred_gain_base_prior_declining_share": 0.03486887473634756,
+                  "pred_gain_hist_total": 11.05915607064079,
+                  "pred_gain_hist_prior_share": 0.1562538028124662,
+                  "pred_gain_hist_prior_declining_share": 0.10603772258374085
+                },
+                "post": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.014026028521094691,
+                  "equal_region_mse_hist": 0.014775278528028202,
+                  "gain_pct": -5.341854294725433,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 59,
+                  "equal_region_mse_base": 0.004864306760573809,
+                  "equal_region_mse_hist": 0.01575155418179393,
+                  "gain_pct": -223.81909606243312,
+                  "wins_regions": 2,
+                  "gain_total": 0.6000000000000001,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 1,
+                  "pred_gain_base_total": 2.6494178130573296,
+                  "pred_gain_base_prior_share": 0.1029151158055337,
+                  "pred_gain_base_prior_declining_share": 0.07288663866392663,
+                  "pred_gain_hist_total": 1.5830535224082136,
+                  "pred_gain_hist_prior_share": 0.4988965728152262,
+                  "pred_gain_hist_prior_declining_share": 0.46899487288618213
+                },
+                "post": {
+                  "rows": 59,
+                  "equal_region_mse_base": 0.003650609906184567,
+                  "equal_region_mse_hist": 0.005356543596220118,
+                  "gain_pct": -46.730100829055885,
+                  "wins_regions": 3
+                }
+              }
+            }
+          },
+          "station": {
+            "supported_decline_gain": 8.399999999999999,
+            "assessed_decline_gain": 8.399999999999999,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.013291012482933564,
+                  "equal_region_mse_hist": 0.01286965940217108,
+                  "gain_pct": 3.170210556220051,
+                  "wins_regions": 4,
+                  "gain_total": 48.90000000000005,
+                  "gain_prior_share": 0.7198364008179954,
+                  "gain_prior_declining_share": 0.31697341513292393,
+                  "pred_gain_base_total": 46.28815972920598,
+                  "pred_gain_base_prior_share": 0.6617962215280796,
+                  "pred_gain_base_prior_declining_share": 0.2051854611713584,
+                  "pred_gain_hist_total": 48.57946367486319,
+                  "pred_gain_hist_prior_share": 0.7235365869044277,
+                  "pred_gain_hist_prior_declining_share": 0.27644388311174634
+                },
+                "post": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.039756676611948115,
+                  "equal_region_mse_hist": 0.03933783657232852,
+                  "gain_pct": 1.05350868159267,
+                  "wins_regions": 4
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 137,
+                  "equal_region_mse_base": 0.020567084968388837,
+                  "equal_region_mse_hist": 0.017968355445935447,
+                  "gain_pct": 12.63538088381305,
+                  "wins_regions": 4,
+                  "gain_total": 8.399999999999999,
+                  "gain_prior_share": 0.8214285714285715,
+                  "gain_prior_declining_share": 0.8214285714285715,
+                  "pred_gain_base_total": 8.777188317887404,
+                  "pred_gain_base_prior_share": 0.6494306691785644,
+                  "pred_gain_base_prior_declining_share": 0.6201948441074683,
+                  "pred_gain_hist_total": 8.67282759581044,
+                  "pred_gain_hist_prior_share": 0.8812646960618277,
+                  "pred_gain_hist_prior_declining_share": 0.8663390634301505
+                },
+                "post": {
+                  "rows": 137,
+                  "equal_region_mse_base": 0.05299723172517786,
+                  "equal_region_mse_hist": 0.05083701429502658,
+                  "gain_pct": 4.076094844638853,
+                  "wins_regions": 4
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 805,
+                  "equal_region_mse_base": 0.011219649751039078,
+                  "equal_region_mse_hist": 0.011169451296648465,
+                  "gain_pct": 0.4474155210234102,
+                  "wins_regions": 3,
+                  "gain_total": 32.40000000000001,
+                  "gain_prior_share": 0.7222222222222218,
+                  "gain_prior_declining_share": 0.24382716049382705,
+                  "pred_gain_base_total": 30.90277947793123,
+                  "pred_gain_base_prior_share": 0.6706680870190882,
+                  "pred_gain_base_prior_declining_share": 0.1275280362687775,
+                  "pred_gain_hist_total": 32.26396040949468,
+                  "pred_gain_hist_prior_share": 0.7070269214219534,
+                  "pred_gain_hist_prior_declining_share": 0.17807470160662947
+                },
+                "post": {
+                  "rows": 805,
+                  "equal_region_mse_base": 0.03939214329546012,
+                  "equal_region_mse_hist": 0.03938812144736451,
+                  "gain_pct": 0.010209772201125771,
+                  "wins_regions": 4
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.004581679152803503,
+                  "equal_region_mse_hist": 0.0045215916975970315,
+                  "gain_pct": 1.311472348946666,
+                  "wins_regions": 3,
+                  "gain_total": 9.699999999999996,
+                  "gain_prior_share": 0.27835051546391765,
+                  "gain_prior_declining_share": 0.20618556701030938,
+                  "pred_gain_base_total": 10.739856635684056,
+                  "pred_gain_base_prior_share": 0.09096439988800899,
+                  "pred_gain_base_prior_declining_share": 0.04759582720917721,
+                  "pred_gain_hist_total": 10.563312853977116,
+                  "pred_gain_hist_prior_share": 0.14556696236481179,
+                  "pred_gain_hist_prior_declining_share": 0.08181907791113777
+                },
+                "post": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.0044110258246483165,
+                  "equal_region_mse_hist": 0.004314009983637015,
+                  "gain_pct": 2.1993940835528,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 84,
+                  "equal_region_mse_base": 0.005049855350121781,
+                  "equal_region_mse_hist": 0.004825409364276703,
+                  "gain_pct": 4.444602276373438,
+                  "wins_regions": 4,
+                  "gain_total": 1.6,
+                  "gain_prior_share": 0.37499999999999994,
+                  "gain_prior_declining_share": 0.37499999999999994,
+                  "pred_gain_base_total": 3.228960469681613,
+                  "pred_gain_base_prior_share": 0.1066038880782953,
+                  "pred_gain_base_prior_declining_share": 0.07850234082241037,
+                  "pred_gain_hist_total": 1.406769098881221,
+                  "pred_gain_hist_prior_share": 0.3036472238056691,
+                  "pred_gain_hist_prior_declining_share": 0.2642062252762001
+                },
+                "post": {
+                  "rows": 84,
+                  "equal_region_mse_base": 0.004758005315072561,
+                  "equal_region_mse_hist": 0.004516309842888594,
+                  "gain_pct": 5.079764653022071,
+                  "wins_regions": 4
+                }
+              }
+            }
+          }
+        },
+        "20261203": {
+          "region": {
+            "supported_decline_gain": 6.900000000000001,
+            "assessed_decline_gain": 9.3,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.011152517331492466,
+                  "equal_region_mse_hist": 0.011852245300490066,
+                  "gain_pct": -6.274170648645476,
+                  "wins_regions": 3,
+                  "gain_total": 26.700000000000006,
+                  "gain_prior_share": 0.7640449438202247,
+                  "gain_prior_declining_share": 0.3370786516853932,
+                  "pred_gain_base_total": 32.43401497872362,
+                  "pred_gain_base_prior_share": 0.5935042843661984,
+                  "pred_gain_base_prior_declining_share": 0.24946751186034732,
+                  "pred_gain_hist_total": 30.14122672933869,
+                  "pred_gain_hist_prior_share": 0.7313690065946676,
+                  "pred_gain_hist_prior_declining_share": 0.33388012177953513
+                },
+                "post": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.06820113926114653,
+                  "equal_region_mse_hist": 0.07233746401510847,
+                  "gain_pct": -6.0648909956235375,
+                  "wins_regions": 3
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 107,
+                  "equal_region_mse_base": 0.015540373388847848,
+                  "equal_region_mse_hist": 0.017681207989525594,
+                  "gain_pct": -13.775953428596907,
+                  "wins_regions": 1,
+                  "gain_total": 6.900000000000001,
+                  "gain_prior_share": 0.927536231884058,
+                  "gain_prior_declining_share": 0.9130434782608695,
+                  "pred_gain_base_total": 8.415954437933687,
+                  "pred_gain_base_prior_share": 0.7661090301789759,
+                  "pred_gain_base_prior_declining_share": 0.6994943497715617,
+                  "pred_gain_hist_total": 8.452636199236656,
+                  "pred_gain_hist_prior_share": 0.9046416948665726,
+                  "pred_gain_hist_prior_declining_share": 0.8512422158035448
+                },
+                "post": {
+                  "rows": 107,
+                  "equal_region_mse_base": 0.06102919494598107,
+                  "equal_region_mse_hist": 0.06944566867276611,
+                  "gain_pct": -13.79089751099409,
+                  "wins_regions": 2
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 501,
+                  "equal_region_mse_base": 0.006879283220645148,
+                  "equal_region_mse_hist": 0.006802015234916352,
+                  "gain_pct": 1.1231982061286587,
+                  "wins_regions": 4,
+                  "gain_total": 12.999999999999996,
+                  "gain_prior_share": 0.853846153846154,
+                  "gain_prior_declining_share": 0.2000000000000001,
+                  "pred_gain_base_total": 14.820275140280863,
+                  "pred_gain_base_prior_share": 0.5630334948966971,
+                  "pred_gain_base_prior_declining_share": 0.13770101271706736,
+                  "pred_gain_hist_total": 13.713722070749968,
+                  "pred_gain_hist_prior_share": 0.7061516111832978,
+                  "pred_gain_hist_prior_declining_share": 0.18970248922686841
+                },
+                "post": {
+                  "rows": 501,
+                  "equal_region_mse_base": 0.07276563463076062,
+                  "equal_region_mse_hist": 0.07551599175217001,
+                  "gain_pct": -3.779747315289294,
+                  "wins_regions": 2
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.012653536875685954,
+                  "equal_region_mse_hist": 0.012619171604388349,
+                  "gain_pct": 0.27158628955070474,
+                  "wins_regions": 2,
+                  "gain_total": 3.900000000000001,
+                  "gain_prior_share": 0.30769230769230765,
+                  "gain_prior_declining_share": 0.15384615384615383,
+                  "pred_gain_base_total": 9.433928306279247,
+                  "pred_gain_base_prior_share": 0.05683013374759086,
+                  "pred_gain_base_prior_declining_share": 0.030439972170152197,
+                  "pred_gain_hist_total": 7.40050318585062,
+                  "pred_gain_hist_prior_share": 0.17030707283946545,
+                  "pred_gain_hist_prior_declining_share": 0.09579125315270955
+                },
+                "post": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.012930255033780397,
+                  "equal_region_mse_hist": 0.012798640883084961,
+                  "gain_pct": 1.0178774537052258,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 61,
+                  "equal_region_mse_base": 0.003252139199225949,
+                  "equal_region_mse_hist": 0.004016516455353524,
+                  "gain_pct": -23.50382961189075,
+                  "wins_regions": 2,
+                  "gain_total": 0.6000000000000001,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 1,
+                  "pred_gain_base_total": 2.161888770181662,
+                  "pred_gain_base_prior_share": 0.1118437136837565,
+                  "pred_gain_base_prior_declining_share": 0.10288849034708801,
+                  "pred_gain_hist_total": 1.391121708205447,
+                  "pred_gain_hist_prior_share": 0.4271828756841496,
+                  "pred_gain_hist_prior_declining_share": 0.41301029572001713
+                },
+                "post": {
+                  "rows": 61,
+                  "equal_region_mse_base": 0.0038553154865836573,
+                  "equal_region_mse_hist": 0.003999862258977895,
+                  "gain_pct": -3.7492851855381253,
+                  "wins_regions": 2
+                }
+              }
+            }
+          },
+          "station": {
+            "supported_decline_gain": 9.3,
+            "assessed_decline_gain": 9.3,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.009772225621070168,
+                  "equal_region_mse_hist": 0.009652956337778592,
+                  "gain_pct": 1.2204925256168473,
+                  "wins_regions": 3,
+                  "gain_total": 46.10000000000007,
+                  "gain_prior_share": 0.7722342733188716,
+                  "gain_prior_declining_share": 0.36442516268980407,
+                  "pred_gain_base_total": 46.87736466684457,
+                  "pred_gain_base_prior_share": 0.6417154956696549,
+                  "pred_gain_base_prior_declining_share": 0.2336196753013119,
+                  "pred_gain_hist_total": 47.12655560125339,
+                  "pred_gain_hist_prior_share": 0.7559308277269493,
+                  "pred_gain_hist_prior_declining_share": 0.293873832362062
+                },
+                "post": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.0354930519383776,
+                  "equal_region_mse_hist": 0.03463456188895934,
+                  "gain_pct": 2.418755228231034,
+                  "wins_regions": 3
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 153,
+                  "equal_region_mse_base": 0.012490084248925198,
+                  "equal_region_mse_hist": 0.01233988254512995,
+                  "gain_pct": 1.2025675792232853,
+                  "wins_regions": 2,
+                  "gain_total": 9.299999999999999,
+                  "gain_prior_share": 0.860215053763441,
+                  "gain_prior_declining_share": 0.849462365591398,
+                  "pred_gain_base_total": 10.421499757261978,
+                  "pred_gain_base_prior_share": 0.6900347888666452,
+                  "pred_gain_base_prior_declining_share": 0.5541504273439284,
+                  "pred_gain_hist_total": 9.91892267254244,
+                  "pred_gain_hist_prior_share": 0.829366363085601,
+                  "pred_gain_hist_prior_declining_share": 0.681856818142053
+                },
+                "post": {
+                  "rows": 153,
+                  "equal_region_mse_base": 0.03135750871203714,
+                  "equal_region_mse_hist": 0.030293111787719096,
+                  "gain_pct": 3.3943925013068825,
+                  "wins_regions": 4
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 779,
+                  "equal_region_mse_base": 0.007049813414445651,
+                  "equal_region_mse_hist": 0.006590814269216202,
+                  "gain_pct": 6.510798488495054,
+                  "wins_regions": 5,
+                  "gain_total": 27.500000000000004,
+                  "gain_prior_share": 0.8472727272727271,
+                  "gain_prior_declining_share": 0.30181818181818176,
+                  "pred_gain_base_total": 26.654368849295665,
+                  "pred_gain_base_prior_share": 0.6645452345129266,
+                  "pred_gain_base_prior_declining_share": 0.1871249285640684,
+                  "pred_gain_hist_total": 26.80082191616206,
+                  "pred_gain_hist_prior_share": 0.7866270750126332,
+                  "pred_gain_hist_prior_declining_share": 0.247944866029752
+                },
+                "post": {
+                  "rows": 779,
+                  "equal_region_mse_base": 0.04025121051617896,
+                  "equal_region_mse_hist": 0.03818771462002145,
+                  "gain_pct": 5.126543698177954,
+                  "wins_regions": 3
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.003347424531077185,
+                  "equal_region_mse_hist": 0.003166046858780472,
+                  "gain_pct": 5.4184245413994905,
+                  "wins_regions": 4,
+                  "gain_total": 7.6000000000000005,
+                  "gain_prior_share": 0.36842105263157904,
+                  "gain_prior_declining_share": 0.15789473684210525,
+                  "pred_gain_base_total": 9.96887622473466,
+                  "pred_gain_base_prior_share": 0.0824544223987296,
+                  "pred_gain_base_prior_declining_share": 0.03941673462876979,
+                  "pred_gain_hist_total": 8.825871633496424,
+                  "pred_gain_hist_prior_share": 0.1977687758986262,
+                  "pred_gain_hist_prior_declining_share": 0.08677155063564737
+                },
+                "post": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.0032291730509854577,
+                  "equal_region_mse_hist": 0.0030686572062152543,
+                  "gain_pct": 4.9708034297269466,
+                  "wins_regions": 4
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 96,
+                  "equal_region_mse_base": 0.004948497210270598,
+                  "equal_region_mse_hist": 0.00476812405493709,
+                  "gain_pct": 3.645008730309965,
+                  "wins_regions": 4,
+                  "gain_total": 1.5,
+                  "gain_prior_share": 0.4666666666666666,
+                  "gain_prior_declining_share": 0.4666666666666666,
+                  "pred_gain_base_total": 3.4976147401377786,
+                  "pred_gain_base_prior_share": 0.09214472454980666,
+                  "pred_gain_base_prior_declining_share": 0.07485081971910236,
+                  "pred_gain_hist_total": 2.1897864969840186,
+                  "pred_gain_hist_prior_share": 0.23347085543867802,
+                  "pred_gain_hist_prior_declining_share": 0.1883260974798153
+                },
+                "post": {
+                  "rows": 96,
+                  "equal_region_mse_base": 0.004679416202635418,
+                  "equal_region_mse_hist": 0.004697136776733966,
+                  "gain_pct": -0.37869198487983785,
+                  "wins_regions": 3
+                }
+              }
+            }
+          }
+        },
+        "20261202-swap": {
+          "region": {
+            "supported_decline_gain": 6.199999999999999,
+            "assessed_decline_gain": 8.4,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.014054684457307861,
+                  "equal_region_mse_hist": 0.014414872657499092,
+                  "gain_pct": -2.5627626239872474,
+                  "wins_regions": 3,
+                  "gain_total": 28.20000000000001,
+                  "gain_prior_share": 0.7836879432624111,
+                  "gain_prior_declining_share": 0.30141843971631194,
+                  "pred_gain_base_total": 26.927293047130007,
+                  "pred_gain_base_prior_share": 0.6613275067864562,
+                  "pred_gain_base_prior_declining_share": 0.20631048430936216,
+                  "pred_gain_hist_total": 24.844198378796808,
+                  "pred_gain_hist_prior_share": 0.7858540468931531,
+                  "pred_gain_hist_prior_declining_share": 0.26922255650744975
+                },
+                "post": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.0758593206905279,
+                  "equal_region_mse_hist": 0.08167235255200721,
+                  "gain_pct": -7.662910514574564,
+                  "wins_regions": 2
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 111,
+                  "equal_region_mse_base": 0.021675664054129837,
+                  "equal_region_mse_hist": 0.022519921350920017,
+                  "gain_pct": -3.8949547044180406,
+                  "wins_regions": 4,
+                  "gain_total": 6.200000000000001,
+                  "gain_prior_share": 0.9354838709677419,
+                  "gain_prior_declining_share": 0.8548387096774194,
+                  "pred_gain_base_total": 5.8971746911766125,
+                  "pred_gain_base_prior_share": 0.8936408834870397,
+                  "pred_gain_base_prior_declining_share": 0.702267646887078,
+                  "pred_gain_hist_total": 5.883484983104493,
+                  "pred_gain_hist_prior_share": 0.9396988225591346,
+                  "pred_gain_hist_prior_declining_share": 0.7598609606800731
+                },
+                "post": {
+                  "rows": 111,
+                  "equal_region_mse_base": 0.1034878993927808,
+                  "equal_region_mse_hist": 0.11512042388378667,
+                  "gain_pct": -11.240468266589764,
+                  "wins_regions": 3
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 489,
+                  "equal_region_mse_base": 0.007927676126391175,
+                  "equal_region_mse_hist": 0.007592497741825121,
+                  "gain_pct": 4.227952545264146,
+                  "wins_regions": 3,
+                  "gain_total": 13.899999999999993,
+                  "gain_prior_share": 0.8129496402877701,
+                  "gain_prior_declining_share": 0.22302158273381306,
+                  "pred_gain_base_total": 13.495834200742708,
+                  "pred_gain_base_prior_share": 0.5400621329322425,
+                  "pred_gain_base_prior_declining_share": 0.0996558107267988,
+                  "pred_gain_hist_total": 11.79929838524034,
+                  "pred_gain_hist_prior_share": 0.6998498333206127,
+                  "pred_gain_hist_prior_declining_share": 0.17680681456724354
+                },
+                "post": {
+                  "rows": 489,
+                  "equal_region_mse_base": 0.06446456436890813,
+                  "equal_region_mse_hist": 0.06729270165721855,
+                  "gain_pct": -4.387119211922362,
+                  "wins_regions": 4
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.012469565713523397,
+                  "equal_region_mse_hist": 0.012429900902122515,
+                  "gain_pct": 0.318092965802853,
+                  "wins_regions": 4,
+                  "gain_total": 4.4,
+                  "gain_prior_share": 0.27272727272727276,
+                  "gain_prior_declining_share": 0.09090909090909091,
+                  "pred_gain_base_total": 6.143273079370809,
+                  "pred_gain_base_prior_share": 0.06001972102938629,
+                  "pred_gain_base_prior_declining_share": 0.03785515162662625,
+                  "pred_gain_hist_total": 4.870686430987629,
+                  "pred_gain_hist_prior_share": 0.18533274209093203,
+                  "pred_gain_hist_prior_declining_share": 0.1220383097182662
+                },
+                "post": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.012883133427936379,
+                  "equal_region_mse_hist": 0.013617561187400906,
+                  "gain_pct": -5.700692021647158,
+                  "wins_regions": 4
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 59,
+                  "equal_region_mse_base": 0.0012878790218181912,
+                  "equal_region_mse_hist": 0.0018253049860895616,
+                  "gain_pct": -41.72953788102299,
+                  "wins_regions": 3,
+                  "gain_total": 0.7000000000000001,
+                  "gain_prior_share": 0.4285714285714286,
+                  "gain_prior_declining_share": 0.4285714285714286,
+                  "pred_gain_base_total": 0.6969299682547336,
+                  "pred_gain_base_prior_share": 0.15953849075825063,
+                  "pred_gain_base_prior_declining_share": 0.13925265501361833,
+                  "pred_gain_hist_total": 0.624981989370708,
+                  "pred_gain_hist_prior_share": 0.4566754297515088,
+                  "pred_gain_hist_prior_declining_share": 0.40485301290691345
+                },
+                "post": {
+                  "rows": 59,
+                  "equal_region_mse_base": 0.0023378935575743497,
+                  "equal_region_mse_hist": 0.004081662881630592,
+                  "gain_pct": -74.58719916510942,
+                  "wins_regions": 2
+                }
+              }
+            }
+          },
+          "station": {
+            "supported_decline_gain": 8.399999999999999,
+            "assessed_decline_gain": 8.399999999999999,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.014428047254365313,
+                  "equal_region_mse_hist": 0.014483928181846349,
+                  "gain_pct": -0.38730762726140017,
+                  "wins_regions": 3,
+                  "gain_total": 46.10000000000006,
+                  "gain_prior_share": 0.7830802603036873,
+                  "gain_prior_declining_share": 0.3188720173535786,
+                  "pred_gain_base_total": 45.4829525181729,
+                  "pred_gain_base_prior_share": 0.6443379157802659,
+                  "pred_gain_base_prior_declining_share": 0.20924454633400943,
+                  "pred_gain_hist_total": 45.11428012119068,
+                  "pred_gain_hist_prior_share": 0.7629252020807042,
+                  "pred_gain_hist_prior_declining_share": 0.2727819140573153
+                },
+                "post": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.04263710262920772,
+                  "equal_region_mse_hist": 0.0423177746125889,
+                  "gain_pct": 0.7489439875777785,
+                  "wins_regions": 4
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 153,
+                  "equal_region_mse_base": 0.02992500499221289,
+                  "equal_region_mse_hist": 0.030003879499906027,
+                  "gain_pct": -0.263573916574657,
+                  "wins_regions": 5,
+                  "gain_total": 8.399999999999999,
+                  "gain_prior_share": 0.8452380952380953,
+                  "gain_prior_declining_share": 0.7857142857142857,
+                  "pred_gain_base_total": 8.33798894259842,
+                  "pred_gain_base_prior_share": 0.7344948802939056,
+                  "pred_gain_base_prior_declining_share": 0.528344731429607,
+                  "pred_gain_hist_total": 7.954152671511147,
+                  "pred_gain_hist_prior_share": 0.8168944419848585,
+                  "pred_gain_hist_prior_declining_share": 0.5908845360408881
+                },
+                "post": {
+                  "rows": 153,
+                  "equal_region_mse_base": 0.06682682187792927,
+                  "equal_region_mse_hist": 0.06561838095239457,
+                  "gain_pct": 1.808317216913475,
+                  "wins_regions": 4
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 756,
+                  "equal_region_mse_base": 0.00957546633704603,
+                  "equal_region_mse_hist": 0.009548347035394878,
+                  "gain_pct": 0.28321651078476,
+                  "wins_regions": 4,
+                  "gain_total": 27.200000000000003,
+                  "gain_prior_share": 0.8198529411764707,
+                  "gain_prior_declining_share": 0.2941176470588235,
+                  "pred_gain_base_total": 25.472641301469697,
+                  "pred_gain_base_prior_share": 0.6610442802022165,
+                  "pred_gain_base_prior_declining_share": 0.19796767732092002,
+                  "pred_gain_hist_total": 25.5290672468606,
+                  "pred_gain_hist_prior_share": 0.7972583784785023,
+                  "pred_gain_hist_prior_declining_share": 0.29033083536563103
+                },
+                "post": {
+                  "rows": 756,
+                  "equal_region_mse_base": 0.040802859422626396,
+                  "equal_region_mse_hist": 0.03972052530966855,
+                  "gain_pct": 2.6525937845367333,
+                  "wins_regions": 5
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.006075087718964686,
+                  "equal_region_mse_hist": 0.0056867279857454696,
+                  "gain_pct": 6.392660504421502,
+                  "wins_regions": 3,
+                  "gain_total": 8.699999999999998,
+                  "gain_prior_share": 0.39080459770114956,
+                  "gain_prior_declining_share": 0.14942528735632188,
+                  "pred_gain_base_total": 10.743899290964626,
+                  "pred_gain_base_prior_share": 0.10962495677017424,
+                  "pred_gain_base_prior_declining_share": 0.053819052037643825,
+                  "pred_gain_hist_total": 9.747999666071115,
+                  "pred_gain_hist_prior_share": 0.25388779180981774,
+                  "pred_gain_hist_prior_declining_share": 0.12868184267707444
+                },
+                "post": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.005747797975474475,
+                  "equal_region_mse_hist": 0.005408173668465205,
+                  "gain_pct": 5.908772515290692,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 90,
+                  "equal_region_mse_base": 0.00713093295153381,
+                  "equal_region_mse_hist": 0.00760962303628529,
+                  "gain_pct": -6.712867558914825,
+                  "wins_regions": 3,
+                  "gain_total": 1.9000000000000001,
+                  "gain_prior_share": 0.31578947368421056,
+                  "gain_prior_declining_share": 0.31578947368421056,
+                  "pred_gain_base_total": 2.40972746632219,
+                  "pred_gain_base_prior_share": 0.09923637160208079,
+                  "pred_gain_base_prior_declining_share": 0.0846671293453046,
+                  "pred_gain_hist_total": 1.913776856172441,
+                  "pred_gain_hist_prior_share": 0.2490999634739366,
+                  "pred_gain_hist_prior_declining_share": 0.20339640900644604
+                },
+                "post": {
+                  "rows": 90,
+                  "equal_region_mse_base": 0.0068938853600789005,
+                  "equal_region_mse_hist": 0.0071758271453593704,
+                  "gain_pct": -4.089737072118112,
+                  "wins_regions": 3
+                }
+              }
+            }
+          }
+        },
+        "20261203-swap": {
+          "region": {
+            "supported_decline_gain": 6.8999999999999995,
+            "assessed_decline_gain": 9.5,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.01829046730536746,
+                  "equal_region_mse_hist": 0.016994736235714555,
+                  "gain_pct": 7.084187888806237,
+                  "wins_regions": 5,
+                  "gain_total": 29.100000000000016,
+                  "gain_prior_share": 0.769759450171821,
+                  "gain_prior_declining_share": 0.30584192439862523,
+                  "pred_gain_base_total": 35.1436533796731,
+                  "pred_gain_base_prior_share": 0.5715835236341091,
+                  "pred_gain_base_prior_declining_share": 0.21905914404659058,
+                  "pred_gain_hist_total": 32.90509133922922,
+                  "pred_gain_hist_prior_share": 0.7037363177305948,
+                  "pred_gain_hist_prior_declining_share": 0.3009556829535194
+                },
+                "post": {
+                  "rows": 738,
+                  "equal_region_mse_base": 0.07623821061958859,
+                  "equal_region_mse_hist": 0.07857961185658141,
+                  "gain_pct": -3.071164994514212,
+                  "wins_regions": 2
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 118,
+                  "equal_region_mse_base": 0.021821041550644873,
+                  "equal_region_mse_hist": 0.021398497102031077,
+                  "gain_pct": 1.9364082490430363,
+                  "wins_regions": 4,
+                  "gain_total": 6.900000000000001,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 0.898550724637681,
+                  "pred_gain_base_total": 9.504413508025985,
+                  "pred_gain_base_prior_share": 0.7825190189332997,
+                  "pred_gain_base_prior_declining_share": 0.6435424768842486,
+                  "pred_gain_hist_total": 9.092394439790667,
+                  "pred_gain_hist_prior_share": 0.9103147293904705,
+                  "pred_gain_hist_prior_declining_share": 0.7830430918117234
+                },
+                "post": {
+                  "rows": 118,
+                  "equal_region_mse_base": 0.08957528041545491,
+                  "equal_region_mse_hist": 0.09385530719260808,
+                  "gain_pct": -4.778133830340442,
+                  "wins_regions": 3
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 498,
+                  "equal_region_mse_base": 0.013436845570327793,
+                  "equal_region_mse_hist": 0.011901969854155947,
+                  "gain_pct": 11.42288722556482,
+                  "wins_regions": 3,
+                  "gain_total": 15.799999999999997,
+                  "gain_prior_share": 0.7215189873417723,
+                  "gain_prior_declining_share": 0.15822784810126586,
+                  "pred_gain_base_total": 18.93633067807266,
+                  "pred_gain_base_prior_share": 0.4557744204063323,
+                  "pred_gain_base_prior_declining_share": 0.06785414750153246,
+                  "pred_gain_hist_total": 17.295452262441156,
+                  "pred_gain_hist_prior_share": 0.5912716007976067,
+                  "pred_gain_hist_prior_declining_share": 0.12543069208074448
+                },
+                "post": {
+                  "rows": 498,
+                  "equal_region_mse_base": 0.06915791511517526,
+                  "equal_region_mse_hist": 0.07245151576821374,
+                  "gain_pct": -4.762434852978624,
+                  "wins_regions": 4
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.01747778893727751,
+                  "equal_region_mse_hist": 0.016477547083525876,
+                  "gain_pct": 5.7229313006422,
+                  "wins_regions": 2,
+                  "gain_total": 5.799999999999999,
+                  "gain_prior_share": 0.15517241379310345,
+                  "gain_prior_declining_share": 0.15517241379310345,
+                  "pred_gain_base_total": 13.167194736864419,
+                  "pred_gain_base_prior_share": 0.060499558560069416,
+                  "pred_gain_base_prior_declining_share": 0.044814436495057744,
+                  "pred_gain_hist_total": 10.795684427505003,
+                  "pred_gain_hist_prior_share": 0.19327288040838236,
+                  "pred_gain_hist_prior_declining_share": 0.14711007872994594
+                },
+                "post": {
+                  "rows": 421,
+                  "equal_region_mse_base": 0.01615511871874612,
+                  "equal_region_mse_hist": 0.0174374959769665,
+                  "gain_pct": -7.937900553663724,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 61,
+                  "equal_region_mse_base": 0.006848157970144407,
+                  "equal_region_mse_hist": 0.0073181430150554136,
+                  "gain_pct": -6.862941055974148,
+                  "wins_regions": 3,
+                  "gain_total": 0.7,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 1,
+                  "pred_gain_base_total": 2.2327285402733783,
+                  "pred_gain_base_prior_share": 0.1187987927029351,
+                  "pred_gain_base_prior_declining_share": 0.11879807784158224,
+                  "pred_gain_hist_total": 1.4617386207464615,
+                  "pred_gain_hist_prior_share": 0.4573888228583674,
+                  "pred_gain_hist_prior_declining_share": 0.4573824342215588
+                },
+                "post": {
+                  "rows": 61,
+                  "equal_region_mse_base": 0.0072873486920786885,
+                  "equal_region_mse_hist": 0.010713024394146077,
+                  "gain_pct": -47.008532826089144,
+                  "wins_regions": 3
+                }
+              }
+            }
+          },
+          "station": {
+            "supported_decline_gain": 9.399999999999999,
+            "assessed_decline_gain": 9.499999999999998,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.014196763959444803,
+                  "equal_region_mse_hist": 0.013832716697261228,
+                  "gain_pct": 2.5642974921857573,
+                  "wins_regions": 4,
+                  "gain_total": 48.00000000000002,
+                  "gain_prior_share": 0.7312499999999997,
+                  "gain_prior_declining_share": 0.32291666666666646,
+                  "pred_gain_base_total": 43.14283947563213,
+                  "pred_gain_base_prior_share": 0.5824801725412537,
+                  "pred_gain_base_prior_declining_share": 0.21048868477720784,
+                  "pred_gain_hist_total": 42.8375089533049,
+                  "pred_gain_hist_prior_share": 0.7200189056680185,
+                  "pred_gain_hist_prior_declining_share": 0.27828198177481916
+                },
+                "post": {
+                  "rows": 1103,
+                  "equal_region_mse_base": 0.04050147204652261,
+                  "equal_region_mse_hist": 0.03966143672566056,
+                  "gain_pct": 2.0740858996362634,
+                  "wins_regions": 4
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 157,
+                  "equal_region_mse_base": 0.021539496764593977,
+                  "equal_region_mse_hist": 0.021316116582039853,
+                  "gain_pct": 1.037072430221812,
+                  "wins_regions": 4,
+                  "gain_total": 9.399999999999999,
+                  "gain_prior_share": 0.8936170212765957,
+                  "gain_prior_declining_share": 0.8085106382978723,
+                  "pred_gain_base_total": 9.006875742700238,
+                  "pred_gain_base_prior_share": 0.6541083531665226,
+                  "pred_gain_base_prior_declining_share": 0.5454421239707306,
+                  "pred_gain_hist_total": 8.425895573918929,
+                  "pred_gain_hist_prior_share": 0.8276830111571833,
+                  "pred_gain_hist_prior_declining_share": 0.6944050159965874
+                },
+                "post": {
+                  "rows": 157,
+                  "equal_region_mse_base": 0.051550247247016324,
+                  "equal_region_mse_hist": 0.04963328886485905,
+                  "gain_pct": 3.7186211211978737,
+                  "wins_regions": 4
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 774,
+                  "equal_region_mse_base": 0.011081265304607854,
+                  "equal_region_mse_hist": 0.010739835088416298,
+                  "gain_pct": 3.08114828772831,
+                  "wins_regions": 3,
+                  "gain_total": 30.800000000000015,
+                  "gain_prior_share": 0.7077922077922074,
+                  "gain_prior_declining_share": 0.24999999999999986,
+                  "pred_gain_base_total": 26.96262691959178,
+                  "pred_gain_base_prior_share": 0.5766873398476087,
+                  "pred_gain_base_prior_declining_share": 0.14628651656758604,
+                  "pred_gain_hist_total": 27.232085522438247,
+                  "pred_gain_hist_prior_share": 0.7121627665992016,
+                  "pred_gain_hist_prior_declining_share": 0.20569949580373564
+                },
+                "post": {
+                  "rows": 774,
+                  "equal_region_mse_base": 0.0348923845087847,
+                  "equal_region_mse_hist": 0.03481630801607432,
+                  "gain_pct": 0.21803179628273128,
+                  "wins_regions": 2
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.006944014994914889,
+                  "equal_region_mse_hist": 0.006831989318781556,
+                  "gain_pct": 1.613269502087335,
+                  "wins_regions": 3,
+                  "gain_total": 10.799999999999999,
+                  "gain_prior_share": 0.2314814814814815,
+                  "gain_prior_declining_share": 0.19444444444444448,
+                  "pred_gain_base_total": 12.063448470551274,
+                  "pred_gain_base_prior_share": 0.09056180848447656,
+                  "pred_gain_base_prior_declining_share": 0.04507620305082454,
+                  "pred_gain_hist_total": 11.410680124349572,
+                  "pred_gain_hist_prior_share": 0.25702616260362804,
+                  "pred_gain_hist_prior_declining_share": 0.1228064986170298
+                },
+                "post": {
+                  "rows": 592,
+                  "equal_region_mse_base": 0.006695619620654344,
+                  "equal_region_mse_hist": 0.006325643382084341,
+                  "gain_pct": 5.5256460123379245,
+                  "wins_regions": 4
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 89,
+                  "equal_region_mse_base": 0.009678615025403521,
+                  "equal_region_mse_hist": 0.008075417097593905,
+                  "gain_pct": 16.564332020663002,
+                  "wins_regions": 5,
+                  "gain_total": 2,
+                  "gain_prior_share": 0.5,
+                  "gain_prior_declining_share": 0.5,
+                  "pred_gain_base_total": 3.276238295570859,
+                  "pred_gain_base_prior_share": 0.11716304574754968,
+                  "pred_gain_base_prior_declining_share": 0.0831529197232555,
+                  "pred_gain_hist_total": 2.250449968908917,
+                  "pred_gain_hist_prior_share": 0.38109163044686967,
+                  "pred_gain_hist_prior_declining_share": 0.2583493878359382
+                },
+                "post": {
+                  "rows": 89,
+                  "equal_region_mse_base": 0.009408476284843618,
+                  "equal_region_mse_hist": 0.0076810662891915035,
+                  "gain_pct": 18.360146142206347,
+                  "wins_regions": 5
+                }
+              }
+            }
+          }
+        }
+      },
+      "exact": {
+        "20261202": {
+          "region": {
+            "supported_decline_gain": 4.4,
+            "assessed_decline_gain": 6,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 511,
+                  "equal_region_mse_base": 0.021742280884288437,
+                  "equal_region_mse_hist": 0.021612892397009118,
+                  "gain_pct": 0.5951007990740215,
+                  "wins_regions": 3,
+                  "gain_total": 19.700000000000006,
+                  "gain_prior_share": 0.7461928934010149,
+                  "gain_prior_declining_share": 0.3299492385786801,
+                  "pred_gain_base_total": 28.46565551078072,
+                  "pred_gain_base_prior_share": 0.5934182704374251,
+                  "pred_gain_base_prior_declining_share": 0.23473534452207082,
+                  "pred_gain_hist_total": 26.674816785639017,
+                  "pred_gain_hist_prior_share": 0.6675836773117112,
+                  "pred_gain_hist_prior_declining_share": 0.28889460769336583
+                },
+                "post": {
+                  "rows": 511,
+                  "equal_region_mse_base": 0.09485034831059848,
+                  "equal_region_mse_hist": 0.09163926056830461,
+                  "gain_pct": 3.385425356350603,
+                  "wins_regions": 5
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 76,
+                  "equal_region_mse_base": 0.02759660886277456,
+                  "equal_region_mse_hist": 0.026750766302629746,
+                  "gain_pct": 3.0650235481859527,
+                  "wins_regions": 5,
+                  "gain_total": 4.3999999999999995,
+                  "gain_prior_share": 0.8863636363636364,
+                  "gain_prior_declining_share": 0.8863636363636364,
+                  "pred_gain_base_total": 8.2414009647276,
+                  "pred_gain_base_prior_share": 0.6882960155265413,
+                  "pred_gain_base_prior_declining_share": 0.6461497424700702,
+                  "pred_gain_hist_total": 7.54104020811964,
+                  "pred_gain_hist_prior_share": 0.8168667297967763,
+                  "pred_gain_hist_prior_declining_share": 0.7767594749720576
+                },
+                "post": {
+                  "rows": 76,
+                  "equal_region_mse_base": 0.1070451458436205,
+                  "equal_region_mse_hist": 0.10115595054399697,
+                  "gain_pct": 5.5015995851198225,
+                  "wins_regions": 4
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 350,
+                  "equal_region_mse_base": 0.012552792569589277,
+                  "equal_region_mse_hist": 0.012641098757363021,
+                  "gain_pct": -0.7034784274829582,
+                  "wins_regions": 2,
+                  "gain_total": 9.899999999999997,
+                  "gain_prior_share": 0.7979797979797981,
+                  "gain_prior_declining_share": 0.2424242424242425,
+                  "pred_gain_base_total": 13.326100095203454,
+                  "pred_gain_base_prior_share": 0.5914174880441679,
+                  "pred_gain_base_prior_declining_share": 0.09666564909128657,
+                  "pred_gain_hist_total": 12.41595385612202,
+                  "pred_gain_hist_prior_share": 0.669419285832666,
+                  "pred_gain_hist_prior_declining_share": 0.1402602937399371
+                },
+                "post": {
+                  "rows": 350,
+                  "equal_region_mse_base": 0.08224357139044482,
+                  "equal_region_mse_hist": 0.08172386857491205,
+                  "gain_pct": 0.6319069159405972,
+                  "wins_regions": 4
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 285,
+                  "equal_region_mse_base": 0.012412899203190957,
+                  "equal_region_mse_hist": 0.012044036454231114,
+                  "gain_pct": 2.971608348072466,
+                  "wins_regions": 3,
+                  "gain_total": 2.7000000000000006,
+                  "gain_prior_share": 0.22222222222222215,
+                  "gain_prior_declining_share": 0.1481481481481481,
+                  "pred_gain_base_total": 8.500073287068995,
+                  "pred_gain_base_prior_share": 0.029925892854701604,
+                  "pred_gain_base_prior_declining_share": 0.01884853108695176,
+                  "pred_gain_hist_total": 6.8884955613363275,
+                  "pred_gain_hist_prior_share": 0.05698863058890435,
+                  "pred_gain_hist_prior_declining_share": 0.04210009364156954
+                },
+                "post": {
+                  "rows": 285,
+                  "equal_region_mse_base": 0.012464035700456877,
+                  "equal_region_mse_hist": 0.011997957294234448,
+                  "gain_pct": 3.739386001641062,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 40,
+                  "equal_region_mse_base": 0.004929989787084446,
+                  "equal_region_mse_hist": 0.002752276983538403,
+                  "gain_pct": 44.17276500757061,
+                  "wins_regions": 1,
+                  "gain_total": 0.4,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 1,
+                  "pred_gain_base_total": 2.608026371330405,
+                  "pred_gain_base_prior_share": 0.038624413841040046,
+                  "pred_gain_base_prior_declining_share": 0.01639170597969221,
+                  "pred_gain_hist_total": 1.5046258925891056,
+                  "pred_gain_hist_prior_share": 0.09911019147795969,
+                  "pred_gain_hist_prior_declining_share": 0.06225782452014488
+                },
+                "post": {
+                  "rows": 40,
+                  "equal_region_mse_base": 0.0050607166276684795,
+                  "equal_region_mse_hist": 0.0024579707398576715,
+                  "gain_pct": 51.43038188664434,
+                  "wins_regions": 2
+                }
+              }
+            }
+          },
+          "station": {
+            "supported_decline_gain": 6,
+            "assessed_decline_gain": 6,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 700,
+                  "equal_region_mse_base": 0.014542084452810529,
+                  "equal_region_mse_hist": 0.014310729175626064,
+                  "gain_pct": 1.5909361407934315,
+                  "wins_regions": 3,
+                  "gain_total": 30.800000000000008,
+                  "gain_prior_share": 0.7305194805194805,
+                  "gain_prior_declining_share": 0.3116883116883115,
+                  "pred_gain_base_total": 32.15512154976762,
+                  "pred_gain_base_prior_share": 0.6737616862743384,
+                  "pred_gain_base_prior_declining_share": 0.23015610371417963,
+                  "pred_gain_hist_total": 32.843485801132296,
+                  "pred_gain_hist_prior_share": 0.7364031014042728,
+                  "pred_gain_hist_prior_declining_share": 0.2916749875542386
+                },
+                "post": {
+                  "rows": 700,
+                  "equal_region_mse_base": 0.041042371525186326,
+                  "equal_region_mse_hist": 0.041339061862633794,
+                  "gain_pct": -0.7228878995586284,
+                  "wins_regions": 2
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 94,
+                  "equal_region_mse_base": 0.02438173739672467,
+                  "equal_region_mse_hist": 0.025759764389049356,
+                  "gain_pct": -5.651881856909028,
+                  "wins_regions": 3,
+                  "gain_total": 5.999999999999999,
+                  "gain_prior_share": 0.7500000000000001,
+                  "gain_prior_declining_share": 0.7500000000000001,
+                  "pred_gain_base_total": 6.852260061440092,
+                  "pred_gain_base_prior_share": 0.7614325665167395,
+                  "pred_gain_base_prior_declining_share": 0.7471647071799972,
+                  "pred_gain_hist_total": 7.116188727548659,
+                  "pred_gain_hist_prior_share": 0.8648807529190424,
+                  "pred_gain_hist_prior_declining_share": 0.8557101633324307
+                },
+                "post": {
+                  "rows": 94,
+                  "equal_region_mse_base": 0.05524617771934956,
+                  "equal_region_mse_hist": 0.05786938745706129,
+                  "gain_pct": -4.74821941716517,
+                  "wins_regions": 3
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 494,
+                  "equal_region_mse_base": 0.010403178374482432,
+                  "equal_region_mse_hist": 0.009488636628126055,
+                  "gain_pct": 8.790983999655554,
+                  "wins_regions": 2,
+                  "gain_total": 18.9,
+                  "gain_prior_share": 0.7830687830687829,
+                  "gain_prior_declining_share": 0.25396825396825395,
+                  "pred_gain_base_total": 19.89706388820657,
+                  "pred_gain_base_prior_share": 0.6599762394911528,
+                  "pred_gain_base_prior_declining_share": 0.11109140045100636,
+                  "pred_gain_hist_total": 19.885423795020515,
+                  "pred_gain_hist_prior_share": 0.7265052423802693,
+                  "pred_gain_hist_prior_declining_share": 0.1703132870009842
+                },
+                "post": {
+                  "rows": 494,
+                  "equal_region_mse_base": 0.03965866096025266,
+                  "equal_region_mse_hist": 0.03940470619718522,
+                  "gain_pct": 0.6403513303738769,
+                  "wins_regions": 3
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 364,
+                  "equal_region_mse_base": 0.003616741080670636,
+                  "equal_region_mse_hist": 0.0035543024915653102,
+                  "gain_pct": 1.726377081263118,
+                  "wins_regions": 3,
+                  "gain_total": 5,
+                  "gain_prior_share": 0.2800000000000001,
+                  "gain_prior_declining_share": 0.24000000000000005,
+                  "pred_gain_base_total": 5.214238849593854,
+                  "pred_gain_base_prior_share": 0.08294928622412852,
+                  "pred_gain_base_prior_declining_share": 0.031578541559720175,
+                  "pred_gain_hist_total": 5.161564123948762,
+                  "pred_gain_hist_prior_share": 0.13406580075503577,
+                  "pred_gain_hist_prior_declining_share": 0.07211289057440269
+                },
+                "post": {
+                  "rows": 364,
+                  "equal_region_mse_base": 0.0034537086940902265,
+                  "equal_region_mse_hist": 0.0034227981176783405,
+                  "gain_pct": 0.894996629703549,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 52,
+                  "equal_region_mse_base": 0.0066762236761939795,
+                  "equal_region_mse_hist": 0.006662084973717663,
+                  "gain_pct": 0.21177694400401592,
+                  "wins_regions": 2,
+                  "gain_total": 1.4,
+                  "gain_prior_share": 0.28571428571428575,
+                  "gain_prior_declining_share": 0.28571428571428575,
+                  "pred_gain_base_total": 1.456085549124539,
+                  "pred_gain_base_prior_share": 0.03906990147792121,
+                  "pred_gain_base_prior_declining_share": 0.03609653692801077,
+                  "pred_gain_hist_total": 0.9961407929742581,
+                  "pred_gain_hist_prior_share": 0.14559130899334857,
+                  "pred_gain_hist_prior_declining_share": 0.14113593799356502
+                },
+                "post": {
+                  "rows": 52,
+                  "equal_region_mse_base": 0.006362797960967508,
+                  "equal_region_mse_hist": 0.006420121678917782,
+                  "gain_pct": -0.9009199773735709,
+                  "wins_regions": 2
+                }
+              }
+            }
+          }
+        },
+        "20261202-swap": {
+          "region": {
+            "supported_decline_gain": 4.199999999999999,
+            "assessed_decline_gain": 5.1,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 511,
+                  "equal_region_mse_base": 0.021260320419665284,
+                  "equal_region_mse_hist": 0.02196855432611512,
+                  "gain_pct": -3.3312475657456937,
+                  "wins_regions": 2,
+                  "gain_total": 20.5,
+                  "gain_prior_share": 0.795121951219512,
+                  "gain_prior_declining_share": 0.33658536585365856,
+                  "pred_gain_base_total": 19.370537940236478,
+                  "pred_gain_base_prior_share": 0.7946242582014366,
+                  "pred_gain_base_prior_declining_share": 0.26174797472410294,
+                  "pred_gain_hist_total": 19.621342755508298,
+                  "pred_gain_hist_prior_share": 0.8665717412471663,
+                  "pred_gain_hist_prior_declining_share": 0.28353141879334903
+                },
+                "post": {
+                  "rows": 511,
+                  "equal_region_mse_base": 0.09349847628880993,
+                  "equal_region_mse_hist": 0.09441477033938327,
+                  "gain_pct": -0.980009607582235,
+                  "wins_regions": 4
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 72,
+                  "equal_region_mse_base": 0.03557272399303926,
+                  "equal_region_mse_hist": 0.034461928183769246,
+                  "gain_pct": 3.1226054251211495,
+                  "wins_regions": 4,
+                  "gain_total": 4.199999999999999,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 0.9523809523809526,
+                  "pred_gain_base_total": 5.587714731526664,
+                  "pred_gain_base_prior_share": 0.9332098166446482,
+                  "pred_gain_base_prior_declining_share": 0.7394323627707899,
+                  "pred_gain_hist_total": 5.542358432312685,
+                  "pred_gain_hist_prior_share": 0.9318040971471602,
+                  "pred_gain_hist_prior_declining_share": 0.7449199845379842
+                },
+                "post": {
+                  "rows": 72,
+                  "equal_region_mse_base": 0.16552379253478017,
+                  "equal_region_mse_hist": 0.16520077726863694,
+                  "gain_pct": 0.19514733271674875,
+                  "wins_regions": 4
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 342,
+                  "equal_region_mse_base": 0.012275566937153549,
+                  "equal_region_mse_hist": 0.013906553885962541,
+                  "gain_pct": -13.286449067151473,
+                  "wins_regions": 3,
+                  "gain_total": 10.099999999999998,
+                  "gain_prior_share": 0.7722772277227725,
+                  "gain_prior_declining_share": 0.28712871287128716,
+                  "pred_gain_base_total": 8.859896287985077,
+                  "pred_gain_base_prior_share": 0.715306797199628,
+                  "pred_gain_base_prior_declining_share": 0.07769442267236168,
+                  "pred_gain_hist_total": 9.14912973035211,
+                  "pred_gain_hist_prior_share": 0.8339417506849587,
+                  "pred_gain_hist_prior_declining_share": 0.1158321151509788
+                },
+                "post": {
+                  "rows": 342,
+                  "equal_region_mse_base": 0.09200541812582157,
+                  "equal_region_mse_hist": 0.09416152120431016,
+                  "gain_pct": -2.3434522905379644,
+                  "wins_regions": 2
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 285,
+                  "equal_region_mse_base": 0.011130191057423964,
+                  "equal_region_mse_hist": 0.01119174933772407,
+                  "gain_pct": -0.5530747853519165,
+                  "wins_regions": 2,
+                  "gain_total": 2.6000000000000005,
+                  "gain_prior_share": 0.15384615384615383,
+                  "gain_prior_declining_share": 0.11538461538461538,
+                  "pred_gain_base_total": 2.2176468211503266,
+                  "pred_gain_base_prior_share": 0.10869519620704056,
+                  "pred_gain_base_prior_declining_share": 0.025413793981603205,
+                  "pred_gain_hist_total": 2.096707137085592,
+                  "pred_gain_hist_prior_share": 0.23427191999563057,
+                  "pred_gain_hist_prior_declining_share": 0.0681766664417264
+                },
+                "post": {
+                  "rows": 285,
+                  "equal_region_mse_base": 0.011920932491086765,
+                  "equal_region_mse_hist": 0.0117825092672069,
+                  "gain_pct": 1.1611778187936486,
+                  "wins_regions": 5
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 36,
+                  "equal_region_mse_base": 0.0005607033990349245,
+                  "equal_region_mse_hist": 0.0006001656631615356,
+                  "gain_pct": -7.037992670373146,
+                  "wins_regions": 2,
+                  "gain_total": 0.30000000000000004,
+                  "gain_prior_share": 1,
+                  "gain_prior_declining_share": 1,
+                  "pred_gain_base_total": 0.3190574957971523,
+                  "pred_gain_base_prior_share": 0.13484139929616654,
+                  "pred_gain_base_prior_declining_share": 0.13484139929616654,
+                  "pred_gain_hist_total": 0.36196057442636026,
+                  "pred_gain_hist_prior_share": 0.28255206577398784,
+                  "pred_gain_hist_prior_declining_share": 0.28255206577398784
+                },
+                "post": {
+                  "rows": 36,
+                  "equal_region_mse_base": 0.0019742845377895037,
+                  "equal_region_mse_hist": 0.002049323098969161,
+                  "gain_pct": -3.8007976937140913,
+                  "wins_regions": 2
+                }
+              }
+            }
+          },
+          "station": {
+            "supported_decline_gain": 5.1,
+            "assessed_decline_gain": 5.1,
+            "panels": {
+              "all": {
+                "gain": {
+                  "rows": 691,
+                  "equal_region_mse_base": 0.015906713256577207,
+                  "equal_region_mse_hist": 0.01646975148691388,
+                  "gain_pct": -3.539626453653857,
+                  "wins_regions": 2,
+                  "gain_total": 31.100000000000005,
+                  "gain_prior_share": 0.8006430868167199,
+                  "gain_prior_declining_share": 0.3344051446945336,
+                  "pred_gain_base_total": 34.102247415282335,
+                  "pred_gain_base_prior_share": 0.7183449968987983,
+                  "pred_gain_base_prior_declining_share": 0.24789118005435815,
+                  "pred_gain_hist_total": 34.8784753357886,
+                  "pred_gain_hist_prior_share": 0.8154996963686252,
+                  "pred_gain_hist_prior_declining_share": 0.30023348100670044
+                },
+                "post": {
+                  "rows": 691,
+                  "equal_region_mse_base": 0.047123226380689,
+                  "equal_region_mse_hist": 0.04761283395372216,
+                  "gain_pct": -1.0389941662266973,
+                  "wins_regions": 2
+                }
+              },
+              "decline": {
+                "gain": {
+                  "rows": 90,
+                  "equal_region_mse_base": 0.02936576067868483,
+                  "equal_region_mse_hist": 0.030497889404950768,
+                  "gain_pct": -3.8552678360812656,
+                  "wins_regions": 4,
+                  "gain_total": 5.100000000000001,
+                  "gain_prior_share": 0.8235294117647058,
+                  "gain_prior_declining_share": 0.7843137254901961,
+                  "pred_gain_base_total": 5.249544070932273,
+                  "pred_gain_base_prior_share": 0.8643616138877839,
+                  "pred_gain_base_prior_declining_share": 0.6703919260858913,
+                  "pred_gain_hist_total": 5.1446668460477,
+                  "pred_gain_hist_prior_share": 0.8548624798069452,
+                  "pred_gain_hist_prior_declining_share": 0.6487205915980693
+                },
+                "post": {
+                  "rows": 90,
+                  "equal_region_mse_base": 0.08847820425806545,
+                  "equal_region_mse_hist": 0.08739949564825578,
+                  "gain_pct": 1.2191800442325775,
+                  "wins_regions": 3
+                }
+              },
+              "stable": {
+                "gain": {
+                  "rows": 470,
+                  "equal_region_mse_base": 0.012096665843888204,
+                  "equal_region_mse_hist": 0.012372270121757428,
+                  "gain_pct": -2.2783491040092896,
+                  "wins_regions": 1,
+                  "gain_total": 19.099999999999994,
+                  "gain_prior_share": 0.8324607329842931,
+                  "gain_prior_declining_share": 0.3350785340314137,
+                  "pred_gain_base_total": 21.729695962705225,
+                  "pred_gain_base_prior_share": 0.7168677694550777,
+                  "pred_gain_base_prior_declining_share": 0.2255986171138176,
+                  "pred_gain_hist_total": 22.32855772934314,
+                  "pred_gain_hist_prior_share": 0.8387459937946655,
+                  "pred_gain_hist_prior_declining_share": 0.3160918394108026
+                },
+                "post": {
+                  "rows": 470,
+                  "equal_region_mse_base": 0.04701229209440291,
+                  "equal_region_mse_hist": 0.046791885479750966,
+                  "gain_pct": 0.4688276296109108,
+                  "wins_regions": 3
+                }
+              },
+              "current_zero": {
+                "gain": {
+                  "rows": 355,
+                  "equal_region_mse_base": 0.005630483408183575,
+                  "equal_region_mse_hist": 0.0055823511478706594,
+                  "gain_pct": 0.8548512947033665,
+                  "wins_regions": 4,
+                  "gain_total": 4.800000000000002,
+                  "gain_prior_share": 0.3124999999999999,
+                  "gain_prior_declining_share": 0.18749999999999994,
+                  "pred_gain_base_total": 5.3622105097948305,
+                  "pred_gain_base_prior_share": 0.14936798384708466,
+                  "pred_gain_base_prior_declining_share": 0.0704832383792035,
+                  "pred_gain_hist_total": 4.988377185617642,
+                  "pred_gain_hist_prior_share": 0.270603884538634,
+                  "pred_gain_hist_prior_declining_share": 0.14194443533280146
+                },
+                "post": {
+                  "rows": 355,
+                  "equal_region_mse_base": 0.005463766022194918,
+                  "equal_region_mse_hist": 0.005283940990528489,
+                  "gain_pct": 3.2912286312397585,
+                  "wins_regions": 3
+                }
+              },
+              "decline_current_zero": {
+                "gain": {
+                  "rows": 50,
+                  "equal_region_mse_base": 0.0051893935208828755,
+                  "equal_region_mse_hist": 0.005475087581276797,
+                  "gain_pct": -5.5053458413636704,
+                  "wins_regions": 1,
+                  "gain_total": 1.2,
+                  "gain_prior_share": 0.25000000000000006,
+                  "gain_prior_declining_share": 0.25000000000000006,
+                  "pred_gain_base_total": 0.7126117073261319,
+                  "pred_gain_base_prior_share": 0.10249755522965127,
+                  "pred_gain_base_prior_declining_share": 0.10249755522965127,
+                  "pred_gain_hist_total": 0.8211845485179093,
+                  "pred_gain_hist_prior_share": 0.18839105724478783,
+                  "pred_gain_hist_prior_declining_share": 0.18839105724478783
+                },
+                "post": {
+                  "rows": 50,
+                  "equal_region_mse_base": 0.005073027506477049,
+                  "equal_region_mse_hist": 0.00529963794703725,
+                  "gain_pct": -4.466966525824549,
+                  "wins_regions": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Candidate taxa are independently observed in focal current samples or other stations in current/prior survey; prior focal identity never determines inclusion. Test taxa must have >=5 eligible training rows and >=2 positive future detections. Excluded gains reported. Pool is observed same locality <=5km and <=45 days; no measured dispersal, abundance or seed bank.",
+      "Held region and held station results address spatial transfer, not forward temporal forecast. Test-region contemporaneous neighbors are allowed as predictors; held stations never used as training neighbor features. Station fold test pool uses training stations only. Adjacent triples and repeated taxa dependent; region-balanced MSE is descriptive, no independent p-value.",
+      "Gross positive frequency gain modeled directly as quasi-binomial fraction of remaining headroom; outcome is observed frequency, not true recovery. Current half A+B and species identity, pool, community history, depth, position, season and year form baseline; prior focal A frequency/history added alone. C=.25 fixed for both; observed prior share versus out-of-fold predicted share is calibration, not a causal preferential-regeneration effect.",
+      "Four split panels, exact subset and two spatial protocols overlap; sensitivities not independent replications. Within-station split samples may be spatially correlated. No protected manuscript changes."
+    ]
+  }
+}
