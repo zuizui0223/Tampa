@@ -1,0 +1,1170 @@
+{
+  "verified_run": {
+    "run_id": 47143360401,
+    "job_id": 144384601203,
+    "source_commit": "c33b8f21690b06945224bdd95195f8e4218eaf05",
+    "artifact_id": 15743773811,
+    "artifact_digest": "sha256:9ff8fd456370cff091128e0eaac6210d42c6c07840b4a03a5b794484eb70fce8",
+    "verification": "Complete successful job log summary parsed; full support ledger in artifact; archive bytes not independently downloaded."
+  },
+  "result": {
+    "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b",
+    "panels": {
+      "primary": {
+        "1": {
+          "all": {
+            "taxon_segments": 22,
+            "stations": 18,
+            "regions": 4,
+            "informative_taxon_segments": 11,
+            "informative_stations": 11,
+            "pooled": {
+              "completed_spells": 27,
+              "observed_length_counts": [
+                17,
+                8,
+                2
+              ],
+              "expected_length_counts": [
+                17.5,
+                7.999999999999999,
+                1.4999999999999998
+              ],
+              "observed_return_hazard_age1": 0.5483870967741935,
+              "observed_return_hazard_age2plus": 0.8333333333333334,
+              "expected_ratio_age1": 0.5737704918032787,
+              "expected_ratio_age2plus": 0.8028169014084505,
+              "at_risk_intervals": [
+                31,
+                12
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 0.6104166666666666,
+            "null_mean": 0.6587026965074602,
+            "analytic_expectation": 0.6604166666666667,
+            "excess": -0.048286029840793554,
+            "conditional_null95": [
+              0.50625,
+              0.80625
+            ],
+            "conditional_two_sided_p": 0.5625,
+            "by_region": {
+              "Akkeshi": {
+                "observed": 0.875,
+                "expected": 0.9163853463365842,
+                "excess": -0.041385346336584194,
+                "stations": 4,
+                "informative_taxon_segments": 1,
+                "completed_spells": 6,
+                "observed_length_counts": [
+                  5,
+                  1,
+                  0
+                ],
+                "expected_length_counts": [
+                  5.333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.7142857142857143,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.7999999999999999,
+                "expected_ratio_age2plus": 0.5,
+                "at_risk_intervals": [
+                  7,
+                  1
+                ]
+              },
+              "Futtsu": {
+                "observed": 0.6666666666666666,
+                "expected": 0.714178544636159,
+                "excess": -0.04751187796949241,
+                "stations": 3,
+                "informative_taxon_segments": 2,
+                "completed_spells": 4,
+                "observed_length_counts": [
+                  3,
+                  0,
+                  1
+                ],
+                "expected_length_counts": [
+                  3.1666666666666665,
+                  0.6666666666666666,
+                  0.16666666666666666
+                ],
+                "observed_return_hazard_age1": 0.75,
+                "observed_return_hazard_age2plus": 0.5,
+                "expected_ratio_age1": 0.6551724137931034,
+                "expected_ratio_age2plus": 0.7142857142857142,
+                "at_risk_intervals": [
+                  4,
+                  2
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 0.5,
+                "expected": 0.4014962073851796,
+                "excess": 0.0985037926148204,
+                "stations": 6,
+                "informative_taxon_segments": 5,
+                "completed_spells": 11,
+                "observed_length_counts": [
+                  6,
+                  5,
+                  0
+                ],
+                "expected_length_counts": [
+                  4.999999999999999,
+                  6,
+                  0
+                ],
+                "observed_return_hazard_age1": 0.46153846153846156,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.4054054054054053,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  13,
+                  5
+                ]
+              },
+              "Otsuchi": {
+                "observed": 0.4,
+                "expected": 0.6027506876719179,
+                "excess": -0.20275068767191784,
+                "stations": 5,
+                "informative_taxon_segments": 3,
+                "completed_spells": 6,
+                "observed_length_counts": [
+                  3,
+                  2,
+                  1
+                ],
+                "expected_length_counts": [
+                  4,
+                  1,
+                  1
+                ],
+                "observed_return_hazard_age1": 0.42857142857142855,
+                "observed_return_hazard_age2plus": 0.75,
+                "expected_ratio_age1": 0.6,
+                "expected_ratio_age2plus": 0.6000000000000001,
+                "at_risk_intervals": [
+                  7,
+                  4
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Akkeshi": -0.050586257675529954,
+              "Futtsu": -0.048544080464560546,
+              "Ishigaki-Itona": -0.09721597065933148,
+              "Otsuchi": 0.00320218943624793
+            }
+          },
+          "one_informative_per_station": {
+            "taxon_segments": 11,
+            "stations": 11,
+            "regions": 4,
+            "informative_taxon_segments": 11,
+            "informative_stations": 11,
+            "pooled": {
+              "completed_spells": 14,
+              "observed_length_counts": [
+                7,
+                5,
+                2
+              ],
+              "expected_length_counts": [
+                7.499999999999998,
+                4.999999999999999,
+                1.4999999999999998
+              ],
+              "observed_return_hazard_age1": 0.3888888888888889,
+              "observed_return_hazard_age2plus": 0.7777777777777778,
+              "expected_ratio_age1": 0.4285714285714285,
+              "expected_ratio_age2plus": 0.7358490566037738,
+              "at_risk_intervals": [
+                18,
+                9
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 0.3,
+            "null_mean": 0.4598378761357006,
+            "analytic_expectation": 0.4624999999999999,
+            "excess": -0.1598378761357006,
+            "conditional_null95": [
+              0.15833333333333333,
+              0.8
+            ],
+            "conditional_two_sided_p": 0.3745,
+            "by_region": {
+              "Futtsu": {
+                "observed": 0.5,
+                "expected": 0.5827706926731683,
+                "excess": -0.08277069267316828,
+                "stations": 2,
+                "informative_taxon_segments": 2,
+                "completed_spells": 2,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  1
+                ],
+                "expected_length_counts": [
+                  1.1666666666666665,
+                  0.6666666666666666,
+                  0.16666666666666666
+                ],
+                "observed_return_hazard_age1": 0.5,
+                "observed_return_hazard_age2plus": 0.5,
+                "expected_ratio_age1": 0.4117647058823529,
+                "expected_ratio_age2plus": 0.7142857142857142,
+                "at_risk_intervals": [
+                  2,
+                  2
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 0.7,
+                "expected": 0.594748687171793,
+                "excess": 0.10525131282820699,
+                "stations": 5,
+                "informative_taxon_segments": 5,
+                "completed_spells": 8,
+                "observed_length_counts": [
+                  6,
+                  2,
+                  0
+                ],
+                "expected_length_counts": [
+                  4.999999999999999,
+                  2.9999999999999996,
+                  0
+                ],
+                "observed_return_hazard_age1": 0.6,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.5357142857142856,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  10,
+                  2
+                ]
+              },
+              "Otsuchi": {
+                "observed": 0,
+                "expected": 0.3340001667083437,
+                "excess": -0.3340001667083437,
+                "stations": 3,
+                "informative_taxon_segments": 3,
+                "completed_spells": 3,
+                "observed_length_counts": [
+                  0,
+                  2,
+                  1
+                ],
+                "expected_length_counts": [
+                  1,
+                  1,
+                  1
+                ],
+                "observed_return_hazard_age1": 0,
+                "observed_return_hazard_age2plus": 0.75,
+                "expected_ratio_age1": 0.2727272727272727,
+                "expected_ratio_age2plus": 0.6000000000000001,
+                "at_risk_intervals": [
+                  4,
+                  4
+                ]
+              },
+              "Akkeshi": {
+                "observed": 0,
+                "expected": 0.3278319579894974,
+                "excess": -0.3278319579894974,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  0,
+                  1,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.19999999999999998,
+                "expected_ratio_age2plus": 0.5,
+                "at_risk_intervals": [
+                  2,
+                  1
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Futtsu": -0.185526937289878,
+              "Ishigaki-Itona": -0.24820093912366978,
+              "Otsuchi": -0.1017837792781529,
+              "Akkeshi": -0.10383984885110166
+            }
+          }
+        },
+        "2": {
+          "all": {
+            "taxon_segments": 20,
+            "stations": 16,
+            "regions": 5,
+            "informative_taxon_segments": 12,
+            "informative_stations": 10,
+            "pooled": {
+              "completed_spells": 24,
+              "observed_length_counts": [
+                19,
+                3,
+                2
+              ],
+              "expected_length_counts": [
+                14.916666666666668,
+                6.083333333333332,
+                3
+              ],
+              "observed_return_hazard_age1": 0.6551724137931034,
+              "observed_return_hazard_age2plus": 0.45454545454545453,
+              "expected_ratio_age1": 0.5375375375375376,
+              "expected_ratio_age2plus": 0.6526946107784432,
+              "at_risk_intervals": [
+                29,
+                11
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 0.8699999999999999,
+            "null_mean": 0.5830482620655163,
+            "analytic_expectation": 0.5833333333333333,
+            "excess": 0.2869517379344836,
+            "conditional_null95": [
+              0.41,
+              0.82
+            ],
+            "conditional_two_sided_p": 0.005,
+            "by_region": {
+              "Akkeshi": {
+                "observed": 1,
+                "expected": 1,
+                "excess": 0,
+                "stations": 3,
+                "informative_taxon_segments": 0,
+                "completed_spells": 4,
+                "observed_length_counts": [
+                  4,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  4,
+                  0,
+                  0
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 1,
+                "expected_ratio_age2plus": null,
+                "at_risk_intervals": [
+                  4,
+                  0
+                ]
+              },
+              "Akinada-Ikunoshima": {
+                "observed": 1,
+                "expected": 0.3333333333333333,
+                "excess": 0.6666666666666667,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.5,
+                "observed_return_hazard_age2plus": 0,
+                "expected_ratio_age1": 0.19999999999999998,
+                "expected_ratio_age2plus": 0.5,
+                "at_risk_intervals": [
+                  2,
+                  1
+                ]
+              },
+              "Futtsu": {
+                "observed": 1,
+                "expected": 0.6651662915728932,
+                "excess": 0.3348337084271068,
+                "stations": 2,
+                "informative_taxon_segments": 1,
+                "completed_spells": 4,
+                "observed_length_counts": [
+                  4,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  3.3333333333333335,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.8333333333333334,
+                "expected_ratio_age2plus": 0.6666666666666666,
+                "at_risk_intervals": [
+                  4,
+                  0
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 0.55,
+                "expected": 0.38250812703175796,
+                "excess": 0.16749187296824208,
+                "stations": 5,
+                "informative_taxon_segments": 7,
+                "completed_spells": 10,
+                "observed_length_counts": [
+                  6,
+                  3,
+                  1
+                ],
+                "expected_length_counts": [
+                  4.583333333333333,
+                  4.083333333333333,
+                  1.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.46153846153846156,
+                "observed_return_hazard_age2plus": 0.5,
+                "expected_ratio_age1": 0.35947712418300654,
+                "expected_ratio_age2plus": 0.6565656565656566,
+                "at_risk_intervals": [
+                  13,
+                  8
+                ]
+              },
+              "Otsuchi": {
+                "observed": 0.8,
+                "expected": 0.5342335583895973,
+                "excess": 0.26576644161040275,
+                "stations": 5,
+                "informative_taxon_segments": 3,
+                "completed_spells": 5,
+                "observed_length_counts": [
+                  4,
+                  0,
+                  1
+                ],
+                "expected_length_counts": [
+                  2.6666666666666665,
+                  1.3333333333333333,
+                  1
+                ],
+                "observed_return_hazard_age1": 0.6666666666666666,
+                "observed_return_hazard_age2plus": 0.5,
+                "expected_ratio_age1": 0.5,
+                "expected_ratio_age2plus": 0.6999999999999998,
+                "at_risk_intervals": [
+                  6,
+                  2
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Akkeshi": 0.35868967241810457,
+              "Akinada-Ikunoshima": 0.1920230057514379,
+              "Futtsu": 0.2749812453113279,
+              "Ishigaki-Itona": 0.316816704176044,
+              "Otsuchi": 0.2922480620155039
+            }
+          },
+          "one_informative_per_station": {
+            "taxon_segments": 10,
+            "stations": 10,
+            "regions": 4,
+            "informative_taxon_segments": 10,
+            "informative_stations": 10,
+            "pooled": {
+              "completed_spells": 10,
+              "observed_length_counts": [
+                8,
+                1,
+                1
+              ],
+              "expected_length_counts": [
+                4.25,
+                3.75,
+                1.9999999999999998
+              ],
+              "observed_return_hazard_age1": 0.5714285714285714,
+              "observed_return_hazard_age2plus": 0.2857142857142857,
+              "expected_ratio_age1": 0.3167701863354037,
+              "expected_ratio_age2plus": 0.5999999999999999,
+              "at_risk_intervals": [
+                14,
+                7
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 0.9,
+            "null_mean": 0.398353755105443,
+            "analytic_expectation": 0.4013888888888888,
+            "excess": 0.501646244894557,
+            "conditional_null95": [
+              0.1,
+              0.8166666666666667
+            ],
+            "conditional_two_sided_p": 0.00525,
+            "by_region": {
+              "Akinada-Ikunoshima": {
+                "observed": 1,
+                "expected": 0.3360840210052513,
+                "excess": 0.6639159789947486,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.5,
+                "observed_return_hazard_age2plus": 0,
+                "expected_ratio_age1": 0.19999999999999998,
+                "expected_ratio_age2plus": 0.5,
+                "at_risk_intervals": [
+                  2,
+                  1
+                ]
+              },
+              "Futtsu": {
+                "observed": 1,
+                "expected": 0.3218304576144036,
+                "excess": 0.6781695423855965,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.3333333333333333,
+                "expected_ratio_age2plus": 0.6666666666666666,
+                "at_risk_intervals": [
+                  1,
+                  0
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 0.6,
+                "expected": 0.3864466116529133,
+                "excess": 0.2135533883470867,
+                "stations": 5,
+                "informative_taxon_segments": 5,
+                "completed_spells": 5,
+                "observed_length_counts": [
+                  3,
+                  1,
+                  1
+                ],
+                "expected_length_counts": [
+                  1.9166666666666665,
+                  1.7499999999999998,
+                  1.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.42857142857142855,
+                "observed_return_hazard_age2plus": 0.3333333333333333,
+                "expected_ratio_age1": 0.2584269662921348,
+                "expected_ratio_age2plus": 0.5211267605633803,
+                "at_risk_intervals": [
+                  7,
+                  6
+                ]
+              },
+              "Otsuchi": {
+                "observed": 1,
+                "expected": 0.549053930149204,
+                "excess": 0.450946069850796,
+                "stations": 3,
+                "informative_taxon_segments": 3,
+                "completed_spells": 3,
+                "observed_length_counts": [
+                  3,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  1.6666666666666665,
+                  1.3333333333333333,
+                  0
+                ],
+                "observed_return_hazard_age1": 0.75,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.5,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  4,
+                  0
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Akinada-Ikunoshima": 0.44755633352782637,
+              "Futtsu": 0.4428051457308771,
+              "Ishigaki-Itona": 0.597677197077047,
+              "Otsuchi": 0.5185463032424772
+            }
+          }
+        }
+      },
+      "exact": {
+        "1": {
+          "all": {
+            "taxon_segments": 7,
+            "stations": 5,
+            "regions": 4,
+            "informative_taxon_segments": 3,
+            "informative_stations": 3,
+            "pooled": {
+              "completed_spells": 8,
+              "observed_length_counts": [
+                6,
+                2,
+                0
+              ],
+              "expected_length_counts": [
+                5.333333333333333,
+                2.3333333333333335,
+                0.3333333333333333
+              ],
+              "observed_return_hazard_age1": 0.6666666666666666,
+              "observed_return_hazard_age2plus": 1,
+              "expected_ratio_age1": 0.6153846153846154,
+              "expected_ratio_age2plus": 0.8888888888888888,
+              "at_risk_intervals": [
+                9,
+                2
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 0.625,
+            "null_mean": 0.6189828707176794,
+            "analytic_expectation": 0.625,
+            "excess": 0.006017129282320566,
+            "conditional_null95": [
+              0.4375,
+              0.875
+            ],
+            "conditional_two_sided_p": 1,
+            "by_region": {
+              "Futtsu": {
+                "observed": 1,
+                "expected": 0.83295823955989,
+                "excess": 0.16704176044011,
+                "stations": 2,
+                "informative_taxon_segments": 1,
+                "completed_spells": 3,
+                "observed_length_counts": [
+                  3,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  2.6666666666666665,
+                  0.3333333333333333,
+                  0
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.8,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  3,
+                  0
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 0.5,
+                "expected": 0.33064516129032256,
+                "excess": 0.16935483870967744,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 3,
+                "observed_length_counts": [
+                  2,
+                  1,
+                  0
+                ],
+                "expected_length_counts": [
+                  1.3333333333333333,
+                  1.6666666666666665,
+                  0
+                ],
+                "observed_return_hazard_age1": 0.5,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.39999999999999997,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  4,
+                  1
+                ]
+              },
+              "Akkeshi": {
+                "observed": 1,
+                "expected": 1,
+                "excess": 0,
+                "stations": 1,
+                "informative_taxon_segments": 0,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 1,
+                "expected_ratio_age2plus": null,
+                "at_risk_intervals": [
+                  1,
+                  0
+                ]
+              },
+              "Otsuchi": {
+                "observed": 0,
+                "expected": 0.3123280820205051,
+                "excess": -0.3123280820205051,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  0,
+                  1,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.3333333333333333,
+                "expected_ratio_age2plus": 0.6666666666666666,
+                "at_risk_intervals": [
+                  1,
+                  1
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Futtsu": -0.04765774777027589,
+              "Ishigaki-Itona": -0.0484287738601317,
+              "Akkeshi": 0.008022839043094107,
+              "Otsuchi": 0.11213219971659581
+            }
+          },
+          "one_informative_per_station": {
+            "taxon_segments": 3,
+            "stations": 3,
+            "regions": 3,
+            "informative_taxon_segments": 3,
+            "informative_stations": 3,
+            "pooled": {
+              "completed_spells": 4,
+              "observed_length_counts": [
+                3,
+                1,
+                0
+              ],
+              "expected_length_counts": [
+                2.3333333333333335,
+                1.3333333333333333,
+                0.3333333333333333
+              ],
+              "observed_return_hazard_age1": 0.6,
+              "observed_return_hazard_age2plus": 1,
+              "expected_ratio_age1": 0.5,
+              "expected_ratio_age2plus": 0.8333333333333333,
+              "at_risk_intervals": [
+                5,
+                1
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 0.6666666666666666,
+            "null_mean": 0.554305242977411,
+            "analytic_expectation": 0.5555555555555555,
+            "excess": 0.11236142368925561,
+            "conditional_null95": [
+              0.16666666666666666,
+              1
+            ],
+            "conditional_two_sided_p": 0.63375,
+            "by_region": {
+              "Futtsu": {
+                "observed": 1,
+                "expected": 0.6659164791197799,
+                "excess": 0.3340835208802201,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.6666666666666666,
+                  0.3333333333333333,
+                  0
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.5,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  1,
+                  0
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 1,
+                "expected": 0.6666666666666666,
+                "excess": 0.33333333333333337,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 2,
+                "observed_length_counts": [
+                  2,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  1.3333333333333333,
+                  0.6666666666666666,
+                  0
+                ],
+                "observed_return_hazard_age1": 0.6666666666666666,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.5714285714285714,
+                "expected_ratio_age2plus": 1,
+                "at_risk_intervals": [
+                  3,
+                  0
+                ]
+              },
+              "Otsuchi": {
+                "observed": 0,
+                "expected": 0.33033258314578645,
+                "excess": -0.33033258314578645,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  0,
+                  1,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0,
+                "observed_return_hazard_age2plus": 1,
+                "expected_ratio_age1": 0.3333333333333333,
+                "expected_ratio_age2plus": 0.6666666666666666,
+                "at_risk_intervals": [
+                  1,
+                  1
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Futtsu": 0.0015003750937734595,
+              "Ishigaki-Itona": 0.0018754688672168174,
+              "Otsuchi": 0.33370842710677673
+            }
+          }
+        },
+        "2": {
+          "all": {
+            "taxon_segments": 6,
+            "stations": 4,
+            "regions": 4,
+            "informative_taxon_segments": 3,
+            "informative_stations": 2,
+            "pooled": {
+              "completed_spells": 8,
+              "observed_length_counts": [
+                8,
+                0,
+                0
+              ],
+              "expected_length_counts": [
+                6,
+                1.3333333333333333,
+                0.6666666666666666
+              ],
+              "observed_return_hazard_age1": 0.8,
+              "observed_return_hazard_age2plus": 0,
+              "expected_ratio_age1": 0.6666666666666666,
+              "expected_ratio_age2plus": 0.6666666666666666,
+              "at_risk_intervals": [
+                10,
+                1
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 1,
+            "null_mean": 0.7103494623655914,
+            "analytic_expectation": 0.7083333333333333,
+            "excess": 0.2896505376344086,
+            "conditional_null95": [
+              0.5625,
+              1
+            ],
+            "conditional_two_sided_p": 0.0405,
+            "by_region": {
+              "Akinada-Ikunoshima": {
+                "observed": 1,
+                "expected": 0.3360840210052513,
+                "excess": 0.6639159789947486,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.5,
+                "observed_return_hazard_age2plus": 0,
+                "expected_ratio_age1": 0.19999999999999998,
+                "expected_ratio_age2plus": 0.5,
+                "at_risk_intervals": [
+                  2,
+                  1
+                ]
+              },
+              "Futtsu": {
+                "observed": 1,
+                "expected": 1,
+                "excess": 0,
+                "stations": 1,
+                "informative_taxon_segments": 0,
+                "completed_spells": 3,
+                "observed_length_counts": [
+                  3,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  3,
+                  0,
+                  0
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 1,
+                "expected_ratio_age2plus": null,
+                "at_risk_intervals": [
+                  3,
+                  0
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 1,
+                "expected": 0.5053138284571143,
+                "excess": 0.49468617154288574,
+                "stations": 1,
+                "informative_taxon_segments": 2,
+                "completed_spells": 3,
+                "observed_length_counts": [
+                  3,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  1.6666666666666665,
+                  1,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.75,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.49999999999999994,
+                "expected_ratio_age2plus": 0.8,
+                "at_risk_intervals": [
+                  4,
+                  0
+                ]
+              },
+              "Akkeshi": {
+                "observed": 1,
+                "expected": 1,
+                "excess": 0,
+                "stations": 1,
+                "informative_taxon_segments": 0,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 1,
+                "expected_ratio_age2plus": null,
+                "at_risk_intervals": [
+                  1,
+                  0
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Akinada-Ikunoshima": 0.16489539051429525,
+              "Futtsu": 0.38620071684587814,
+              "Ishigaki-Itona": 0.22130532633158287,
+              "Akkeshi": 0.38620071684587814
+            }
+          },
+          "one_informative_per_station": {
+            "taxon_segments": 2,
+            "stations": 2,
+            "regions": 2,
+            "informative_taxon_segments": 2,
+            "informative_stations": 2,
+            "pooled": {
+              "completed_spells": 2,
+              "observed_length_counts": [
+                2,
+                0,
+                0
+              ],
+              "expected_length_counts": [
+                0.6666666666666666,
+                0.6666666666666666,
+                0.6666666666666666
+              ],
+              "observed_return_hazard_age1": 0.6666666666666666,
+              "observed_return_hazard_age2plus": 0,
+              "expected_ratio_age1": 0.24999999999999997,
+              "expected_ratio_age2plus": 0.5714285714285715,
+              "at_risk_intervals": [
+                3,
+                1
+              ]
+            },
+            "equal_region_single_year_completed_gap_fraction": 1,
+            "null_mean": 0.32895723930982745,
+            "analytic_expectation": 0.3333333333333333,
+            "excess": 0.6710427606901725,
+            "conditional_null95": [
+              0,
+              1
+            ],
+            "conditional_two_sided_p": 0.11725,
+            "by_region": {
+              "Akinada-Ikunoshima": {
+                "observed": 1,
+                "expected": 0.3360840210052513,
+                "excess": 0.6639159789947486,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 0.5,
+                "observed_return_hazard_age2plus": 0,
+                "expected_ratio_age1": 0.19999999999999998,
+                "expected_ratio_age2plus": 0.5,
+                "at_risk_intervals": [
+                  2,
+                  1
+                ]
+              },
+              "Ishigaki-Itona": {
+                "observed": 1,
+                "expected": 0.3218304576144036,
+                "excess": 0.6781695423855965,
+                "stations": 1,
+                "informative_taxon_segments": 1,
+                "completed_spells": 1,
+                "observed_length_counts": [
+                  1,
+                  0,
+                  0
+                ],
+                "expected_length_counts": [
+                  0.3333333333333333,
+                  0.3333333333333333,
+                  0.3333333333333333
+                ],
+                "observed_return_hazard_age1": 1,
+                "observed_return_hazard_age2plus": null,
+                "expected_ratio_age1": 0.3333333333333333,
+                "expected_ratio_age2plus": 0.6666666666666666,
+                "at_risk_intervals": [
+                  1,
+                  0
+                ]
+              }
+            },
+            "leave_region_out_excess": {
+              "Akinada-Ikunoshima": 0.6781695423855965,
+              "Ishigaki-Itona": 0.6639159789947486
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Conditional first-order homogeneous Markov reference: exact binary sequence space given initial state and all four transition counts. Preserves each taxon station prevalence, endpoints and transition totals, not annual cross-taxon cooccurrence or regional shocks. Uniform conditional draws across taxon-segments are a reference only, not independent ecological inference.",
+      "Completed absence spells bounded by recorded presence on both sides; left-censored gaps excluded and right-censored gaps included only in descriptive risk intervals. Analysis conditional on >=2 presence and >=2 absence years and at least one completed gap; fixed by null. Only informative sequences can shift primary statistic.",
+      "Annual observed detections at >=1 or >=2 of 20 quadrats, not biological absence or physical regeneration. Null departure could reflect nonstationary environment, detection, or duration dependence; no causal seed-bank or rhizome inference."
+    ]
+  }
+}
