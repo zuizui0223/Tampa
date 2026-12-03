@@ -115,6 +115,6 @@ def main():
             out[lab][str(k)]={'all':summary(rows),'one_informative_per_station':summary(one)}
     data={'source_sha256':m.m.HASH,'panels':out,'limits':['Conditional first-order homogeneous Markov reference: exact binary sequence space given initial state and all four transition counts. Preserves each taxon station prevalence, endpoints and transition totals, not annual cross-taxon cooccurrence or regional shocks. Uniform conditional draws across taxon-segments are a reference only, not independent ecological inference.','Completed absence spells bounded by recorded presence on both sides; left-censored gaps excluded and right-censored gaps included only in descriptive risk intervals. Analysis conditional on >=2 presence and >=2 absence years and at least one completed gap; fixed by null. Only informative sequences can shift primary statistic.','Annual observed detections at >=1 or >=2 of 20 quadrats, not biological absence or physical regeneration. Null departure could reflect nonstationary environment, detection, or duration dependence; no causal seed-bank or rhizome inference.']}
     (O/'results.json').write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
-    summary={l:{k:{p:{x:y for x,y in z.items() if x!='support_ledger'} for p,z in ps.items()} for k,ps in ks.items()} for l,ks in out.items()}
-    print('MARKOV_SPELL_JSON '+json.dumps(data|{'panels':summary},allow_nan=False),flush=True)
+    compact={l:{k:{p:{x:y for x,y in z.items() if x!='support_ledger'} for p,z in ps.items()} for k,ps in ks.items()} for l,ks in out.items()}
+    print('MARKOV_SPELL_JSON '+json.dumps(data|{'panels':compact},allow_nan=False),flush=True)
 if __name__=='__main__':main()
