@@ -1,0 +1,4786 @@
+{
+  "verified_run": {
+    "run_id": 47140908415,
+    "job_id": 144375815099,
+    "artifact_id": 15744682689,
+    "artifact_digest": "sha256:cf23e363e89a6a985891b8a65b69abe7ec622e1f76944ee5983773c7e5b7c242",
+    "source_commit": "10618deb903c22a9de32d2954f88bae294691c19",
+    "verification": "successful job log parsed; archive bytes not independently downloaded"
+  },
+  "panels": {
+    "primary": {
+      "locality": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 986,
+          "risk_mass": {
+            "False": 616.826560887513,
+            "True": 124.24735552115582
+          },
+          "matched_mass": {
+            "False": 474.02547729618163,
+            "True": 122.36822755417958
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 28,
+            "weight": 166.29608187319744,
+            "rows": 834,
+            "contrast": {
+              "next_detect": 0.3168214157685481,
+              "next_freq": 0.08988863890802887,
+              "next_full_detect": 0.32594620137324976,
+              "hidden_detect": 0.29684822264978666,
+              "hidden_freq": 0.06057031220777313,
+              "future_minus_hidden_detect_contrast": 0.019973193118761487,
+              "future_minus_hidden_freq_contrast": 0.029318326700255717
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.11566680809005517,
+                "next_freq": 0.019472821067419314,
+                "next_full_detect": 0.13363826183280367,
+                "hidden_detect": 0.09924803775678435,
+                "hidden_freq": 0.0118056669367572
+              },
+              "True": {
+                "next_detect": 0.4324882238586034,
+                "next_freq": 0.10936145997544817,
+                "next_full_detect": 0.45958446320605345,
+                "hidden_detect": 0.39609626040657114,
+                "hidden_freq": 0.07237597914453034
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.2663379684818548,
+            "next_freq": 0.08264354943562878,
+            "next_full_detect": 0.27068248433217496,
+            "hidden_detect": 0.2748370256500861,
+            "hidden_freq": 0.056493926976710414,
+            "future_minus_hidden_detect_contrast": -0.008499057168231294,
+            "future_minus_hidden_freq_contrast": 0.02614962245891836
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.09577411850871353,
+              "next_freq": 0.014331000104555569,
+              "next_full_detect": 0.11122687438510052,
+              "hidden_detect": 0.0903125131807757,
+              "hidden_freq": 0.011846789402756778
+            },
+            "True": {
+              "next_detect": 0.3621120869905683,
+              "next_freq": 0.09697454954018435,
+              "next_full_detect": 0.38190935871727555,
+              "hidden_detect": 0.3651495388308618,
+              "hidden_freq": 0.06834071637946719
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.1489357759625262,
+              "next_freq": 0.042794340079204594,
+              "next_full_detect": 0.15010070560189512,
+              "hidden_detect": 0.18025320184303797,
+              "hidden_freq": 0.033554242319100924,
+              "future_minus_hidden_detect_contrast": -0.03131742588051177,
+              "future_minus_hidden_freq_contrast": 0.00924009776010366
+            },
+            "Akkeshi": {
+              "next_detect": 0.17856693221572553,
+              "next_freq": 0.05369208443872177,
+              "next_full_detect": 0.1716454208208305,
+              "hidden_detect": 0.1912046018237952,
+              "hidden_freq": 0.042656090880586535,
+              "future_minus_hidden_detect_contrast": -0.012637669608069637,
+              "future_minus_hidden_freq_contrast": 0.01103599355813524
+            },
+            "Futtsu": {
+              "next_detect": 0.44604519707243084,
+              "next_freq": 0.11339649583608082,
+              "next_full_detect": 0.46000154241755625,
+              "hidden_detect": 0.37581120420743597,
+              "hidden_freq": 0.08369443721733262,
+              "future_minus_hidden_detect_contrast": 0.07023399286499486,
+              "future_minus_hidden_freq_contrast": 0.029702058618748202
+            },
+            "Ibusuki": {
+              "next_detect": 0.19614406582629798,
+              "next_freq": 0.09324900788564279,
+              "next_full_detect": 0.19944831263651178,
+              "hidden_detect": 0.36406238784236916,
+              "hidden_freq": 0.07898973533362728,
+              "future_minus_hidden_detect_contrast": -0.16791832201607118,
+              "future_minus_hidden_freq_contrast": 0.014259272552015506
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.3637063181589877,
+              "next_freq": 0.09374788332808442,
+              "next_full_detect": 0.3847482093986458,
+              "hidden_detect": 0.3531019029802868,
+              "hidden_freq": 0.07087694403462907,
+              "future_minus_hidden_detect_contrast": 0.010604415178700886,
+              "future_minus_hidden_freq_contrast": 0.022870939293455347
+            },
+            "Otsuchi": {
+              "next_detect": 0.2646295216551604,
+              "next_freq": 0.09898148504603826,
+              "next_full_detect": 0.2581507151176106,
+              "hidden_detect": 0.18458885520359133,
+              "hidden_freq": 0.029192112074986058,
+              "future_minus_hidden_detect_contrast": 0.08004066645156907,
+              "future_minus_hidden_freq_contrast": 0.06978937297105221
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 911,
+          "risk_mass": {
+            "False": 602.7836984996428,
+            "True": 92.20773885557175
+          },
+          "matched_mass": {
+            "False": 460.28334127173133,
+            "True": 91.65349433847888
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 28,
+            "weight": 131.5524523818622,
+            "rows": 760,
+            "contrast": {
+              "next_detect": 0.2132747533510356,
+              "next_freq": 0.056898944600000494,
+              "next_full_detect": 0.2354189837225805,
+              "hidden_detect": 0.1504282830184845,
+              "hidden_freq": 0.027065261110583855,
+              "future_minus_hidden_detect_contrast": 0.06284647033255111,
+              "future_minus_hidden_freq_contrast": 0.02983368348941665
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.07862318226730683,
+                "next_freq": 0.015369550820325243,
+                "next_full_detect": 0.1177830605255924,
+                "hidden_detect": 0.058906416170319,
+                "hidden_freq": 0.007742075708177903
+              },
+              "True": {
+                "next_detect": 0.2918979356183424,
+                "next_freq": 0.07226849542032575,
+                "next_full_detect": 0.3532020442481729,
+                "hidden_detect": 0.20933469918880349,
+                "hidden_freq": 0.034807336818761754
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.1726504814213731,
+            "next_freq": 0.04948210470846904,
+            "next_full_detect": 0.1853416297634187,
+            "hidden_detect": 0.13533209499444393,
+            "hidden_freq": 0.024743312828033978,
+            "future_minus_hidden_detect_contrast": 0.037318386426929175,
+            "future_minus_hidden_freq_contrast": 0.024738791880435058
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.061182834447397055,
+              "next_freq": 0.010207152661022338,
+              "next_full_detect": 0.09457443153534041,
+              "hidden_detect": 0.05207804730790677,
+              "hidden_freq": 0.006805722617520926
+            },
+            "True": {
+              "next_detect": 0.23383331586877018,
+              "next_freq": 0.05968925736949138,
+              "next_full_detect": 0.2799160612987591,
+              "hidden_detect": 0.18741014230235073,
+              "hidden_freq": 0.03154903544555491
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.07791345508520518,
+              "next_freq": 0.02349923254168639,
+              "next_full_detect": 0.07836233387986284,
+              "hidden_detect": 0.06913872479768791,
+              "hidden_freq": 0.015644820331658767,
+              "future_minus_hidden_detect_contrast": 0.008774730287517272,
+              "future_minus_hidden_freq_contrast": 0.007854412210027618
+            },
+            "Akkeshi": {
+              "next_detect": 0.12534088578149674,
+              "next_freq": 0.03348076882905656,
+              "next_full_detect": 0.1102077737574037,
+              "hidden_detect": 0.10236767160373211,
+              "hidden_freq": 0.017445504230391328,
+              "future_minus_hidden_detect_contrast": 0.02297321417776462,
+              "future_minus_hidden_freq_contrast": 0.01603526459866523
+            },
+            "Futtsu": {
+              "next_detect": 0.3086228122430428,
+              "next_freq": 0.07355490318356579,
+              "next_full_detect": 0.3470093878299102,
+              "hidden_detect": 0.18005491437972196,
+              "hidden_freq": 0.037475734568629224,
+              "future_minus_hidden_detect_contrast": 0.12856789786332085,
+              "future_minus_hidden_freq_contrast": 0.036079168614936555
+            },
+            "Ibusuki": {
+              "next_detect": 0.06204768946396593,
+              "next_freq": 0.02979756943976194,
+              "next_full_detect": 0.062217082698384885,
+              "hidden_detect": 0.169482915953052,
+              "hidden_freq": 0.027724884135953153,
+              "future_minus_hidden_detect_contrast": -0.1074352264890861,
+              "future_minus_hidden_freq_contrast": 0.0020726853038087883
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.2354384075510085,
+              "next_freq": 0.055072092364774644,
+              "next_full_detect": 0.2746895720357106,
+              "hidden_detect": 0.18267804775219357,
+              "hidden_freq": 0.0315493296005694,
+              "future_minus_hidden_detect_contrast": 0.05276035979881495,
+              "future_minus_hidden_freq_contrast": 0.023522762764205236
+            },
+            "Otsuchi": {
+              "next_detect": 0.22653963840351962,
+              "next_freq": 0.08148806189196892,
+              "next_full_detect": 0.23956362837924003,
+              "hidden_detect": 0.10827029548027615,
+              "hidden_freq": 0.018619604101001996,
+              "future_minus_hidden_detect_contrast": 0.11826934292324347,
+              "future_minus_hidden_freq_contrast": 0.06286845779096692
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 812,
+          "risk_mass": {
+            "False": 592.8684855521154,
+            "True": 78.76431888544896
+          },
+          "matched_mass": {
+            "False": 445.61848555211554,
+            "True": 76.6841460268318
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 26,
+            "weight": 115.85960138589563,
+            "rows": 651,
+            "contrast": {
+              "next_detect": 0.12753019249814124,
+              "next_freq": 0.04227518941498918,
+              "next_full_detect": 0.17935700820176995,
+              "hidden_detect": 0.06007839637075668,
+              "hidden_freq": 0.015372347633579244,
+              "future_minus_hidden_detect_contrast": 0.06745179612738456,
+              "future_minus_hidden_freq_contrast": 0.02690284178140993
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.044516437664160954,
+                "next_freq": 0.013571292594324932,
+                "next_full_detect": 0.10929222722917868,
+                "hidden_detect": 0.027305357621793574,
+                "hidden_freq": 0.0059797069393442235
+              },
+              "True": {
+                "next_detect": 0.1720466301623022,
+                "next_freq": 0.0558464820093141,
+                "next_full_detect": 0.28864923543094867,
+                "hidden_detect": 0.08738375399255024,
+                "hidden_freq": 0.021352054572923468
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.0962012240230638,
+            "next_freq": 0.033004046910503536,
+            "next_full_detect": 0.13085423257744602,
+            "hidden_detect": 0.05228404828795095,
+            "hidden_freq": 0.013698262518403552,
+            "future_minus_hidden_detect_contrast": 0.04391717573511286,
+            "future_minus_hidden_freq_contrast": 0.019305784392099987
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.033191033911921776,
+              "next_freq": 0.008932855062342834,
+              "next_full_detect": 0.08805296199284486,
+              "hidden_detect": 0.024427827040294132,
+              "hidden_freq": 0.005308446199530091
+            },
+            "True": {
+              "next_detect": 0.12939225793498557,
+              "next_freq": 0.04193690197284638,
+              "next_full_detect": 0.21890719457029087,
+              "hidden_detect": 0.07671187532824508,
+              "hidden_freq": 0.01900670871793364
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.016280066174323357,
+              "next_freq": 0.005608194622279128,
+              "next_full_detect": 0.018693982074263763,
+              "hidden_detect": 0.013572343149807937,
+              "hidden_freq": 0.00645326504481434,
+              "future_minus_hidden_detect_contrast": 0.002707723024515419,
+              "future_minus_hidden_freq_contrast": -0.0008450704225352125
+            },
+            "Akkeshi": {
+              "next_detect": 0.08838940651150005,
+              "next_freq": 0.028477826910671578,
+              "next_full_detect": 0.07609884627407956,
+              "hidden_detect": 0.04544767920175901,
+              "hidden_freq": 0.01108295454948949,
+              "future_minus_hidden_detect_contrast": 0.042941727309741044,
+              "future_minus_hidden_freq_contrast": 0.017394872361182086
+            },
+            "Futtsu": {
+              "next_detect": 0.15929606471197852,
+              "next_freq": 0.046199450977538616,
+              "next_full_detect": 0.2494598327841876,
+              "hidden_detect": 0.06485681314006449,
+              "hidden_freq": 0.01725065534845092,
+              "future_minus_hidden_detect_contrast": 0.09443925157191406,
+              "future_minus_hidden_freq_contrast": 0.02894879562908769
+            },
+            "Ibusuki": {
+              "next_detect": 0.012118139971524413,
+              "next_freq": 0.00567619818361658,
+              "next_full_detect": 0.012483889338488745,
+              "hidden_detect": 0.07058717741210323,
+              "hidden_freq": 0.016731109312711687,
+              "future_minus_hidden_detect_contrast": -0.058469037440578804,
+              "future_minus_hidden_freq_contrast": -0.011054911129095107
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.14540710272513255,
+              "next_freq": 0.043011683324151694,
+              "next_full_detect": 0.21992806416091173,
+              "hidden_detect": 0.07555008122168941,
+              "hidden_freq": 0.01881659070880973,
+              "future_minus_hidden_detect_contrast": 0.06985702150344314,
+              "future_minus_hidden_freq_contrast": 0.02419509261534197
+            },
+            "Otsuchi": {
+              "next_detect": 0.15571656404392395,
+              "next_freq": 0.06905092744476364,
+              "next_full_detect": 0.20846078083274475,
+              "hidden_detect": 0.04369019560228159,
+              "hidden_freq": 0.01185500014614514,
+              "future_minus_hidden_detect_contrast": 0.11202636844164233,
+              "future_minus_hidden_freq_contrast": 0.057195927298618505
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 656,
+          "risk_mass": {
+            "False": 585,
+            "True": 71
+          },
+          "matched_mass": {
+            "False": 432,
+            "True": 68
+          },
+          "matched_stations": 68,
+          "pooled_overlap_weighted": {
+            "strata": 24,
+            "weight": 106.82131250143216,
+            "rows": 500,
+            "contrast": {
+              "next_detect": 0.13111828465259204,
+              "next_freq": 0.034376778854916676,
+              "next_full_detect": 0.1401326645263034
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.06834971883659104,
+                "next_freq": 0.012969262601095937,
+                "next_full_detect": 0.1046223567753625
+              },
+              "True": {
+                "next_detect": 0.19946800348918306,
+                "next_freq": 0.04734604145601261,
+                "next_full_detect": 0.24475502130166585
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.09193843137590917,
+            "next_freq": 0.025279402605672,
+            "next_full_detect": 0.09664784654080842
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.05378856610240962,
+              "next_freq": 0.008579992775802936,
+              "next_full_detect": 0.08484513298356937
+            },
+            "True": {
+              "next_detect": 0.14572699747831877,
+              "next_freq": 0.03385939538147493,
+              "next_full_detect": 0.1814929795243778
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0.08924388495502794,
+              "next_freq": 0.027347310847766638,
+              "next_full_detect": 0.05811303555150411
+            },
+            "Futtsu": {
+              "next_detect": 0.14121471415757333,
+              "next_freq": 0.027250150476073123,
+              "next_full_detect": 0.16846685023957686
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.1674292248627469,
+              "next_freq": 0.03727774501999185,
+              "next_full_detect": 0.1866081620031799
+            },
+            "Otsuchi": {
+              "next_detect": 0.1537427642801068,
+              "next_freq": 0.05980120929020039,
+              "next_full_detect": 0.16669903145058962
+            }
+          }
+        }
+      },
+      "station": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 986,
+          "risk_mass": {
+            "False": 616.826560887513,
+            "True": 124.24735552115582
+          },
+          "matched_mass": {
+            "False": 115.95910732714141,
+            "True": 76.5230263157895
+          },
+          "matched_stations": 41,
+          "pooled_overlap_weighted": {
+            "strata": 60,
+            "weight": 72.86846559058894,
+            "rows": 260,
+            "contrast": {
+              "next_detect": -0.10792919631479835,
+              "next_freq": -0.030219769409673,
+              "next_full_detect": -0.12997025754633265,
+              "hidden_detect": -0.12967807113096277,
+              "hidden_freq": -0.009558266232511391,
+              "future_minus_hidden_detect_contrast": 0.02174887481616441,
+              "future_minus_hidden_freq_contrast": -0.020661503177161596
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.3414913306069755,
+                "next_freq": 0.08316260897361001,
+                "next_full_detect": 0.38247219892170026,
+                "hidden_detect": 0.3119046152750588,
+                "hidden_freq": 0.03914557247096981
+              },
+              "True": {
+                "next_detect": 0.2335621342921772,
+                "next_freq": 0.052942839563937014,
+                "next_full_detect": 0.2525019413753677,
+                "hidden_detect": 0.18222654414409606,
+                "hidden_freq": 0.029587306238458413
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.06439194183741008,
+            "next_freq": -0.007902530506481315,
+            "next_full_detect": -0.08244322322134356,
+            "hidden_detect": -0.2258745591800246,
+            "hidden_freq": -0.013576006287732473,
+            "future_minus_hidden_detect_contrast": 0.16148261734261457,
+            "future_minus_hidden_freq_contrast": 0.005673475781251155
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.25404882013219454,
+              "next_freq": 0.05405654642017665,
+              "next_full_detect": 0.2864780415487555,
+              "hidden_detect": 0.39158630436943404,
+              "hidden_freq": 0.04605706333153798
+            },
+            "True": {
+              "next_detect": 0.18965687829478448,
+              "next_freq": 0.046154015913695334,
+              "next_full_detect": 0.2040348183274119,
+              "hidden_detect": 0.16571174518940937,
+              "hidden_freq": 0.032481057043805515
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": -0.0012135651433905555,
+              "next_freq": 0.020273580622340477,
+              "next_full_detect": 0,
+              "hidden_detect": -0.9071979895889427,
+              "hidden_freq": -0.0724663083686176,
+              "future_minus_hidden_detect_contrast": 0.9059844244455522,
+              "future_minus_hidden_freq_contrast": 0.09273988899095807
+            },
+            "Akkeshi": {
+              "next_detect": -0.10610121397340595,
+              "next_freq": -0.002575299058543481,
+              "next_full_detect": -0.14374460857798335,
+              "hidden_detect": -0.13690778416362748,
+              "hidden_freq": -0.020351282153403327,
+              "future_minus_hidden_detect_contrast": 0.030806570190221493,
+              "future_minus_hidden_freq_contrast": 0.01777598309485984
+            },
+            "Futtsu": {
+              "next_detect": -0.11596628683491249,
+              "next_freq": -0.05010539511342698,
+              "next_full_detect": -0.10282724924087146,
+              "hidden_detect": -0.09135765564737147,
+              "hidden_freq": -0.0028047964605867263,
+              "future_minus_hidden_detect_contrast": -0.024608631187540995,
+              "future_minus_hidden_freq_contrast": -0.04730059865284027
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0.10797222453814258,
+              "hidden_freq": 0.03796956212827086,
+              "future_minus_hidden_detect_contrast": -0.10797222453814258,
+              "future_minus_hidden_freq_contrast": -0.03796956212827086
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.16042164645842183,
+              "next_freq": -0.07617100728045388,
+              "next_full_detect": -0.1772062373397311,
+              "hidden_detect": -0.10710413541395046,
+              "hidden_freq": -0.006406776836128969,
+              "future_minus_hidden_detect_contrast": -0.05331751104447133,
+              "future_minus_hidden_freq_contrast": -0.06976423044432492
+            },
+            "Otsuchi": {
+              "next_detect": -0.0026489386143296787,
+              "next_freq": 0.06116293779119598,
+              "next_full_detect": -0.07088124416947547,
+              "hidden_detect": -0.22065201480439825,
+              "hidden_freq": -0.017396436035929077,
+              "future_minus_hidden_detect_contrast": 0.2180030761900686,
+              "future_minus_hidden_freq_contrast": 0.07855937382712506
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 911,
+          "risk_mass": {
+            "False": 602.7836984996428,
+            "True": 92.20773885557175
+          },
+          "matched_mass": {
+            "False": 104.68004286734941,
+            "True": 65.84607807053628
+          },
+          "matched_stations": 41,
+          "pooled_overlap_weighted": {
+            "strata": 60,
+            "weight": 61.693962981067855,
+            "rows": 256,
+            "contrast": {
+              "next_detect": -0.10840800662044936,
+              "next_freq": -0.03958193609922455,
+              "next_full_detect": -0.15506487055821777,
+              "hidden_detect": -0.09950036623102593,
+              "hidden_freq": -0.013555805539858478,
+              "future_minus_hidden_detect_contrast": -0.008907640389423469,
+              "future_minus_hidden_freq_contrast": -0.026026130559366076
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.239254094696137,
+                "next_freq": 0.07028731011963685,
+                "next_full_detect": 0.32648777939282775,
+                "hidden_detect": 0.19639607022963068,
+                "hidden_freq": 0.02797438054155667
+              },
+              "True": {
+                "next_detect": 0.13084608807568765,
+                "next_freq": 0.030705374020412304,
+                "next_full_detect": 0.17142290883460995,
+                "hidden_detect": 0.09689570399860473,
+                "hidden_freq": 0.014418575001698191
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.06017132477854112,
+            "next_freq": -0.015533042425035845,
+            "next_full_detect": -0.09787993942800532,
+            "hidden_detect": -0.23495943521077198,
+            "hidden_freq": -0.025928586502862967,
+            "future_minus_hidden_detect_contrast": 0.17478811043223083,
+            "future_minus_hidden_freq_contrast": 0.010395544077827125
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.16216246288360756,
+              "next_freq": 0.04081376635315661,
+              "next_full_detect": 0.23051863690110933,
+              "hidden_detect": 0.31247779914220697,
+              "hidden_freq": 0.037540840892748686
+            },
+            "True": {
+              "next_detect": 0.1019911381050664,
+              "next_freq": 0.02528072392812077,
+              "next_full_detect": 0.132638697473104,
+              "hidden_detect": 0.07751836393143502,
+              "hidden_freq": 0.011612254389885715
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.000016892998704585567,
+              "next_freq": 0.0002621864979454644,
+              "next_full_detect": 0,
+              "hidden_detect": -0.9989504886398608,
+              "hidden_freq": -0.10019134208935995,
+              "future_minus_hidden_detect_contrast": 0.9989673816385654,
+              "future_minus_hidden_freq_contrast": 0.10045352858730543
+            },
+            "Akkeshi": {
+              "next_detect": -0.07450124500227907,
+              "next_freq": -0.0069746413257899134,
+              "next_full_detect": -0.15470265648415585,
+              "hidden_detect": -0.06544065630820498,
+              "hidden_freq": -0.013143398230544012,
+              "future_minus_hidden_detect_contrast": -0.009060588694074086,
+              "future_minus_hidden_freq_contrast": 0.006168756904754098
+            },
+            "Futtsu": {
+              "next_detect": -0.13591458545916799,
+              "next_freq": -0.04907988045377722,
+              "next_full_detect": -0.1314731941931448,
+              "hidden_detect": -0.09562761333848929,
+              "hidden_freq": -0.01006059493368535,
+              "future_minus_hidden_detect_contrast": -0.040286972120678693,
+              "future_minus_hidden_freq_contrast": -0.039019285520091866
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0.009644750147395692,
+              "hidden_freq": 0.004823449749798256,
+              "future_minus_hidden_detect_contrast": -0.009644750147395692,
+              "future_minus_hidden_freq_contrast": -0.004823449749798256
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.17667186636406343,
+              "next_freq": -0.09329497312373321,
+              "next_full_detect": -0.21380869377830936,
+              "hidden_detect": -0.0766007499558423,
+              "hidden_freq": -0.010416372689832277,
+              "future_minus_hidden_detect_contrast": -0.10007111640822111,
+              "future_minus_hidden_freq_contrast": -0.08287860043390095
+            },
+            "Otsuchi": {
+              "next_detect": 0.02604285515555919,
+              "next_freq": 0.05588905385513982,
+              "next_full_detect": -0.0872950921124219,
+              "hidden_detect": -0.18278185316963005,
+              "hidden_freq": -0.026583260823554458,
+              "future_minus_hidden_detect_contrast": 0.20882470832518923,
+              "future_minus_hidden_freq_contrast": 0.08247231467869429
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 812,
+          "risk_mass": {
+            "False": 592.8684855521154,
+            "True": 78.76431888544896
+          },
+          "matched_mass": {
+            "False": 96.86635706914346,
+            "True": 60.0811403508772
+          },
+          "matched_stations": 40,
+          "pooled_overlap_weighted": {
+            "strata": 58,
+            "weight": 54.88820623952933,
+            "rows": 225,
+            "contrast": {
+              "next_detect": -0.09946789367983674,
+              "next_freq": -0.047480159297772634,
+              "next_full_detect": -0.1931792293348775,
+              "hidden_detect": -0.05152903785550796,
+              "hidden_freq": -0.01251686983578739,
+              "future_minus_hidden_detect_contrast": -0.04793885582432879,
+              "future_minus_hidden_freq_contrast": -0.03496328946198525
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.14965160739552982,
+                "next_freq": 0.06340886413887621,
+                "next_full_detect": 0.29659243589514217,
+                "hidden_detect": 0.0960180144800385,
+                "hidden_freq": 0.022507500093819778
+              },
+              "True": {
+                "next_detect": 0.05018371371569306,
+                "next_freq": 0.015928704841103557,
+                "next_full_detect": 0.10341320656026479,
+                "hidden_detect": 0.04448897662453048,
+                "hidden_freq": 0.00999063025803238
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.05516173860436808,
+            "next_freq": -0.021327874367071935,
+            "next_full_detect": -0.12789129827093046,
+            "hidden_detect": -0.20303702193078688,
+            "hidden_freq": -0.042456809956363695,
+            "future_minus_hidden_detect_contrast": 0.14787528332641872,
+            "future_minus_hidden_freq_contrast": 0.02112893558929176
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.09588904980560148,
+              "next_freq": 0.03576831681083322,
+              "next_full_detect": 0.20773141897186345,
+              "hidden_detect": 0.2410658273003844,
+              "hidden_freq": 0.05079882090208207
+            },
+            "True": {
+              "next_detect": 0.04072731120123339,
+              "next_freq": 0.014440442443761274,
+              "next_full_detect": 0.079840120700933,
+              "hidden_detect": 0.038028805369597525,
+              "hidden_freq": 0.00834201094571837
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": -1,
+              "hidden_freq": -0.20000000000000004,
+              "future_minus_hidden_detect_contrast": 1,
+              "future_minus_hidden_freq_contrast": 0.20000000000000004
+            },
+            "Akkeshi": {
+              "next_detect": -0.04601692392280479,
+              "next_freq": -0.009106122140667625,
+              "next_full_detect": -0.17894255258047642,
+              "hidden_detect": -0.02006027893895585,
+              "hidden_freq": -0.006137075522901763,
+              "future_minus_hidden_detect_contrast": -0.025956644983848948,
+              "future_minus_hidden_freq_contrast": -0.002969046617765861
+            },
+            "Futtsu": {
+              "next_detect": -0.13452313364763185,
+              "next_freq": -0.0518499688500711,
+              "next_full_detect": -0.18605431200268896,
+              "hidden_detect": -0.05561064546721758,
+              "hidden_freq": -0.01363757194018778,
+              "future_minus_hidden_detect_contrast": -0.07891248818041427,
+              "future_minus_hidden_freq_contrast": -0.038212396909883324
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0.00003869794320431868,
+              "hidden_freq": 0.00003869794320431868,
+              "future_minus_hidden_detect_contrast": -0.00003869794320431868,
+              "future_minus_hidden_freq_contrast": -0.00003869794320431868
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.15989026695988265,
+              "next_freq": -0.09919806044777629,
+              "next_full_detect": -0.24182260355876897,
+              "hidden_detect": -0.03890196778285937,
+              "hidden_freq": -0.009292228263334331,
+              "future_minus_hidden_detect_contrast": -0.12098829917702332,
+              "future_minus_hidden_freq_contrast": -0.08990583218444198
+            },
+            "Otsuchi": {
+              "next_detect": 0.009459892904110789,
+              "next_freq": 0.032186905236083425,
+              "next_full_detect": -0.16052832148364837,
+              "hidden_detect": -0.1036879373388926,
+              "hidden_freq": -0.025712681954962593,
+              "future_minus_hidden_detect_contrast": 0.11314783024300339,
+              "future_minus_hidden_freq_contrast": 0.05789958719104603
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 656,
+          "risk_mass": {
+            "False": 585,
+            "True": 71
+          },
+          "matched_mass": {
+            "False": 87,
+            "True": 40
+          },
+          "matched_stations": 29,
+          "pooled_overlap_weighted": {
+            "strata": 38,
+            "weight": 49.900000000000006,
+            "rows": 127,
+            "contrast": {
+              "next_detect": -0.17417585031140312,
+              "next_freq": -0.05711422845691382,
+              "next_full_detect": -0.2438209752839011
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.2036568970281597,
+                "next_freq": 0.0614562458249833,
+                "next_full_detect": 0.29058116232464926
+              },
+              "True": {
+                "next_detect": 0.029481046716756523,
+                "next_freq": 0.004342017368069472,
+                "next_full_detect": 0.04676018704074815
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.14560436833715276,
+            "next_freq": -0.03855930453615173,
+            "next_full_detect": -0.20886133982667898
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.16481981863752523,
+              "next_freq": 0.04117066355180932,
+              "next_full_detect": 0.24125380939602917
+            },
+            "True": {
+              "next_detect": 0.01921545030037246,
+              "next_freq": 0.002611359015657592,
+              "next_full_detect": 0.03239246956935019
+            }
+          },
+          "n_regions": 5,
+          "region_contrasts": {
+            "Akkeshi": {
+              "next_detect": -0.11321909424724604,
+              "next_freq": -0.012354651162790699,
+              "next_full_detect": -0.20348837209302326
+            },
+            "Futtsu": {
+              "next_detect": -0.20093594473657578,
+              "next_freq": -0.05750798722044729,
+              "next_full_detect": -0.25559105431309903
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.2082746974387841,
+              "next_freq": -0.09793388429752066,
+              "next_full_detect": -0.2727272727272727
+            },
+            "Otsuchi": {
+              "next_detect": -0.2055921052631579,
+              "next_freq": -0.025,
+              "next_full_detect": -0.3125
+            }
+          }
+        }
+      },
+      "year": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 986,
+          "risk_mass": {
+            "False": 616.826560887513,
+            "True": 124.24735552115582
+          },
+          "matched_mass": {
+            "False": 441.12635448916393,
+            "True": 113.5735939112487
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 93,
+            "weight": 146.99878362306032,
+            "rows": 767,
+            "contrast": {
+              "next_detect": 0.32995084835984817,
+              "next_freq": 0.0966074984423606,
+              "next_full_detect": 0.34004203021668744,
+              "hidden_detect": 0.344227750586609,
+              "hidden_freq": 0.0706856996001327,
+              "future_minus_hidden_detect_contrast": -0.014276902226760802,
+              "future_minus_hidden_freq_contrast": 0.025921798842227867
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.09887450114168232,
+                "next_freq": 0.015007387755186752,
+                "next_full_detect": 0.11531326146064642,
+                "hidden_detect": 0.08457672117487715,
+                "hidden_freq": 0.010093857516401848
+              },
+              "True": {
+                "next_detect": 0.42882534950153056,
+                "next_freq": 0.11161488619754732,
+                "next_full_detect": 0.4553552916773341,
+                "hidden_detect": 0.4288044717614863,
+                "hidden_freq": 0.08077955711653453
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.2678981360787733,
+            "next_freq": 0.08412596310311919,
+            "next_full_detect": 0.2728266931729931,
+            "hidden_detect": 0.30480308832429265,
+            "hidden_freq": 0.06422098583508994,
+            "future_minus_hidden_detect_contrast": -0.03690495224551937,
+            "future_minus_hidden_freq_contrast": 0.01990497726802924
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.08267886485180755,
+              "next_freq": 0.011433755311334039,
+              "next_full_detect": 0.09650894000657861,
+              "hidden_detect": 0.08225752620342938,
+              "hidden_freq": 0.010779845210713498
+            },
+            "True": {
+              "next_detect": 0.3505770009305807,
+              "next_freq": 0.09555971841445322,
+              "next_full_detect": 0.3693356331795717,
+              "hidden_detect": 0.387060614527722,
+              "hidden_freq": 0.07500083104580343
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.15902108880361765,
+              "next_freq": 0.04729290322979052,
+              "next_full_detect": 0.1590204414817076,
+              "hidden_detect": 0.1952308910759929,
+              "hidden_freq": 0.03430089378535537,
+              "future_minus_hidden_detect_contrast": -0.036209802272375254,
+              "future_minus_hidden_freq_contrast": 0.012992009444435145
+            },
+            "Akkeshi": {
+              "next_detect": 0.19956558235804914,
+              "next_freq": 0.06289410201022372,
+              "next_full_detect": 0.19535292822322167,
+              "hidden_detect": 0.2481460895556862,
+              "hidden_freq": 0.05446740597431345,
+              "future_minus_hidden_detect_contrast": -0.04858050719763708,
+              "future_minus_hidden_freq_contrast": 0.008426696035910269
+            },
+            "Futtsu": {
+              "next_detect": 0.4975744612144534,
+              "next_freq": 0.1249374050740774,
+              "next_full_detect": 0.5178211533946411,
+              "hidden_detect": 0.41226602880309016,
+              "hidden_freq": 0.09010992291607513,
+              "future_minus_hidden_detect_contrast": 0.0853084324113632,
+              "future_minus_hidden_freq_contrast": 0.034827482158002285
+            },
+            "Ibusuki": {
+              "next_detect": 0.15656483370296398,
+              "next_freq": 0.06965446416969377,
+              "next_full_detect": 0.16275449996645186,
+              "hidden_detect": 0.3532306134696404,
+              "hidden_freq": 0.08611438932729971,
+              "future_minus_hidden_detect_contrast": -0.19666577976667635,
+              "future_minus_hidden_freq_contrast": -0.01645992515760595
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.374820013890633,
+              "next_freq": 0.10330200183741016,
+              "next_full_detect": 0.3952147287600042,
+              "hidden_detect": 0.41125775419654664,
+              "hidden_freq": 0.08140408778103281,
+              "future_minus_hidden_detect_contrast": -0.03643774030591362,
+              "future_minus_hidden_freq_contrast": 0.021897914056377348
+            },
+            "Otsuchi": {
+              "next_detect": 0.2198428365029223,
+              "next_freq": 0.09667490229751953,
+              "next_full_detect": 0.20679640721193243,
+              "hidden_detect": 0.2086871528447994,
+              "hidden_freq": 0.038929215226463185,
+              "future_minus_hidden_detect_contrast": 0.011155683658122906,
+              "future_minus_hidden_freq_contrast": 0.057745687071056345
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 911,
+          "risk_mass": {
+            "False": 602.7836984996428,
+            "True": 92.20773885557175
+          },
+          "matched_mass": {
+            "False": 407.67801857585135,
+            "True": 85.99891207863345
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 88,
+            "weight": 112.27738821288064,
+            "rows": 676,
+            "contrast": {
+              "next_detect": 0.21688851322516856,
+              "next_freq": 0.05926008047132924,
+              "next_full_detect": 0.23852964962958836,
+              "hidden_detect": 0.18423370932712593,
+              "hidden_freq": 0.033697091904176094,
+              "future_minus_hidden_detect_contrast": 0.03265480389804279,
+              "future_minus_hidden_freq_contrast": 0.025562988567153153
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.06613402835573613,
+                "next_freq": 0.011488132430998258,
+                "next_full_detect": 0.10268541348470213,
+                "hidden_detect": 0.04794259188248789,
+                "hidden_freq": 0.006163624315351339
+              },
+              "True": {
+                "next_detect": 0.28302254158090473,
+                "next_freq": 0.07074821290232748,
+                "next_full_detect": 0.34121506311429045,
+                "hidden_detect": 0.23217630120961372,
+                "hidden_freq": 0.03986071621952743
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.17448114114528612,
+            "next_freq": 0.0501759031008936,
+            "next_full_detect": 0.18779618352152758,
+            "hidden_detect": 0.15804524996177902,
+            "hidden_freq": 0.029433196555487363,
+            "future_minus_hidden_detect_contrast": 0.016435891183507068,
+            "future_minus_hidden_freq_contrast": 0.020742706545406244
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.05091928082565611,
+              "next_freq": 0.007736188998984028,
+              "next_full_detect": 0.08044857894518058,
+              "hidden_detect": 0.04598233906302827,
+              "hidden_freq": 0.005902431801526521
+            },
+            "True": {
+              "next_detect": 0.22540042197094223,
+              "next_freq": 0.05791209209987765,
+              "next_full_detect": 0.2682447624667082,
+              "hidden_detect": 0.20402758902480725,
+              "hidden_freq": 0.03533562835701388
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.08200180820091078,
+              "next_freq": 0.024741100138844587,
+              "next_full_detect": 0.0824471014515985,
+              "hidden_detect": 0.0799611781021411,
+              "hidden_freq": 0.01710290397454192,
+              "future_minus_hidden_detect_contrast": 0.0020406300987696963,
+              "future_minus_hidden_freq_contrast": 0.007638196164302665
+            },
+            "Akkeshi": {
+              "next_detect": 0.13721741789661124,
+              "next_freq": 0.03737509032988078,
+              "next_full_detect": 0.1246569804927289,
+              "hidden_detect": 0.14059816413584658,
+              "hidden_freq": 0.024948342502645608,
+              "future_minus_hidden_detect_contrast": -0.003380746239235354,
+              "future_minus_hidden_freq_contrast": 0.012426747827235176
+            },
+            "Futtsu": {
+              "next_detect": 0.36749454876022264,
+              "next_freq": 0.08458189293093643,
+              "next_full_detect": 0.43073263710234944,
+              "hidden_detect": 0.2194161544995985,
+              "hidden_freq": 0.043750472705039775,
+              "future_minus_hidden_detect_contrast": 0.14807839426062408,
+              "future_minus_hidden_freq_contrast": 0.04083142022589666
+            },
+            "Ibusuki": {
+              "next_detect": 0.04956206002364238,
+              "next_freq": 0.023739826213006503,
+              "next_full_detect": 0.049862446010481946,
+              "hidden_detect": 0.16416834175671574,
+              "hidden_freq": 0.0266092180682307,
+              "future_minus_hidden_detect_contrast": -0.11460628173307337,
+              "future_minus_hidden_freq_contrast": -0.002869391855224192
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.23207450556777393,
+              "next_freq": 0.05999067510181305,
+              "next_full_detect": 0.2627639912655057,
+              "hidden_detect": 0.22594142631525982,
+              "hidden_freq": 0.038571536081046714,
+              "future_minus_hidden_detect_contrast": 0.006133079252514062,
+              "future_minus_hidden_freq_contrast": 0.021419139020766306
+            },
+            "Otsuchi": {
+              "next_detect": 0.17853650642255572,
+              "next_freq": 0.0706268338908803,
+              "next_full_detect": 0.17631394480650106,
+              "hidden_detect": 0.11818623496111243,
+              "hidden_freq": 0.025616706001419454,
+              "future_minus_hidden_detect_contrast": 0.060350271461443304,
+              "future_minus_hidden_freq_contrast": 0.04501012788946084
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 812,
+          "risk_mass": {
+            "False": 592.8684855521154,
+            "True": 78.76431888544896
+          },
+          "matched_mass": {
+            "False": 349.6009416924664,
+            "True": 74.18304953560374
+          },
+          "matched_stations": 70,
+          "pooled_overlap_weighted": {
+            "strata": 75,
+            "weight": 96.33220565561383,
+            "rows": 541,
+            "contrast": {
+              "next_detect": 0.12539797232206112,
+              "next_freq": 0.04165628789767774,
+              "next_full_detect": 0.17346668258719133,
+              "hidden_detect": 0.07739494896915006,
+              "hidden_freq": 0.020105527918937015,
+              "future_minus_hidden_detect_contrast": 0.04800302335291106,
+              "future_minus_hidden_freq_contrast": 0.021550759978740713
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.03610492752517489,
+                "next_freq": 0.010260603122243972,
+                "next_full_detect": 0.09724744686776203,
+                "hidden_detect": 0.022065830671628803,
+                "hidden_freq": 0.004717528855902907
+              },
+              "True": {
+                "next_detect": 0.161502899847236,
+                "next_freq": 0.05191689101992171,
+                "next_full_detect": 0.2707141294549534,
+                "hidden_detect": 0.09946077964077883,
+                "hidden_freq": 0.02482305677483992
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.09512022608397264,
+            "next_freq": 0.03220129339918827,
+            "next_full_detect": 0.13139486735916592,
+            "hidden_detect": 0.06513009388814427,
+            "hidden_freq": 0.01724627999763711,
+            "future_minus_hidden_detect_contrast": 0.029990132195828374,
+            "future_minus_hidden_freq_contrast": 0.014955013401551151
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.026542387058283833,
+              "next_freq": 0.006744639143385858,
+              "next_full_detect": 0.07430903551837965,
+              "hidden_detect": 0.02154645131074784,
+              "hidden_freq": 0.004605028539689884
+            },
+            "True": {
+              "next_detect": 0.12166261314225647,
+              "next_freq": 0.03894593254257413,
+              "next_full_detect": 0.20570390287754559,
+              "hidden_detect": 0.0866765451988921,
+              "hidden_freq": 0.021851308537327002
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.017402076664860693,
+              "next_freq": 0.0059947073754703034,
+              "next_full_detect": 0.01998235791823435,
+              "hidden_detect": 0.019442294190714502,
+              "hidden_freq": 0.00788493042178977,
+              "future_minus_hidden_detect_contrast": -0.0020402175258538097,
+              "future_minus_hidden_freq_contrast": -0.0018902230463194673
+            },
+            "Akkeshi": {
+              "next_detect": 0.08598396022164936,
+              "next_freq": 0.028314558783833984,
+              "next_full_detect": 0.07331464872467362,
+              "hidden_detect": 0.06790942741761086,
+              "hidden_freq": 0.0171569527115559,
+              "future_minus_hidden_detect_contrast": 0.018074532804038514,
+              "future_minus_hidden_freq_contrast": 0.011157606072278073
+            },
+            "Futtsu": {
+              "next_detect": 0.19797850306207734,
+              "next_freq": 0.0556040147070676,
+              "next_full_detect": 0.35292381424956887,
+              "hidden_detect": 0.09267961031016228,
+              "hidden_freq": 0.023603525962934878,
+              "future_minus_hidden_detect_contrast": 0.10529889275191506,
+              "future_minus_hidden_freq_contrast": 0.03200048874413271
+            },
+            "Ibusuki": {
+              "next_detect": 0.010230027789685625,
+              "next_freq": 0.0047917968677214425,
+              "next_full_detect": 0.010538790206764256,
+              "hidden_detect": 0.07254013745218822,
+              "hidden_freq": 0.016725131824859418,
+              "future_minus_hidden_detect_contrast": -0.06231010966250259,
+              "future_minus_hidden_freq_contrast": -0.011933334957137975
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.14275667611214155,
+              "next_freq": 0.04545709843011576,
+              "next_full_detect": 0.1921653590637165,
+              "hidden_detect": 0.09796326336916893,
+              "hidden_freq": 0.024360164342474414,
+              "future_minus_hidden_detect_contrast": 0.04479341274297262,
+              "future_minus_hidden_freq_contrast": 0.02109693408764134
+            },
+            "Otsuchi": {
+              "next_detect": 0.11637011265342122,
+              "next_freq": 0.05304558423092054,
+              "next_full_detect": 0.1394442339920378,
+              "hidden_detect": 0.04024583058902075,
+              "hidden_freq": 0.013746974722208297,
+              "future_minus_hidden_detect_contrast": 0.07612428206440046,
+              "future_minus_hidden_freq_contrast": 0.039298609508712244
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 656,
+          "risk_mass": {
+            "False": 585,
+            "True": 71
+          },
+          "matched_mass": {
+            "False": 207,
+            "True": 64
+          },
+          "matched_stations": 66,
+          "pooled_overlap_weighted": {
+            "strata": 44,
+            "weight": 86.57691197691197,
+            "rows": 271,
+            "contrast": {
+              "next_detect": 0.12031493945124898,
+              "next_freq": 0.03197492241382184,
+              "next_full_detect": 0.1316189926963989
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.057292069749471826,
+                "next_freq": 0.009625852947941426,
+                "next_full_detect": 0.09040581487987893
+              },
+              "True": {
+                "next_detect": 0.1776070092007208,
+                "next_freq": 0.04160077536176327,
+                "next_full_detect": 0.22202480757627785
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.08661628193730392,
+            "next_freq": 0.022828506253312477,
+            "next_full_detect": 0.09873458944651109
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.04188870348403962,
+              "next_freq": 0.006194749419916232,
+              "next_full_detect": 0.06555891066003554
+            },
+            "True": {
+              "next_detect": 0.12850498542134353,
+              "next_freq": 0.029023255673228707,
+              "next_full_detect": 0.16429350010654664
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0.06638063430925625,
+              "next_freq": 0.022047244094488192,
+              "next_full_detect": 0.05511811023622048
+            },
+            "Futtsu": {
+              "next_detect": 0.2043858229601839,
+              "next_freq": 0.03360843649701972,
+              "next_full_detect": 0.2838147638697845
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.14896423220952276,
+              "next_freq": 0.03912099956159579,
+              "next_full_detect": 0.14877246821569484
+            },
+            "Otsuchi": {
+              "next_detect": 0.0999670021448606,
+              "next_freq": 0.042194357366771164,
+              "next_full_detect": 0.10470219435736676
+            }
+          }
+        }
+      },
+      "both_pool": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 986,
+          "risk_mass": {
+            "False": 616.826560887513,
+            "True": 124.24735552115582
+          },
+          "matched_mass": {
+            "False": 461.77547729618163,
+            "True": 117.83352683178536
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 30,
+            "weight": 159.11254966840238,
+            "rows": 812,
+            "contrast": {
+              "next_detect": 0.3041792908083542,
+              "next_freq": 0.08876526028773019,
+              "next_full_detect": 0.31094175391715406,
+              "hidden_detect": 0.2987655067733265,
+              "hidden_freq": 0.06069126588071077,
+              "future_minus_hidden_detect_contrast": 0.005413784035027766,
+              "future_minus_hidden_freq_contrast": 0.02807399440701941
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.11871295488152138,
+                "next_freq": 0.0203629306893657,
+                "next_full_detect": 0.13684485856345435,
+                "hidden_detect": 0.09195295377638596,
+                "hidden_freq": 0.011297718279831509
+              },
+              "True": {
+                "next_detect": 0.42289224568987566,
+                "next_freq": 0.10912819097709585,
+                "next_full_detect": 0.44778661248060836,
+                "hidden_detect": 0.39071846054971243,
+                "hidden_freq": 0.07198898416054227
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.23191717620114463,
+            "next_freq": 0.07543963323387841,
+            "next_full_detect": 0.23368680096270453,
+            "hidden_detect": 0.25693155166860526,
+            "hidden_freq": 0.05368179541847914,
+            "future_minus_hidden_detect_contrast": -0.025014375467460645,
+            "future_minus_hidden_freq_contrast": 0.021757837815399268
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.10046055763212214,
+              "next_freq": 0.015237370512780325,
+              "next_full_detect": 0.1165264288536656,
+              "hidden_detect": 0.08194380992741442,
+              "hidden_freq": 0.011512496901049283
+            },
+            "True": {
+              "next_detect": 0.3323777338332668,
+              "next_freq": 0.09067700374665873,
+              "next_full_detect": 0.3502132298163701,
+              "hidden_detect": 0.3388753615960198,
+              "hidden_freq": 0.06519429231952842
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": -0.004561549181622561,
+              "next_freq": -0.0036160507664282225,
+              "next_full_detect": -0.003173566950201793,
+              "hidden_detect": 0.05438557697948872,
+              "hidden_freq": 0.017417334505495125,
+              "future_minus_hidden_detect_contrast": -0.058947126161111287,
+              "future_minus_hidden_freq_contrast": -0.021033385271923347
+            },
+            "Akkeshi": {
+              "next_detect": 0.16821440940975113,
+              "next_freq": 0.05300588649112197,
+              "next_full_detect": 0.16052123882383484,
+              "hidden_detect": 0.1803086453935938,
+              "hidden_freq": 0.0387781484954768,
+              "future_minus_hidden_detect_contrast": -0.012094235983842707,
+              "future_minus_hidden_freq_contrast": 0.014227737995645176
+            },
+            "Futtsu": {
+              "next_detect": 0.4318674995299561,
+              "next_freq": 0.1183847409692886,
+              "next_full_detect": 0.4302637926010746,
+              "hidden_detect": 0.4014457737305812,
+              "hidden_freq": 0.08733266982793161,
+              "future_minus_hidden_detect_contrast": 0.030421725799374823,
+              "future_minus_hidden_freq_contrast": 0.031052071141356993
+            },
+            "Ibusuki": {
+              "next_detect": 0.19614406582629798,
+              "next_freq": 0.09324900788564279,
+              "next_full_detect": 0.19944831263651178,
+              "hidden_detect": 0.36406238784236916,
+              "hidden_freq": 0.07898973533362728,
+              "future_minus_hidden_detect_contrast": -0.16791832201607118,
+              "future_minus_hidden_freq_contrast": 0.014259272552015506
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.3636530546323486,
+              "next_freq": 0.09374380530428177,
+              "next_full_detect": 0.3846964851111222,
+              "hidden_detect": 0.3530417122389607,
+              "hidden_freq": 0.07081038508609702,
+              "future_minus_hidden_detect_contrast": 0.010611342393387927,
+              "future_minus_hidden_freq_contrast": 0.02293342021818474
+            },
+            "Otsuchi": {
+              "next_detect": 0.23618557699013665,
+              "next_freq": 0.09787040951936352,
+              "next_full_detect": 0.23036454355388547,
+              "hidden_detect": 0.18834521382663805,
+              "hidden_freq": 0.028762499262246954,
+              "future_minus_hidden_detect_contrast": 0.04784036316349855,
+              "future_minus_hidden_freq_contrast": 0.06910791025711656
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 911,
+          "risk_mass": {
+            "False": 602.7836984996428,
+            "True": 92.20773885557175
+          },
+          "matched_mass": {
+            "False": 448.78334127173133,
+            "True": 88.55674511247268
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 30,
+            "weight": 126.29536064796277,
+            "rows": 739,
+            "contrast": {
+              "next_detect": 0.20326281292167114,
+              "next_freq": 0.05528891830126801,
+              "next_full_detect": 0.2180121761255725,
+              "hidden_detect": 0.1533334554532231,
+              "hidden_freq": 0.027069529192227177,
+              "future_minus_hidden_detect_contrast": 0.049929357468448024,
+              "future_minus_hidden_freq_contrast": 0.028219389109040836
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.08153734330917302,
+                "next_freq": 0.016051469987149434,
+                "next_full_detect": 0.12196822399928826,
+                "hidden_detect": 0.05191350362321761,
+                "hidden_freq": 0.006990997757302712
+              },
+              "True": {
+                "next_detect": 0.2848001562308441,
+                "next_freq": 0.07134038828841745,
+                "next_full_detect": 0.3399804001248608,
+                "hidden_detect": 0.20524695907644072,
+                "hidden_freq": 0.034060526949529886
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.15371921550295817,
+            "next_freq": 0.0455990856734698,
+            "next_full_detect": 0.15851357709340938,
+            "hidden_detect": 0.129031651307321,
+            "hidden_freq": 0.022847067832355284,
+            "future_minus_hidden_detect_contrast": 0.02468756419563713,
+            "future_minus_hidden_freq_contrast": 0.02275201784111451
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.06468075616055746,
+              "next_freq": 0.010756147351308384,
+              "next_full_detect": 0.10013879578322454,
+              "hidden_detect": 0.04474786694509617,
+              "hidden_freq": 0.006017456562046792
+            },
+            "True": {
+              "next_detect": 0.21839997166351557,
+              "next_freq": 0.05635523302477818,
+              "next_full_detect": 0.25865237287663395,
+              "hidden_detect": 0.1737795182524172,
+              "hidden_freq": 0.028864524394402073
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": -0.00004905226955949266,
+              "next_freq": -0.000017144608448577492,
+              "next_full_detect": -0.00002240357621255826,
+              "hidden_detect": 0.0019819275538172864,
+              "hidden_freq": 0.0011475696490860347,
+              "future_minus_hidden_detect_contrast": -0.0020309798233767787,
+              "future_minus_hidden_freq_contrast": -0.0011647142575346122
+            },
+            "Akkeshi": {
+              "next_detect": 0.12444396369660012,
+              "next_freq": 0.03338410631106637,
+              "next_full_detect": 0.10896640035536082,
+              "hidden_detect": 0.10111670757413889,
+              "hidden_freq": 0.01677875084362411,
+              "future_minus_hidden_detect_contrast": 0.02332725612246124,
+              "future_minus_hidden_freq_contrast": 0.016605355467442257
+            },
+            "Futtsu": {
+              "next_detect": 0.2967335701915243,
+              "next_freq": 0.07651240805670712,
+              "next_full_detect": 0.29465616456986127,
+              "hidden_detect": 0.20088192813603595,
+              "hidden_freq": 0.041380517337407496,
+              "future_minus_hidden_detect_contrast": 0.09585164205548838,
+              "future_minus_hidden_freq_contrast": 0.035131890719299605
+            },
+            "Ibusuki": {
+              "next_detect": 0.06204768946396593,
+              "next_freq": 0.02979756943976194,
+              "next_full_detect": 0.062217082698384885,
+              "hidden_detect": 0.169482915953052,
+              "hidden_freq": 0.027724884135953153,
+              "future_minus_hidden_detect_contrast": -0.1074352264890861,
+              "future_minus_hidden_freq_contrast": 0.0020726853038087883
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.2354384075510085,
+              "next_freq": 0.055072092364774644,
+              "next_full_detect": 0.2746895720357106,
+              "hidden_detect": 0.18267804775219357,
+              "hidden_freq": 0.0315493296005694,
+              "future_minus_hidden_detect_contrast": 0.05276035979881495,
+              "future_minus_hidden_freq_contrast": 0.023522762764205236
+            },
+            "Otsuchi": {
+              "next_detect": 0.2037007143842095,
+              "next_freq": 0.07884548247695729,
+              "next_full_detect": 0.2105746464773512,
+              "hidden_detect": 0.11804838087468839,
+              "hidden_freq": 0.01850135542749151,
+              "future_minus_hidden_detect_contrast": 0.0856523335095211,
+              "future_minus_hidden_freq_contrast": 0.06034412704946578
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 812,
+          "risk_mass": {
+            "False": 592.8684855521154,
+            "True": 78.76431888544896
+          },
+          "matched_mass": {
+            "False": 425.6184855521155,
+            "True": 74.3200464396285
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 27,
+            "weight": 111.61421540036098,
+            "rows": 621,
+            "contrast": {
+              "next_detect": 0.1228004291168527,
+              "next_freq": 0.040973825537503256,
+              "next_full_detect": 0.1608679409208019,
+              "hidden_detect": 0.06286000261583974,
+              "hidden_freq": 0.015790275206915123,
+              "future_minus_hidden_detect_contrast": 0.059940426501012944,
+              "future_minus_hidden_freq_contrast": 0.02518355033058812
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.046733431974989754,
+                "next_freq": 0.014229145657821086,
+                "next_full_detect": 0.11489896012408485,
+                "hidden_detect": 0.02302113361618181,
+                "hidden_freq": 0.005082141444439667
+              },
+              "True": {
+                "next_detect": 0.16953386109184249,
+                "next_freq": 0.05520297119532433,
+                "next_full_detect": 0.2757669010448867,
+                "hidden_detect": 0.08588113623202152,
+                "hidden_freq": 0.02087241665135479
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.0902736545705808,
+            "next_freq": 0.03158370940507186,
+            "next_full_detect": 0.11007677509160747,
+            "hidden_detect": 0.05326365459551663,
+            "hidden_freq": 0.013326186340365906,
+            "future_minus_hidden_detect_contrast": 0.03700999997506418,
+            "future_minus_hidden_freq_contrast": 0.01825752306470595
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.035697874161357224,
+              "next_freq": 0.009524023300886102,
+              "next_full_detect": 0.09522644301080058,
+              "hidden_detect": 0.020265465130860427,
+              "hidden_freq": 0.0044333153783418094
+            },
+            "True": {
+              "next_detect": 0.125971528731938,
+              "next_freq": 0.04110773270595796,
+              "next_full_detect": 0.20530321810240804,
+              "hidden_detect": 0.07352911972637706,
+              "hidden_freq": 0.017759501718707715
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0,
+              "hidden_freq": 0,
+              "future_minus_hidden_detect_contrast": 0,
+              "future_minus_hidden_freq_contrast": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0.08838716841798828,
+              "next_freq": 0.028477373670252222,
+              "next_full_detect": 0.07609318819144137,
+              "hidden_detect": 0.04544185577767216,
+              "hidden_freq": 0.011076945751927504,
+              "future_minus_hidden_detect_contrast": 0.042945312640316126,
+              "future_minus_hidden_freq_contrast": 0.017400427918324718
+            },
+            "Futtsu": {
+              "next_detect": 0.1520878785670756,
+              "next_freq": 0.04645987420014459,
+              "next_full_detect": 0.17200352351744658,
+              "hidden_detect": 0.07457487630413696,
+              "hidden_freq": 0.01975818993877898,
+              "future_minus_hidden_detect_contrast": 0.07751300226293865,
+              "future_minus_hidden_freq_contrast": 0.0267016842613656
+            },
+            "Ibusuki": {
+              "next_detect": 0.012118139971524413,
+              "next_freq": 0.00567619818361658,
+              "next_full_detect": 0.012483889338488745,
+              "hidden_detect": 0.07058717741210323,
+              "hidden_freq": 0.016731109312711687,
+              "future_minus_hidden_detect_contrast": -0.058469037440578804,
+              "future_minus_hidden_freq_contrast": -0.011054911129095107
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.14540710272513255,
+              "next_freq": 0.043011683324151694,
+              "next_full_detect": 0.21992806416091173,
+              "hidden_detect": 0.07555008122168941,
+              "hidden_freq": 0.01881659070880973,
+              "future_minus_hidden_detect_contrast": 0.06985702150344314,
+              "future_minus_hidden_freq_contrast": 0.02419509261534197
+            },
+            "Otsuchi": {
+              "next_detect": 0.14364163774176397,
+              "next_freq": 0.06587712705226606,
+              "next_full_detect": 0.17995198534135645,
+              "hidden_detect": 0.05342793685749802,
+              "hidden_freq": 0.013574282329967538,
+              "future_minus_hidden_detect_contrast": 0.09021370088426595,
+              "future_minus_hidden_freq_contrast": 0.052302844722298514
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 656,
+          "risk_mass": {
+            "False": 585,
+            "True": 71
+          },
+          "matched_mass": {
+            "False": 411,
+            "True": 66
+          },
+          "matched_stations": 68,
+          "pooled_overlap_weighted": {
+            "strata": 24,
+            "weight": 103.15156347263404,
+            "rows": 477,
+            "contrast": {
+              "next_detect": 0.12236957897116729,
+              "next_freq": 0.033304934797262487,
+              "next_full_detect": 0.1212118095954933
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.07261053645375543,
+                "next_freq": 0.0136880807381576,
+                "next_full_detect": 0.11148868621489531
+              },
+              "True": {
+                "next_detect": 0.19498011542492272,
+                "next_freq": 0.04699301553542008,
+                "next_full_detect": 0.2327004958103886
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.08257643235945224,
+            "next_freq": 0.02442992158723746,
+            "next_full_detect": 0.07598624419815131
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.05899057003743868,
+              "next_freq": 0.009275277809854912,
+              "next_full_detect": 0.09348859347005296
+            },
+            "True": {
+              "next_detect": 0.14156700239689093,
+              "next_freq": 0.03370519939709237,
+              "next_full_detect": 0.16947483766820426
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0.08924388495502794,
+              "next_freq": 0.027347310847766638,
+              "next_full_detect": 0.05811303555150411
+            },
+            "Futtsu": {
+              "next_detect": 0.09937262074641079,
+              "next_freq": 0.024821405271398752,
+              "next_full_detect": 0.06784968684759916
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.1674292248627469,
+              "next_freq": 0.03727774501999185,
+              "next_full_detect": 0.1866081620031799
+            },
+            "Otsuchi": {
+              "next_detect": 0.13941286359252775,
+              "next_freq": 0.05713306838426751,
+              "next_full_detect": 0.14334658078662466
+            }
+          }
+        }
+      },
+      "locality_all": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 4973,
+          "risk_mass": {
+            "False": 4585.462009803924,
+            "True": 130.28663570691435
+          },
+          "matched_mass": {
+            "False": 515.3791924664603,
+            "True": 126.11822755417958
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 29,
+            "weight": 172.57418847703823,
+            "rows": 881,
+            "contrast": {
+              "next_detect": 0.3159377148715924,
+              "next_freq": 0.09177488303242018,
+              "next_full_detect": 0.32300625537218447,
+              "hidden_detect": 0.28943430618013727,
+              "hidden_freq": 0.058546534427707346,
+              "future_minus_hidden_detect_contrast": 0.026503408691455205,
+              "future_minus_hidden_freq_contrast": 0.03322834860471282
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.11659125040239583,
+                "next_freq": 0.019160349863692708,
+                "next_full_detect": 0.13523554114938832,
+                "hidden_detect": 0.0967970906697875,
+                "hidden_freq": 0.011499452413362877
+              },
+              "True": {
+                "next_detect": 0.4325289652739884,
+                "next_freq": 0.11093523289611287,
+                "next_full_detect": 0.4582417965215729,
+                "hidden_detect": 0.3862313968499248,
+                "hidden_freq": 0.07004598684107023
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.2615216494548476,
+            "next_freq": 0.08293632185766434,
+            "next_full_detect": 0.26413143260988603,
+            "hidden_detect": 0.2692705542071223,
+            "hidden_freq": 0.05531283397850315,
+            "future_minus_hidden_detect_contrast": -0.00774890475227465,
+            "future_minus_hidden_freq_contrast": 0.02762348787916119
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.09900644835756289,
+              "next_freq": 0.014390668545542084,
+              "next_full_detect": 0.11515875433380778,
+              "hidden_detect": 0.09072088568349186,
+              "hidden_freq": 0.011732057785295008
+            },
+            "True": {
+              "next_detect": 0.3605280978124106,
+              "next_freq": 0.09732699040320641,
+              "next_full_detect": 0.37929018694369376,
+              "hidden_detect": 0.3599914398906143,
+              "hidden_freq": 0.06704489176379815
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.12510979507053127,
+              "next_freq": 0.038944702456472156,
+              "next_full_detect": 0.12530153538617897,
+              "hidden_detect": 0.15396756118944863,
+              "hidden_freq": 0.030740108338194325,
+              "future_minus_hidden_detect_contrast": -0.028857766118917327,
+              "future_minus_hidden_freq_contrast": 0.00820459411827783
+            },
+            "Akkeshi": {
+              "next_detect": 0.17856693221572553,
+              "next_freq": 0.05369208443872177,
+              "next_full_detect": 0.1716454208208305,
+              "hidden_detect": 0.1912046018237952,
+              "hidden_freq": 0.042656090880586535,
+              "future_minus_hidden_detect_contrast": -0.012637669608069637,
+              "future_minus_hidden_freq_contrast": 0.01103599355813524
+            },
+            "Futtsu": {
+              "next_detect": 0.44604519707243084,
+              "next_freq": 0.11339649583608082,
+              "next_full_detect": 0.46000154241755625,
+              "hidden_detect": 0.37581120420743597,
+              "hidden_freq": 0.08369443721733262,
+              "future_minus_hidden_detect_contrast": 0.07023399286499486,
+              "future_minus_hidden_freq_contrast": 0.029702058618748202
+            },
+            "Ibusuki": {
+              "next_detect": 0.19614406582629798,
+              "next_freq": 0.09324900788564279,
+              "next_full_detect": 0.19944831263651178,
+              "hidden_detect": 0.36406238784236916,
+              "hidden_freq": 0.07898973533362728,
+              "future_minus_hidden_detect_contrast": -0.16791832201607118,
+              "future_minus_hidden_freq_contrast": 0.014259272552015506
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.367724167512119,
+              "next_freq": 0.09771640286189555,
+              "next_full_detect": 0.3871150139216459,
+              "hidden_detect": 0.3335638115263142,
+              "hidden_freq": 0.06699209805262972,
+              "future_minus_hidden_detect_contrast": 0.03416035598580489,
+              "future_minus_hidden_freq_contrast": 0.030724304809265836
+            },
+            "Otsuchi": {
+              "next_detect": 0.25553973903198124,
+              "next_freq": 0.10061923766717296,
+              "next_full_detect": 0.24127677047659274,
+              "hidden_detect": 0.19701375865337073,
+              "hidden_freq": 0.0288045340486484,
+              "future_minus_hidden_detect_contrast": 0.05852598037861049,
+              "future_minus_hidden_freq_contrast": 0.07181470361852454
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 4897,
+          "risk_mass": {
+            "False": 4570.56424148607,
+            "True": 96.40547532962401
+          },
+          "matched_mass": {
+            "False": 501.0205406049059,
+            "True": 95.15349433847888
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 29,
+            "weight": 137.70493674515893,
+            "rows": 807,
+            "contrast": {
+              "next_detect": 0.21789693769388918,
+              "next_freq": 0.06022020493955837,
+              "next_full_detect": 0.23511187028355612,
+              "hidden_detect": 0.14707621935689544,
+              "hidden_freq": 0.026169914827418133,
+              "future_minus_hidden_detect_contrast": 0.07082071833699369,
+              "future_minus_hidden_freq_contrast": 0.03405029011214025
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.07929000225203707,
+                "next_freq": 0.015137611687838396,
+                "next_full_detect": 0.12006225750059225,
+                "hidden_detect": 0.05709522713133661,
+                "hidden_freq": 0.007501229698523542
+              },
+              "True": {
+                "next_detect": 0.2971869399459262,
+                "next_freq": 0.07535781662739677,
+                "next_full_detect": 0.3551741277841485,
+                "hidden_detect": 0.20417144648823202,
+                "hidden_freq": 0.03367114452594168
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.17157377325580978,
+            "next_freq": 0.050369386553407065,
+            "next_full_detect": 0.18008725859950825,
+            "hidden_detect": 0.13258268178423827,
+            "hidden_freq": 0.02412710055516767,
+            "future_minus_hidden_detect_contrast": 0.038991091471571517,
+            "future_minus_hidden_freq_contrast": 0.0262422859982394
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.06337558556047586,
+              "next_freq": 0.010292174879772558,
+              "next_full_detect": 0.09861203716919192,
+              "hidden_detect": 0.05266007588230931,
+              "hidden_freq": 0.006829338575750411
+            },
+            "True": {
+              "next_detect": 0.23494935881628565,
+              "next_freq": 0.06066156143317963,
+              "next_full_detect": 0.2786992957687002,
+              "hidden_detect": 0.1852427576665476,
+              "hidden_freq": 0.03095643913091808
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.06312087724156912,
+              "next_freq": 0.020807875962863008,
+              "next_full_detect": 0.06032358849623662,
+              "hidden_detect": 0.051622598826112615,
+              "hidden_freq": 0.01339850302701095,
+              "future_minus_hidden_detect_contrast": 0.01149827841545651,
+              "future_minus_hidden_freq_contrast": 0.007409372935852053
+            },
+            "Akkeshi": {
+              "next_detect": 0.12534088578149674,
+              "next_freq": 0.03348076882905656,
+              "next_full_detect": 0.1102077737574037,
+              "hidden_detect": 0.10236767160373211,
+              "hidden_freq": 0.017445504230391328,
+              "future_minus_hidden_detect_contrast": 0.02297321417776462,
+              "future_minus_hidden_freq_contrast": 0.01603526459866523
+            },
+            "Futtsu": {
+              "next_detect": 0.3086228122430428,
+              "next_freq": 0.07355490318356579,
+              "next_full_detect": 0.3470093878299102,
+              "hidden_detect": 0.18005491437972196,
+              "hidden_freq": 0.037475734568629224,
+              "future_minus_hidden_detect_contrast": 0.12856789786332085,
+              "future_minus_hidden_freq_contrast": 0.036079168614936555
+            },
+            "Ibusuki": {
+              "next_detect": 0.06204768946396593,
+              "next_freq": 0.02979756943976194,
+              "next_full_detect": 0.062217082698384885,
+              "hidden_detect": 0.169482915953052,
+              "hidden_freq": 0.027724884135953153,
+              "future_minus_hidden_detect_contrast": -0.1074352264890861,
+              "future_minus_hidden_freq_contrast": 0.0020726853038087883
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.24983633895155452,
+              "next_freq": 0.06260553905994541,
+              "next_full_detect": 0.2848433318725724,
+              "hidden_detect": 0.170118884502124,
+              "hidden_freq": 0.029364735447105265,
+              "future_minus_hidden_detect_contrast": 0.0797174544494305,
+              "future_minus_hidden_freq_contrast": 0.03324080361284016
+            },
+            "Otsuchi": {
+              "next_detect": 0.22047403585322964,
+              "next_freq": 0.0819696628452497,
+              "next_full_detect": 0.2159223869425417,
+              "hidden_detect": 0.12184910544068692,
+              "hidden_freq": 0.019353241921916096,
+              "future_minus_hidden_detect_contrast": 0.09862493041254272,
+              "future_minus_hidden_freq_contrast": 0.06261642092333362
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 4791,
+          "risk_mass": {
+            "False": 4560.172149122808,
+            "True": 82.27425180598557
+          },
+          "matched_mass": {
+            "False": 485.9211171310629,
+            "True": 79.9341460268318
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 27,
+            "weight": 121.85017149560849,
+            "rows": 697,
+            "contrast": {
+              "next_detect": 0.1357782702448757,
+              "next_freq": 0.04605092386399785,
+              "next_full_detect": 0.18071123427847993,
+              "hidden_detect": 0.059354998021794725,
+              "hidden_freq": 0.015051144552565607,
+              "future_minus_hidden_detect_contrast": 0.07642327222308097,
+              "future_minus_hidden_freq_contrast": 0.03099977931143225
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.044554098310053684,
+                "next_freq": 0.013364390179779417,
+                "next_full_detect": 0.11169447262517183,
+                "hidden_detect": 0.02635884855704616,
+                "hidden_freq": 0.005776405383876355
+              },
+              "True": {
+                "next_detect": 0.18033236855492937,
+                "next_freq": 0.05941531404377726,
+                "next_full_detect": 0.2924057069036518,
+                "hidden_detect": 0.08571384657884089,
+                "hidden_freq": 0.020827549936441963
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.09811346021663529,
+            "next_freq": 0.034040815680571844,
+            "next_full_detect": 0.12680820196654088,
+            "hidden_detect": 0.051691774896923365,
+            "hidden_freq": 0.013448798299671308,
+            "future_minus_hidden_detect_contrast": 0.04642168531971194,
+            "future_minus_hidden_freq_contrast": 0.020592017380900534
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.03384488256807528,
+              "next_freq": 0.00894014095600812,
+              "next_full_detect": 0.09144173574666971,
+              "hidden_detect": 0.024761974838600927,
+              "hidden_freq": 0.005366383916154699
+            },
+            "True": {
+              "next_detect": 0.13195834278471055,
+              "next_freq": 0.04298095663657997,
+              "next_full_detect": 0.21824993771321058,
+              "hidden_detect": 0.07645374973552428,
+              "hidden_freq": 0.018815182215826006
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.012052424899248293,
+              "next_freq": 0.004546041425613164,
+              "next_full_detect": 0.010296812382990767,
+              "hidden_detect": 0.00547988061954681,
+              "hidden_freq": 0.0046123363112234505,
+              "future_minus_hidden_detect_contrast": 0.006572544279701481,
+              "future_minus_hidden_freq_contrast": -0.00006629488561028651
+            },
+            "Akkeshi": {
+              "next_detect": 0.08838940651150005,
+              "next_freq": 0.028477826910671578,
+              "next_full_detect": 0.07609884627407956,
+              "hidden_detect": 0.04544767920175901,
+              "hidden_freq": 0.01108295454948949,
+              "future_minus_hidden_detect_contrast": 0.042941727309741044,
+              "future_minus_hidden_freq_contrast": 0.017394872361182086
+            },
+            "Futtsu": {
+              "next_detect": 0.15929606471197852,
+              "next_freq": 0.046199450977538616,
+              "next_full_detect": 0.2494598327841876,
+              "hidden_detect": 0.06485681314006449,
+              "hidden_freq": 0.01725065534845092,
+              "future_minus_hidden_detect_contrast": 0.09443925157191406,
+              "future_minus_hidden_freq_contrast": 0.02894879562908769
+            },
+            "Ibusuki": {
+              "next_detect": 0.012118139971524413,
+              "next_freq": 0.00567619818361658,
+              "next_full_detect": 0.012483889338488745,
+              "hidden_detect": 0.07058717741210323,
+              "hidden_freq": 0.016731109312711687,
+              "future_minus_hidden_detect_contrast": -0.058469037440578804,
+              "future_minus_hidden_freq_contrast": -0.011054911129095107
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.16679823022710047,
+              "next_freq": 0.05241048142302685,
+              "next_full_detect": 0.23542267435253647,
+              "hidden_detect": 0.06980381866957869,
+              "hidden_freq": 0.01736440288948029,
+              "future_minus_hidden_detect_contrast": 0.09699441155752181,
+              "future_minus_hidden_freq_contrast": 0.03504607853354657
+            },
+            "Otsuchi": {
+              "next_detect": 0.15002649497846002,
+              "next_freq": 0.06693489516296429,
+              "next_full_detect": 0.17708715666696223,
+              "hidden_detect": 0.05397528033848796,
+              "hidden_freq": 0.013651331386672013,
+              "future_minus_hidden_detect_contrast": 0.09605121463997204,
+              "future_minus_hidden_freq_contrast": 0.05328356377629227
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 4626,
+          "risk_mass": {
+            "False": 4552,
+            "True": 74
+          },
+          "matched_mass": {
+            "False": 478,
+            "True": 71
+          },
+          "matched_stations": 68,
+          "pooled_overlap_weighted": {
+            "strata": 26,
+            "weight": 112.60226488238453,
+            "rows": 549,
+            "contrast": {
+              "next_detect": 0.13690549676834557,
+              "next_freq": 0.03798266887511485,
+              "next_full_detect": 0.1420728667785147
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.06887376574241202,
+                "next_freq": 0.012734780097842985,
+                "next_full_detect": 0.10669405911489821
+              },
+              "True": {
+                "next_detect": 0.20577926251075757,
+                "next_freq": 0.05071744897295784,
+                "next_full_detect": 0.24876692589341287
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.0913786920048712,
+            "next_freq": 0.025999860561225625,
+            "next_full_detect": 0.09303056113883072
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.05456157911790788,
+              "next_freq": 0.008469465729369657,
+              "next_full_detect": 0.0871651315793367
+            },
+            "True": {
+              "next_detect": 0.14594027112277905,
+              "next_freq": 0.034469326290595285,
+              "next_full_detect": 0.1801956927181674
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0.08924388495502794,
+              "next_freq": 0.027347310847766638,
+              "next_full_detect": 0.05811303555150411
+            },
+            "Futtsu": {
+              "next_detect": 0.14121471415757333,
+              "next_freq": 0.027250150476073123,
+              "next_full_detect": 0.16846685023957686
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.1904024026089457,
+              "next_freq": 0.047884710371496365,
+              "next_full_detect": 0.20599768197309437
+            },
+            "Otsuchi": {
+              "next_detect": 0.12741115030768024,
+              "next_freq": 0.053516991672017636,
+              "next_full_detect": 0.125605799068809
+            }
+          }
+        }
+      }
+    },
+    "exact": {
+      "locality": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 614,
+          "risk_mass": {
+            "False": 382.0608230134157,
+            "True": 73.68156604747162
+          },
+          "matched_mass": {
+            "False": 269.0097394220846,
+            "True": 71.93156604747162
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 27,
+            "weight": 91.07080582605458,
+            "rows": 496,
+            "contrast": {
+              "next_detect": 0.33025118844429446,
+              "next_freq": 0.09981112906651736,
+              "next_full_detect": 0.3411802418908832,
+              "hidden_detect": 0.2873902022781279,
+              "hidden_freq": 0.06124314970507277,
+              "future_minus_hidden_detect_contrast": 0.04286098616616654,
+              "future_minus_hidden_freq_contrast": 0.03856797936144458
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.10408675275257746,
+                "next_freq": 0.018719856369452743,
+                "next_full_detect": 0.12140905855767177,
+                "hidden_detect": 0.11762574766553172,
+                "hidden_freq": 0.01455544216837926
+              },
+              "True": {
+                "next_detect": 0.43433794119687197,
+                "next_freq": 0.11853098543597011,
+                "next_full_detect": 0.46258930044855495,
+                "hidden_detect": 0.4050159499436596,
+                "hidden_freq": 0.07579859187345205
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.27713749876800725,
+            "next_freq": 0.0908490863762061,
+            "next_full_detect": 0.279828275255168,
+            "hidden_detect": 0.2573653744164135,
+            "hidden_freq": 0.05555478541637945,
+            "future_minus_hidden_detect_contrast": 0.019772124351593735,
+            "future_minus_hidden_freq_contrast": 0.03529430095982665
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.09821028289990984,
+              "next_freq": 0.014074231613742931,
+              "next_full_detect": 0.1161590805760158,
+              "hidden_detect": 0.12129181229053064,
+              "hidden_freq": 0.0164939425809551
+            },
+            "True": {
+              "next_detect": 0.3753477816679171,
+              "next_freq": 0.10492331798994903,
+              "next_full_detect": 0.3959873558311839,
+              "hidden_detect": 0.37865718670694415,
+              "hidden_freq": 0.07204872799733456
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.1489357759625262,
+              "next_freq": 0.042794340079204594,
+              "next_full_detect": 0.15010070560189512,
+              "hidden_detect": 0.18025320184303797,
+              "hidden_freq": 0.033554242319100924,
+              "future_minus_hidden_detect_contrast": -0.03131742588051177,
+              "future_minus_hidden_freq_contrast": 0.00924009776010366
+            },
+            "Akkeshi": {
+              "next_detect": 0.23663402096901534,
+              "next_freq": 0.08738725956732654,
+              "next_full_detect": 0.20896693792443474,
+              "hidden_detect": 0.17605061247546447,
+              "hidden_freq": 0.03951789088597108,
+              "future_minus_hidden_detect_contrast": 0.06058340849355082,
+              "future_minus_hidden_freq_contrast": 0.04786936868135544
+            },
+            "Futtsu": {
+              "next_detect": 0.5002131329055296,
+              "next_freq": 0.12759994839828456,
+              "next_full_detect": 0.5206187584648967,
+              "hidden_detect": 0.2748054428216085,
+              "hidden_freq": 0.07225084585133047,
+              "future_minus_hidden_detect_contrast": 0.22540769008392114,
+              "future_minus_hidden_freq_contrast": 0.055349102546954104
+            },
+            "Ibusuki": {
+              "next_detect": 0.19614406582629798,
+              "next_freq": 0.09324900788564279,
+              "next_full_detect": 0.19944831263651178,
+              "hidden_detect": 0.36406238784236916,
+              "hidden_freq": 0.07898973533362728,
+              "future_minus_hidden_detect_contrast": -0.16791832201607118,
+              "future_minus_hidden_freq_contrast": 0.014259272552015506
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.4132187230381532,
+              "next_freq": 0.10908171618939128,
+              "next_full_detect": 0.44569938446988455,
+              "hidden_detect": 0.3895300470160753,
+              "hidden_freq": 0.07742245713555264,
+              "future_minus_hidden_detect_contrast": 0.023688676022077935,
+              "future_minus_hidden_freq_contrast": 0.03165925905383861
+            },
+            "Otsuchi": {
+              "next_detect": 0.16767927390652088,
+              "next_freq": 0.08498224613738692,
+              "next_full_detect": 0.15413555243338536,
+              "hidden_detect": 0.15949055449992539,
+              "hidden_freq": 0.03159354097269432,
+              "future_minus_hidden_detect_contrast": 0.008188719406595473,
+              "future_minus_hidden_freq_contrast": 0.0533887051646926
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 569,
+          "risk_mass": {
+            "False": 372.7593474636819,
+            "True": 53.30469917079826
+          },
+          "matched_mass": {
+            "False": 259.75899023577045,
+            "True": 52.752067591850874
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 27,
+            "weight": 70.61014554207131,
+            "rows": 451,
+            "contrast": {
+              "next_detect": 0.2149623040910244,
+              "next_freq": 0.05590346713077274,
+              "next_full_detect": 0.246951819932607,
+              "hidden_detect": 0.1408957570881975,
+              "hidden_freq": 0.028063123245695657,
+              "future_minus_hidden_detect_contrast": 0.07406654700282685,
+              "future_minus_hidden_freq_contrast": 0.027840343885077085
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.06682361301727638,
+                "next_freq": 0.014292657880885594,
+                "next_full_detect": 0.1044956629724783,
+                "hidden_detect": 0.07173824817699093,
+                "hidden_freq": 0.009344172428703583
+              },
+              "True": {
+                "next_detect": 0.2817859171083008,
+                "next_freq": 0.07019612501165833,
+                "next_full_detect": 0.3514474829050853,
+                "hidden_detect": 0.21263400526518844,
+                "hidden_freq": 0.037407295674399245
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.177751872972715,
+            "next_freq": 0.04967572875820738,
+            "next_full_detect": 0.18947107488943607,
+            "hidden_detect": 0.11996303358076665,
+            "hidden_freq": 0.024162763366071344,
+            "future_minus_hidden_detect_contrast": 0.05778883939194834,
+            "future_minus_hidden_freq_contrast": 0.02551296539213603
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.06073016672126908,
+              "next_freq": 0.009918894580680184,
+              "next_full_detect": 0.10222549254786993,
+              "hidden_detect": 0.07461013817303257,
+              "hidden_freq": 0.009991919623614677
+            },
+            "True": {
+              "next_detect": 0.23848203969398407,
+              "next_freq": 0.05959462333888756,
+              "next_full_detect": 0.291696567437306,
+              "hidden_detect": 0.1945731717537992,
+              "hidden_freq": 0.03415468298968602
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.07791345508520518,
+              "next_freq": 0.02349923254168639,
+              "next_full_detect": 0.07836233387986284,
+              "hidden_detect": 0.06913872479768791,
+              "hidden_freq": 0.015644820331658767,
+              "future_minus_hidden_detect_contrast": 0.008774730287517272,
+              "future_minus_hidden_freq_contrast": 0.007854412210027618
+            },
+            "Akkeshi": {
+              "next_detect": 0.1459775509283813,
+              "next_freq": 0.04482389979203131,
+              "next_full_detect": 0.07095503945438197,
+              "hidden_detect": 0.07957487353962635,
+              "hidden_freq": 0.017717528318994515,
+              "future_minus_hidden_detect_contrast": 0.06640267738875497,
+              "future_minus_hidden_freq_contrast": 0.0271063714730368
+            },
+            "Futtsu": {
+              "next_detect": 0.4067547894450151,
+              "next_freq": 0.0946710900810075,
+              "next_full_detect": 0.4797126625548793,
+              "hidden_detect": 0.10003950807747879,
+              "hidden_freq": 0.023980825579373373,
+              "future_minus_hidden_detect_contrast": 0.3067152813675363,
+              "future_minus_hidden_freq_contrast": 0.07069026450163413
+            },
+            "Ibusuki": {
+              "next_detect": 0.06204768946396593,
+              "next_freq": 0.02979756943976194,
+              "next_full_detect": 0.062217082698384885,
+              "hidden_detect": 0.169482915953052,
+              "hidden_freq": 0.027724884135953153,
+              "future_minus_hidden_detect_contrast": -0.1074352264890861,
+              "future_minus_hidden_freq_contrast": 0.0020726853038087883
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.2526767430856738,
+              "next_freq": 0.05702288751116078,
+              "next_full_detect": 0.32428106880355223,
+              "hidden_detect": 0.21209885295732836,
+              "hidden_freq": 0.03950152813682387,
+              "future_minus_hidden_detect_contrast": 0.04057789012834544,
+              "future_minus_hidden_freq_contrast": 0.017521359374336912
+            },
+            "Otsuchi": {
+              "next_detect": 0.12114100982804876,
+              "next_freq": 0.04823969318359634,
+              "next_full_detect": 0.12129826194555528,
+              "hidden_detect": 0.08944332615942656,
+              "hidden_freq": 0.0204069936936244,
+              "future_minus_hidden_detect_contrast": 0.0316976836686222,
+              "future_minus_hidden_freq_contrast": 0.027832699489971933
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 501,
+          "risk_mass": {
+            "False": 366.190918472652,
+            "True": 44.710397316821485
+          },
+          "matched_mass": {
+            "False": 243.1909184726522,
+            "True": 42.63022445820433
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 24,
+            "weight": 61.100616697626435,
+            "rows": 365,
+            "contrast": {
+              "next_detect": 0.1086060940298827,
+              "next_freq": 0.032014482446170854,
+              "next_full_detect": 0.17221988293000481,
+              "hidden_detect": 0.0487548439432027,
+              "hidden_freq": 0.014439554331705358,
+              "future_minus_hidden_detect_contrast": 0.05985125008667998,
+              "future_minus_hidden_freq_contrast": 0.01757492811446549
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.03821030246357131,
+                "next_freq": 0.013250792432050034,
+                "next_full_detect": 0.10094077254047507,
+                "hidden_detect": 0.03498434580014714,
+                "hidden_freq": 0.007572502212235299
+              },
+              "True": {
+                "next_detect": 0.14681639649345402,
+                "next_freq": 0.04526527487822087,
+                "next_full_detect": 0.27316065547047985,
+                "hidden_detect": 0.08373918974334985,
+                "hidden_freq": 0.02201205654394066
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.08557639561220125,
+            "next_freq": 0.02639180209127757,
+            "next_full_detect": 0.11560080012968658,
+            "hidden_detect": 0.039263874367862,
+            "hidden_freq": 0.011969662083433133,
+            "future_minus_hidden_detect_contrast": 0.04631252124433926,
+            "future_minus_hidden_freq_contrast": 0.014422140007844439
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.033680391805913396,
+              "next_freq": 0.009413827860504854,
+              "next_full_detect": 0.10497408051149969,
+              "hidden_detect": 0.037031789322409935,
+              "hidden_freq": 0.008118408962626538
+            },
+            "True": {
+              "next_detect": 0.11925678741811464,
+              "next_freq": 0.03580562995178242,
+              "next_full_detect": 0.22057488064118627,
+              "hidden_detect": 0.07629566369027192,
+              "hidden_freq": 0.02008807104605967
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.016280066174323357,
+              "next_freq": 0.005608194622279128,
+              "next_full_detect": 0.018693982074263763,
+              "hidden_detect": 0.013572343149807937,
+              "hidden_freq": 0.00645326504481434,
+              "future_minus_hidden_detect_contrast": 0.002707723024515419,
+              "future_minus_hidden_freq_contrast": -0.0008450704225352125
+            },
+            "Akkeshi": {
+              "next_detect": 0.05785927442342353,
+              "next_freq": 0.02225671152892363,
+              "next_full_detect": -0.08059974828164183,
+              "hidden_detect": 0.01109354755703657,
+              "hidden_freq": 0.007188635104263358,
+              "future_minus_hidden_detect_contrast": 0.04676572686638695,
+              "future_minus_hidden_freq_contrast": 0.015068076424660268
+            },
+            "Futtsu": {
+              "next_detect": 0.2526366542871664,
+              "next_freq": 0.07224161716113164,
+              "next_full_detect": 0.43892253980714313,
+              "hidden_detect": 0.02768810244773393,
+              "hidden_freq": 0.008251695788612599,
+              "future_minus_hidden_detect_contrast": 0.2249485518394325,
+              "future_minus_hidden_freq_contrast": 0.06398992137251905
+            },
+            "Ibusuki": {
+              "next_detect": 0.012118139971524413,
+              "next_freq": 0.00567619818361658,
+              "next_full_detect": 0.012483889338488745,
+              "hidden_detect": 0.07058717741210323,
+              "hidden_freq": 0.016731109312711687,
+              "future_minus_hidden_detect_contrast": -0.058469037440578804,
+              "future_minus_hidden_freq_contrast": -0.011054911129095107
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.12786377206737107,
+              "next_freq": 0.03459518886386361,
+              "next_full_detect": 0.23456308964307454,
+              "hidden_detect": 0.08024803141273741,
+              "hidden_freq": 0.022856585752136376,
+              "future_minus_hidden_detect_contrast": 0.047615740654633656,
+              "future_minus_hidden_freq_contrast": 0.011738603111727228
+            },
+            "Otsuchi": {
+              "next_detect": 0.046700466749398754,
+              "next_freq": 0.017972902187850828,
+              "next_full_detect": 0.06954104819679102,
+              "hidden_detect": 0.032394044227752904,
+              "hidden_freq": 0.01033668149806042,
+              "future_minus_hidden_detect_contrast": 0.014306422521645835,
+              "future_minus_hidden_freq_contrast": 0.007636220689790403
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": true,
+          "risk_rows": 401,
+          "risk_mass": {
+            "False": 361,
+            "True": 40
+          },
+          "matched_mass": {
+            "False": 194,
+            "True": 39
+          },
+          "matched_stations": 67,
+          "pooled_overlap_weighted": {
+            "strata": 19,
+            "weight": 55.92975571317727,
+            "rows": 233,
+            "contrast": {
+              "next_detect": 0.09657956555467596,
+              "next_freq": 0.01914932757492113,
+              "next_full_detect": 0.11673849930266257
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.0626008533968593,
+                "next_freq": 0.013485328389854738,
+                "next_full_detect": 0.10234070887087164
+              },
+              "True": {
+                "next_detect": 0.15918041895153526,
+                "next_freq": 0.032634655964775855,
+                "next_full_detect": 0.21907920817353424
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.06441467031899588,
+            "next_freq": 0.01430512274165148,
+            "next_full_detect": 0.06447468092599756
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.06258848216530767,
+              "next_freq": 0.009766664564419634,
+              "next_full_detect": 0.11112890526009118
+            },
+            "True": {
+              "next_detect": 0.12700315248430352,
+              "next_freq": 0.024071787306071114,
+              "next_full_detect": 0.17560358618608876
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": -0.03338863896823633,
+              "next_freq": 0.01022099447513812,
+              "next_full_detect": -0.1823204419889503
+            },
+            "Futtsu": {
+              "next_detect": 0.30559078137252565,
+              "next_freq": 0.05378341640235614,
+              "next_full_detect": 0.3987313094698685
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.130779910935879,
+              "next_freq": 0.024989540964555492,
+              "next_full_detect": 0.16978500871586286
+            },
+            "Otsuchi": {
+              "next_detect": -0.01649403142619307,
+              "next_freq": -0.003163215392140877,
+              "next_full_detect": 0.0006522093592043022
+            }
+          }
+        }
+      },
+      "station": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 614,
+          "risk_mass": {
+            "False": 382.0608230134157,
+            "True": 73.68156604747162
+          },
+          "matched_mass": {
+            "False": 39.170536635706924,
+            "True": 33.08397832817337
+          },
+          "matched_stations": 25,
+          "pooled_overlap_weighted": {
+            "strata": 33,
+            "weight": 29.13745345317994,
+            "rows": 104,
+            "contrast": {
+              "next_detect": -0.10017402642440189,
+              "next_freq": -0.014426554482343366,
+              "next_full_detect": -0.11554304751432369,
+              "hidden_detect": -0.27068615484347447,
+              "hidden_freq": -0.0280777283155687,
+              "future_minus_hidden_detect_contrast": 0.17051212841907265,
+              "future_minus_hidden_freq_contrast": 0.01365117383322533
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.3489166533569348,
+                "next_freq": 0.07921728859219195,
+                "next_full_detect": 0.3924693535222373,
+                "hidden_detect": 0.44555326266483086,
+                "hidden_freq": 0.05770011774810221
+              },
+              "True": {
+                "next_detect": 0.2487426269325329,
+                "next_freq": 0.06479073410984858,
+                "next_full_detect": 0.27692630600791346,
+                "hidden_detect": 0.17486710782135625,
+                "hidden_freq": 0.029622389432533515
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.11957665314871595,
+            "next_freq": -0.002630230146234159,
+            "next_full_detect": -0.14652705307408098,
+            "hidden_detect": -0.34566130606618034,
+            "hidden_freq": -0.03375896354476569,
+            "future_minus_hidden_detect_contrast": 0.22608465291746438,
+            "future_minus_hidden_freq_contrast": 0.031128733398531533
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.3039328863752632,
+              "next_freq": 0.052444093673345495,
+              "next_full_detect": 0.3454833750911234,
+              "hidden_detect": 0.5112937148695645,
+              "hidden_freq": 0.06696847780504177
+            },
+            "True": {
+              "next_detect": 0.18435623322654723,
+              "next_freq": 0.04981386352711134,
+              "next_full_detect": 0.1989563220170424,
+              "hidden_detect": 0.16563240880338428,
+              "hidden_freq": 0.03320951426027609
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": -0.0012135651433905555,
+              "next_freq": 0.020273580622340477,
+              "next_full_detect": 0,
+              "hidden_detect": -0.9071979895889427,
+              "hidden_freq": -0.0724663083686176,
+              "future_minus_hidden_detect_contrast": 0.9059844244455522,
+              "future_minus_hidden_freq_contrast": 0.09273988899095807
+            },
+            "Akkeshi": {
+              "next_detect": -0.43525227330789884,
+              "next_freq": -0.02117767358335338,
+              "next_full_detect": -0.5393535463181027,
+              "hidden_detect": -0.35374020947795953,
+              "hidden_freq": -0.08388231975883575,
+              "future_minus_hidden_detect_contrast": -0.08151206382993928,
+              "future_minus_hidden_freq_contrast": 0.06270464617548237
+            },
+            "Futtsu": {
+              "next_detect": -0.05789091707552578,
+              "next_freq": -0.021254952566036905,
+              "next_full_detect": -0.039516655289911835,
+              "hidden_detect": -0.4275607286397363,
+              "hidden_freq": -0.044258500469192615,
+              "future_minus_hidden_detect_contrast": 0.3696698115642105,
+              "future_minus_hidden_freq_contrast": 0.02300354790315571
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0.10797222453814258,
+              "hidden_freq": 0.03796956212827086,
+              "future_minus_hidden_detect_contrast": -0.10797222453814258,
+              "future_minus_hidden_freq_contrast": -0.03796956212827086
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.070925304926279,
+              "next_freq": -0.028449921557251685,
+              "next_full_detect": -0.0796024616640575,
+              "hidden_detect": -0.16240665046996497,
+              "hidden_freq": -0.017847249282977626,
+              "future_minus_hidden_detect_contrast": 0.09148134554368598,
+              "future_minus_hidden_freq_contrast": -0.01060267227427402
+            },
+            "Otsuchi": {
+              "next_detect": -0.15217785843920148,
+              "next_freq": 0.03482758620689654,
+              "next_full_detect": -0.2206896551724138,
+              "hidden_detect": -0.33103448275862074,
+              "hidden_freq": -0.022068965517241385,
+              "future_minus_hidden_detect_contrast": 0.17885662431941923,
+              "future_minus_hidden_freq_contrast": 0.056896551724137934
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 569,
+          "risk_mass": {
+            "False": 372.7593474636819,
+            "True": 53.30469917079826
+          },
+          "matched_mass": {
+            "False": 32.72570850202429,
+            "True": 28.94745502175843
+          },
+          "matched_stations": 25,
+          "pooled_overlap_weighted": {
+            "strata": 33,
+            "weight": 23.20899177129413,
+            "rows": 104,
+            "contrast": {
+              "next_detect": -0.11705920827659957,
+              "next_freq": -0.042285313226806585,
+              "next_full_detect": -0.16122840198727678,
+              "hidden_detect": -0.2354992524552317,
+              "hidden_freq": -0.03139170913230494,
+              "future_minus_hidden_detect_contrast": 0.1184400441786321,
+              "future_minus_hidden_freq_contrast": -0.010893604094501663
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.2533109093803581,
+                "next_freq": 0.07390496863057185,
+                "next_full_detect": 0.3586978595457435,
+                "hidden_detect": 0.31647833029856054,
+                "hidden_freq": 0.04415977678057634
+              },
+              "True": {
+                "next_detect": 0.13625170110375856,
+                "next_freq": 0.03161965540376525,
+                "next_full_detect": 0.19746945755846676,
+                "hidden_detect": 0.08097907784332883,
+                "hidden_freq": 0.012768067648271389
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.11719154403943972,
+            "next_freq": -0.022137902623959524,
+            "next_full_detect": -0.20010053056007368,
+            "hidden_detect": -0.33859467020912265,
+            "hidden_freq": -0.04250612198416812,
+            "future_minus_hidden_detect_contrast": 0.2214031261696829,
+            "future_minus_hidden_freq_contrast": 0.0203682193602086
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.2077998052803303,
+              "next_freq": 0.04388534423620233,
+              "next_full_detect": 0.32230541085779474,
+              "hidden_detect": 0.4021065069790067,
+              "hidden_freq": 0.05327333369197562
+            },
+            "True": {
+              "next_detect": 0.09060826124089055,
+              "next_freq": 0.021747441612242804,
+              "next_full_detect": 0.12220488029772104,
+              "hidden_detect": 0.06351183676988405,
+              "hidden_freq": 0.010767211707807497
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.000016892998704585567,
+              "next_freq": 0.0002621864979454644,
+              "next_full_detect": 0,
+              "hidden_detect": -0.9989504886398608,
+              "hidden_freq": -0.10019134208935995,
+              "future_minus_hidden_detect_contrast": 0.9989673816385654,
+              "future_minus_hidden_freq_contrast": 0.10045352858730543
+            },
+            "Akkeshi": {
+              "next_detect": -0.36185211909335313,
+              "next_freq": -0.035360772044376494,
+              "next_full_detect": -0.7059758211588283,
+              "hidden_detect": -0.2750545343818677,
+              "hidden_freq": -0.06526053040123937,
+              "future_minus_hidden_detect_contrast": -0.0867975847114854,
+              "future_minus_hidden_freq_contrast": 0.029899758356862885
+            },
+            "Futtsu": {
+              "next_detect": -0.046263531138043316,
+              "next_freq": -0.013337410880315636,
+              "next_full_detect": -0.020435914401823654,
+              "hidden_detect": -0.3566259639753058,
+              "hidden_freq": -0.0459202894469641,
+              "future_minus_hidden_detect_contrast": 0.3103624328372625,
+              "future_minus_hidden_freq_contrast": 0.03258287856664846
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0.009644750147395692,
+              "hidden_freq": 0.004823449749798256,
+              "future_minus_hidden_detect_contrast": -0.009644750147395692,
+              "future_minus_hidden_freq_contrast": -0.004823449749798256
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.16979695730820613,
+              "next_freq": -0.09990866069632083,
+              "next_full_detect": -0.19832937883427282,
+              "hidden_detect": -0.13471971543958003,
+              "hidden_freq": -0.02090181282069184,
+              "future_minus_hidden_detect_contrast": -0.035077241868626055,
+              "future_minus_hidden_freq_contrast": -0.07900684787562899
+            },
+            "Otsuchi": {
+              "next_detect": -0.12525354969574037,
+              "next_freq": 0.015517241379310345,
+              "next_full_detect": -0.27586206896551724,
+              "hidden_detect": -0.27586206896551724,
+              "hidden_freq": -0.027586206896551727,
+              "future_minus_hidden_detect_contrast": 0.15060851926977686,
+              "future_minus_hidden_freq_contrast": 0.04310344827586207
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 501,
+          "risk_mass": {
+            "False": 366.190918472652,
+            "True": 44.710397316821485
+          },
+          "matched_mass": {
+            "False": 28.281927244582047,
+            "True": 27.125064499484004
+          },
+          "matched_stations": 23,
+          "pooled_overlap_weighted": {
+            "strata": 29,
+            "weight": 19.44071727391878,
+            "rows": 87,
+            "contrast": {
+              "next_detect": -0.1189208828322851,
+              "next_freq": -0.06476643961720817,
+              "next_full_detect": -0.23524278757391462,
+              "hidden_detect": -0.14357308355256573,
+              "hidden_freq": -0.033121357270846766,
+              "future_minus_hidden_detect_contrast": 0.024652200720280612,
+              "future_minus_hidden_freq_contrast": -0.03164508234636141
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.16596737654191535,
+                "next_freq": 0.07741313063293272,
+                "next_full_detect": 0.3612147088287426,
+                "hidden_detect": 0.1769118768410102,
+                "hidden_freq": 0.04090166197495102
+              },
+              "True": {
+                "next_detect": 0.04704649370963023,
+                "next_freq": 0.012646691015724552,
+                "next_full_detect": 0.12597192125482803,
+                "hidden_detect": 0.03333879328844447,
+                "hidden_freq": 0.007780304704104257
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.09777479402713744,
+            "next_freq": -0.03730559753567623,
+            "next_full_detect": -0.27562797558569124,
+            "hidden_detect": -0.2612396852082925,
+            "hidden_freq": -0.057022006605319336,
+            "future_minus_hidden_detect_contrast": 0.16346489118115506,
+            "future_minus_hidden_freq_contrast": 0.01971640906964311
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.1307525571432314,
+              "next_freq": 0.04677202909653818,
+              "next_full_detect": 0.3510640758163692,
+              "hidden_detect": 0.28757070440349314,
+              "hidden_freq": 0.06288453651593841
+            },
+            "True": {
+              "next_detect": 0.03297776311609396,
+              "next_freq": 0.009466431560861953,
+              "next_full_detect": 0.07543610023067798,
+              "hidden_detect": 0.026331019195200617,
+              "hidden_freq": 0.005862529910619064
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": -1,
+              "hidden_freq": -0.20000000000000004,
+              "future_minus_hidden_detect_contrast": 1,
+              "future_minus_hidden_freq_contrast": 0.20000000000000004
+            },
+            "Akkeshi": {
+              "next_detect": -0.22761857158808982,
+              "next_freq": -0.04556102395463539,
+              "next_full_detect": -0.9089697661347442,
+              "hidden_detect": -0.09091395433733017,
+              "hidden_freq": -0.036482369954622604,
+              "future_minus_hidden_detect_contrast": -0.13670461725075964,
+              "future_minus_hidden_freq_contrast": -0.009078654000012785
+            },
+            "Futtsu": {
+              "next_detect": -0.03048732609675017,
+              "next_freq": -0.008177895686240477,
+              "next_full_detect": -0.04629234453285006,
+              "hidden_detect": -0.2095404439446374,
+              "hidden_freq": -0.04841884568483645,
+              "future_minus_hidden_detect_contrast": 0.17905311784788722,
+              "future_minus_hidden_freq_contrast": 0.04024094999859598
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0.00003869794320431868,
+              "hidden_freq": 0.00003869794320431868,
+              "future_minus_hidden_detect_contrast": -0.00003869794320431868,
+              "future_minus_hidden_freq_contrast": -0.00003869794320431868
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.23047611168618024,
+              "next_freq": -0.15942050826981072,
+              "next_full_detect": -0.3389551810488004,
+              "hidden_detect": -0.08724713001211538,
+              "hidden_freq": -0.02131446575588599,
+              "future_minus_hidden_detect_contrast": -0.1432289816740648,
+              "future_minus_hidden_freq_contrast": -0.13810604251392475
+            },
+            "Otsuchi": {
+              "next_detect": -0.09806675479180435,
+              "next_freq": -0.010674157303370787,
+              "next_full_detect": -0.3595505617977528,
+              "hidden_detect": -0.1797752808988764,
+              "hidden_freq": -0.035955056179775284,
+              "future_minus_hidden_detect_contrast": 0.08170852610707208,
+              "future_minus_hidden_freq_contrast": 0.025280898876404494
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "station",
+          "pool_only": true,
+          "risk_rows": 401,
+          "risk_mass": {
+            "False": 361,
+            "True": 40
+          },
+          "matched_mass": {
+            "False": 24,
+            "True": 14
+          },
+          "matched_stations": 12,
+          "pooled_overlap_weighted": {
+            "strata": 14,
+            "weight": 16.433333333333334,
+            "rows": 38,
+            "contrast": {
+              "next_detect": -0.2378029251628056,
+              "next_freq": -0.08367139959432049,
+              "next_full_detect": -0.33468559837728196
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.2682288886516494,
+                "next_freq": 0.08671399594320486,
+                "next_full_detect": 0.39553752535496955
+              },
+              "True": {
+                "next_detect": 0.030425963488843813,
+                "next_freq": 0.0030425963488843813,
+                "next_full_detect": 0.060851926977687626
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": -0.2670372560615021,
+            "next_freq": -0.0614494382022472,
+            "next_full_detect": -0.421123595505618
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.2870372560615021,
+              "next_freq": 0.06344943820224719,
+              "next_full_detect": 0.461123595505618
+            },
+            "True": {
+              "next_detect": 0.02,
+              "next_freq": 0.002,
+              "next_full_detect": 0.04
+            }
+          },
+          "n_regions": 5,
+          "region_contrasts": {
+            "Akkeshi": {
+              "next_detect": -0.5,
+              "next_freq": -0.05,
+              "next_full_detect": -1
+            },
+            "Futtsu": {
+              "next_detect": -0.05,
+              "next_freq": -0.005,
+              "next_full_detect": -0.1
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": -0.40360733293908935,
+              "next_freq": -0.20224719101123598,
+              "next_full_detect": -0.5056179775280899
+            },
+            "Otsuchi": {
+              "next_detect": -0.3815789473684211,
+              "next_freq": -0.05,
+              "next_full_detect": -0.5
+            }
+          }
+        }
+      },
+      "year": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 614,
+          "risk_mass": {
+            "False": 382.0608230134157,
+            "True": 73.68156604747162
+          },
+          "matched_mass": {
+            "False": 231.8642930856553,
+            "True": 58.774187306501574
+          },
+          "matched_stations": 70,
+          "pooled_overlap_weighted": {
+            "strata": 58,
+            "weight": 72.68479062104818,
+            "rows": 407,
+            "contrast": {
+              "next_detect": 0.34855896138779263,
+              "next_freq": 0.10267679498112763,
+              "next_full_detect": 0.3632008107664285,
+              "hidden_detect": 0.3131484120603541,
+              "hidden_freq": 0.07016630264986227,
+              "future_minus_hidden_detect_contrast": 0.0354105493274386,
+              "future_minus_hidden_freq_contrast": 0.032510492331265364
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.08872120997001462,
+                "next_freq": 0.015987916499985332,
+                "next_full_detect": 0.1034110979187594,
+                "hidden_detect": 0.11266743772393939,
+                "hidden_freq": 0.01287403217135081
+              },
+              "True": {
+                "next_detect": 0.4372801713578073,
+                "next_freq": 0.11866471148111299,
+                "next_full_detect": 0.4666119086851879,
+                "hidden_detect": 0.4258158497842936,
+                "hidden_freq": 0.08304033482121309
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.2762054374835263,
+            "next_freq": 0.09089919779972346,
+            "next_full_detect": 0.2810672426663654,
+            "hidden_detect": 0.2604112411493689,
+            "hidden_freq": 0.06122335250443333,
+            "future_minus_hidden_detect_contrast": 0.015794196334157316,
+            "future_minus_hidden_freq_contrast": 0.029675845295290132
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.08802450987870299,
+              "next_freq": 0.012626609821426953,
+              "next_full_detect": 0.10444382848615834,
+              "hidden_detect": 0.1273588417815166,
+              "hidden_freq": 0.015485082817692735
+            },
+            "True": {
+              "next_detect": 0.3642299473622292,
+              "next_freq": 0.10352580762115042,
+              "next_full_detect": 0.38551107115252375,
+              "hidden_detect": 0.3877700829308856,
+              "hidden_freq": 0.07670843532212605
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.15902108880361765,
+              "next_freq": 0.04729290322979052,
+              "next_full_detect": 0.1590204414817076,
+              "hidden_detect": 0.1952308910759929,
+              "hidden_freq": 0.03430089378535537,
+              "future_minus_hidden_detect_contrast": -0.036209802272375254,
+              "future_minus_hidden_freq_contrast": 0.012992009444435145
+            },
+            "Akkeshi": {
+              "next_detect": 0.16396416316383156,
+              "next_freq": 0.07587991360005203,
+              "next_full_detect": 0.13825269985313687,
+              "hidden_detect": 0.05686453996057001,
+              "hidden_freq": 0.03241146310786801,
+              "future_minus_hidden_detect_contrast": 0.10709962320326157,
+              "future_minus_hidden_freq_contrast": 0.043468450492184015
+            },
+            "Futtsu": {
+              "next_detect": 0.5488979970606567,
+              "next_freq": 0.14354640091594395,
+              "next_full_detect": 0.5731775959374721,
+              "hidden_detect": 0.30918517591721406,
+              "hidden_freq": 0.08369103049981644,
+              "future_minus_hidden_detect_contrast": 0.2397128211434425,
+              "future_minus_hidden_freq_contrast": 0.059855370416127505
+            },
+            "Ibusuki": {
+              "next_detect": 0.15656483370296398,
+              "next_freq": 0.06965446416969377,
+              "next_full_detect": 0.16275449996645186,
+              "hidden_detect": 0.3532306134696404,
+              "hidden_freq": 0.08611438932729971,
+              "future_minus_hidden_detect_contrast": -0.19666577976667635,
+              "future_minus_hidden_freq_contrast": -0.01645992515760595
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.46681588005733565,
+              "next_freq": 0.11014118670969365,
+              "next_full_detect": 0.5074642257418369,
+              "hidden_detect": 0.4711897756548658,
+              "hidden_freq": 0.09363127921469566,
+              "future_minus_hidden_detect_contrast": -0.004373895597530201,
+              "future_minus_hidden_freq_contrast": 0.016509907494997984
+            },
+            "Otsuchi": {
+              "next_detect": 0.16196866211275213,
+              "next_freq": 0.09888031817316686,
+              "next_full_detect": 0.1457339930175871,
+              "hidden_detect": 0.1767664508179305,
+              "hidden_freq": 0.03719105909156477,
+              "future_minus_hidden_detect_contrast": -0.01479778870517837,
+              "future_minus_hidden_freq_contrast": 0.061689259081602096
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 569,
+          "risk_mass": {
+            "False": 372.7593474636819,
+            "True": 53.30469917079826
+          },
+          "matched_mass": {
+            "False": 204.90057156465826,
+            "True": 44.32377838879387
+          },
+          "matched_stations": 70,
+          "pooled_overlap_weighted": {
+            "strata": 54,
+            "weight": 54.99164429594381,
+            "rows": 351,
+            "contrast": {
+              "next_detect": 0.22778607402018744,
+              "next_freq": 0.05427541585605504,
+              "next_full_detect": 0.27280357319294257,
+              "hidden_detect": 0.1586988153775343,
+              "hidden_freq": 0.030833795621820533,
+              "future_minus_hidden_detect_contrast": 0.06908725864265311,
+              "future_minus_hidden_freq_contrast": 0.02344162023423448
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.05297080827895262,
+                "next_freq": 0.011558404876529031,
+                "next_full_detect": 0.08201832241871661,
+                "hidden_detect": 0.07051023289959336,
+                "hidden_freq": 0.008799160028056818
+              },
+              "True": {
+                "next_detect": 0.28075688229914003,
+                "next_freq": 0.06583382073258406,
+                "next_full_detect": 0.3548218956116592,
+                "hidden_detect": 0.22920904827712768,
+                "hidden_freq": 0.03963295564987734
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.18223124010086036,
+            "next_freq": 0.04836359379747541,
+            "next_full_detect": 0.20314572493482197,
+            "hidden_detect": 0.12670937102515326,
+            "hidden_freq": 0.02483469189954025,
+            "future_minus_hidden_detect_contrast": 0.05552186907570714,
+            "future_minus_hidden_freq_contrast": 0.023528901897935158
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.05017217654743552,
+              "next_freq": 0.008453011645938707,
+              "next_full_detect": 0.0834951174274416,
+              "hidden_detect": 0.08043245979959407,
+              "hidden_freq": 0.010113359343316029
+            },
+            "True": {
+              "next_detect": 0.23240341664829592,
+              "next_freq": 0.05681660544341411,
+              "next_full_detect": 0.28664084236226356,
+              "hidden_detect": 0.20714183082474733,
+              "hidden_freq": 0.03494805124285628
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.08200180820091078,
+              "next_freq": 0.024741100138844587,
+              "next_full_detect": 0.0824471014515985,
+              "hidden_detect": 0.0799611781021411,
+              "hidden_freq": 0.01710290397454192,
+              "future_minus_hidden_detect_contrast": 0.0020406300987696963,
+              "future_minus_hidden_freq_contrast": 0.007638196164302665
+            },
+            "Akkeshi": {
+              "next_detect": 0.09871305961160277,
+              "next_freq": 0.030816945945872542,
+              "next_full_detect": 0.0360839737452406,
+              "hidden_detect": 0.026840893960992002,
+              "hidden_freq": 0.002649185447738826,
+              "future_minus_hidden_detect_contrast": 0.0718721656506108,
+              "future_minus_hidden_freq_contrast": 0.028167760498133708
+            },
+            "Futtsu": {
+              "next_detect": 0.46027353625313633,
+              "next_freq": 0.10666136921708469,
+              "next_full_detect": 0.5482873595021086,
+              "hidden_detect": 0.10905483640463316,
+              "hidden_freq": 0.026941115406134582,
+              "future_minus_hidden_detect_contrast": 0.3512186998485033,
+              "future_minus_hidden_freq_contrast": 0.07972025381095009
+            },
+            "Ibusuki": {
+              "next_detect": 0.04956206002364238,
+              "next_freq": 0.023739826213006503,
+              "next_full_detect": 0.049862446010481946,
+              "hidden_detect": 0.16416834175671574,
+              "hidden_freq": 0.0266092180682307,
+              "future_minus_hidden_detect_contrast": -0.11460628173307337,
+              "future_minus_hidden_freq_contrast": -0.002869391855224192
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.27775595162385075,
+              "next_freq": 0.046154172867323526,
+              "next_full_detect": 0.37971286438691937,
+              "hidden_detect": 0.27668628375464716,
+              "hidden_freq": 0.04847285879100985,
+              "future_minus_hidden_detect_contrast": 0.001069667869203591,
+              "future_minus_hidden_freq_contrast": -0.0023186859236863353
+            },
+            "Otsuchi": {
+              "next_detect": 0.1250810248920192,
+              "next_freq": 0.058068148402720635,
+              "next_full_detect": 0.12248060451258273,
+              "hidden_detect": 0.10354469217179033,
+              "hidden_freq": 0.027232869709585616,
+              "future_minus_hidden_detect_contrast": 0.021536332720228868,
+              "future_minus_hidden_freq_contrast": 0.030835278693135015
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 501,
+          "risk_mass": {
+            "False": 366.190918472652,
+            "True": 44.710397316821485
+          },
+          "matched_mass": {
+            "False": 176.37938596491227,
+            "True": 38.10726264189887
+          },
+          "matched_stations": 70,
+          "pooled_overlap_weighted": {
+            "strata": 44,
+            "weight": 46.83206236171471,
+            "rows": 277,
+            "contrast": {
+              "next_detect": 0.10999902112974039,
+              "next_freq": 0.027754049103189044,
+              "next_full_detect": 0.2086652112506241,
+              "hidden_detect": 0.06575033460498728,
+              "hidden_freq": 0.01781768516160103,
+              "future_minus_hidden_detect_contrast": 0.0442486865247531,
+              "future_minus_hidden_freq_contrast": 0.00993636394158801
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.02728407413858866,
+                "next_freq": 0.010331794392754985,
+                "next_full_detect": 0.06872670244825807,
+                "hidden_detect": 0.0346324458077488,
+                "hidden_freq": 0.007318486427377284
+              },
+              "True": {
+                "next_detect": 0.13728309526832905,
+                "next_freq": 0.03808584349594403,
+                "next_full_detect": 0.27739191369888216,
+                "hidden_detect": 0.10038278041273609,
+                "hidden_freq": 0.02513617158897832
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.09030943191945708,
+            "next_freq": 0.024983627477947176,
+            "next_full_detect": 0.15185796399745188,
+            "hidden_detect": 0.05428263470820336,
+            "hidden_freq": 0.0144842310377892,
+            "future_minus_hidden_detect_contrast": 0.03602679721125373,
+            "future_minus_hidden_freq_contrast": 0.010499396440157979
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.023995437000477068,
+              "next_freq": 0.007357643845098657,
+              "next_full_detect": 0.0709952939473032,
+              "hidden_detect": 0.04092241459799,
+              "hidden_freq": 0.008657529946018434
+            },
+            "True": {
+              "next_detect": 0.11430486891993417,
+              "next_freq": 0.03234127132304584,
+              "next_full_detect": 0.2228532579447551,
+              "hidden_detect": 0.09520504930619338,
+              "hidden_freq": 0.023141760983807633
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.017402076664860693,
+              "next_freq": 0.0059947073754703034,
+              "next_full_detect": 0.01998235791823435,
+              "hidden_detect": 0.019442294190714502,
+              "hidden_freq": 0.00788493042178977,
+              "future_minus_hidden_detect_contrast": -0.0020402175258538097,
+              "future_minus_hidden_freq_contrast": -0.0018902230463194673
+            },
+            "Akkeshi": {
+              "next_detect": 0.052710605187162606,
+              "next_freq": 0.017521248358917094,
+              "next_full_detect": -0.012417109492330044,
+              "hidden_detect": 0.04616129462608818,
+              "hidden_freq": 0.00798254979865251,
+              "future_minus_hidden_detect_contrast": 0.006549310561074426,
+              "future_minus_hidden_freq_contrast": 0.00953869856026458
+            },
+            "Futtsu": {
+              "next_detect": 0.3003578489553481,
+              "next_freq": 0.08475917444281109,
+              "next_full_detect": 0.5432244003510769,
+              "hidden_detect": 0.03310966630145004,
+              "hidden_freq": 0.009500479330084714,
+              "future_minus_hidden_detect_contrast": 0.2672481826538981,
+              "future_minus_hidden_freq_contrast": 0.07525869511272636
+            },
+            "Ibusuki": {
+              "next_detect": 0.010230027789685625,
+              "next_freq": 0.0047917968677214425,
+              "next_full_detect": 0.010538790206764256,
+              "hidden_detect": 0.07254013745218822,
+              "hidden_freq": 0.016725131824859418,
+              "future_minus_hidden_detect_contrast": -0.06231010966250259,
+              "future_minus_hidden_freq_contrast": -0.011933334957137975
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.10980238709137086,
+              "next_freq": 0.015522532567744054,
+              "next_full_detect": 0.27594409678654713,
+              "hidden_detect": 0.1217756246812066,
+              "hidden_freq": 0.031888578262045594,
+              "future_minus_hidden_detect_contrast": -0.011973237589835737,
+              "future_minus_hidden_freq_contrast": -0.016366045694301536
+            },
+            "Otsuchi": {
+              "next_detect": 0.05135364582831461,
+              "next_freq": 0.021312305255019103,
+              "next_full_detect": 0.07387524821441875,
+              "hidden_detect": 0.032666790997572644,
+              "hidden_freq": 0.01292371658930319,
+              "future_minus_hidden_detect_contrast": 0.018686854830741964,
+              "future_minus_hidden_freq_contrast": 0.008388588665715915
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "year",
+          "pool_only": true,
+          "risk_rows": 401,
+          "risk_mass": {
+            "False": 361,
+            "True": 40
+          },
+          "matched_mass": {
+            "False": 96,
+            "True": 31
+          },
+          "matched_stations": 62,
+          "pooled_overlap_weighted": {
+            "strata": 23,
+            "weight": 41.38968253968254,
+            "rows": 127,
+            "contrast": {
+              "next_detect": 0.1121477861411371,
+              "next_freq": 0.01167762842515005,
+              "next_full_detect": 0.16684243830415524
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.03400562299058586,
+                "next_freq": 0.00990585031926521,
+                "next_full_detect": 0.04952925159632605
+              },
+              "True": {
+                "next_detect": 0.14615340913172295,
+                "next_freq": 0.021583478744415262,
+                "next_full_detect": 0.2163716899004813
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.08651361965739827,
+            "next_freq": 0.010616809534702095,
+            "next_full_detect": 0.1276735793859927
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.026304947299397637,
+              "next_freq": 0.0060767485449343996,
+              "next_full_detect": 0.040889809608365406
+            },
+            "True": {
+              "next_detect": 0.11281856695679589,
+              "next_freq": 0.016693558079636493,
+              "next_full_detect": 0.16856338899435808
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Futtsu": {
+              "next_detect": 0.40708694417780905,
+              "next_freq": 0.06615720524017468,
+              "next_full_detect": 0.5633187772925764
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.11730621751356266,
+              "next_freq": -0.0006214856466410159,
+              "next_full_detect": 0.18437407517016868
+            },
+            "Otsuchi": {
+              "next_detect": -0.005311443746982129,
+              "next_freq": -0.0018348623853211015,
+              "next_full_detect": 0.018348623853211024
+            }
+          }
+        }
+      },
+      "both_pool": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 614,
+          "risk_mass": {
+            "False": 382.0608230134157,
+            "True": 73.68156604747162
+          },
+          "matched_mass": {
+            "False": 260.5097394220846,
+            "True": 68.14318885448915
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 28,
+            "weight": 84.88343401144247,
+            "rows": 480,
+            "contrast": {
+              "next_detect": 0.3123047039259006,
+              "next_freq": 0.10060095924977668,
+              "next_full_detect": 0.31883187656321005,
+              "hidden_detect": 0.2979658150063639,
+              "hidden_freq": 0.06323188765005855,
+              "future_minus_hidden_detect_contrast": 0.014338888919536727,
+              "future_minus_hidden_freq_contrast": 0.03736907159971809
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.10905775506582889,
+                "next_freq": 0.01986315563354501,
+                "next_full_detect": 0.1265210168577075,
+                "hidden_detect": 0.10833377605087416,
+                "hidden_freq": 0.013878344871333161
+              },
+              "True": {
+                "next_detect": 0.42136245899172947,
+                "next_freq": 0.12046411488332166,
+                "next_full_detect": 0.44535289342091755,
+                "hidden_detect": 0.40629959105723806,
+                "hidden_freq": 0.07711023252139174
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.23772456855233196,
+            "next_freq": 0.08626431986994337,
+            "next_full_detect": 0.23545134289914185,
+            "hidden_detect": 0.24898186312011114,
+            "hidden_freq": 0.05473803072131963,
+            "future_minus_hidden_detect_contrast": -0.011257294567779167,
+            "future_minus_hidden_freq_contrast": 0.03152628914862373
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.10566738647102347,
+              "next_freq": 0.014913592359543126,
+              "next_full_detect": 0.12444212659402092,
+              "hidden_detect": 0.11223702719231558,
+              "hidden_freq": 0.015914966255377257
+            },
+            "True": {
+              "next_detect": 0.34339195502335546,
+              "next_freq": 0.10117791222948648,
+              "next_full_detect": 0.3598934694931628,
+              "hidden_detect": 0.3612188903124267,
+              "hidden_freq": 0.0706529969766969
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": -0.004561549181622561,
+              "next_freq": -0.0036160507664282225,
+              "next_full_detect": -0.003173566950201793,
+              "hidden_detect": 0.05438557697948872,
+              "hidden_freq": 0.017417334505495125,
+              "future_minus_hidden_detect_contrast": -0.058947126161111287,
+              "future_minus_hidden_freq_contrast": -0.021033385271923347
+            },
+            "Akkeshi": {
+              "next_detect": 0.23663402096901534,
+              "next_freq": 0.08738725956732654,
+              "next_full_detect": 0.20896693792443474,
+              "hidden_detect": 0.17605061247546447,
+              "hidden_freq": 0.03951789088597108,
+              "future_minus_hidden_detect_contrast": 0.06058340849355082,
+              "future_minus_hidden_freq_contrast": 0.04786936868135544
+            },
+            "Futtsu": {
+              "next_detect": 0.4856923990912917,
+              "next_freq": 0.14014529674540616,
+              "next_full_detect": 0.47714192869543287,
+              "hidden_detect": 0.31487986504708454,
+              "hidden_freq": 0.07820713026263876,
+              "future_minus_hidden_detect_contrast": 0.17081253404420715,
+              "future_minus_hidden_freq_contrast": 0.0619381664827674
+            },
+            "Ibusuki": {
+              "next_detect": 0.19614406582629798,
+              "next_freq": 0.09324900788564279,
+              "next_full_detect": 0.19944831263651178,
+              "hidden_detect": 0.36406238784236916,
+              "hidden_freq": 0.07898973533362728,
+              "future_minus_hidden_detect_contrast": -0.16791832201607118,
+              "future_minus_hidden_freq_contrast": 0.014259272552015506
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.413123810133802,
+              "next_freq": 0.10907543798410894,
+              "next_full_detect": 0.44560721125067126,
+              "hidden_detect": 0.38942472747429435,
+              "hidden_freq": 0.07730273186312743,
+              "future_minus_hidden_detect_contrast": 0.023699082659507688,
+              "future_minus_hidden_freq_contrast": 0.03177270612098151
+            },
+            "Otsuchi": {
+              "next_detect": 0.09931466447520738,
+              "next_freq": 0.09134496780360402,
+              "next_full_detect": 0.08471723383800238,
+              "hidden_detect": 0.19508800890196556,
+              "hidden_freq": 0.03699336147705812,
+              "future_minus_hidden_detect_contrast": -0.09577334442675821,
+              "future_minus_hidden_freq_contrast": 0.05435160632654588
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 569,
+          "risk_mass": {
+            "False": 372.7593474636819,
+            "True": 53.30469917079826
+          },
+          "matched_mass": {
+            "False": 251.75899023577045,
+            "True": 49.908414341076885
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 28,
+            "weight": 65.7137562879649,
+            "rows": 436,
+            "contrast": {
+              "next_detect": 0.2004867851835798,
+              "next_freq": 0.055264793593444626,
+              "next_full_detect": 0.21905190222527307,
+              "hidden_detect": 0.1478061028689942,
+              "hidden_freq": 0.028911571514222804,
+              "future_minus_hidden_detect_contrast": 0.05268068231458565,
+              "future_minus_hidden_freq_contrast": 0.026353222079221816
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.07226340910038705,
+                "next_freq": 0.01541814110954355,
+                "next_full_detect": 0.1121193859192834,
+                "hidden_detect": 0.06262613211147544,
+                "hidden_freq": 0.008325314755250505
+              },
+              "True": {
+                "next_detect": 0.2727501942839669,
+                "next_freq": 0.07068293470298817,
+                "next_full_detect": 0.3311712881445565,
+                "hidden_detect": 0.21043223498046962,
+                "hidden_freq": 0.03723688626947331
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.15610350057171052,
+            "next_freq": 0.04742804456531081,
+            "next_full_detect": 0.1538161107023268,
+            "hidden_detect": 0.11748672679084178,
+            "hidden_freq": 0.02325597347259649,
+            "future_minus_hidden_detect_contrast": 0.03861677378086875,
+            "future_minus_hidden_freq_contrast": 0.024172071092714326
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.06758201832353049,
+              "next_freq": 0.010732459847562372,
+              "next_full_detect": 0.11265949647261864,
+              "hidden_detect": 0.06660915545613148,
+              "hidden_freq": 0.00903391947558266
+            },
+            "True": {
+              "next_detect": 0.223685518895241,
+              "next_freq": 0.05816050441287318,
+              "next_full_detect": 0.2664756071749455,
+              "hidden_detect": 0.18409588224697326,
+              "hidden_freq": 0.032289892948179154
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": -0.00004905226955949266,
+              "next_freq": -0.000017144608448577492,
+              "next_full_detect": -0.00002240357621255826,
+              "hidden_detect": 0.0019819275538172864,
+              "hidden_freq": 0.0011475696490860347,
+              "future_minus_hidden_detect_contrast": -0.0020309798233767787,
+              "future_minus_hidden_freq_contrast": -0.0011647142575346122
+            },
+            "Akkeshi": {
+              "next_detect": 0.1459775509283813,
+              "next_freq": 0.04482389979203131,
+              "next_full_detect": 0.07095503945438197,
+              "hidden_detect": 0.07957487353962635,
+              "hidden_freq": 0.017717528318994515,
+              "future_minus_hidden_detect_contrast": 0.06640267738875497,
+              "future_minus_hidden_freq_contrast": 0.0271063714730368
+            },
+            "Futtsu": {
+              "next_detect": 0.4066824356232806,
+              "next_freq": 0.10449452129255005,
+              "next_full_detect": 0.4130597629104899,
+              "hidden_detect": 0.12749064346912847,
+              "hidden_freq": 0.0292408501802254,
+              "future_minus_hidden_detect_contrast": 0.27919179215415213,
+              "future_minus_hidden_freq_contrast": 0.07525367111232466
+            },
+            "Ibusuki": {
+              "next_detect": 0.06204768946396593,
+              "next_freq": 0.02979756943976194,
+              "next_full_detect": 0.062217082698384885,
+              "hidden_detect": 0.169482915953052,
+              "hidden_freq": 0.027724884135953153,
+              "future_minus_hidden_detect_contrast": -0.1074352264890861,
+              "future_minus_hidden_freq_contrast": 0.0020726853038087883
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.2526767430856738,
+              "next_freq": 0.05702288751116078,
+              "next_full_detect": 0.32428106880355223,
+              "hidden_detect": 0.21209885295732836,
+              "hidden_freq": 0.03950152813682387,
+              "future_minus_hidden_detect_contrast": 0.04057789012834544,
+              "future_minus_hidden_freq_contrast": 0.017521359374336912
+            },
+            "Otsuchi": {
+              "next_detect": 0.0692856365985211,
+              "next_freq": 0.04844653396480937,
+              "next_full_detect": 0.05240611392336453,
+              "hidden_detect": 0.11429114727209821,
+              "hidden_freq": 0.024203480414495958,
+              "future_minus_hidden_detect_contrast": -0.04500551067357715,
+              "future_minus_hidden_freq_contrast": 0.024243053550313413
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 501,
+          "risk_mass": {
+            "False": 366.190918472652,
+            "True": 44.710397316821485
+          },
+          "matched_mass": {
+            "False": 226.4409184726522,
+            "True": 40.3188209494324
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 24,
+            "weight": 56.97593666748242,
+            "rows": 341,
+            "contrast": {
+              "next_detect": 0.1027983164831549,
+              "next_freq": 0.031305254936808684,
+              "next_full_detect": 0.14147807743148308,
+              "hidden_detect": 0.05239714103827106,
+              "hidden_freq": 0.015231142757133363,
+              "future_minus_hidden_detect_contrast": 0.05040117544488383,
+              "future_minus_hidden_freq_contrast": 0.01607411217967532
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.04232530336491886,
+                "next_freq": 0.014507882145345954,
+                "next_full_detect": 0.11109621826355093,
+                "hidden_detect": 0.028999574370401075,
+                "hidden_freq": 0.006303058674272086
+              },
+              "True": {
+                "next_detect": 0.14512361984807381,
+                "next_freq": 0.045813137082154634,
+                "next_full_detect": 0.252574295695034,
+                "hidden_detect": 0.08139671540867213,
+                "hidden_freq": 0.021534201431405452
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.08011756851999198,
+            "next_freq": 0.02586522166399378,
+            "next_full_detect": 0.08642225840325374,
+            "hidden_detect": 0.04062062667568941,
+            "hidden_freq": 0.011936898366268616,
+            "future_minus_hidden_detect_contrast": 0.03949694184430257,
+            "future_minus_hidden_freq_contrast": 0.013928323297725163
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.03827820459678354,
+              "next_freq": 0.010402135919413618,
+              "next_full_detect": 0.11792913075853247,
+              "hidden_detect": 0.03203503753962702,
+              "hidden_freq": 0.007031318000369384
+            },
+            "True": {
+              "next_detect": 0.1183957731167755,
+              "next_freq": 0.0362673575834074,
+              "next_full_detect": 0.2043513891617862,
+              "hidden_detect": 0.07265566421531644,
+              "hidden_freq": 0.018968216366638
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0,
+              "hidden_detect": 0,
+              "hidden_freq": 0,
+              "future_minus_hidden_detect_contrast": 0,
+              "future_minus_hidden_freq_contrast": 0
+            },
+            "Akkeshi": {
+              "next_detect": 0.05785927442342353,
+              "next_freq": 0.02225671152892363,
+              "next_full_detect": -0.08059974828164183,
+              "hidden_detect": 0.01109354755703657,
+              "hidden_freq": 0.007188635104263358,
+              "future_minus_hidden_detect_contrast": 0.04676572686638695,
+              "future_minus_hidden_freq_contrast": 0.015068076424660268
+            },
+            "Futtsu": {
+              "next_detect": 0.26150134318074086,
+              "next_freq": 0.07857857764745539,
+              "next_full_detect": 0.34743570402265406,
+              "hidden_detect": 0.038808417255657444,
+              "hidden_freq": 0.011200093294937711,
+              "future_minus_hidden_detect_contrast": 0.22269292592508344,
+              "future_minus_hidden_freq_contrast": 0.06737848435251768
+            },
+            "Ibusuki": {
+              "next_detect": 0.012118139971524413,
+              "next_freq": 0.00567619818361658,
+              "next_full_detect": 0.012483889338488745,
+              "hidden_detect": 0.07058717741210323,
+              "hidden_freq": 0.016731109312711687,
+              "future_minus_hidden_detect_contrast": -0.058469037440578804,
+              "future_minus_hidden_freq_contrast": -0.011054911129095107
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.12786377206737107,
+              "next_freq": 0.03459518886386361,
+              "next_full_detect": 0.23456308964307454,
+              "hidden_detect": 0.08024803141273741,
+              "hidden_freq": 0.022856585752136376,
+              "future_minus_hidden_detect_contrast": 0.047615740654633656,
+              "future_minus_hidden_freq_contrast": 0.011738603111727228
+            },
+            "Otsuchi": {
+              "next_detect": 0.021362881476891974,
+              "next_freq": 0.014084653760103481,
+              "next_full_detect": 0.004650615696946873,
+              "hidden_detect": 0.042986586416601774,
+              "hidden_freq": 0.013644966733562561,
+              "future_minus_hidden_detect_contrast": -0.02162370493970981,
+              "future_minus_hidden_freq_contrast": 0.0004396870265409228
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "both_pool",
+          "pool_only": true,
+          "risk_rows": 401,
+          "risk_mass": {
+            "False": 361,
+            "True": 40
+          },
+          "matched_mass": {
+            "False": 177,
+            "True": 37
+          },
+          "matched_stations": 66,
+          "pooled_overlap_weighted": {
+            "strata": 19,
+            "weight": 52.39149608561374,
+            "rows": 214,
+            "contrast": {
+              "next_detect": 0.08270335821611667,
+              "next_freq": 0.01833352000447462,
+              "next_full_detect": 0.0853624966207268
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.07028011176631244,
+                "next_freq": 0.01483859069640171,
+                "next_full_detect": 0.11399131506231845
+              },
+              "True": {
+                "next_detect": 0.15298346998242907,
+                "next_freq": 0.033172110700876334,
+                "next_full_detect": 0.19935381168304528
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.0534072264819227,
+            "next_freq": 0.013914166579331684,
+            "next_full_detect": 0.037632694308874524
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.07152296006109976,
+              "next_freq": 0.010827797960929787,
+              "next_full_detect": 0.12527151423098773
+            },
+            "True": {
+              "next_detect": 0.12493018654302245,
+              "next_freq": 0.024741964540261466,
+              "next_full_detect": 0.1629042085398623
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": -0.03338863896823633,
+              "next_freq": 0.01022099447513812,
+              "next_full_detect": -0.1823204419889503
+            },
+            "Futtsu": {
+              "next_detect": 0.27492559786173193,
+              "next_freq": 0.056093394077448754,
+              "next_full_detect": 0.2835990888382688
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.130779910935879,
+              "next_freq": 0.024989540964555492,
+              "next_full_detect": 0.16978500871586286
+            },
+            "Otsuchi": {
+              "next_detect": -0.05187351093783842,
+              "next_freq": -0.007818930041152266,
+              "next_full_detect": -0.04526748971193414
+            }
+          }
+        }
+      },
+      "locality_all": {
+        "5": {
+          "k": 5,
+          "heldout_quadrats": 15,
+          "next_sample_size": 15,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 3483,
+          "risk_mass": {
+            "False": 3241.810823013416,
+            "True": 76.72910216718266
+          },
+          "matched_mass": {
+            "False": 308.7597394220846,
+            "True": 73.93156604747162
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 29,
+            "weight": 95.03761679286555,
+            "rows": 538,
+            "contrast": {
+              "next_detect": 0.309842717904456,
+              "next_freq": 0.09512124472160759,
+              "next_full_detect": 0.3186949631049133,
+              "hidden_detect": 0.27411930208171537,
+              "hidden_freq": 0.05860187128875856,
+              "future_minus_hidden_detect_contrast": 0.03572341582274065,
+              "future_minus_hidden_freq_contrast": 0.036519373432849
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.10636622798946145,
+                "next_freq": 0.018462331164319872,
+                "next_full_detect": 0.12458614789116276,
+                "hidden_detect": 0.11399153422182111,
+                "hidden_freq": 0.014032934542291256
+              },
+              "True": {
+                "next_detect": 0.4162089458939175,
+                "next_freq": 0.11358357588592746,
+                "next_full_detect": 0.44328111099607603,
+                "hidden_detect": 0.3881108363035364,
+                "hidden_freq": 0.07263480583104984
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.2623166245287011,
+            "next_freq": 0.08754675164725471,
+            "next_full_detect": 0.2633980918201291,
+            "hidden_detect": 0.24695497979521233,
+            "hidden_freq": 0.05388909713884011,
+            "future_minus_hidden_detect_contrast": 0.01536164473348875,
+            "future_minus_hidden_freq_contrast": 0.03365765450841459
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.10172109005988939,
+              "next_freq": 0.01413378319505665,
+              "next_full_detect": 0.12049035881580399,
+              "hidden_detect": 0.12017955421535408,
+              "hidden_freq": 0.016218678418705546
+            },
+            "True": {
+              "next_detect": 0.3640377145885905,
+              "next_freq": 0.10168053484231133,
+              "next_full_detect": 0.3838884506359331,
+              "hidden_detect": 0.36713453401056645,
+              "hidden_freq": 0.07010777555754566
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.12510979507053127,
+              "next_freq": 0.038944702456472156,
+              "next_full_detect": 0.12530153538617897,
+              "hidden_detect": 0.15396756118944863,
+              "hidden_freq": 0.030740108338194325,
+              "future_minus_hidden_detect_contrast": -0.028857766118917327,
+              "future_minus_hidden_freq_contrast": 0.00820459411827783
+            },
+            "Akkeshi": {
+              "next_detect": 0.23663402096901534,
+              "next_freq": 0.08738725956732654,
+              "next_full_detect": 0.20896693792443474,
+              "hidden_detect": 0.17605061247546447,
+              "hidden_freq": 0.03951789088597108,
+              "future_minus_hidden_detect_contrast": 0.06058340849355082,
+              "future_minus_hidden_freq_contrast": 0.04786936868135544
+            },
+            "Futtsu": {
+              "next_detect": 0.5002131329055296,
+              "next_freq": 0.12759994839828456,
+              "next_full_detect": 0.5206187584648967,
+              "hidden_detect": 0.2748054428216085,
+              "hidden_freq": 0.07225084585133047,
+              "future_minus_hidden_detect_contrast": 0.22540769008392114,
+              "future_minus_hidden_freq_contrast": 0.055349102546954104
+            },
+            "Ibusuki": {
+              "next_detect": 0.19614406582629798,
+              "next_freq": 0.09324900788564279,
+              "next_full_detect": 0.19944831263651178,
+              "hidden_detect": 0.36406238784236916,
+              "hidden_freq": 0.07898973533362728,
+              "future_minus_hidden_detect_contrast": -0.16791832201607118,
+              "future_minus_hidden_freq_contrast": 0.014259272552015506
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.38903559896239087,
+              "next_freq": 0.10307494078620127,
+              "next_full_detect": 0.4196702315050489,
+              "hidden_detect": 0.36897712111941383,
+              "hidden_freq": 0.07333738581324001,
+              "future_minus_hidden_detect_contrast": 0.020058477842977065,
+              "future_minus_hidden_freq_contrast": 0.029737554972961253
+            },
+            "Otsuchi": {
+              "next_detect": 0.12676313343844137,
+              "next_freq": 0.07502465078960088,
+              "next_full_detect": 0.10638277500370343,
+              "hidden_detect": 0.1438667533229694,
+              "hidden_freq": 0.028498616610677503,
+              "future_minus_hidden_detect_contrast": -0.017103619884528014,
+              "future_minus_hidden_freq_contrast": 0.0465260341789234
+            }
+          }
+        },
+        "10": {
+          "k": 10,
+          "heldout_quadrats": 10,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 3438,
+          "risk_mass": {
+            "False": 3232.259347463683,
+            "True": 55.44283270908659
+          },
+          "matched_mass": {
+            "False": 299.25899023577045,
+            "True": 54.752067591850874
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 29,
+            "weight": 74.5736582198697,
+            "rows": 493,
+            "contrast": {
+              "next_detect": 0.19794025196683074,
+              "next_freq": 0.05231775456071517,
+              "next_full_detect": 0.22385027140151803,
+              "hidden_detect": 0.13231263554357475,
+              "hidden_freq": 0.026462131515920962,
+              "future_minus_hidden_detect_contrast": 0.06562761642325599,
+              "future_minus_hidden_freq_contrast": 0.025855623044794215
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.0688690355708663,
+                "next_freq": 0.014147519128137895,
+                "next_full_detect": 0.10891814187863777,
+                "hidden_detect": 0.06902009262568773,
+                "hidden_freq": 0.008957005146478377
+              },
+              "True": {
+                "next_detect": 0.26680928753769706,
+                "next_freq": 0.06646527368885305,
+                "next_full_detect": 0.3327684132801559,
+                "hidden_detect": 0.20133272816926245,
+                "hidden_freq": 0.03541913666239934
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.16631900881707365,
+            "next_freq": 0.04724362497609939,
+            "next_full_detect": 0.17326660228739607,
+            "hidden_detect": 0.11285945016296807,
+            "hidden_freq": 0.022935314601944704,
+            "future_minus_hidden_detect_contrast": 0.053459558654105614,
+            "future_minus_hidden_freq_contrast": 0.024308310374154683
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.06328758646904739,
+              "next_freq": 0.009993884145874843,
+              "next_full_detect": 0.10711305586577062,
+              "hidden_detect": 0.0739042536920546,
+              "hidden_freq": 0.009862102994062642
+            },
+            "True": {
+              "next_detect": 0.22960659528612107,
+              "next_freq": 0.057237509121974235,
+              "next_full_detect": 0.2803796581531666,
+              "hidden_detect": 0.1867637038550227,
+              "hidden_freq": 0.03279741759600734
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.06312087724156912,
+              "next_freq": 0.020807875962863008,
+              "next_full_detect": 0.06032358849623662,
+              "hidden_detect": 0.051622598826112615,
+              "hidden_freq": 0.01339850302701095,
+              "future_minus_hidden_detect_contrast": 0.01149827841545651,
+              "future_minus_hidden_freq_contrast": 0.007409372935852053
+            },
+            "Akkeshi": {
+              "next_detect": 0.1459775509283813,
+              "next_freq": 0.04482389979203131,
+              "next_full_detect": 0.07095503945438197,
+              "hidden_detect": 0.07957487353962635,
+              "hidden_freq": 0.017717528318994515,
+              "future_minus_hidden_detect_contrast": 0.06640267738875497,
+              "future_minus_hidden_freq_contrast": 0.0271063714730368
+            },
+            "Futtsu": {
+              "next_detect": 0.4067547894450151,
+              "next_freq": 0.0946710900810075,
+              "next_full_detect": 0.4797126625548793,
+              "hidden_detect": 0.10003950807747879,
+              "hidden_freq": 0.023980825579373373,
+              "future_minus_hidden_detect_contrast": 0.3067152813675363,
+              "future_minus_hidden_freq_contrast": 0.07069026450163413
+            },
+            "Ibusuki": {
+              "next_detect": 0.06204768946396593,
+              "next_freq": 0.02979756943976194,
+              "next_full_detect": 0.062217082698384885,
+              "hidden_detect": 0.169482915953052,
+              "hidden_freq": 0.027724884135953153,
+              "future_minus_hidden_detect_contrast": -0.1074352264890861,
+              "future_minus_hidden_freq_contrast": 0.0020726853038087883
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.23285984424815143,
+              "next_freq": 0.05278652613234017,
+              "next_full_detect": 0.2987812130618923,
+              "hidden_detect": 0.19755599611337515,
+              "hidden_freq": 0.036793050175715825,
+              "future_minus_hidden_detect_contrast": 0.03530384813477633,
+              "future_minus_hidden_freq_contrast": 0.01599347595662434
+            },
+            "Otsuchi": {
+              "next_detect": 0.08715330157535922,
+              "next_freq": 0.04057478844859242,
+              "next_full_detect": 0.06761002745860123,
+              "hidden_detect": 0.07888080846816352,
+              "hidden_freq": 0.017997096374620415,
+              "future_minus_hidden_detect_contrast": 0.008272493107195696,
+              "future_minus_hidden_freq_contrast": 0.022577692073972002
+            }
+          }
+        },
+        "15": {
+          "k": 15,
+          "heldout_quadrats": 5,
+          "next_sample_size": 5,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 3365,
+          "risk_mass": {
+            "False": 3225.4409184726524,
+            "True": 46.71923374613005
+          },
+          "matched_mass": {
+            "False": 282.4409184726522,
+            "True": 44.63022445820433
+          },
+          "matched_stations": 71,
+          "pooled_overlap_weighted": {
+            "strata": 26,
+            "weight": 65.06076308045323,
+            "rows": 407,
+            "contrast": {
+              "next_detect": 0.09889100336499611,
+              "next_freq": 0.02942354932644445,
+              "next_full_detect": 0.15092301125848084,
+              "hidden_detect": 0.04515338860829875,
+              "hidden_freq": 0.01343387643248004,
+              "future_minus_hidden_detect_contrast": 0.05373761475669737,
+              "future_minus_hidden_freq_contrast": 0.015989672893964402
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.03898890984752484,
+                "next_freq": 0.013086499420244901,
+                "next_full_detect": 0.10561078448159081,
+                "hidden_detect": 0.033488728280973185,
+                "hidden_freq": 0.007238340829322609
+              },
+              "True": {
+                "next_detect": 0.13787991321252097,
+                "next_freq": 0.04251004874668934,
+                "next_full_detect": 0.2565337957400717,
+                "hidden_detect": 0.07864211688927193,
+                "hidden_freq": 0.02067221726180265
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.0799646008267164,
+            "next_freq": 0.02491260118203775,
+            "next_full_detect": 0.1013912404872282,
+            "hidden_detect": 0.036119602125147594,
+            "hidden_freq": 0.011126474792918513,
+            "future_minus_hidden_detect_contrast": 0.04384499870156879,
+            "future_minus_hidden_freq_contrast": 0.013786126389119238
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.03455529482836136,
+              "next_freq": 0.00939261279521614,
+              "next_full_detect": 0.10961482114438453,
+              "hidden_detect": 0.0365339455486057,
+              "hidden_freq": 0.00800307104745466
+            },
+            "True": {
+              "next_detect": 0.11451989565507774,
+              "next_freq": 0.03430521397725388,
+              "next_full_detect": 0.21100606163161273,
+              "hidden_detect": 0.0726535476737533,
+              "hidden_freq": 0.01912954584037317
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0.012052424899248293,
+              "next_freq": 0.004546041425613164,
+              "next_full_detect": 0.010296812382990767,
+              "hidden_detect": 0.00547988061954681,
+              "hidden_freq": 0.0046123363112234505,
+              "future_minus_hidden_detect_contrast": 0.006572544279701481,
+              "future_minus_hidden_freq_contrast": -0.00006629488561028651
+            },
+            "Akkeshi": {
+              "next_detect": 0.05785927442342353,
+              "next_freq": 0.02225671152892363,
+              "next_full_detect": -0.08059974828164183,
+              "hidden_detect": 0.01109354755703657,
+              "hidden_freq": 0.007188635104263358,
+              "future_minus_hidden_detect_contrast": 0.04676572686638695,
+              "future_minus_hidden_freq_contrast": 0.015068076424660268
+            },
+            "Futtsu": {
+              "next_detect": 0.2526366542871664,
+              "next_freq": 0.07224161716113164,
+              "next_full_detect": 0.43892253980714313,
+              "hidden_detect": 0.02768810244773393,
+              "hidden_freq": 0.008251695788612599,
+              "future_minus_hidden_detect_contrast": 0.2249485518394325,
+              "future_minus_hidden_freq_contrast": 0.06398992137251905
+            },
+            "Ibusuki": {
+              "next_detect": 0.012118139971524413,
+              "next_freq": 0.00567619818361658,
+              "next_full_detect": 0.012483889338488745,
+              "hidden_detect": 0.07058717741210323,
+              "hidden_freq": 0.016731109312711687,
+              "future_minus_hidden_detect_contrast": -0.058469037440578804,
+              "future_minus_hidden_freq_contrast": -0.011054911129095107
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.11596055453352909,
+              "next_freq": 0.0314545749744593,
+              "next_full_detect": 0.21204554431683695,
+              "hidden_detect": 0.07384440607269996,
+              "hidden_freq": 0.021032677936176077,
+              "future_minus_hidden_detect_contrast": 0.04211614846082912,
+              "future_minus_hidden_freq_contrast": 0.010421897038283218
+            },
+            "Otsuchi": {
+              "next_detect": 0.029160556845406617,
+              "next_freq": 0.013300463818482182,
+              "next_full_detect": 0.015198405359551392,
+              "hidden_detect": 0.028024498641765098,
+              "hidden_freq": 0.008942394304523893,
+              "future_minus_hidden_detect_contrast": 0.0011360582036415111,
+              "future_minus_hidden_freq_contrast": 0.0043580695139582865
+            }
+          }
+        },
+        "20": {
+          "k": 20,
+          "heldout_quadrats": null,
+          "next_sample_size": 10,
+          "mode": "locality",
+          "pool_only": false,
+          "risk_rows": 3262,
+          "risk_mass": {
+            "False": 3220,
+            "True": 42
+          },
+          "matched_mass": {
+            "False": 233,
+            "True": 41
+          },
+          "matched_stations": 67,
+          "pooled_overlap_weighted": {
+            "strata": 21,
+            "weight": 59.88646566988723,
+            "rows": 274,
+            "contrast": {
+              "next_detect": 0.08426911115495142,
+              "next_freq": 0.017255232281877895,
+              "next_full_detect": 0.09796567588948882
+            },
+            "means": {
+              "False": {
+                "next_detect": 0.06439422782645128,
+                "next_freq": 0.013223245876356263,
+                "next_full_detect": 0.1066389281378163
+              },
+              "True": {
+                "next_detect": 0.1486633389814027,
+                "next_freq": 0.03047847815823415,
+                "next_full_detect": 0.20460460402730513
+              }
+            }
+          },
+          "equal_region_contrast": {
+            "next_detect": 0.05824958599298904,
+            "next_freq": 0.01353776654958968,
+            "next_full_detect": 0.052995168211213355
+          },
+          "equal_region_means": {
+            "False": {
+              "next_detect": 0.0639833992558691,
+              "next_freq": 0.009606479022515232,
+              "next_full_detect": 0.11503175131585826
+            },
+            "True": {
+              "next_detect": 0.12223298524885813,
+              "next_freq": 0.023144245572104913,
+              "next_full_detect": 0.16802691952707163
+            }
+          },
+          "n_regions": 6,
+          "region_contrasts": {
+            "Akinada-Ikunoshima": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Akkeshi": {
+              "next_detect": -0.03338863896823633,
+              "next_freq": 0.01022099447513812,
+              "next_full_detect": -0.1823204419889503
+            },
+            "Futtsu": {
+              "next_detect": 0.30559078137252565,
+              "next_freq": 0.05378341640235614,
+              "next_full_detect": 0.3987313094698685
+            },
+            "Ibusuki": {
+              "next_detect": 0,
+              "next_freq": 0,
+              "next_full_detect": 0
+            },
+            "Ishigaki-Itona": {
+              "next_detect": 0.11627470181329304,
+              "next_freq": 0.02240727090999253,
+              "next_full_detect": 0.15091547243934955
+            },
+            "Otsuchi": {
+              "next_detect": -0.03897932825964814,
+              "next_freq": -0.005185082489948705,
+              "next_full_detect": -0.04935533065298766
+            }
+          }
+        }
+      }
+    }
+  }
+}
