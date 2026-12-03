@@ -141,7 +141,7 @@ def main():
                 for mode,block in [('rarefy',0),('rarefy',3),('full',0)]:
                     if mode=='full' and k!=10:continue
                     if lab=='strict' and k!=10:continue
-                    key=f'{lab}_k{k}_{mode}_block{block}'
+                    key=f'{("season90" if name=="Tampa" and lab=="strict" else lab)}_k{k}_{mode}_block{block}'
                     d[key]=analyze(seg,k,mode,block)
         out['panels'][name]=d
     (O/'results.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
