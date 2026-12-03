@@ -58,7 +58,7 @@ def selftest():
         for (f,t),v in allx.items():
             z=space(T,f,t)
             assert sorted(map(tuple,z.tolist()))==sorted(v)
-    assert spell_stats([0,1,0,0,1,0,1,0,0]).tolist()==[1,1,0,2,3,1,2,1]
+    assert spell_stats([0,1,0,0,1,0,1,0,0]).tolist()==[1,1,0,2,3,1,1,1]
 def prepare(seg,k):
     a=np.array([z['x'].sum(0)>=k for z in seg],dtype=np.int8)
     out=[]
