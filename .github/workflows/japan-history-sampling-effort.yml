@@ -1,0 +1,29 @@
+name: Japan history sampling effort diagnostic
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/288_japan_history_sampling_effort.py','.github/workflows/japan-history-sampling-effort.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sampling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.6.1
+      - run: python -m py_compile analysis/288_japan_history_sampling_effort.py
+      - run: python analysis/288_japan_history_sampling_effort.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-history-sampling-effort
+          path: japan_history_sampling_effort/results.json
+          if-no-files-found: warn
