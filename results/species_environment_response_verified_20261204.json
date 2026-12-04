@@ -1,0 +1,2652 @@
+{
+  "verified_run": {
+    "run_id": 47238767867,
+    "job_id": 144724568196,
+    "source_commit": "a283e3227abe07665407e67d664445d169b6896d",
+    "artifact_id": 15789508675,
+    "artifact_digest": "sha256:3c32ffadfea6e1e6ae6773f93083db91fd89a90e1ae2dae5d3a6feb3ade165c8",
+    "verification": "Successful job log output parsed; artifact archive bytes not independently downloaded."
+  },
+  "result": {
+    "audit": {
+      "seagrass": {
+        "visits": 1497,
+        "annual_units": 1480,
+        "single_visit_units": 1463,
+        "adjacent_single_visit_ge10_season90_mapped": 942
+      },
+      "water_quality": {
+        "parser": {
+          "physical_rows_including_header": 1048576,
+          "sheet_columns": 162,
+          "mapped_1997_2025_raw_rows": 15659,
+          "selected_columns": {
+            "station": "StationNumber",
+            "sample_time": "SampleTime",
+            "total_depth": "TotalDepth",
+            "secchi": "SecchiDepth",
+            "secchi_q": "Secchi_Q",
+            "chlorophyll": "Chlorophyll_a",
+            "total_nitrogen": "Total_Nitrogen",
+            "salinity": "Sal-T",
+            "temperature": "TempWater-T",
+            "turbidity": "Turbidity"
+          },
+          "container_format": "xlsx_openxml_despite_xls_filename"
+        },
+        "physical_rejections": {
+          "temperature": 0,
+          "salinity": 0,
+          "turbidity": 0
+        },
+        "monthly_rows": 1392,
+        "anomaly_support": {
+          "temperature": 1144,
+          "salinity": 1143,
+          "turbidity": 1142
+        },
+        "water_quality_commit": "00aa86030f9245fe0318c186e7137798684dce74",
+        "water_quality_blob": "b681a270e5cddb585fe5f7e03a853aa313bf0831"
+      }
+    },
+    "panels": {
+      "main": {
+        "spec": [
+          0.1,
+          45,
+          6,
+          []
+        ],
+        "matched_rows": 331,
+        "tests": {
+          "Halodule-Syringodium": {
+            "signed": {
+              "node_pair_year_rows": 97,
+              "eligible_node_pair_year_rows": 97,
+              "bay_years": 54,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 20
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 54,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7170350724317673,
+                1.2503436136331219,
+                0.7142942517171093
+              ],
+              "coefficients": {
+                "heat": -0.01097865378723876,
+                "fresh": 0.011145239083070147,
+                "turbid": 0.011206413572603952
+              },
+              "residual_rms": 0.09838812581912557,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.24366471734892786,
+                "fresh": 0.3762183235867446,
+                "turbid": 0.3996101364522417
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.013773493841627887,
+                  "fresh": 0.009222795193819315,
+                  "turbid": 0.005093136197901408
+                },
+                "MTB": {
+                  "heat": 0.0074142602050774106,
+                  "fresh": 0.013609472845683689,
+                  "turbid": 0.02389165957760164
+                },
+                "OTB": {
+                  "heat": -0.021978731338989362,
+                  "fresh": 0.0065015438804485745,
+                  "turbid": 0.0017042146381005916
+                }
+              },
+              "bh_family": {
+                "turbid": 0.6441102756892231,
+                "fresh": 0.6441102756892231,
+                "heat": 0.6441102756892231
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 97,
+              "eligible_node_pair_year_rows": 97,
+              "bay_years": 54,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 20
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 54,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7170350724317673,
+                1.2503436136331219,
+                0.7142942517171093
+              ],
+              "coefficients": {
+                "heat": -0.004171680169906382,
+                "fresh": 0.009147056264327663,
+                "turbid": 0.004195786388877243
+              },
+              "residual_rms": 0.060400925654194144,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.4502923976608187,
+                "fresh": 0.4346978557504873,
+                "turbid": 0.695906432748538
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.006712323754221222,
+                  "fresh": 0.007318622196490532,
+                  "turbid": -0.0004089128865428783
+                },
+                "MTB": {
+                  "heat": 0.006351909697625325,
+                  "fresh": 0.014008134771405634,
+                  "turbid": 0.009811100333964312
+                },
+                "OTB": {
+                  "heat": -0.006420666416606499,
+                  "fresh": 0.001995577768052882,
+                  "turbid": -0.005493180821674684
+                }
+              },
+              "bh_family": {
+                "turbid": 0.8260869565217391,
+                "heat": 0.6441102756892231,
+                "fresh": 0.6441102756892231
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 97,
+              "eligible_node_pair_year_rows": 97,
+              "bay_years": 54,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 20
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 54,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7170350724317673,
+                1.2503436136331219,
+                0.7142942517171093
+              ],
+              "coefficients": {
+                "heat": 0.0068069736173323805,
+                "fresh": -0.0019981828187424864,
+                "turbid": -0.007010627183726714
+              },
+              "residual_rms": 0.053464744459449716,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.2787524366471735,
+                "fresh": 0.7037037037037037,
+                "turbid": 0.13840155945419103
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.007061170087406662,
+                  "fresh": -0.0019041729973287831,
+                  "turbid": -0.005502049084444285
+                },
+                "MTB": {
+                  "heat": -0.0010623505074520828,
+                  "fresh": 0.0003986619257219382,
+                  "turbid": -0.014080559243637322
+                },
+                "OTB": {
+                  "heat": 0.01555806492238287,
+                  "fresh": -0.004505966112395692,
+                  "turbid": -0.007197395459775278
+                }
+              },
+              "bh_family": {
+                "fresh": 0.8260869565217391,
+                "heat": 0.6441102756892231,
+                "turbid": 0.6228070175438596
+              }
+            }
+          },
+          "Halodule-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 116,
+              "eligible_node_pair_year_rows": 116,
+              "bay_years": 53,
+              "bays": {
+                "LTB": 12,
+                "MTB": 20,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 53,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5722553945128523,
+                1.2909769919180538,
+                0.649437048621876
+              ],
+              "coefficients": {
+                "heat": 0.008094925418995709,
+                "fresh": 0.008266439989791697,
+                "turbid": 0.00553866427204932
+              },
+              "residual_rms": 0.09125937624575958,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.4853801169590643,
+                "fresh": 0.4191033138401559,
+                "turbid": 0.746588693957115
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.014959148855079735,
+                  "fresh": 0.019351738999537488,
+                  "turbid": -0.009444828451674376
+                },
+                "MTB": {
+                  "heat": 0.036166602653888345,
+                  "fresh": -0.010650034245441036,
+                  "turbid": 0.042703317026171
+                },
+                "OTB": {
+                  "heat": -0.014338853805842284,
+                  "fresh": 0.011876072712210233,
+                  "turbid": -0.007884230065250046
+                }
+              },
+              "bh_family": {
+                "turbid": 0.8399122807017544,
+                "heat": 0.6441102756892231,
+                "fresh": 0.6441102756892231
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 116,
+              "eligible_node_pair_year_rows": 116,
+              "bay_years": 53,
+              "bays": {
+                "LTB": 12,
+                "MTB": 20,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 53,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5722553945128523,
+                1.2909769919180538,
+                0.649437048621876
+              ],
+              "coefficients": {
+                "heat": 0.009141088036463633,
+                "fresh": 0.00736241202614821,
+                "turbid": 0.0015580476439613277
+              },
+              "residual_rms": 0.06949347455400745,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.3723196881091618,
+                "fresh": 0.4853801169590643,
+                "turbid": 0.9298245614035088
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.008995723948110082,
+                  "fresh": 0.020344288212261467,
+                  "turbid": -0.006889141970139472
+                },
+                "MTB": {
+                  "heat": 0.028783635044299993,
+                  "fresh": -0.0030600541278865763,
+                  "turbid": 0.024232852183888796
+                },
+                "OTB": {
+                  "heat": -0.003819088920125904,
+                  "fresh": 0.003679965249121621,
+                  "turbid": -0.007528623264430171
+                }
+              },
+              "bh_family": {
+                "turbid": 0.9298245614035088,
+                "fresh": 0.6441102756892231,
+                "heat": 0.6441102756892231
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 116,
+              "eligible_node_pair_year_rows": 116,
+              "bay_years": 53,
+              "bays": {
+                "LTB": 12,
+                "MTB": 20,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 53,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5722553945128523,
+                1.2909769919180538,
+                0.649437048621876
+              ],
+              "coefficients": {
+                "heat": 0.0010461626174679255,
+                "fresh": -0.0009040279636434897,
+                "turbid": -0.003980616628087991
+              },
+              "residual_rms": 0.04372303869142036,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.898635477582846,
+                "fresh": 0.8713450292397661,
+                "turbid": 0.5009746588693957
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.005963424906969657,
+                  "fresh": 0.0009925492127239805,
+                  "turbid": 0.0025556864815349054
+                },
+                "MTB": {
+                  "heat": -0.007382967609588355,
+                  "fresh": 0.007589980117554458,
+                  "turbid": -0.018470464842282194
+                },
+                "OTB": {
+                  "heat": 0.010519764885716376,
+                  "fresh": -0.008196107463088608,
+                  "turbid": 0.0003556068008198748
+                }
+              },
+              "bh_family": {
+                "heat": 0.9298245614035088,
+                "fresh": 0.9298245614035088,
+                "turbid": 0.6441102756892231
+              }
+            }
+          },
+          "Syringodium-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 118,
+              "eligible_node_pair_year_rows": 118,
+              "bay_years": 48,
+              "bays": {
+                "LTB": 7,
+                "MTB": 19,
+                "OTB": 22
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 48,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6895267543282716,
+                1.3041745199669283,
+                0.7099276865675623
+              ],
+              "coefficients": {
+                "heat": 0.022975631463581475,
+                "fresh": -0.022125583685453698,
+                "turbid": -0.007307088401993319
+              },
+              "residual_rms": 0.0641033813342607,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.03313840155945419,
+                "fresh": 0.13060428849902533,
+                "turbid": 0.4346978557504873
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.02025337589496192,
+                  "fresh": -0.00765984956281559,
+                  "turbid": -0.00358782880765441
+                },
+                "MTB": {
+                  "heat": 0.010957903945400875,
+                  "fresh": -0.037468805540273244,
+                  "turbid": -0.022370188838276833
+                },
+                "OTB": {
+                  "heat": 0.03832836477334113,
+                  "fresh": -0.024724229203851235,
+                  "turbid": -0.007158344434284141
+                }
+              },
+              "bh_family": {
+                "turbid": 0.6441102756892231,
+                "fresh": 0.6228070175438596,
+                "heat": 0.4473684210526315
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 118,
+              "eligible_node_pair_year_rows": 118,
+              "bay_years": 48,
+              "bays": {
+                "LTB": 7,
+                "MTB": 19,
+                "OTB": 22
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 48,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6895267543282716,
+                1.3041745199669283,
+                0.7099276865675623
+              ],
+              "coefficients": {
+                "heat": 0.011186042130452987,
+                "fresh": -0.011416763524972173,
+                "turbid": -0.004671555259378698
+              },
+              "residual_rms": 0.03922010426772694,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.10721247563352826,
+                "fresh": 0.07602339181286549,
+                "turbid": 0.48148148148148145
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.006348226451812327,
+                  "fresh": -0.005204781173052837,
+                  "turbid": -0.0003101186095211708
+                },
+                "MTB": {
+                  "heat": 0.005734023806986505,
+                  "fresh": -0.015739326257881877,
+                  "turbid": -0.022984066502739157
+                },
+                "OTB": {
+                  "heat": 0.01924403321135016,
+                  "fresh": -0.010190578126320671,
+                  "turbid": -0.004027940693255007
+                }
+              },
+              "bh_family": {
+                "turbid": 0.6441102756892231,
+                "heat": 0.6228070175438596,
+                "fresh": 0.6228070175438596
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 118,
+              "eligible_node_pair_year_rows": 118,
+              "bay_years": 48,
+              "bays": {
+                "LTB": 7,
+                "MTB": 19,
+                "OTB": 22
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 48,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6895267543282716,
+                1.3041745199669283,
+                0.7099276865675623
+              ],
+              "coefficients": {
+                "heat": -0.011789589333128488,
+                "fresh": 0.010708820160481528,
+                "turbid": 0.0026355331426146213
+              },
+              "residual_rms": 0.03470009108406275,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.009746588693957114,
+                "fresh": 0.2553606237816764,
+                "turbid": 0.3762183235867446
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.013905149443149594,
+                  "fresh": 0.002455068389762755,
+                  "turbid": 0.003277710198133239
+                },
+                "MTB": {
+                  "heat": -0.0052238801384143696,
+                  "fresh": 0.02172947928239136,
+                  "turbid": -0.000613877664462316
+                },
+                "OTB": {
+                  "heat": -0.019084331561990974,
+                  "fresh": 0.01453365107753056,
+                  "turbid": 0.0031304037410291342
+                }
+              },
+              "bh_family": {
+                "turbid": 0.6441102756892231,
+                "fresh": 0.6441102756892231,
+                "heat": 0.2631578947368421
+              }
+            }
+          }
+        },
+        "bh_family_size": 27
+      },
+      "freq5": {
+        "spec": [
+          0.05,
+          45,
+          6,
+          []
+        ],
+        "matched_rows": 172,
+        "tests": {
+          "Halodule-Syringodium": {
+            "signed": {
+              "node_pair_year_rows": 52,
+              "eligible_node_pair_year_rows": 52,
+              "bay_years": 42,
+              "bays": {
+                "LTB": 13,
+                "MTB": 15,
+                "OTB": 14
+              },
+              "distinct_years": 22,
+              "status": "estimated",
+              "used_bay_years": 42,
+              "used_bays": 3,
+              "used_years": 22,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7758582483079376,
+                1.3629747277456272,
+                0.6719365284687224
+              ],
+              "coefficients": {
+                "heat": -0.026929409470261675,
+                "fresh": 0.0025882868624612166,
+                "turbid": -0.0003528214934615968
+              },
+              "residual_rms": 0.08601771575416019,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.056530214424951264,
+                "fresh": 0.9064327485380117,
+                "turbid": 0.9844054580896686
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.025432311383546062,
+                  "fresh": 0.017668715745859393,
+                  "turbid": -0.011573702015470543
+                },
+                "MTB": {
+                  "heat": -0.02785081250422157,
+                  "fresh": 0.008389366361308206,
+                  "turbid": -0.012277652728858954
+                },
+                "OTB": {
+                  "heat": -0.02124977993850047,
+                  "fresh": 0.0007954030569382748,
+                  "turbid": 0.003819660494163406
+                }
+              },
+              "bh_family": {
+                "turbid": 0.9844054580896686,
+                "fresh": 0.9844054580896686,
+                "heat": 0.32456140350877194
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 52,
+              "eligible_node_pair_year_rows": 52,
+              "bay_years": 42,
+              "bays": {
+                "LTB": 13,
+                "MTB": 15,
+                "OTB": 14
+              },
+              "distinct_years": 22,
+              "status": "estimated",
+              "used_bay_years": 42,
+              "used_bays": 3,
+              "used_years": 22,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7758582483079376,
+                1.3629747277456272,
+                0.6719365284687224
+              ],
+              "coefficients": {
+                "heat": -0.01671720199368224,
+                "fresh": 0.0032989322892985604,
+                "turbid": -0.0031550081032643107
+              },
+              "residual_rms": 0.053049146998482975,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.037037037037037035,
+                "fresh": 0.7270955165692008,
+                "turbid": 0.8752436647173489
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.021008530831613116,
+                  "fresh": 0.00889091981864201,
+                  "turbid": -0.006800967635048754
+                },
+                "MTB": {
+                  "heat": -0.015031365421703389,
+                  "fresh": 0.013532870843290115,
+                  "turbid": -0.020849408848260264
+                },
+                "OTB": {
+                  "heat": -0.004843694845124512,
+                  "fresh": -0.0023485572793350666,
+                  "turbid": -0.008647754380111729
+                }
+              },
+              "bh_family": {
+                "turbid": 0.9844054580896686,
+                "fresh": 0.9844054580896686,
+                "heat": 0.32456140350877194
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 52,
+              "eligible_node_pair_year_rows": 52,
+              "bay_years": 42,
+              "bays": {
+                "LTB": 13,
+                "MTB": 15,
+                "OTB": 14
+              },
+              "distinct_years": 22,
+              "status": "estimated",
+              "used_bay_years": 42,
+              "used_bays": 3,
+              "used_years": 22,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7758582483079376,
+                1.3629747277456272,
+                0.6719365284687224
+              ],
+              "coefficients": {
+                "heat": 0.010212207476579437,
+                "fresh": 0.0007106454268373432,
+                "turbid": -0.0028021866098027134
+              },
+              "residual_rms": 0.04800647680205503,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.11500974658869395,
+                "fresh": 0.9532163742690059,
+                "turbid": 0.7387914230019493
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.004423780551932953,
+                  "fresh": -0.008777795927217375,
+                  "turbid": 0.004772734380421791
+                },
+                "MTB": {
+                  "heat": 0.012819447082518191,
+                  "fresh": 0.0051435044819819024,
+                  "turbid": -0.008571756119401317
+                },
+                "OTB": {
+                  "heat": 0.016406085093375957,
+                  "fresh": -0.003143960336273346,
+                  "turbid": -0.012467414874275136
+                }
+              },
+              "bh_family": {
+                "fresh": 0.9844054580896686,
+                "turbid": 0.9844054580896686,
+                "heat": 0.4140350877192982
+              }
+            }
+          },
+          "Halodule-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 57,
+              "eligible_node_pair_year_rows": 57,
+              "bay_years": 35,
+              "bays": {
+                "LTB": 8,
+                "MTB": 15,
+                "OTB": 12
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 35,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6075038680429771,
+                1.395447469492582,
+                0.6873936182022515
+              ],
+              "coefficients": {
+                "heat": -0.01674975911817756,
+                "fresh": 0.013659325919060628,
+                "turbid": 0.02151120204685315
+              },
+              "residual_rms": 0.08596391144954915,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.07212475633528265,
+                "fresh": 0.4580896686159844,
+                "turbid": 0.32943469785575047
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.003626213825684003,
+                  "fresh": 0.019220799740169162,
+                  "turbid": -0.0010326845194248621
+                },
+                "OTB": {
+                  "heat": -0.06242261049669956,
+                  "fresh": 0.05572280646884881,
+                  "turbid": -0.004067461976681355
+                }
+              },
+              "bh_family": {
+                "fresh": 0.8245614035087719,
+                "turbid": 0.6588693957115009,
+                "heat": 0.32456140350877194
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 57,
+              "eligible_node_pair_year_rows": 57,
+              "bay_years": 35,
+              "bays": {
+                "LTB": 8,
+                "MTB": 15,
+                "OTB": 12
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 35,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6075038680429771,
+                1.395447469492582,
+                0.6873936182022515
+              ],
+              "coefficients": {
+                "heat": 0.006419216677283127,
+                "fresh": -0.005536110630200782,
+                "turbid": 0.020494488625871145
+              },
+              "residual_rms": 0.06837880505299136,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.3138401559454191,
+                "fresh": 0.6257309941520468,
+                "turbid": 0.2709551656920078
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.001929935846093816,
+                  "fresh": 0.01898831875735399,
+                  "turbid": 0.0006366265678899082
+                },
+                "OTB": {
+                  "heat": -0.011015389696353387,
+                  "fresh": -0.0012658268558197285,
+                  "turbid": 0.008968369946152053
+                }
+              },
+              "bh_family": {
+                "fresh": 0.9844054580896686,
+                "heat": 0.6588693957115009,
+                "turbid": 0.6588693957115009
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 57,
+              "eligible_node_pair_year_rows": 57,
+              "bay_years": 35,
+              "bays": {
+                "LTB": 8,
+                "MTB": 15,
+                "OTB": 12
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 35,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6075038680429771,
+                1.395447469492582,
+                0.6873936182022515
+              ],
+              "coefficients": {
+                "heat": 0.023168975795460674,
+                "fresh": -0.019195436549261393,
+                "turbid": -0.0010167134209820214
+              },
+              "residual_rms": 0.04384846535363269,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.029239766081871343,
+                "fresh": 0.2553606237816764,
+                "turbid": 0.898635477582846
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.005556149671777817,
+                  "fresh": -0.00023248098281518034,
+                  "turbid": 0.0016693110873147704
+                },
+                "OTB": {
+                  "heat": 0.05140722080034617,
+                  "fresh": -0.056988633324668525,
+                  "turbid": 0.01303583192283341
+                }
+              },
+              "bh_family": {
+                "turbid": 0.9844054580896686,
+                "fresh": 0.6588693957115009,
+                "heat": 0.32456140350877194
+              }
+            }
+          },
+          "Syringodium-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 63,
+              "eligible_node_pair_year_rows": 61,
+              "bay_years": 38,
+              "bays": {
+                "LTB": 2,
+                "MTB": 15,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "insufficient_bays"
+            },
+            "gain": {
+              "node_pair_year_rows": 63,
+              "eligible_node_pair_year_rows": 61,
+              "bay_years": 38,
+              "bays": {
+                "LTB": 2,
+                "MTB": 15,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "insufficient_bays"
+            },
+            "loss": {
+              "node_pair_year_rows": 63,
+              "eligible_node_pair_year_rows": 61,
+              "bay_years": 38,
+              "bays": {
+                "LTB": 2,
+                "MTB": 15,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "insufficient_bays"
+            }
+          }
+        },
+        "bh_family_size": 18
+      },
+      "exact": {
+        "spec": [
+          0,
+          45,
+          6,
+          []
+        ],
+        "matched_rows": 54,
+        "tests": {
+          "Halodule-Syringodium": {
+            "signed": {
+              "node_pair_year_rows": 15,
+              "eligible_node_pair_year_rows": 14,
+              "bay_years": 15,
+              "bays": {
+                "LTB": 8,
+                "MTB": 1,
+                "OTB": 6
+              },
+              "distinct_years": 11,
+              "status": "insufficient_bays"
+            },
+            "gain": {
+              "node_pair_year_rows": 15,
+              "eligible_node_pair_year_rows": 14,
+              "bay_years": 15,
+              "bays": {
+                "LTB": 8,
+                "MTB": 1,
+                "OTB": 6
+              },
+              "distinct_years": 11,
+              "status": "insufficient_bays"
+            },
+            "loss": {
+              "node_pair_year_rows": 15,
+              "eligible_node_pair_year_rows": 14,
+              "bay_years": 15,
+              "bays": {
+                "LTB": 8,
+                "MTB": 1,
+                "OTB": 6
+              },
+              "distinct_years": 11,
+              "status": "insufficient_bays"
+            }
+          },
+          "Halodule-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 17,
+              "eligible_node_pair_year_rows": 15,
+              "bay_years": 14,
+              "bays": {
+                "LTB": 5,
+                "MTB": 7,
+                "OTB": 2
+              },
+              "distinct_years": 9,
+              "status": "insufficient_bays"
+            },
+            "gain": {
+              "node_pair_year_rows": 17,
+              "eligible_node_pair_year_rows": 15,
+              "bay_years": 14,
+              "bays": {
+                "LTB": 5,
+                "MTB": 7,
+                "OTB": 2
+              },
+              "distinct_years": 9,
+              "status": "insufficient_bays"
+            },
+            "loss": {
+              "node_pair_year_rows": 17,
+              "eligible_node_pair_year_rows": 15,
+              "bay_years": 14,
+              "bays": {
+                "LTB": 5,
+                "MTB": 7,
+                "OTB": 2
+              },
+              "distinct_years": 9,
+              "status": "insufficient_bays"
+            }
+          },
+          "Syringodium-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 22,
+              "eligible_node_pair_year_rows": 21,
+              "bay_years": 19,
+              "bays": {
+                "LTB": 1,
+                "MTB": 7,
+                "OTB": 11
+              },
+              "distinct_years": 15,
+              "status": "insufficient_bays"
+            },
+            "gain": {
+              "node_pair_year_rows": 22,
+              "eligible_node_pair_year_rows": 21,
+              "bay_years": 19,
+              "bays": {
+                "LTB": 1,
+                "MTB": 7,
+                "OTB": 11
+              },
+              "distinct_years": 15,
+              "status": "insufficient_bays"
+            },
+            "loss": {
+              "node_pair_year_rows": 22,
+              "eligible_node_pair_year_rows": 21,
+              "bay_years": 19,
+              "bays": {
+                "LTB": 1,
+                "MTB": 7,
+                "OTB": 11
+              },
+              "distinct_years": 15,
+              "status": "insufficient_bays"
+            }
+          }
+        },
+        "bh_family_size": 0
+      },
+      "season90": {
+        "spec": [
+          0.1,
+          90,
+          6,
+          []
+        ],
+        "matched_rows": 367,
+        "tests": {
+          "Halodule-Syringodium": {
+            "signed": {
+              "node_pair_year_rows": 103,
+              "eligible_node_pair_year_rows": 103,
+              "bay_years": 54,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 20
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 54,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7177961392918686,
+                1.2498487737852466,
+                0.7148469437096695
+              ],
+              "coefficients": {
+                "heat": -0.013036243320559847,
+                "fresh": 0.015945716224461084,
+                "turbid": 0.008229596854463365
+              },
+              "residual_rms": 0.10390476944629376,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.1695906432748538,
+                "fresh": 0.3723196881091618,
+                "turbid": 0.571150097465887
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.01441904727009995,
+                  "fresh": 0.007704530991167578,
+                  "turbid": -0.004540131404623108
+                },
+                "MTB": {
+                  "heat": 0.006377687929942656,
+                  "fresh": 0.01813464958416381,
+                  "turbid": 0.01826603333167598
+                },
+                "OTB": {
+                  "heat": -0.02529402773841028,
+                  "fresh": 0.01588862941553028,
+                  "turbid": 0.00899911358307492
+                }
+              },
+              "bh_family": {
+                "turbid": 0.7710526315789474,
+                "fresh": 0.739612188365651,
+                "heat": 0.739612188365651
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 103,
+              "eligible_node_pair_year_rows": 103,
+              "bay_years": 54,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 20
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 54,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7177961392918686,
+                1.2498487737852466,
+                0.7148469437096695
+              ],
+              "coefficients": {
+                "heat": -0.005330715950492889,
+                "fresh": 0.011041002818850395,
+                "turbid": 0.002786961415866404
+              },
+              "residual_rms": 0.07019505475349538,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.3762183235867446,
+                "fresh": 0.43079922027290446,
+                "turbid": 0.8167641325536062
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.007547133482224155,
+                  "fresh": 0.007066333723931501,
+                  "turbid": -0.007876872464538885
+                },
+                "MTB": {
+                  "heat": 0.0063340779617789235,
+                  "fresh": 0.0168594801451177,
+                  "turbid": 0.005385930563451739
+                },
+                "OTB": {
+                  "heat": -0.008267211248655681,
+                  "fresh": 0.005310718442715281,
+                  "turbid": 0.005173211022217625
+                }
+              },
+              "bh_family": {
+                "turbid": 0.8518518518518519,
+                "fresh": 0.739612188365651,
+                "heat": 0.739612188365651
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 103,
+              "eligible_node_pair_year_rows": 103,
+              "bay_years": 54,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 20
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 54,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7177961392918686,
+                1.2498487737852466,
+                0.7148469437096695
+              ],
+              "coefficients": {
+                "heat": 0.007705527370066962,
+                "fresh": -0.004904713405610688,
+                "turbid": -0.00544263543859696
+              },
+              "residual_rms": 0.05211776462732493,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.22807017543859648,
+                "fresh": 0.41130604288499023,
+                "turbid": 0.20857699805068225
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.006871913787875796,
+                  "fresh": -0.0006381972672360765,
+                  "turbid": -0.0033367410599157783
+                },
+                "MTB": {
+                  "heat": -0.000043609968163734535,
+                  "fresh": -0.0012751694390461135,
+                  "turbid": -0.012880102768224244
+                },
+                "OTB": {
+                  "heat": 0.0170268164897546,
+                  "fresh": -0.010577910972815,
+                  "turbid": -0.0038259025608572968
+                }
+              },
+              "bh_family": {
+                "fresh": 0.739612188365651,
+                "heat": 0.739612188365651,
+                "turbid": 0.739612188365651
+              }
+            }
+          },
+          "Halodule-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 135,
+              "eligible_node_pair_year_rows": 135,
+              "bay_years": 55,
+              "bays": {
+                "LTB": 13,
+                "MTB": 21,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 55,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5656986817039307,
+                1.270823793467364,
+                0.6509118293530147
+              ],
+              "coefficients": {
+                "heat": 0.007211371481917649,
+                "fresh": 0.004532186066893698,
+                "turbid": 0.01793691395657959
+              },
+              "residual_rms": 0.09324574875729537,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.5087719298245614,
+                "fresh": 0.7621832358674464,
+                "turbid": 0.33723196881091616
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.018230347673440356,
+                  "fresh": -0.0038915852903378028,
+                  "turbid": 0.005624938170767946
+                },
+                "MTB": {
+                  "heat": 0.03350234925698545,
+                  "fresh": -0.004308007814208034,
+                  "turbid": 0.03490832709582292
+                },
+                "OTB": {
+                  "heat": -0.01947073727839981,
+                  "fresh": 0.020502865773015536,
+                  "turbid": 0.018997363697605556
+                }
+              },
+              "bh_family": {
+                "fresh": 0.8518518518518519,
+                "heat": 0.739612188365651,
+                "turbid": 0.739612188365651
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 135,
+              "eligible_node_pair_year_rows": 135,
+              "bay_years": 55,
+              "bays": {
+                "LTB": 13,
+                "MTB": 21,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 55,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5656986817039307,
+                1.270823793467364,
+                0.6509118293530147
+              ],
+              "coefficients": {
+                "heat": 0.008339379312072721,
+                "fresh": 0.0033932097052320706,
+                "turbid": 0.010166317208972032
+              },
+              "residual_rms": 0.0662995644689831,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.47368421052631576,
+                "fresh": 0.8362573099415205,
+                "turbid": 0.52046783625731
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.010784769044106746,
+                  "fresh": 0.0027099823615277887,
+                  "turbid": 0.0041519042997853264
+                },
+                "MTB": {
+                  "heat": 0.03663474668777316,
+                  "fresh": 0.0012704786573813937,
+                  "turbid": 0.018430157477141572
+                },
+                "OTB": {
+                  "heat": -0.009242508859485656,
+                  "fresh": 0.007882405015931416,
+                  "turbid": 0.011466055444503742
+                }
+              },
+              "bh_family": {
+                "fresh": 0.8518518518518519,
+                "turbid": 0.739612188365651,
+                "heat": 0.739612188365651
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 135,
+              "eligible_node_pair_year_rows": 135,
+              "bay_years": 55,
+              "bays": {
+                "LTB": 13,
+                "MTB": 21,
+                "OTB": 21
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 55,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5656986817039307,
+                1.270823793467364,
+                0.6509118293530147
+              ],
+              "coefficients": {
+                "heat": 0.0011280078301550678,
+                "fresh": -0.0011389763616616202,
+                "turbid": -0.007770596747607556
+              },
+              "residual_rms": 0.043765804476044445,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.8518518518518519,
+                "fresh": 0.7777777777777778,
+                "turbid": 0.32943469785575047
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.00744557862933361,
+                  "fresh": 0.006601567651865593,
+                  "turbid": -0.0014730338709826182
+                },
+                "MTB": {
+                  "heat": 0.0031323974307877066,
+                  "fresh": 0.00557848647158942,
+                  "turbid": -0.016478169618681354
+                },
+                "OTB": {
+                  "heat": 0.010228228418914152,
+                  "fresh": -0.012620460757084125,
+                  "turbid": -0.0075313082531018195
+                }
+              },
+              "bh_family": {
+                "heat": 0.8518518518518519,
+                "fresh": 0.8518518518518519,
+                "turbid": 0.739612188365651
+              }
+            }
+          },
+          "Syringodium-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 129,
+              "eligible_node_pair_year_rows": 129,
+              "bay_years": 51,
+              "bays": {
+                "LTB": 7,
+                "MTB": 21,
+                "OTB": 23
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 51,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.688169536132234,
+                1.2832701176527952,
+                0.7039652230072176
+              ],
+              "coefficients": {
+                "heat": 0.02273916729185103,
+                "fresh": -0.02416954396557721,
+                "turbid": -0.005442207077339536
+              },
+              "residual_rms": 0.06990348267033697,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.025341130604288498,
+                "fresh": 0.341130604288499,
+                "turbid": 0.6569200779727096
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.020370960395226977,
+                  "fresh": -0.007080268232005181,
+                  "turbid": -0.003286145491344926
+                },
+                "MTB": {
+                  "heat": 0.009138190469050756,
+                  "fresh": -0.03250040392916192,
+                  "turbid": 0.0004731703808179508
+                },
+                "OTB": {
+                  "heat": 0.04932629346996821,
+                  "fresh": -0.044362463719844654,
+                  "turbid": -0.013715369891269173
+                }
+              },
+              "bh_family": {
+                "turbid": 0.8446115288220551,
+                "fresh": 0.739612188365651,
+                "heat": 0.3421052631578947
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 129,
+              "eligible_node_pair_year_rows": 129,
+              "bay_years": 51,
+              "bays": {
+                "LTB": 7,
+                "MTB": 21,
+                "OTB": 23
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 51,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.688169536132234,
+                1.2832701176527952,
+                0.7039652230072176
+              ],
+              "coefficients": {
+                "heat": 0.009473745717389475,
+                "fresh": -0.010879156471925264,
+                "turbid": -0.007310832755884331
+              },
+              "residual_rms": 0.04249646534531339,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.17738791423001948,
+                "fresh": 0.52046783625731,
+                "turbid": 0.43079922027290446
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.004562372210963268,
+                  "fresh": -0.004023551186226086,
+                  "turbid": -0.0017915837426241076
+                },
+                "MTB": {
+                  "heat": 0.00274386361276717,
+                  "fresh": -0.008548184835137704,
+                  "turbid": -0.009655092183698902
+                },
+                "OTB": {
+                  "heat": 0.023587445155190442,
+                  "fresh": -0.02052410535348877,
+                  "turbid": -0.005819067922837439
+                }
+              },
+              "bh_family": {
+                "fresh": 0.739612188365651,
+                "turbid": 0.739612188365651,
+                "heat": 0.739612188365651
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 129,
+              "eligible_node_pair_year_rows": 129,
+              "bay_years": 51,
+              "bays": {
+                "LTB": 7,
+                "MTB": 21,
+                "OTB": 23
+              },
+              "distinct_years": 23,
+              "status": "estimated",
+              "used_bay_years": 51,
+              "used_bays": 3,
+              "used_years": 23,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.688169536132234,
+                1.2832701176527952,
+                0.7039652230072176
+              ],
+              "coefficients": {
+                "heat": -0.013265421574461554,
+                "fresh": 0.013290387493651941,
+                "turbid": -0.001868625678544795
+              },
+              "residual_rms": 0.0386993024700866,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.01364522417153996,
+                "fresh": 0.23586744639376217,
+                "turbid": 0.6998050682261209
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.015808588184263707,
+                  "fresh": 0.003056717045779094,
+                  "turbid": 0.0014945617487208188
+                },
+                "MTB": {
+                  "heat": -0.006394326856283586,
+                  "fresh": 0.023952219094024202,
+                  "turbid": -0.010128262564516856
+                },
+                "OTB": {
+                  "heat": -0.02573884831477777,
+                  "fresh": 0.023838358366355884,
+                  "turbid": 0.007896301968431739
+                }
+              },
+              "bh_family": {
+                "turbid": 0.8518518518518519,
+                "fresh": 0.739612188365651,
+                "heat": 0.3421052631578947
+              }
+            }
+          }
+        },
+        "bh_family_size": 27
+      },
+      "window3": {
+        "spec": [
+          0.1,
+          45,
+          3,
+          []
+        ],
+        "matched_rows": 341,
+        "tests": {
+          "Halodule-Syringodium": {
+            "signed": {
+              "node_pair_year_rows": 98,
+              "eligible_node_pair_year_rows": 98,
+              "bay_years": 55,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 21
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 55,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7128654765835624,
+                1.2840359093104858,
+                0.7764628795444025
+              ],
+              "coefficients": {
+                "heat": -0.013830842932425924,
+                "fresh": 0.020941655272167035,
+                "turbid": 0.004831408254790053
+              },
+              "residual_rms": 0.09597640118443104,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.2631578947368421,
+                "fresh": 0.14619883040935672,
+                "turbid": 0.6764132553606238
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.014407295810985635,
+                  "fresh": 0.03224587794060645,
+                  "turbid": -0.0048416065577396375
+                },
+                "MTB": {
+                  "heat": 0.0007746966889587237,
+                  "fresh": 0.029385877085098547,
+                  "turbid": 0.00806009236408957
+                },
+                "OTB": {
+                  "heat": -0.016603654001880103,
+                  "fresh": 0.008660561459859837,
+                  "turbid": -0.0010221518807579765
+                }
+              },
+              "bh_family": {
+                "turbid": 0.7810526315789474,
+                "heat": 0.487719298245614,
+                "fresh": 0.48178137651821856
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 98,
+              "eligible_node_pair_year_rows": 98,
+              "bay_years": 55,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 21
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 55,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7128654765835624,
+                1.2840359093104858,
+                0.7764628795444025
+              ],
+              "coefficients": {
+                "heat": -0.009451351541888652,
+                "fresh": 0.013477944103151835,
+                "turbid": 0.0013453807957611035
+              },
+              "residual_rms": 0.058752656729125545,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.23196881091617932,
+                "fresh": 0.22417153996101363,
+                "turbid": 0.8869395711500975
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.011136363807659169,
+                  "fresh": 0.016950137952688307,
+                  "turbid": -0.00023410420098586828
+                },
+                "MTB": {
+                  "heat": -0.005239044260099703,
+                  "fresh": 0.020264682155297913,
+                  "turbid": 0.00028584695891564136
+                },
+                "OTB": {
+                  "heat": -0.010676472393543556,
+                  "fresh": 0.005879512681308802,
+                  "turbid": -0.008215241792904346
+                }
+              },
+              "bh_family": {
+                "turbid": 0.8869395711500974,
+                "heat": 0.48178137651821856,
+                "fresh": 0.48178137651821856
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 98,
+              "eligible_node_pair_year_rows": 98,
+              "bay_years": 55,
+              "bays": {
+                "LTB": 15,
+                "MTB": 19,
+                "OTB": 21
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 55,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7128654765835624,
+                1.2840359093104858,
+                0.7764628795444025
+              ],
+              "coefficients": {
+                "heat": 0.004379491390537277,
+                "fresh": -0.007463711169015204,
+                "turbid": -0.0034860274590289534
+              },
+              "residual_rms": 0.052986988568564514,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.5321637426900585,
+                "fresh": 0.21637426900584794,
+                "turbid": 0.34502923976608185
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.0032709320033264683,
+                  "fresh": -0.015295739987918139,
+                  "turbid": 0.00460750235675377
+                },
+                "MTB": {
+                  "heat": -0.006013740949058423,
+                  "fresh": -0.009121194929800638,
+                  "turbid": -0.007774245405173929
+                },
+                "OTB": {
+                  "heat": 0.005927181608336549,
+                  "fresh": -0.0027810487785510348,
+                  "turbid": -0.007193089912146368
+                }
+              },
+              "bh_family": {
+                "heat": 0.65311004784689,
+                "turbid": 0.5479876160990712,
+                "fresh": 0.48178137651821856
+              }
+            }
+          },
+          "Halodule-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 122,
+              "eligible_node_pair_year_rows": 122,
+              "bay_years": 56,
+              "bays": {
+                "LTB": 13,
+                "MTB": 21,
+                "OTB": 22
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 56,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7183379881590305,
+                1.3348314403764776,
+                0.7582876340004594
+              ],
+              "coefficients": {
+                "heat": -0.024003320254409405,
+                "fresh": 0.01829469158419212,
+                "turbid": 0.0045543228414699904
+              },
+              "residual_rms": 0.08719386161121896,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.13450292397660818,
+                "fresh": 0.1539961013645224,
+                "turbid": 0.7115009746588694
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.01805561120121692,
+                  "fresh": 0.03497492147483042,
+                  "turbid": -0.005337078467105811
+                },
+                "MTB": {
+                  "heat": -0.02029745303792062,
+                  "fresh": 0.0007975038042467447,
+                  "turbid": 0.02163942663339103
+                },
+                "OTB": {
+                  "heat": -0.031764487893491254,
+                  "fresh": 0.01457828500108561,
+                  "turbid": -0.013451176030869037
+                }
+              },
+              "bh_family": {
+                "turbid": 0.7810526315789474,
+                "fresh": 0.48178137651821856,
+                "heat": 0.48178137651821856
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 122,
+              "eligible_node_pair_year_rows": 122,
+              "bay_years": 56,
+              "bays": {
+                "LTB": 13,
+                "MTB": 21,
+                "OTB": 22
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 56,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7183379881590305,
+                1.3348314403764776,
+                0.7582876340004594
+              ],
+              "coefficients": {
+                "heat": -0.022165719282181553,
+                "fresh": 0.013818274270572481,
+                "turbid": 0.006675855573482022
+              },
+              "residual_rms": 0.06755024916854362,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.07992202729044834,
+                "fresh": 0.2709551656920078,
+                "turbid": 0.48148148148148145
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.019193900589009646,
+                  "fresh": 0.026781355918470386,
+                  "turbid": 0.002842298326203035
+                },
+                "MTB": {
+                  "heat": -0.03207158052043545,
+                  "fresh": 0.0011138767063101616,
+                  "turbid": 0.00870406950800238
+                },
+                "OTB": {
+                  "heat": -0.019957986009330037,
+                  "fresh": 0.007664967185466052,
+                  "turbid": -0.006910675219570737
+                }
+              },
+              "bh_family": {
+                "turbid": 0.65,
+                "fresh": 0.487719298245614,
+                "heat": 0.47368421052631576
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 122,
+              "eligible_node_pair_year_rows": 122,
+              "bay_years": 56,
+              "bays": {
+                "LTB": 13,
+                "MTB": 21,
+                "OTB": 22
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 56,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7183379881590305,
+                1.3348314403764776,
+                0.7582876340004594
+              ],
+              "coefficients": {
+                "heat": 0.001837600972227855,
+                "fresh": -0.0044764173136196345,
+                "turbid": 0.0021215327320120176
+              },
+              "residual_rms": 0.04274358999621815,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.7582846003898636,
+                "fresh": 0.0682261208576998,
+                "turbid": 0.723196881091618
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.0011382893877927272,
+                  "fresh": -0.008193565556360029,
+                  "turbid": 0.008179376793308846
+                },
+                "MTB": {
+                  "heat": -0.011774127482514822,
+                  "fresh": 0.00031637290206341955,
+                  "turbid": -0.01293535712538865
+                },
+                "OTB": {
+                  "heat": 0.01180650188416121,
+                  "fresh": -0.006913317815619557,
+                  "turbid": 0.006540500811298296
+                }
+              },
+              "bh_family": {
+                "heat": 0.7874493927125505,
+                "turbid": 0.7810526315789474,
+                "fresh": 0.47368421052631576
+              }
+            }
+          },
+          "Syringodium-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 121,
+              "eligible_node_pair_year_rows": 121,
+              "bay_years": 50,
+              "bays": {
+                "LTB": 7,
+                "MTB": 20,
+                "OTB": 23
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 50,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7129103041860304,
+                1.3454975508560931,
+                0.7618455784420836
+              ],
+              "coefficients": {
+                "heat": -0.01595002120890493,
+                "fresh": -0.0127654697993738,
+                "turbid": -0.007114769577297424
+              },
+              "residual_rms": 0.06627533325250431,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.08771929824561403,
+                "fresh": 0.1695906432748538,
+                "turbid": 0.48148148148148145
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.021075633891744463,
+                  "fresh": -0.004286191158908917,
+                  "turbid": 0.003023438079358133
+                },
+                "MTB": {
+                  "heat": -0.0007280359218097597,
+                  "fresh": -0.02555323217122924,
+                  "turbid": -0.03455607630697639
+                },
+                "OTB": {
+                  "heat": -0.03183989558547484,
+                  "fresh": -0.0026495605415982337,
+                  "turbid": -0.005158515195448181
+                }
+              },
+              "bh_family": {
+                "turbid": 0.65,
+                "fresh": 0.48178137651821856,
+                "heat": 0.47368421052631576
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 121,
+              "eligible_node_pair_year_rows": 121,
+              "bay_years": 50,
+              "bays": {
+                "LTB": 7,
+                "MTB": 20,
+                "OTB": 23
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 50,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7129103041860304,
+                1.3454975508560931,
+                0.7618455784420836
+              ],
+              "coefficients": {
+                "heat": -0.0079049080609079,
+                "fresh": -0.005919053812807191,
+                "turbid": -0.004191893474370918
+              },
+              "residual_rms": 0.040501166803075035,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.04483430799220273,
+                "fresh": 0.06042884990253411,
+                "turbid": 0.52046783625731
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.012505395814988659,
+                  "fresh": -0.002949619181425611,
+                  "turbid": 0.0032774828117868695
+                },
+                "MTB": {
+                  "heat": -0.0012313523381110522,
+                  "fresh": -0.0078033570460372265,
+                  "turbid": -0.029569257966237186
+                },
+                "OTB": {
+                  "heat": -0.017069921014486174,
+                  "fresh": 0.0004532457812453645,
+                  "turbid": -0.002747880119171794
+                }
+              },
+              "bh_family": {
+                "turbid": 0.65311004784689,
+                "fresh": 0.47368421052631576,
+                "heat": 0.47368421052631576
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 121,
+              "eligible_node_pair_year_rows": 121,
+              "bay_years": 50,
+              "bays": {
+                "LTB": 7,
+                "MTB": 20,
+                "OTB": 23
+              },
+              "distinct_years": 24,
+              "status": "estimated",
+              "used_bay_years": 50,
+              "used_bays": 3,
+              "used_years": 24,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7129103041860304,
+                1.3454975508560931,
+                0.7618455784420836
+              ],
+              "coefficients": {
+                "heat": 0.00804511314799703,
+                "fresh": 0.006846415986566608,
+                "turbid": 0.0029228761029265076
+              },
+              "residual_rms": 0.035151488928872536,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.18908382066276802,
+                "fresh": 0.3255360623781676,
+                "turbid": 0.4775828460038986
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.008570238076755804,
+                  "fresh": 0.0013365719774833043,
+                  "turbid": 0.00025404473242873803
+                },
+                "MTB": {
+                  "heat": -0.0005033164163012924,
+                  "fresh": 0.017749875125192018,
+                  "turbid": 0.004986818340739196
+                },
+                "OTB": {
+                  "heat": 0.01476997457098867,
+                  "fresh": 0.003102806322843601,
+                  "turbid": 0.0024106350762763897
+                }
+              },
+              "bh_family": {
+                "turbid": 0.65,
+                "fresh": 0.5479876160990712,
+                "heat": 0.48178137651821856
+              }
+            }
+          }
+        },
+        "bh_family_size": 27
+      },
+      "exclude2016_17": {
+        "spec": [
+          0.1,
+          45,
+          6,
+          [
+            2016,
+            2017
+          ]
+        ],
+        "matched_rows": 311,
+        "tests": {
+          "Halodule-Syringodium": {
+            "signed": {
+              "node_pair_year_rows": 93,
+              "eligible_node_pair_year_rows": 93,
+              "bay_years": 51,
+              "bays": {
+                "LTB": 15,
+                "MTB": 18,
+                "OTB": 18
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 51,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7192290389529445,
+                1.2719303730473641,
+                0.6441313515264749
+              ],
+              "coefficients": {
+                "heat": -0.009326802743901769,
+                "fresh": 0.01743172040015646,
+                "turbid": 0.016879732539112832
+              },
+              "residual_rms": 0.08619693789638169,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.44639376218323584,
+                "fresh": 0.08382066276803118,
+                "turbid": 0.13450292397660818
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.011244872891435484,
+                  "fresh": 0.021152493899148188,
+                  "turbid": 0.015363889913849314
+                },
+                "MTB": {
+                  "heat": 0.0008801233206568088,
+                  "fresh": 0.022881895446514772,
+                  "turbid": 0.01887903353716003
+                },
+                "OTB": {
+                  "heat": -0.01487953819513741,
+                  "fresh": 0.003554320896909635,
+                  "turbid": 0.025908886540278037
+                }
+              },
+              "bh_family": {
+                "heat": 0.6695906432748537,
+                "turbid": 0.5719298245614034,
+                "fresh": 0.5157894736842106
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 93,
+              "eligible_node_pair_year_rows": 93,
+              "bay_years": 51,
+              "bays": {
+                "LTB": 15,
+                "MTB": 18,
+                "OTB": 18
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 51,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7192290389529445,
+                1.2719303730473641,
+                0.6441313515264749
+              ],
+              "coefficients": {
+                "heat": -0.0017379979123730003,
+                "fresh": 0.010149776110855165,
+                "turbid": 0.010763858841172563
+              },
+              "residual_rms": 0.05611944515354017,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.8089668615984406,
+                "fresh": 0.31773879142300193,
+                "turbid": 0.1968810916179337
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.004306836295999654,
+                  "fresh": 0.009493526553343956,
+                  "turbid": 0.009131252095531915
+                },
+                "MTB": {
+                  "heat": 0.003915247433442607,
+                  "fresh": 0.017573908386675476,
+                  "turbid": 0.007633866299839472
+                },
+                "OTB": {
+                  "heat": -0.001427259914287062,
+                  "fresh": -0.0001101219846556083,
+                  "turbid": 0.01209508754038001
+                }
+              },
+              "bh_family": {
+                "heat": 0.840080971659919,
+                "fresh": 0.5719298245614034,
+                "turbid": 0.5719298245614034
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 93,
+              "eligible_node_pair_year_rows": 93,
+              "bay_years": 51,
+              "bays": {
+                "LTB": 15,
+                "MTB": 18,
+                "OTB": 18
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 51,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.7192290389529445,
+                1.2719303730473641,
+                0.6441313515264749
+              ],
+              "coefficients": {
+                "heat": 0.00758880483152877,
+                "fresh": -0.0072819442893013,
+                "turbid": -0.00611587369794027
+              },
+              "residual_rms": 0.046778035052704225,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.2982456140350877,
+                "fresh": 0.35282651072124754,
+                "turbid": 0.2202729044834308
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.006938036595435829,
+                  "fresh": -0.011658967345804235,
+                  "turbid": -0.006232637818317402
+                },
+                "MTB": {
+                  "heat": 0.0030351241127857987,
+                  "fresh": -0.005307987059839302,
+                  "turbid": -0.011245167237320561
+                },
+                "OTB": {
+                  "heat": 0.01345227828085035,
+                  "fresh": -0.0036644428815652535,
+                  "turbid": -0.013813798999898031
+                }
+              },
+              "bh_family": {
+                "fresh": 0.5851393188854489,
+                "heat": 0.5719298245614034,
+                "turbid": 0.5719298245614034
+              }
+            }
+          },
+          "Halodule-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 109,
+              "eligible_node_pair_year_rows": 109,
+              "bay_years": 48,
+              "bays": {
+                "LTB": 11,
+                "MTB": 18,
+                "OTB": 19
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 48,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5744265013109474,
+                1.3369574485715594,
+                0.590880137342116
+              ],
+              "coefficients": {
+                "heat": 0.015841327153789657,
+                "fresh": -0.000716023307380121,
+                "turbid": 0.018989989698825437
+              },
+              "residual_rms": 0.08711622575456592,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.25146198830409355,
+                "fresh": 0.9259259259259259,
+                "turbid": 0.30994152046783624
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.02335190695033727,
+                  "fresh": 0.0043197239943199035,
+                  "turbid": 0.0070314046805397
+                },
+                "MTB": {
+                  "heat": 0.03370629233372818,
+                  "fresh": -0.011131288777425075,
+                  "turbid": 0.038854064755355154
+                },
+                "OTB": {
+                  "heat": -0.006816230981005626,
+                  "fresh": 0.005721186487820391,
+                  "turbid": 0.007678369540514411
+                }
+              },
+              "bh_family": {
+                "fresh": 0.9259259259259259,
+                "turbid": 0.5719298245614034,
+                "heat": 0.5719298245614034
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 109,
+              "eligible_node_pair_year_rows": 109,
+              "bay_years": 48,
+              "bays": {
+                "LTB": 11,
+                "MTB": 18,
+                "OTB": 19
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 48,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5744265013109474,
+                1.3369574485715594,
+                0.590880137342116
+              ],
+              "coefficients": {
+                "heat": 0.01343504787266911,
+                "fresh": 0.0028289952422605267,
+                "turbid": 0.010679803141265067
+              },
+              "residual_rms": 0.06986446522459203,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.26705653021442494,
+                "fresh": 0.7582846003898636,
+                "turbid": 0.6062378167641326
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.013043529432262965,
+                  "fresh": 0.01357004779110272,
+                  "turbid": 0.006485406292652382
+                },
+                "MTB": {
+                  "heat": 0.029745629579571175,
+                  "fresh": -0.003370509830458721,
+                  "turbid": 0.02574258067861009
+                },
+                "OTB": {
+                  "heat": -0.0010149080567496737,
+                  "fresh": 0.0011431204945386534,
+                  "turbid": -0.0006687743088167257
+                }
+              },
+              "bh_family": {
+                "fresh": 0.8189473684210526,
+                "turbid": 0.7794486215538847,
+                "heat": 0.5719298245614034
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 109,
+              "eligible_node_pair_year_rows": 109,
+              "bay_years": 48,
+              "bays": {
+                "LTB": 11,
+                "MTB": 18,
+                "OTB": 19
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 48,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.5744265013109474,
+                1.3369574485715594,
+                0.590880137342116
+              ],
+              "coefficients": {
+                "heat": -0.0024062792811205477,
+                "fresh": 0.0035450185496406494,
+                "turbid": -0.00831018655756037
+              },
+              "residual_rms": 0.0410909644487579,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.7192982456140351,
+                "fresh": 0.47368421052631576,
+                "turbid": 0.1695906432748538
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.010308377518074303,
+                  "fresh": 0.00925032379678282,
+                  "turbid": -0.0005459983878873126
+                },
+                "MTB": {
+                  "heat": -0.003960662754157009,
+                  "fresh": 0.007760778946966351,
+                  "turbid": -0.013111484076745068
+                },
+                "OTB": {
+                  "heat": 0.005801322924255949,
+                  "fresh": -0.004578065993281733,
+                  "turbid": -0.008347143849331131
+                }
+              },
+              "bh_family": {
+                "heat": 0.8092105263157895,
+                "fresh": 0.6731301939058172,
+                "turbid": 0.5719298245614034
+              }
+            }
+          },
+          "Syringodium-Thalassia": {
+            "signed": {
+              "node_pair_year_rows": 109,
+              "eligible_node_pair_year_rows": 109,
+              "bay_years": 44,
+              "bays": {
+                "LTB": 7,
+                "MTB": 17,
+                "OTB": 20
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 44,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6988512326203212,
+                1.3387405392721352,
+                0.6250223045775308
+              ],
+              "coefficients": {
+                "heat": 0.024977081170611457,
+                "fresh": -0.022056578287766457,
+                "turbid": -0.005515141454537631
+              },
+              "residual_rms": 0.06343456730655823,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.056530214424951264,
+                "fresh": 0.1539961013645224,
+                "turbid": 0.645224171539961
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.02491004174099524,
+                  "fresh": -0.007037001899742939,
+                  "turbid": 0.00144605496300694
+                },
+                "MTB": {
+                  "heat": 0.014526951875640983,
+                  "fresh": -0.03994456680790305,
+                  "turbid": -0.013998929164421536
+                },
+                "OTB": {
+                  "heat": 0.03536514078763815,
+                  "fresh": -0.02406859645535077,
+                  "turbid": -0.014637835184857872
+                }
+              },
+              "bh_family": {
+                "turbid": 0.7803203661327232,
+                "fresh": 0.5719298245614034,
+                "heat": 0.5157894736842106
+              }
+            },
+            "gain": {
+              "node_pair_year_rows": 109,
+              "eligible_node_pair_year_rows": 109,
+              "bay_years": 44,
+              "bays": {
+                "LTB": 7,
+                "MTB": 17,
+                "OTB": 20
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 44,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6988512326203212,
+                1.3387405392721352,
+                0.6250223045775308
+              ],
+              "coefficients": {
+                "heat": 0.011864427912768573,
+                "fresh": -0.011983789908822602,
+                "turbid": -0.003519295250688583
+              },
+              "residual_rms": 0.039756223425788044,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.08771929824561403,
+                "fresh": 0.09551656920077972,
+                "turbid": 0.5672514619883041
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": 0.007895789018363032,
+                  "fresh": -0.00564828009256958,
+                  "turbid": 0.0018855768608232889
+                },
+                "MTB": {
+                  "heat": 0.007554263077313897,
+                  "fresh": -0.017458856440920826,
+                  "turbid": -0.01822305587634511
+                },
+                "OTB": {
+                  "heat": 0.016314897120800143,
+                  "fresh": -0.009005615172665765,
+                  "turbid": -0.0055670471054866276
+                }
+              },
+              "bh_family": {
+                "turbid": 0.7657894736842106,
+                "fresh": 0.5157894736842106,
+                "heat": 0.5157894736842106
+              }
+            },
+            "loss": {
+              "node_pair_year_rows": 109,
+              "eligible_node_pair_year_rows": 109,
+              "bay_years": 44,
+              "bays": {
+                "LTB": 7,
+                "MTB": 17,
+                "OTB": 20
+              },
+              "distinct_years": 21,
+              "status": "estimated",
+              "used_bay_years": 44,
+              "used_bays": 3,
+              "used_years": 21,
+              "rank": 14,
+              "raw_exposure_sd": [
+                0.6988512326203212,
+                1.3387405392721352,
+                0.6250223045775308
+              ],
+              "coefficients": {
+                "heat": -0.013112653257842886,
+                "fresh": 0.010072788378943851,
+                "turbid": 0.001995846203849046
+              },
+              "residual_rms": 0.034087060418469275,
+              "calendar_blocks": 9,
+              "conditional_wild_p": {
+                "heat": 0.04873294346978557,
+                "fresh": 0.3684210526315789,
+                "turbid": 0.6647173489278753
+              },
+              "reference_draws": 512,
+              "leave_bay_out": {
+                "LTB": {
+                  "heat": -0.01701425272263221,
+                  "fresh": 0.001388721807173361,
+                  "turbid": 0.0004395218978163502
+                },
+                "MTB": {
+                  "heat": -0.006972688798327088,
+                  "fresh": 0.022485710366982225,
+                  "turbid": -0.00422412671192357
+                },
+                "OTB": {
+                  "heat": -0.019050243666838,
+                  "fresh": 0.015062981282685007,
+                  "turbid": 0.009070788079371244
+                }
+              },
+              "bh_family": {
+                "turbid": 0.7803203661327232,
+                "fresh": 0.5851393188854489,
+                "heat": 0.5157894736842106
+              }
+            }
+          }
+        },
+        "bh_family_size": 27
+      }
+    },
+    "limits": [
+      "Exposure is bay-level monthly water quality, not plant-level temperature, salinity or light; prior climatology at same bay/calendar month uses >=5 earlier years. Last 6 complete months strictly between source and target surveys; all three metrics complete; 3 month sensitivity. Heat=max standardized temperature anomaly; fresh=max negative salinity anomaly; turbid=mean standardized log1p turbidity anomaly. No daily heatwave or fresh pulse measurement.",
+      "Compare signed and gross gain/loss differences for all three co-detected taxa pairs, not selected winners. Both source species positive and unsaturated, source frequencies within 10pp, same station-year and >=10 points in both years, source/target season <=45 days. Exact and 5pp sensitivity. Observed frequencies not latent density. No known disturbance or causal resistance/recovery endpoint.",
+      "Aggregate by bay-year-month and then bay-year to avoid point-level replication. Require >=3 bays with >=5 units, >=30 units, >=12 years, >=12 residual df, >=6 3-year calendar blocks. Regression includes all three exposures, bay effects, linear time, source-frequency and timing/effort controls. Restricted wild residual sign reference synchronized across bays by fixed 3-year blocks; conditional model-based diagnostic, not proof of independent blocks. BH across estimable 3 pairs x 3 responses x 3 exposures per panel; panels overlap. No selection of a favorable window as primary. No protected manuscript changes."
+    ]
+  }
+}
