@@ -1,0 +1,701 @@
+{
+  "verified_run": {
+    "run_id": 47239881285,
+    "job_id": 144728416487,
+    "source_commit": "c887c81108a2602d85e98e828c7fc89872b0dfd7",
+    "artifact_id": 15790902475,
+    "artifact_digest": "sha256:6edb1c4ff01b090353c3739289ac84c59f9481e951e21a29334e0b0abe58bcb7",
+    "verification": "Successful job log output parsed; artifact archive bytes not independently downloaded."
+  },
+  "result": {
+    "audit": {
+      "seagrass": {
+        "visits": 1497,
+        "annual_units": 1480,
+        "single_visit_units": 1463,
+        "adjacent_single_visit_ge10_season90_mapped": 942
+      },
+      "water_quality": {
+        "parser": {
+          "physical_rows_including_header": 1048576,
+          "sheet_columns": 162,
+          "mapped_1997_2025_raw_rows": 15659,
+          "selected_columns": {
+            "station": "StationNumber",
+            "sample_time": "SampleTime",
+            "total_depth": "TotalDepth",
+            "secchi": "SecchiDepth",
+            "secchi_q": "Secchi_Q",
+            "chlorophyll": "Chlorophyll_a",
+            "total_nitrogen": "Total_Nitrogen",
+            "salinity": "Sal-T",
+            "temperature": "TempWater-T",
+            "turbidity": "Turbidity"
+          },
+          "container_format": "xlsx_openxml_despite_xls_filename"
+        },
+        "physical_rejections": {
+          "temperature": 0,
+          "salinity": 0,
+          "turbidity": 0
+        },
+        "monthly_rows": 1392,
+        "anomaly_support": {
+          "temperature": 1144,
+          "salinity": 1143,
+          "turbidity": 1142
+        },
+        "water_quality_commit": "00aa86030f9245fe0318c186e7137798684dce74",
+        "water_quality_blob": "b681a270e5cddb585fe5f7e03a853aa313bf0831"
+      }
+    },
+    "panels": {
+      "main": {
+        "matched_rows": 331,
+        "pair_support": {
+          "Halodule-Syringodium": {
+            "node_pair_year_rows": 97,
+            "eligible_node_pair_year_rows": 97,
+            "bay_years": 54,
+            "bays": {
+              "LTB": 15,
+              "MTB": 19,
+              "OTB": 20
+            },
+            "distinct_years": 23,
+            "status": "estimated",
+            "used_bay_years": 54,
+            "used_bays": 3,
+            "used_years": 23,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7170350724317673,
+              1.2503436136331219,
+              0.7142942517171093
+            ],
+            "coefficients": {
+              "heat": -0.01097865378723878,
+              "fresh": 0.011145239083070158,
+              "turbid": 0.011206413572603937
+            },
+            "residual_rms": 0.09838812581912557,
+            "calendar_blocks": 9
+          },
+          "Halodule-Thalassia": {
+            "node_pair_year_rows": 116,
+            "eligible_node_pair_year_rows": 116,
+            "bay_years": 53,
+            "bays": {
+              "LTB": 12,
+              "MTB": 20,
+              "OTB": 21
+            },
+            "distinct_years": 23,
+            "status": "estimated",
+            "used_bay_years": 53,
+            "used_bays": 3,
+            "used_years": 23,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.5722553945128523,
+              1.2909769919180538,
+              0.649437048621876
+            ],
+            "coefficients": {
+              "heat": 0.008094925418995627,
+              "fresh": 0.008266439989791754,
+              "turbid": 0.005538664272049269
+            },
+            "residual_rms": 0.09125937624575958,
+            "calendar_blocks": 9
+          },
+          "Syringodium-Thalassia": {
+            "node_pair_year_rows": 118,
+            "eligible_node_pair_year_rows": 118,
+            "bay_years": 48,
+            "bays": {
+              "LTB": 7,
+              "MTB": 19,
+              "OTB": 22
+            },
+            "distinct_years": 23,
+            "status": "estimated",
+            "used_bay_years": 48,
+            "used_bays": 3,
+            "used_years": 23,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.6895267543282716,
+              1.3041745199669283,
+              0.7099276865675623
+            ],
+            "coefficients": {
+              "heat": 0.02297563146358149,
+              "fresh": -0.022125583685453747,
+              "turbid": -0.007307088401993305
+            },
+            "residual_rms": 0.0641033813342607,
+            "calendar_blocks": 9
+          }
+        },
+        "result": {
+          "status": "estimated",
+          "blocks": 9,
+          "draws": 512,
+          "max_score": 1.5294782154702684,
+          "p_global": 0.645224171539961,
+          "scores": {
+            "Halodule-Syringodium:0": 1.1164804112777453,
+            "Halodule-Syringodium:1": 1.0833766797673023,
+            "Halodule-Syringodium:2": 0.864426330667854,
+            "Halodule-Thalassia:0": 0.7571781606651098,
+            "Halodule-Thalassia:1": 0.844462572985544,
+            "Halodule-Thalassia:2": 0.3930397798221441,
+            "Syringodium-Thalassia:0": 1.5294782154702684,
+            "Syringodium-Thalassia:1": 1.468980766387616,
+            "Syringodium-Thalassia:2": 0.6802352005475515
+          },
+          "coefficients": {
+            "Halodule-Syringodium:0": -0.01097865378723878,
+            "Halodule-Syringodium:1": 0.011145239083070158,
+            "Halodule-Syringodium:2": 0.011206413572603937,
+            "Halodule-Thalassia:0": 0.008094925418995627,
+            "Halodule-Thalassia:1": 0.008266439989791754,
+            "Halodule-Thalassia:2": 0.005538664272049269,
+            "Syringodium-Thalassia:0": 0.02297563146358149,
+            "Syringodium-Thalassia:1": -0.022125583685453747,
+            "Syringodium-Thalassia:2": -0.007307088401993305
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:0": 0.9259259259259259,
+            "Halodule-Syringodium:1": 0.949317738791423,
+            "Halodule-Syringodium:2": 0.9844054580896686,
+            "Halodule-Thalassia:0": 0.9961013645224172,
+            "Halodule-Thalassia:1": 0.9883040935672515,
+            "Halodule-Thalassia:2": 1,
+            "Syringodium-Thalassia:0": 0.645224171539961,
+            "Syringodium-Thalassia:1": 0.695906432748538,
+            "Syringodium-Thalassia:2": 0.9961013645224172
+          }
+        }
+      },
+      "freq5": {
+        "matched_rows": 172,
+        "pair_support": {
+          "Halodule-Syringodium": {
+            "node_pair_year_rows": 52,
+            "eligible_node_pair_year_rows": 52,
+            "bay_years": 42,
+            "bays": {
+              "LTB": 13,
+              "MTB": 15,
+              "OTB": 14
+            },
+            "distinct_years": 22,
+            "status": "estimated",
+            "used_bay_years": 42,
+            "used_bays": 3,
+            "used_years": 22,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7758582483079376,
+              1.3629747277456272,
+              0.6719365284687224
+            ],
+            "coefficients": {
+              "heat": -0.02692940947026168,
+              "fresh": 0.002588286862461305,
+              "turbid": -0.00035282149346158986
+            },
+            "residual_rms": 0.08601771575416017,
+            "calendar_blocks": 9
+          },
+          "Halodule-Thalassia": {
+            "node_pair_year_rows": 57,
+            "eligible_node_pair_year_rows": 57,
+            "bay_years": 35,
+            "bays": {
+              "LTB": 8,
+              "MTB": 15,
+              "OTB": 12
+            },
+            "distinct_years": 21,
+            "status": "estimated",
+            "used_bay_years": 35,
+            "used_bays": 3,
+            "used_years": 21,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.6075038680429771,
+              1.395447469492582,
+              0.6873936182022515
+            ],
+            "coefficients": {
+              "heat": -0.01674975911817757,
+              "fresh": 0.013659325919060637,
+              "turbid": 0.021511202046853188
+            },
+            "residual_rms": 0.08596391144954914,
+            "calendar_blocks": 9
+          },
+          "Syringodium-Thalassia": {
+            "node_pair_year_rows": 63,
+            "eligible_node_pair_year_rows": 61,
+            "bay_years": 38,
+            "bays": {
+              "LTB": 2,
+              "MTB": 15,
+              "OTB": 21
+            },
+            "distinct_years": 23,
+            "status": "insufficient_bays"
+          }
+        },
+        "result": {
+          "status": "insufficient_complete_family"
+        }
+      },
+      "exact": {
+        "matched_rows": 54,
+        "pair_support": {
+          "Halodule-Syringodium": {
+            "node_pair_year_rows": 15,
+            "eligible_node_pair_year_rows": 14,
+            "bay_years": 15,
+            "bays": {
+              "LTB": 8,
+              "MTB": 1,
+              "OTB": 6
+            },
+            "distinct_years": 11,
+            "status": "insufficient_bays"
+          },
+          "Halodule-Thalassia": {
+            "node_pair_year_rows": 17,
+            "eligible_node_pair_year_rows": 15,
+            "bay_years": 14,
+            "bays": {
+              "LTB": 5,
+              "MTB": 7,
+              "OTB": 2
+            },
+            "distinct_years": 9,
+            "status": "insufficient_bays"
+          },
+          "Syringodium-Thalassia": {
+            "node_pair_year_rows": 22,
+            "eligible_node_pair_year_rows": 21,
+            "bay_years": 19,
+            "bays": {
+              "LTB": 1,
+              "MTB": 7,
+              "OTB": 11
+            },
+            "distinct_years": 15,
+            "status": "insufficient_bays"
+          }
+        },
+        "result": {
+          "status": "insufficient_complete_family"
+        }
+      },
+      "season90": {
+        "matched_rows": 367,
+        "pair_support": {
+          "Halodule-Syringodium": {
+            "node_pair_year_rows": 103,
+            "eligible_node_pair_year_rows": 103,
+            "bay_years": 54,
+            "bays": {
+              "LTB": 15,
+              "MTB": 19,
+              "OTB": 20
+            },
+            "distinct_years": 23,
+            "status": "estimated",
+            "used_bay_years": 54,
+            "used_bays": 3,
+            "used_years": 23,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7177961392918686,
+              1.2498487737852466,
+              0.7148469437096695
+            ],
+            "coefficients": {
+              "heat": -0.013036243320559792,
+              "fresh": 0.015945716224461098,
+              "turbid": 0.008229596854463362
+            },
+            "residual_rms": 0.10390476944629376,
+            "calendar_blocks": 9
+          },
+          "Halodule-Thalassia": {
+            "node_pair_year_rows": 135,
+            "eligible_node_pair_year_rows": 135,
+            "bay_years": 55,
+            "bays": {
+              "LTB": 13,
+              "MTB": 21,
+              "OTB": 21
+            },
+            "distinct_years": 23,
+            "status": "estimated",
+            "used_bay_years": 55,
+            "used_bays": 3,
+            "used_years": 23,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.5656986817039307,
+              1.270823793467364,
+              0.6509118293530147
+            ],
+            "coefficients": {
+              "heat": 0.007211371481917673,
+              "fresh": 0.004532186066893717,
+              "turbid": 0.017936913956579634
+            },
+            "residual_rms": 0.09324574875729535,
+            "calendar_blocks": 9
+          },
+          "Syringodium-Thalassia": {
+            "node_pair_year_rows": 129,
+            "eligible_node_pair_year_rows": 129,
+            "bay_years": 51,
+            "bays": {
+              "LTB": 7,
+              "MTB": 21,
+              "OTB": 23
+            },
+            "distinct_years": 23,
+            "status": "estimated",
+            "used_bay_years": 51,
+            "used_bays": 3,
+            "used_years": 23,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.688169536132234,
+              1.2832701176527952,
+              0.7039652230072176
+            ],
+            "coefficients": {
+              "heat": 0.022739167291851044,
+              "fresh": -0.024169543965577262,
+              "turbid": -0.005442207077339556
+            },
+            "residual_rms": 0.06990348267033697,
+            "calendar_blocks": 9
+          }
+        },
+        "result": {
+          "status": "estimated",
+          "blocks": 9,
+          "draws": 512,
+          "max_score": 1.4652052206571284,
+          "p_global": 0.672514619883041,
+          "scores": {
+            "Halodule-Syringodium:0": 1.2523263583653834,
+            "Halodule-Syringodium:1": 1.1702443117657837,
+            "Halodule-Syringodium:2": 0.6682356945463077,
+            "Halodule-Thalassia:0": 0.738230412279654,
+            "Halodule-Thalassia:1": 0.365076560783465,
+            "Halodule-Thalassia:2": 0.9987754133108016,
+            "Syringodium-Thalassia:0": 1.4652052206571284,
+            "Syringodium-Thalassia:1": 1.1733053668516238,
+            "Syringodium-Thalassia:2": 0.3679939080385204
+          },
+          "coefficients": {
+            "Halodule-Syringodium:0": -0.013036243320559792,
+            "Halodule-Syringodium:1": 0.015945716224461098,
+            "Halodule-Syringodium:2": 0.008229596854463362,
+            "Halodule-Thalassia:0": 0.007211371481917673,
+            "Halodule-Thalassia:1": 0.004532186066893717,
+            "Halodule-Thalassia:2": 0.017936913956579634,
+            "Syringodium-Thalassia:0": 0.022739167291851044,
+            "Syringodium-Thalassia:1": -0.024169543965577262,
+            "Syringodium-Thalassia:2": -0.005442207077339556
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:0": 0.8674463937621832,
+            "Halodule-Syringodium:1": 0.9298245614035088,
+            "Halodule-Syringodium:2": 1,
+            "Halodule-Thalassia:0": 1,
+            "Halodule-Thalassia:1": 1,
+            "Halodule-Thalassia:2": 0.9727095516569201,
+            "Syringodium-Thalassia:0": 0.672514619883041,
+            "Syringodium-Thalassia:1": 0.9259259259259259,
+            "Syringodium-Thalassia:2": 1
+          }
+        }
+      },
+      "window3": {
+        "matched_rows": 341,
+        "pair_support": {
+          "Halodule-Syringodium": {
+            "node_pair_year_rows": 98,
+            "eligible_node_pair_year_rows": 98,
+            "bay_years": 55,
+            "bays": {
+              "LTB": 15,
+              "MTB": 19,
+              "OTB": 21
+            },
+            "distinct_years": 24,
+            "status": "estimated",
+            "used_bay_years": 55,
+            "used_bays": 3,
+            "used_years": 24,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7128654765835624,
+              1.2840359093104858,
+              0.7764628795444025
+            ],
+            "coefficients": {
+              "heat": -0.013830842932425933,
+              "fresh": 0.020941655272167035,
+              "turbid": 0.004831408254790077
+            },
+            "residual_rms": 0.09597640118443104,
+            "calendar_blocks": 9
+          },
+          "Halodule-Thalassia": {
+            "node_pair_year_rows": 122,
+            "eligible_node_pair_year_rows": 122,
+            "bay_years": 56,
+            "bays": {
+              "LTB": 13,
+              "MTB": 21,
+              "OTB": 22
+            },
+            "distinct_years": 24,
+            "status": "estimated",
+            "used_bay_years": 56,
+            "used_bays": 3,
+            "used_years": 24,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7183379881590305,
+              1.3348314403764776,
+              0.7582876340004594
+            ],
+            "coefficients": {
+              "heat": -0.024003320254409335,
+              "fresh": 0.01829469158419214,
+              "turbid": 0.004554322841470029
+            },
+            "residual_rms": 0.08719386161121896,
+            "calendar_blocks": 9
+          },
+          "Syringodium-Thalassia": {
+            "node_pair_year_rows": 121,
+            "eligible_node_pair_year_rows": 121,
+            "bay_years": 50,
+            "bays": {
+              "LTB": 7,
+              "MTB": 20,
+              "OTB": 23
+            },
+            "distinct_years": 24,
+            "status": "estimated",
+            "used_bay_years": 50,
+            "used_bays": 3,
+            "used_years": 24,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7129103041860304,
+              1.3454975508560931,
+              0.7618455784420836
+            ],
+            "coefficients": {
+              "heat": -0.015950021208904937,
+              "fresh": -0.012765469799373819,
+              "turbid": -0.00711476957729743
+            },
+            "residual_rms": 0.0662753332525043,
+            "calendar_blocks": 9
+          }
+        },
+        "result": {
+          "status": "estimated",
+          "blocks": 9,
+          "draws": 512,
+          "max_score": 1.8621776399619832,
+          "p_global": 0.39571150097465885,
+          "scores": {
+            "Halodule-Syringodium:0": 0.9981538003442958,
+            "Halodule-Syringodium:1": 1.6301433579269429,
+            "Halodule-Syringodium:2": 0.42248023946587654,
+            "Halodule-Thalassia:0": 1.5399065989448604,
+            "Halodule-Thalassia:1": 1.8463303159747824,
+            "Halodule-Thalassia:2": 0.31981289563347265,
+            "Syringodium-Thalassia:0": 1.8621776399619832,
+            "Syringodium-Thalassia:1": 1.235335956540271,
+            "Syringodium-Thalassia:2": 0.6971088265229108
+          },
+          "coefficients": {
+            "Halodule-Syringodium:0": -0.013830842932425933,
+            "Halodule-Syringodium:1": 0.020941655272167035,
+            "Halodule-Syringodium:2": 0.004831408254790077,
+            "Halodule-Thalassia:0": -0.024003320254409335,
+            "Halodule-Thalassia:1": 0.01829469158419214,
+            "Halodule-Thalassia:2": 0.004554322841470029,
+            "Syringodium-Thalassia:0": -0.015950021208904937,
+            "Syringodium-Thalassia:1": -0.012765469799373819,
+            "Syringodium-Thalassia:2": -0.00711476957729743
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:0": 0.9649122807017544,
+            "Halodule-Syringodium:1": 0.6335282651072125,
+            "Halodule-Syringodium:2": 1,
+            "Halodule-Thalassia:0": 0.7153996101364523,
+            "Halodule-Thalassia:1": 0.4152046783625731,
+            "Halodule-Thalassia:2": 1,
+            "Syringodium-Thalassia:0": 0.39571150097465885,
+            "Syringodium-Thalassia:1": 0.8674463937621832,
+            "Syringodium-Thalassia:2": 1
+          }
+        }
+      },
+      "exclude2016_17": {
+        "matched_rows": 311,
+        "pair_support": {
+          "Halodule-Syringodium": {
+            "node_pair_year_rows": 93,
+            "eligible_node_pair_year_rows": 93,
+            "bay_years": 51,
+            "bays": {
+              "LTB": 15,
+              "MTB": 18,
+              "OTB": 18
+            },
+            "distinct_years": 21,
+            "status": "estimated",
+            "used_bay_years": 51,
+            "used_bays": 3,
+            "used_years": 21,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.7192290389529445,
+              1.2719303730473641,
+              0.6441313515264749
+            ],
+            "coefficients": {
+              "heat": -0.009326802743901734,
+              "fresh": 0.017431720400156458,
+              "turbid": 0.016879732539112843
+            },
+            "residual_rms": 0.08619693789638169,
+            "calendar_blocks": 9
+          },
+          "Halodule-Thalassia": {
+            "node_pair_year_rows": 109,
+            "eligible_node_pair_year_rows": 109,
+            "bay_years": 48,
+            "bays": {
+              "LTB": 11,
+              "MTB": 18,
+              "OTB": 19
+            },
+            "distinct_years": 21,
+            "status": "estimated",
+            "used_bay_years": 48,
+            "used_bays": 3,
+            "used_years": 21,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.5744265013109474,
+              1.3369574485715594,
+              0.590880137342116
+            ],
+            "coefficients": {
+              "heat": 0.015841327153789535,
+              "fresh": -0.0007160233073801314,
+              "turbid": 0.01898998969882543
+            },
+            "residual_rms": 0.08711622575456592,
+            "calendar_blocks": 9
+          },
+          "Syringodium-Thalassia": {
+            "node_pair_year_rows": 109,
+            "eligible_node_pair_year_rows": 109,
+            "bay_years": 44,
+            "bays": {
+              "LTB": 7,
+              "MTB": 17,
+              "OTB": 20
+            },
+            "distinct_years": 21,
+            "status": "estimated",
+            "used_bay_years": 44,
+            "used_bays": 3,
+            "used_years": 21,
+            "rank": 14,
+            "raw_exposure_sd": [
+              0.6988512326203212,
+              1.3387405392721352,
+              0.6250223045775308
+            ],
+            "coefficients": {
+              "heat": 0.02497708117061148,
+              "fresh": -0.02205657828776649,
+              "turbid": -0.005515141454537657
+            },
+            "residual_rms": 0.06343456730655823,
+            "calendar_blocks": 9
+          }
+        },
+        "result": {
+          "status": "estimated",
+          "blocks": 9,
+          "draws": 512,
+          "max_score": 1.5821998623571145,
+          "p_global": 0.571150097465887,
+          "scores": {
+            "Halodule-Syringodium:0": 0.7902074271114204,
+            "Halodule-Syringodium:1": 1.5821998623571145,
+            "Halodule-Syringodium:2": 1.4573293426559149,
+            "Halodule-Thalassia:0": 1.1682517433097912,
+            "Halodule-Thalassia:1": 0.09327336670604193,
+            "Halodule-Thalassia:2": 1.1364032915511093,
+            "Syringodium-Thalassia:0": 1.52502101036904,
+            "Syringodium-Thalassia:1": 1.3693446431475658,
+            "Syringodium-Thalassia:2": 0.44643846101943163
+          },
+          "coefficients": {
+            "Halodule-Syringodium:0": -0.009326802743901734,
+            "Halodule-Syringodium:1": 0.017431720400156458,
+            "Halodule-Syringodium:2": 0.016879732539112843,
+            "Halodule-Thalassia:0": 0.015841327153789535,
+            "Halodule-Thalassia:1": -0.0007160233073801314,
+            "Halodule-Thalassia:2": 0.01898998969882543,
+            "Syringodium-Thalassia:0": 0.02497708117061148,
+            "Syringodium-Thalassia:1": -0.02205657828776649,
+            "Syringodium-Thalassia:2": -0.005515141454537657
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:0": 0.9961013645224172,
+            "Halodule-Syringodium:1": 0.571150097465887,
+            "Halodule-Syringodium:2": 0.723196881091618,
+            "Halodule-Thalassia:0": 0.9337231968810916,
+            "Halodule-Thalassia:1": 1,
+            "Halodule-Thalassia:2": 0.9454191033138402,
+            "Syringodium-Thalassia:0": 0.6257309941520468,
+            "Syringodium-Thalassia:1": 0.8050682261208577,
+            "Syringodium-Thalassia:2": 1
+          }
+        }
+      }
+    },
+    "exposure_order": [
+      "heat",
+      "fresh",
+      "turbid"
+    ],
+    "limits": [
+      "Supplement to 295 planned before any verified outcome. Signed change only: gain minus loss is signed change, so gross directional endpoints remain secondary in 295. Max standardized coefficient statistic under global null across all three exposures and three pairs. Joint calendar-block signs shared across all pair regressions. Controls fit under full environmental null; scale each coefficient by root mean square of its conditional reference draws. Reference is approximate conditional regression diagnostic, not an exact population test. Individual max-adjusted scores are global-null diagnostics, not strong familywise inference under partial alternatives.",
+      "Simulation uses arbitrary dimensionless Gaussian outcomes, one species exposure effect 0/.25/.5, within-species calendar-block correlation and bay offsets. All four bays present, no missing pairs, simplified controls. Actual incomplete data and residual confounding may be harder. 240 repeats/cell, simulation precision limited. No physical environmental effect or seagrass result inferred.",
+      "Actual test requires all 3 pair fits, each with original 295 support and >=6 calendar blocks. Same source, candidate gates and covariates. Bay-year exposure, no direct causal claim. Sensitivities overlap, original 295 remains separate. No main/TNC/manuscript changes."
+    ]
+  }
+}
