@@ -102,7 +102,7 @@ def predsummary(f):
     err={k:(np.array([x[3] for x in v])-y)**2 for k,v in pr.items()}
     for k,e in err.items():
         yy={str(int(t)):float(e[years==t].mean()) for t in np.unique(years)}
-        o[k]={'mean_year_mse':float(np.mean(list(yy.values()))),'year_mse':yy,'wins_vs_base':sum(e[years==t].mean()<err['base'][years==t].mean()-1e-12 for t in np.unique(years))}
+        o[k]={'mean_year_mse':float(np.mean(list(yy.values()))),'year_mse':yy,'wins_vs_base':int(sum(e[years==t].mean()<err['base'][years==t].mean()-1e-12 for t in np.unique(years)))}
     return {'status':'estimated','rows':len(key),'years':len(np.unique(years)),'year_range':[int(years.min()),int(years.max())],'arms':o,
       'split_vs_max6_skill_pct':float(100*(o['max6']['mean_year_mse']-o['split']['mean_year_mse'])/o['max6']['mean_year_mse']) if o['max6']['mean_year_mse']>0 else None}
 def panel(d):
