@@ -1,0 +1,85 @@
+{
+  "simulation_only": true,
+  "seed": 296,
+  "replicates_per_cell": 240,
+  "method": "Local container execution of same omnibus() and simulate() core subsequently archived in analysis/296_species_environment_omnibus.py at df4dc60131ea460f01c871acdc60db70dd8778e6; empirical functions not executed.",
+  "results": [
+    {
+      "blocks": 6,
+      "effect": 0,
+      "replicates": 240,
+      "rejections": 11,
+      "reject_05": 0.04583333333333333,
+      "median_p": 0.38461538461538464
+    },
+    {
+      "blocks": 6,
+      "effect": 0.25,
+      "replicates": 240,
+      "rejections": 15,
+      "reject_05": 0.0625,
+      "median_p": 0.3230769230769231
+    },
+    {
+      "blocks": 6,
+      "effect": 0.5,
+      "replicates": 240,
+      "rejections": 46,
+      "reject_05": 0.19166666666666668,
+      "median_p": 0.2
+    },
+    {
+      "blocks": 8,
+      "effect": 0,
+      "replicates": 240,
+      "rejections": 14,
+      "reject_05": 0.058333333333333334,
+      "median_p": 0.42412451361867703
+    },
+    {
+      "blocks": 8,
+      "effect": 0.25,
+      "replicates": 240,
+      "rejections": 28,
+      "reject_05": 0.11666666666666667,
+      "median_p": 0.28793774319066145
+    },
+    {
+      "blocks": 8,
+      "effect": 0.5,
+      "replicates": 240,
+      "rejections": 78,
+      "reject_05": 0.325,
+      "median_p": 0.09727626459143969
+    },
+    {
+      "blocks": 9,
+      "effect": 0,
+      "replicates": 240,
+      "rejections": 15,
+      "reject_05": 0.0625,
+      "median_p": 0.4444444444444444
+    },
+    {
+      "blocks": 9,
+      "effect": 0.25,
+      "replicates": 240,
+      "rejections": 44,
+      "reject_05": 0.18333333333333332,
+      "median_p": 0.24171539961013644
+    },
+    {
+      "blocks": 9,
+      "effect": 0.5,
+      "replicates": 240,
+      "rejections": 96,
+      "reject_05": 0.4,
+      "median_p": 0.07992202729044834
+    }
+  ],
+  "limits": [
+    "Artificial Gaussian species responses with arbitrary scale, four fully observed bays, synchronized calendar-block error, simplified controls and independent within-block row noise.",
+    "Rejection frequencies not observed environmental responses or calibrated power for actual incomplete source cohort.",
+    "Only 240 repetitions per cell; approximate reference calibration under one chosen DGP."
+  ]
+}
