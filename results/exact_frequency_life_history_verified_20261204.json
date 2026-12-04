@@ -1,0 +1,2763 @@
+{
+  "verified_run": {
+    "run_id": 47232431559,
+    "job_id": 144702733408,
+    "source_commit": "46225b550b08ba0c92423af680b81c193b27e500",
+    "artifact_id": 15785274519,
+    "artifact_digest": "sha256:85ea97b975a8de86abacc9775764d3208d2ef9e5302751a822403294e90013de",
+    "verification": "Successful job log summary parsed; full results in artifact; archive bytes not independently downloaded."
+  },
+  "result": {
+    "source_audit": {
+      "Japan": {
+        "station_visits": 640,
+        "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b"
+      },
+      "Tampa": {
+        "visits": 1497,
+        "annual_units": 1480,
+        "single_visit_annual_units": 1463,
+        "sample_size_histogram": {
+          "3": 1,
+          "4": 5,
+          "5": 10,
+          "6": 20,
+          "7": 31,
+          "8": 30,
+          "9": 50,
+          "10": 22,
+          "11": 37,
+          "12": 31,
+          "13": 37,
+          "14": 36,
+          "15": 42,
+          "16": 37,
+          "17": 67,
+          "18": 40,
+          "19": 32,
+          "20": 32,
+          "21": 56,
+          "22": 42,
+          "23": 23,
+          "24": 24,
+          "25": 23,
+          "26": 33,
+          "27": 26,
+          "28": 27,
+          "29": 30,
+          "30": 22,
+          "31": 18,
+          "32": 24,
+          "33": 28,
+          "34": 23,
+          "35": 19,
+          "36": 26,
+          "37": 24,
+          "38": 9,
+          "39": 22,
+          "40": 24,
+          "41": 29,
+          "42": 20,
+          "43": 18,
+          "44": 13,
+          "45": 13,
+          "46": 23,
+          "47": 15,
+          "48": 14,
+          "49": 14,
+          "50": 17,
+          "51": 14,
+          "52": 15,
+          "53": 11,
+          "54": 10,
+          "55": 4,
+          "56": 5,
+          "57": 7,
+          "58": 7,
+          "59": 11,
+          "60": 6,
+          "61": 5,
+          "62": 7,
+          "63": 3,
+          "64": 3,
+          "65": 7,
+          "66": 5,
+          "67": 3,
+          "68": 6,
+          "69": 1,
+          "70": 4,
+          "71": 6,
+          "72": 3,
+          "73": 7,
+          "74": 4,
+          "75": 2,
+          "76": 1,
+          "77": 1,
+          "79": 1,
+          "80": 1,
+          "82": 1,
+          "83": 2,
+          "84": 1,
+          "85": 1,
+          "87": 1,
+          "88": 2,
+          "90": 1,
+          "91": 1,
+          "95": 2,
+          "96": 1,
+          "97": 1,
+          "101": 1,
+          "106": 2,
+          "107": 1,
+          "109": 5,
+          "110": 5,
+          "111": 1,
+          "112": 2,
+          "113": 2,
+          "114": 1,
+          "115": 1,
+          "118": 1,
+          "121": 1,
+          "122": 2,
+          "127": 1,
+          "129": 1,
+          "140": 1,
+          "154": 1,
+          "166": 1
+        },
+        "source_commit": "6c567beff95ea04f0e397101befb49d5233ace8f",
+        "source_blobs": {
+          "event": "583b4d4e328290ab065346579eb4f29f03ea0f99",
+          "occurrence": "d34aeb5aedb72459d1e04059629cb09450df929e"
+        }
+      }
+    },
+    "panels": {
+      "Japan": {
+        "primary_0.0": {
+          "all": {
+            "pair_year_rows": 11,
+            "stations": 5,
+            "regions": 1,
+            "station_years": 10,
+            "effective_anchor_overlap_mass": 11,
+            "pair_support": {
+              "Halophila ovalis | Thalassia hemprichii": 1,
+              "Halodule uninervis | Enhalus acoroides": 2,
+              "Cymodocea rotundata | Enhalus acoroides": 1,
+              "Halodule uninervis | Thalassia hemprichii": 2,
+              "Halodule uninervis | Cymodocea serrulata": 2,
+              "Halodule uninervis | Cymodocea rotundata": 1,
+              "Halophila ovalis | Cymodocea rotundata": 1,
+              "Halophila ovalis | Halodule uninervis": 1
+            },
+            "fast": {
+              "held_source_frequency": 0.35666666666666663,
+              "positive_increment": 0.1,
+              "negative_increment_magnitude": 0.15166666666666667,
+              "positive_increment_minus_sampling_reference": 0.052098941178474,
+              "negative_increment_minus_sampling_reference": 0.10376560784514063,
+              "noise_corrected_squared_increment": 0.08169298245614035,
+              "signed_increment": -0.05166666666666666
+            },
+            "slow": {
+              "held_source_frequency": 0.35666666666666663,
+              "positive_increment": 0.05499999999999999,
+              "negative_increment_magnitude": 0.058333333333333334,
+              "positive_increment_minus_sampling_reference": 0.013611953525577347,
+              "negative_increment_minus_sampling_reference": 0.01694528685891069,
+              "noise_corrected_squared_increment": 0.017210526315789475,
+              "signed_increment": -0.0033333333333333383
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0,
+              "positive_increment": 0.045000000000000005,
+              "negative_increment_magnitude": 0.09333333333333332,
+              "positive_increment_minus_sampling_reference": 0.03848698765289664,
+              "negative_increment_minus_sampling_reference": 0.08682032098622997,
+              "noise_corrected_squared_increment": 0.06448245614035086,
+              "signed_increment": -0.048333333333333325
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                0,
+                0
+              ],
+              "positive_increment": [
+                -0.009999999999999995,
+                0.11666666666666665
+              ],
+              "negative_increment_magnitude": [
+                -0.006666666666666677,
+                0.1933333333333333
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.018812787989651164,
+                0.11010715449570216
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.010496187826385641,
+                0.18413682979884557
+              ],
+              "noise_corrected_squared_increment": [
+                0.01319298245614035,
+                0.11584210526315789
+              ],
+              "signed_increment": [
+                -0.19,
+                0.09333333333333335
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.1253073086391266,
+            "conditional_amplitude_bootstrap95": [
+              0.043875679431852985,
+              0.20673893784640024
+            ],
+            "by_region": {
+              "Ishigaki-Itona": {
+                "stations": 5,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0.045000000000000005,
+                  "negative_increment_magnitude": 0.09333333333333332,
+                  "positive_increment_minus_sampling_reference": 0.03848698765289664,
+                  "negative_increment_minus_sampling_reference": 0.08682032098622997,
+                  "noise_corrected_squared_increment": 0.06448245614035086,
+                  "signed_increment": -0.048333333333333325
+                },
+                "sampling_adjusted_amplitude_difference": 0.1253073086391266
+              }
+            },
+            "leave_region_out_amplitude": {}
+          },
+          "pair_specific": {
+            "Cymodocea rotundata | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.35,
+                "negative_increment_magnitude": -0.39999999999999997,
+                "positive_increment_minus_sampling_reference": 0.35565109724175353,
+                "negative_increment_minus_sampling_reference": -0.3943489027582464,
+                "noise_corrected_squared_increment": -0.03157894736842107,
+                "signed_increment": 0.75
+              },
+              "sampling_adjusted_amplitude_difference": -0.03869780551649288,
+              "conditional_amplitude_bootstrap95": [
+                -0.03869780551649288,
+                -0.03869780551649288
+              ]
+            },
+            "Halodule uninervis | Cymodocea rotundata": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0,
+                "negative_increment_magnitude": 0.19999999999999998,
+                "positive_increment_minus_sampling_reference": 0.00623372658967767,
+                "negative_increment_minus_sampling_reference": 0.20623372658967765,
+                "noise_corrected_squared_increment": 0.06631578947368419,
+                "signed_increment": -0.19999999999999998
+              },
+              "sampling_adjusted_amplitude_difference": 0.2124674531793553,
+              "conditional_amplitude_bootstrap95": [
+                0.2124674531793553,
+                0.2124674531793553
+              ]
+            },
+            "Halodule uninervis | Cymodocea serrulata": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.175,
+                "negative_increment_magnitude": -0.07500000000000001,
+                "positive_increment_minus_sampling_reference": 0.175263143725203,
+                "negative_increment_minus_sampling_reference": -0.074736856274797,
+                "noise_corrected_squared_increment": 0.08249999999999996,
+                "signed_increment": 0.25
+              },
+              "sampling_adjusted_amplitude_difference": 0.100526287450406,
+              "conditional_amplitude_bootstrap95": [
+                -0.1660121212401524,
+                0.3670646961409644
+              ]
+            },
+            "Halodule uninervis | Enhalus acoroides": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.024999999999999988,
+                "negative_increment_magnitude": -0.025,
+                "positive_increment_minus_sampling_reference": -0.028996896738832195,
+                "negative_increment_minus_sampling_reference": -0.02899689673883222,
+                "noise_corrected_squared_increment": -0.04210526315789474,
+                "signed_increment": 1.3877787807814457e-17
+              },
+              "sampling_adjusted_amplitude_difference": -0.05799379347766441,
+              "conditional_amplitude_bootstrap95": [
+                -0.09291066387840576,
+                -0.02307692307692307
+              ]
+            },
+            "Halodule uninervis | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.025000000000000022,
+                "negative_increment_magnitude": 0.32499999999999996,
+                "positive_increment_minus_sampling_reference": -0.05077496209309337,
+                "negative_increment_minus_sampling_reference": 0.2992250379069066,
+                "noise_corrected_squared_increment": 0.12552631578947365,
+                "signed_increment": -0.35
+              },
+              "sampling_adjusted_amplitude_difference": 0.2484500758138132,
+              "conditional_amplitude_bootstrap95": [
+                0.2484500758138132,
+                0.2484500758138132
+              ]
+            },
+            "Halophila ovalis | Cymodocea rotundata": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0,
+                "negative_increment_magnitude": 0,
+                "positive_increment_minus_sampling_reference": 0,
+                "negative_increment_minus_sampling_reference": 0,
+                "noise_corrected_squared_increment": 0,
+                "signed_increment": 0
+              },
+              "sampling_adjusted_amplitude_difference": 0,
+              "conditional_amplitude_bootstrap95": [
+                0,
+                0
+              ]
+            },
+            "Halophila ovalis | Halodule uninervis": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.35000000000000003,
+                "negative_increment_magnitude": 0,
+                "positive_increment_minus_sampling_reference": 0.3379684403321779,
+                "negative_increment_minus_sampling_reference": -0.01203155966782219,
+                "noise_corrected_squared_increment": 0.15105263157894744,
+                "signed_increment": 0.35000000000000003
+              },
+              "sampling_adjusted_amplitude_difference": 0.32593688066435567,
+              "conditional_amplitude_bootstrap95": [
+                0.32593688066435567,
+                0.32593688066435567
+              ]
+            },
+            "Halophila ovalis | Thalassia hemprichii": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.09999999999999998,
+                "negative_increment_magnitude": 0.55,
+                "positive_increment_minus_sampling_reference": -0.13875920499947195,
+                "negative_increment_minus_sampling_reference": 0.5112407950005281,
+                "noise_corrected_squared_increment": 0.28052631578947373,
+                "signed_increment": -0.65
+              },
+              "sampling_adjusted_amplitude_difference": 0.3724815900010562,
+              "conditional_amplitude_bootstrap95": [
+                0.3724815900010562,
+                0.3724815900010562
+              ]
+            }
+          }
+        },
+        "primary_0.05": {
+          "all": {
+            "pair_year_rows": 27,
+            "stations": 7,
+            "regions": 1,
+            "station_years": 17,
+            "effective_anchor_overlap_mass": 27,
+            "pair_support": {
+              "Cymodocea rotundata | Thalassia hemprichii": 2,
+              "Halophila ovalis | Thalassia hemprichii": 2,
+              "Halophila ovalis | Cymodocea rotundata": 3,
+              "Halodule uninervis | Enhalus acoroides": 3,
+              "Cymodocea rotundata | Enhalus acoroides": 1,
+              "Halodule uninervis | Thalassia hemprichii": 2,
+              "Halophila ovalis | Enhalus acoroides": 1,
+              "Halodule uninervis | Cymodocea serrulata": 2,
+              "Halophila ovalis | Cymodocea serrulata": 2,
+              "Halophila ovalis | Halodule uninervis": 4,
+              "Halodule uninervis | Syringodium isoetifolium": 1,
+              "Halodule uninervis | Cymodocea rotundata": 4
+            },
+            "fast": {
+              "held_source_frequency": 0.37285714285714283,
+              "positive_increment": 0.060833333333333336,
+              "negative_increment_magnitude": 0.15416666666666665,
+              "positive_increment_minus_sampling_reference": 0.01510685094065178,
+              "negative_increment_minus_sampling_reference": 0.10844018427398508,
+              "noise_corrected_squared_increment": 0.06790789473684211,
+              "signed_increment": -0.09333333333333335
+            },
+            "slow": {
+              "held_source_frequency": 0.3554761904761904,
+              "positive_increment": 0.06309523809523808,
+              "negative_increment_magnitude": 0.042499999999999996,
+              "positive_increment_minus_sampling_reference": 0.023721488641482543,
+              "negative_increment_minus_sampling_reference": 0.0031262505462444704,
+              "noise_corrected_squared_increment": 0.015487468671679197,
+              "signed_increment": 0.020595238095238083
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0.01738095238095238,
+              "positive_increment": -0.0022619047619047545,
+              "negative_increment_magnitude": 0.11166666666666666,
+              "positive_increment_minus_sampling_reference": -0.008614637700830765,
+              "negative_increment_minus_sampling_reference": 0.10531393372774064,
+              "noise_corrected_squared_increment": 0.052420426065162916,
+              "signed_increment": -0.11392857142857142
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                0.0011904761904761897,
+                0.035714285714285705
+              ],
+              "positive_increment": [
+                -0.02238690476190476,
+                0.024999999999999998
+              ],
+              "negative_increment_magnitude": [
+                0.03309523809523809,
+                0.2119047619047619
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.03128497272235482,
+                0.019201273628093644
+              ],
+              "negative_increment_minus_sampling_reference": [
+                0.02947451072984438,
+                0.20382827491601402
+              ],
+              "noise_corrected_squared_increment": [
+                0.008498120300751878,
+                0.11395989974937346
+              ],
+              "signed_increment": [
+                -0.22619047619047614,
+                -0.016309523809523805
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.09669929602690988,
+            "conditional_amplitude_bootstrap95": [
+              0.03718721900431737,
+              0.18431031979091766
+            ],
+            "by_region": {
+              "Ishigaki-Itona": {
+                "stations": 7,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.01738095238095238,
+                  "positive_increment": -0.0022619047619047545,
+                  "negative_increment_magnitude": 0.11166666666666666,
+                  "positive_increment_minus_sampling_reference": -0.008614637700830765,
+                  "negative_increment_minus_sampling_reference": 0.10531393372774064,
+                  "noise_corrected_squared_increment": 0.052420426065162916,
+                  "signed_increment": -0.11392857142857142
+                },
+                "sampling_adjusted_amplitude_difference": 0.09669929602690988
+              }
+            },
+            "leave_region_out_amplitude": {}
+          },
+          "pair_specific": {
+            "Cymodocea rotundata | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.35,
+                "negative_increment_magnitude": -0.39999999999999997,
+                "positive_increment_minus_sampling_reference": 0.35565109724175353,
+                "negative_increment_minus_sampling_reference": -0.3943489027582464,
+                "noise_corrected_squared_increment": -0.03157894736842107,
+                "signed_increment": 0.75
+              },
+              "sampling_adjusted_amplitude_difference": -0.03869780551649288,
+              "conditional_amplitude_bootstrap95": [
+                -0.03869780551649288,
+                -0.03869780551649288
+              ]
+            },
+            "Cymodocea rotundata | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.04999999999999993,
+                "positive_increment": -0.04999999999999993,
+                "negative_increment_magnitude": 0.07500000000000001,
+                "positive_increment_minus_sampling_reference": -0.05260977760977757,
+                "negative_increment_minus_sampling_reference": 0.07239022239022237,
+                "noise_corrected_squared_increment": 0.006052631578947376,
+                "signed_increment": -0.12499999999999994
+              },
+              "sampling_adjusted_amplitude_difference": 0.0197804447804448,
+              "conditional_amplitude_bootstrap95": [
+                -0.05128205128205128,
+                0.09084294084294087
+              ]
+            },
+            "Halodule uninervis | Cymodocea rotundata": {
+              "pair_year_rows": 4,
+              "stations": 3,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.00833333333333332,
+                "positive_increment": -0.008333333333333337,
+                "negative_increment_magnitude": 0.16666666666666666,
+                "positive_increment_minus_sampling_reference": -0.016639870032528523,
+                "negative_increment_minus_sampling_reference": 0.15836012996747145,
+                "noise_corrected_squared_increment": 0.04521929824561402,
+                "signed_increment": -0.17500000000000002
+              },
+              "sampling_adjusted_amplitude_difference": 0.14172025993494292,
+              "conditional_amplitude_bootstrap95": [
+                0.051282051282051294,
+                0.298749708037806
+              ]
+            },
+            "Halodule uninervis | Cymodocea serrulata": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.175,
+                "negative_increment_magnitude": -0.07500000000000001,
+                "positive_increment_minus_sampling_reference": 0.175263143725203,
+                "negative_increment_minus_sampling_reference": -0.074736856274797,
+                "noise_corrected_squared_increment": 0.08249999999999996,
+                "signed_increment": 0.25
+              },
+              "sampling_adjusted_amplitude_difference": 0.100526287450406,
+              "conditional_amplitude_bootstrap95": [
+                -0.1660121212401524,
+                0.3670646961409644
+              ]
+            },
+            "Halodule uninervis | Enhalus acoroides": {
+              "pair_year_rows": 3,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.012500000000000004,
+                "positive_increment": 0.012500000000000004,
+                "negative_increment_magnitude": -0.025,
+                "positive_increment_minus_sampling_reference": 0.004673595802628078,
+                "negative_increment_minus_sampling_reference": -0.032826404197371935,
+                "noise_corrected_squared_increment": -0.022828947368421053,
+                "signed_increment": 0.037500000000000006
+              },
+              "sampling_adjusted_amplitude_difference": -0.028152808394743857,
+              "conditional_amplitude_bootstrap95": [
+                -0.03322869371256464,
+                -0.02307692307692307
+              ]
+            },
+            "Halodule uninervis | Syringodium isoetifolium": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.04999999999999999,
+                "positive_increment": 0.49999999999999994,
+                "negative_increment_magnitude": -0.4,
+                "positive_increment_minus_sampling_reference": 0.49236741973115716,
+                "negative_increment_minus_sampling_reference": -0.4076325802688428,
+                "noise_corrected_squared_increment": 0.08710526315789463,
+                "signed_increment": 0.8999999999999999
+              },
+              "sampling_adjusted_amplitude_difference": 0.08473483946231436,
+              "conditional_amplitude_bootstrap95": [
+                0.08473483946231436,
+                0.08473483946231436
+              ]
+            },
+            "Halodule uninervis | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.025000000000000022,
+                "negative_increment_magnitude": 0.32499999999999996,
+                "positive_increment_minus_sampling_reference": -0.05077496209309337,
+                "negative_increment_minus_sampling_reference": 0.2992250379069066,
+                "noise_corrected_squared_increment": 0.12552631578947365,
+                "signed_increment": -0.35
+              },
+              "sampling_adjusted_amplitude_difference": 0.2484500758138132,
+              "conditional_amplitude_bootstrap95": [
+                0.2484500758138132,
+                0.2484500758138132
+              ]
+            },
+            "Halophila ovalis | Cymodocea rotundata": {
+              "pair_year_rows": 3,
+              "stations": 3,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 3.700743415417188e-17,
+                "positive_increment": -0.13333333333333333,
+                "negative_increment_magnitude": 0.23333333333333336,
+                "positive_increment_minus_sampling_reference": -0.14918545578723555,
+                "negative_increment_minus_sampling_reference": 0.21748121087943117,
+                "noise_corrected_squared_increment": 0.0585964912280702,
+                "signed_increment": -0.3666666666666667
+              },
+              "sampling_adjusted_amplitude_difference": 0.06829575509219563,
+              "conditional_amplitude_bootstrap95": [
+                -0.21887637600652052,
+                0.4237636412831074
+              ]
+            },
+            "Halophila ovalis | Cymodocea serrulata": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -2.7755575615628914e-17,
+                "positive_increment": -0.07499999999999998,
+                "negative_increment_magnitude": 0.07499999999999997,
+                "positive_increment_minus_sampling_reference": -0.07405780109073623,
+                "negative_increment_minus_sampling_reference": 0.07594219890926374,
+                "noise_corrected_squared_increment": -0.004342105263157901,
+                "signed_increment": -0.14999999999999997
+              },
+              "sampling_adjusted_amplitude_difference": 0.0018843978185275057,
+              "conditional_amplitude_bootstrap95": [
+                -0.10000000000000009,
+                0.1037687956370551
+              ]
+            },
+            "Halophila ovalis | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.050000000000000044,
+                "positive_increment": 0,
+                "negative_increment_magnitude": -0.24999999999999994,
+                "positive_increment_minus_sampling_reference": -0.0037870907615067534,
+                "negative_increment_minus_sampling_reference": -0.2537870907615067,
+                "noise_corrected_squared_increment": -0.14157894736842103,
+                "signed_increment": 0.24999999999999994
+              },
+              "sampling_adjusted_amplitude_difference": -0.2575741815230134,
+              "conditional_amplitude_bootstrap95": [
+                -0.2575741815230134,
+                -0.2575741815230134
+              ]
+            },
+            "Halophila ovalis | Halodule uninervis": {
+              "pair_year_rows": 4,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.012500000000000025,
+                "positive_increment": -0.08749999999999998,
+                "negative_increment_magnitude": 0.0875,
+                "positive_increment_minus_sampling_reference": -0.09590238418797926,
+                "negative_increment_minus_sampling_reference": 0.07909761581202071,
+                "noise_corrected_squared_increment": -0.018157894736842074,
+                "signed_increment": -0.175
+              },
+              "sampling_adjusted_amplitude_difference": -0.016804768375958554,
+              "conditional_amplitude_bootstrap95": [
+                -0.22958403770417113,
+                0.19597450095225402
+              ]
+            },
+            "Halophila ovalis | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.025000000000000022,
+                "positive_increment": -0.04999999999999999,
+                "negative_increment_magnitude": 0.575,
+                "positive_increment_minus_sampling_reference": -0.07263737958664687,
+                "negative_increment_minus_sampling_reference": 0.5523626204133532,
+                "noise_corrected_squared_increment": 0.3531578947368421,
+                "signed_increment": -0.625
+              },
+              "sampling_adjusted_amplitude_difference": 0.4797252408267063,
+              "conditional_amplitude_bootstrap95": [
+                0.3724815900010562,
+                0.5869688916523563
+              ]
+            }
+          }
+        },
+        "primary_0.1": {
+          "all": {
+            "pair_year_rows": 34,
+            "stations": 7,
+            "regions": 1,
+            "station_years": 19,
+            "effective_anchor_overlap_mass": 34,
+            "pair_support": {
+              "Cymodocea rotundata | Thalassia hemprichii": 2,
+              "Halophila ovalis | Thalassia hemprichii": 2,
+              "Halophila ovalis | Cymodocea rotundata": 3,
+              "Halophila ovalis | Cymodocea serrulata": 3,
+              "Halodule uninervis | Enhalus acoroides": 5,
+              "Cymodocea rotundata | Enhalus acoroides": 1,
+              "Halodule uninervis | Thalassia hemprichii": 2,
+              "Halophila ovalis | Enhalus acoroides": 1,
+              "Halodule uninervis | Cymodocea serrulata": 2,
+              "Halophila ovalis | Halodule uninervis": 4,
+              "Halodule uninervis | Syringodium isoetifolium": 1,
+              "Halophila ovalis | Syringodium isoetifolium": 1,
+              "Cymodocea serrulata | Enhalus acoroides": 3,
+              "Halodule uninervis | Cymodocea rotundata": 4
+            },
+            "fast": {
+              "held_source_frequency": 0.35119841269841273,
+              "positive_increment": 0.08900793650793651,
+              "negative_increment_magnitude": 0.146031746031746,
+              "positive_increment_minus_sampling_reference": 0.04260599225482913,
+              "negative_increment_minus_sampling_reference": 0.09962980177863864,
+              "noise_corrected_squared_increment": 0.08207832080200503,
+              "signed_increment": -0.057023809523809525
+            },
+            "slow": {
+              "held_source_frequency": 0.3376746031746031,
+              "positive_increment": 0.058539682539682523,
+              "negative_increment_magnitude": 0.06923809523809522,
+              "positive_increment_minus_sampling_reference": 0.017431355971744864,
+              "negative_increment_minus_sampling_reference": 0.028129768670157575,
+              "noise_corrected_squared_increment": 0.025154302422723478,
+              "signed_increment": -0.010698412698412709
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0.01352380952380952,
+              "positive_increment": 0.030468253968253978,
+              "negative_increment_magnitude": 0.07679365079365079,
+              "positive_increment_minus_sampling_reference": 0.025174636283084258,
+              "negative_increment_minus_sampling_reference": 0.07150003310848108,
+              "noise_corrected_squared_increment": 0.05692401837928156,
+              "signed_increment": -0.04632539682539682
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                -0.008809523809523816,
+                0.03452380952380952
+              ],
+              "positive_increment": [
+                -0.010642857142857124,
+                0.08483333333333334
+              ],
+              "negative_increment_magnitude": [
+                -0.0021269841269841235,
+                0.18523968253968243
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.012081228948200571,
+                0.07590212216230878
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.008765467438301642,
+                0.1801248230593004
+              ],
+              "noise_corrected_squared_increment": [
+                0.010339473684210527,
+                0.1189262740183793
+              ],
+              "signed_increment": [
+                -0.18253968253968253,
+                0.07531904761904762
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.09667466939156533,
+            "conditional_amplitude_bootstrap95": [
+              0.03570731758098675,
+              0.18505900061327826
+            ],
+            "by_region": {
+              "Ishigaki-Itona": {
+                "stations": 7,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.01352380952380952,
+                  "positive_increment": 0.030468253968253978,
+                  "negative_increment_magnitude": 0.07679365079365079,
+                  "positive_increment_minus_sampling_reference": 0.025174636283084258,
+                  "negative_increment_minus_sampling_reference": 0.07150003310848108,
+                  "noise_corrected_squared_increment": 0.05692401837928156,
+                  "signed_increment": -0.04632539682539682
+                },
+                "sampling_adjusted_amplitude_difference": 0.09667466939156533
+              }
+            },
+            "leave_region_out_amplitude": {}
+          },
+          "pair_specific": {
+            "Cymodocea rotundata | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.35,
+                "negative_increment_magnitude": -0.39999999999999997,
+                "positive_increment_minus_sampling_reference": 0.35565109724175353,
+                "negative_increment_minus_sampling_reference": -0.3943489027582464,
+                "noise_corrected_squared_increment": -0.03157894736842107,
+                "signed_increment": 0.75
+              },
+              "sampling_adjusted_amplitude_difference": -0.03869780551649288,
+              "conditional_amplitude_bootstrap95": [
+                -0.03869780551649288,
+                -0.03869780551649288
+              ]
+            },
+            "Cymodocea rotundata | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.04999999999999993,
+                "positive_increment": -0.04999999999999993,
+                "negative_increment_magnitude": 0.07500000000000001,
+                "positive_increment_minus_sampling_reference": -0.05260977760977757,
+                "negative_increment_minus_sampling_reference": 0.07239022239022237,
+                "noise_corrected_squared_increment": 0.006052631578947376,
+                "signed_increment": -0.12499999999999994
+              },
+              "sampling_adjusted_amplitude_difference": 0.0197804447804448,
+              "conditional_amplitude_bootstrap95": [
+                -0.05128205128205128,
+                0.09084294084294087
+              ]
+            },
+            "Cymodocea serrulata | Enhalus acoroides": {
+              "pair_year_rows": 3,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.09999999999999998,
+                "positive_increment": 0.09999999999999999,
+                "negative_increment_magnitude": -0.03749999999999998,
+                "positive_increment_minus_sampling_reference": 0.10574057282072226,
+                "negative_increment_minus_sampling_reference": -0.031759427179277704,
+                "noise_corrected_squared_increment": 0.07960526315789473,
+                "signed_increment": 0.13749999999999996
+              },
+              "sampling_adjusted_amplitude_difference": 0.07398114564144456,
+              "conditional_amplitude_bootstrap95": [
+                -0.13936599581760864,
+                0.28732828710049774
+              ]
+            },
+            "Halodule uninervis | Cymodocea rotundata": {
+              "pair_year_rows": 4,
+              "stations": 3,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.00833333333333332,
+                "positive_increment": -0.008333333333333337,
+                "negative_increment_magnitude": 0.16666666666666666,
+                "positive_increment_minus_sampling_reference": -0.016639870032528523,
+                "negative_increment_minus_sampling_reference": 0.15836012996747145,
+                "noise_corrected_squared_increment": 0.04521929824561402,
+                "signed_increment": -0.17500000000000002
+              },
+              "sampling_adjusted_amplitude_difference": 0.14172025993494292,
+              "conditional_amplitude_bootstrap95": [
+                0.051282051282051294,
+                0.298749708037806
+              ]
+            },
+            "Halodule uninervis | Cymodocea serrulata": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.175,
+                "negative_increment_magnitude": -0.07500000000000001,
+                "positive_increment_minus_sampling_reference": 0.175263143725203,
+                "negative_increment_minus_sampling_reference": -0.074736856274797,
+                "noise_corrected_squared_increment": 0.08249999999999996,
+                "signed_increment": 0.25
+              },
+              "sampling_adjusted_amplitude_difference": 0.100526287450406,
+              "conditional_amplitude_bootstrap95": [
+                -0.1660121212401524,
+                0.3670646961409644
+              ]
+            },
+            "Halodule uninervis | Enhalus acoroides": {
+              "pair_year_rows": 5,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.0062500000000000056,
+                "positive_increment": 0.018750000000000003,
+                "negative_increment_magnitude": -0.0625,
+                "positive_increment_minus_sampling_reference": 0.009887879722418108,
+                "negative_increment_minus_sampling_reference": -0.0713621202775819,
+                "noise_corrected_squared_increment": -0.03694078947368422,
+                "signed_increment": 0.08125
+              },
+              "sampling_adjusted_amplitude_difference": -0.061474240555163796,
+              "conditional_amplitude_bootstrap95": [
+                -0.0998715580334045,
+                -0.02307692307692307
+              ]
+            },
+            "Halodule uninervis | Syringodium isoetifolium": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.04999999999999999,
+                "positive_increment": 0.49999999999999994,
+                "negative_increment_magnitude": -0.4,
+                "positive_increment_minus_sampling_reference": 0.49236741973115716,
+                "negative_increment_minus_sampling_reference": -0.4076325802688428,
+                "noise_corrected_squared_increment": 0.08710526315789463,
+                "signed_increment": 0.8999999999999999
+              },
+              "sampling_adjusted_amplitude_difference": 0.08473483946231436,
+              "conditional_amplitude_bootstrap95": [
+                0.08473483946231436,
+                0.08473483946231436
+              ]
+            },
+            "Halodule uninervis | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.025000000000000022,
+                "negative_increment_magnitude": 0.32499999999999996,
+                "positive_increment_minus_sampling_reference": -0.05077496209309337,
+                "negative_increment_minus_sampling_reference": 0.2992250379069066,
+                "noise_corrected_squared_increment": 0.12552631578947365,
+                "signed_increment": -0.35
+              },
+              "sampling_adjusted_amplitude_difference": 0.2484500758138132,
+              "conditional_amplitude_bootstrap95": [
+                0.2484500758138132,
+                0.2484500758138132
+              ]
+            },
+            "Halophila ovalis | Cymodocea rotundata": {
+              "pair_year_rows": 3,
+              "stations": 3,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 3.700743415417188e-17,
+                "positive_increment": -0.13333333333333333,
+                "negative_increment_magnitude": 0.23333333333333336,
+                "positive_increment_minus_sampling_reference": -0.14918545578723555,
+                "negative_increment_minus_sampling_reference": 0.21748121087943117,
+                "noise_corrected_squared_increment": 0.0585964912280702,
+                "signed_increment": -0.3666666666666667
+              },
+              "sampling_adjusted_amplitude_difference": 0.06829575509219563,
+              "conditional_amplitude_bootstrap95": [
+                -0.21887637600652052,
+                0.4237636412831074
+              ]
+            },
+            "Halophila ovalis | Cymodocea serrulata": {
+              "pair_year_rows": 3,
+              "stations": 3,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.03333333333333336,
+                "positive_increment": 0.13333333333333336,
+                "negative_increment_magnitude": -0.10000000000000002,
+                "positive_increment_minus_sampling_reference": 0.1312361911341454,
+                "negative_increment_minus_sampling_reference": -0.10209714219918797,
+                "noise_corrected_squared_increment": 0.029210526315789492,
+                "signed_increment": 0.2333333333333334
+              },
+              "sampling_adjusted_amplitude_difference": 0.029139048934957418,
+              "conditional_amplitude_bootstrap95": [
+                -0.10000000000000009,
+                0.1037687956370551
+              ]
+            },
+            "Halophila ovalis | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.050000000000000044,
+                "positive_increment": 0,
+                "negative_increment_magnitude": -0.24999999999999994,
+                "positive_increment_minus_sampling_reference": -0.0037870907615067534,
+                "negative_increment_minus_sampling_reference": -0.2537870907615067,
+                "noise_corrected_squared_increment": -0.14157894736842103,
+                "signed_increment": 0.24999999999999994
+              },
+              "sampling_adjusted_amplitude_difference": -0.2575741815230134,
+              "conditional_amplitude_bootstrap95": [
+                -0.2575741815230134,
+                -0.2575741815230134
+              ]
+            },
+            "Halophila ovalis | Halodule uninervis": {
+              "pair_year_rows": 4,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.012500000000000025,
+                "positive_increment": -0.08749999999999998,
+                "negative_increment_magnitude": 0.0875,
+                "positive_increment_minus_sampling_reference": -0.09590238418797926,
+                "negative_increment_minus_sampling_reference": 0.07909761581202071,
+                "noise_corrected_squared_increment": -0.018157894736842074,
+                "signed_increment": -0.175
+              },
+              "sampling_adjusted_amplitude_difference": -0.016804768375958554,
+              "conditional_amplitude_bootstrap95": [
+                -0.22958403770417113,
+                0.19597450095225402
+              ]
+            },
+            "Halophila ovalis | Syringodium isoetifolium": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.09999999999999998,
+                "positive_increment": 0,
+                "negative_increment_magnitude": -0.15000000000000002,
+                "positive_increment_minus_sampling_reference": -0.014280530520797516,
+                "negative_increment_minus_sampling_reference": -0.1642805305207975,
+                "noise_corrected_squared_increment": -0.10789473684210531,
+                "signed_increment": 0.15000000000000002
+              },
+              "sampling_adjusted_amplitude_difference": -0.17856106104159503,
+              "conditional_amplitude_bootstrap95": [
+                -0.17856106104159503,
+                -0.17856106104159503
+              ]
+            },
+            "Halophila ovalis | Thalassia hemprichii": {
+              "pair_year_rows": 2,
+              "stations": 2,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.025000000000000022,
+                "positive_increment": -0.04999999999999999,
+                "negative_increment_magnitude": 0.575,
+                "positive_increment_minus_sampling_reference": -0.07263737958664687,
+                "negative_increment_minus_sampling_reference": 0.5523626204133532,
+                "noise_corrected_squared_increment": 0.3531578947368421,
+                "signed_increment": -0.625
+              },
+              "sampling_adjusted_amplitude_difference": 0.4797252408267063,
+              "conditional_amplitude_bootstrap95": [
+                0.3724815900010562,
+                0.5869688916523563
+              ]
+            }
+          }
+        },
+        "exact_0.0": {
+          "all": {
+            "pair_year_rows": 2,
+            "stations": 1,
+            "regions": 1,
+            "station_years": 2,
+            "effective_anchor_overlap_mass": 2,
+            "pair_support": {
+              "Halophila ovalis | Thalassia hemprichii": 1,
+              "Halodule uninervis | Enhalus acoroides": 1
+            },
+            "fast": {
+              "held_source_frequency": 0.47500000000000003,
+              "positive_increment": 0.025,
+              "negative_increment_magnitude": 0.275,
+              "positive_increment_minus_sampling_reference": -0.02482832044845393,
+              "negative_increment_minus_sampling_reference": 0.2251716795515461,
+              "noise_corrected_squared_increment": 0.14052631578947372,
+              "signed_increment": -0.25
+            },
+            "slow": {
+              "held_source_frequency": 0.47500000000000003,
+              "positive_increment": 0.04999999999999999,
+              "negative_increment_magnitude": 0.025,
+              "positive_increment_minus_sampling_reference": 0.025320512820512807,
+              "negative_increment_minus_sampling_reference": 0.0003205128205128246,
+              "noise_corrected_squared_increment": 0.002631578947368419,
+              "signed_increment": 0.024999999999999988
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0,
+              "positive_increment": -0.024999999999999988,
+              "negative_increment_magnitude": 0.25,
+              "positive_increment_minus_sampling_reference": -0.05014883326896674,
+              "negative_increment_minus_sampling_reference": 0.22485116673103328,
+              "noise_corrected_squared_increment": 0.1378947368421053,
+              "signed_increment": -0.275
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                0,
+                0
+              ],
+              "positive_increment": [
+                -0.024999999999999988,
+                -0.024999999999999988
+              ],
+              "negative_increment_magnitude": [
+                0.25,
+                0.25
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.05014883326896674,
+                -0.05014883326896674
+              ],
+              "negative_increment_minus_sampling_reference": [
+                0.22485116673103328,
+                0.22485116673103328
+              ],
+              "noise_corrected_squared_increment": [
+                0.1378947368421053,
+                0.1378947368421053
+              ],
+              "signed_increment": [
+                -0.275,
+                -0.275
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.17470233346206654,
+            "conditional_amplitude_bootstrap95": [
+              0.17470233346206654,
+              0.17470233346206654
+            ],
+            "by_region": {
+              "Ishigaki-Itona": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": -0.024999999999999988,
+                  "negative_increment_magnitude": 0.25,
+                  "positive_increment_minus_sampling_reference": -0.05014883326896674,
+                  "negative_increment_minus_sampling_reference": 0.22485116673103328,
+                  "noise_corrected_squared_increment": 0.1378947368421053,
+                  "signed_increment": -0.275
+                },
+                "sampling_adjusted_amplitude_difference": 0.17470233346206654
+              }
+            },
+            "leave_region_out_amplitude": {}
+          },
+          "pair_specific": {
+            "Halodule uninervis | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.05,
+                "negative_increment_magnitude": -0.05,
+                "positive_increment_minus_sampling_reference": 0.03846153846153847,
+                "negative_increment_minus_sampling_reference": -0.06153846153846154,
+                "noise_corrected_squared_increment": -0.004736842105263157,
+                "signed_increment": 0.1
+              },
+              "sampling_adjusted_amplitude_difference": -0.02307692307692307,
+              "conditional_amplitude_bootstrap95": [
+                -0.02307692307692307,
+                -0.02307692307692307
+              ]
+            },
+            "Halophila ovalis | Thalassia hemprichii": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.09999999999999998,
+                "negative_increment_magnitude": 0.55,
+                "positive_increment_minus_sampling_reference": -0.13875920499947195,
+                "negative_increment_minus_sampling_reference": 0.5112407950005281,
+                "noise_corrected_squared_increment": 0.28052631578947373,
+                "signed_increment": -0.65
+              },
+              "sampling_adjusted_amplitude_difference": 0.3724815900010562,
+              "conditional_amplitude_bootstrap95": [
+                0.3724815900010562,
+                0.3724815900010562
+              ]
+            }
+          }
+        },
+        "exact_0.05": {
+          "all": {
+            "pair_year_rows": 4,
+            "stations": 1,
+            "regions": 1,
+            "station_years": 2,
+            "effective_anchor_overlap_mass": 4,
+            "pair_support": {
+              "Halophila ovalis | Cymodocea rotundata": 1,
+              "Cymodocea rotundata | Thalassia hemprichii": 1,
+              "Halophila ovalis | Thalassia hemprichii": 1,
+              "Halodule uninervis | Enhalus acoroides": 1
+            },
+            "fast": {
+              "held_source_frequency": 0.48333333333333334,
+              "positive_increment": 0.03333333333333334,
+              "negative_increment_magnitude": 0.18333333333333335,
+              "positive_increment_minus_sampling_reference": -0.010141957222046208,
+              "negative_increment_minus_sampling_reference": 0.1398580427779538,
+              "noise_corrected_squared_increment": 0.0928947368421053,
+              "signed_increment": -0.15000000000000002
+            },
+            "slow": {
+              "held_source_frequency": 0.48333333333333334,
+              "positive_increment": 0.041666666666666664,
+              "negative_increment_magnitude": 0.025,
+              "positive_increment_minus_sampling_reference": 0.016880341880341872,
+              "negative_increment_minus_sampling_reference": 0.00021367521367521118,
+              "noise_corrected_squared_increment": 0.0017543859649122797,
+              "signed_increment": 0.016666666666666663
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0,
+              "positive_increment": -0.008333333333333325,
+              "negative_increment_magnitude": 0.15833333333333335,
+              "positive_increment_minus_sampling_reference": -0.02702229910238808,
+              "negative_increment_minus_sampling_reference": 0.1396443675642786,
+              "noise_corrected_squared_increment": 0.09114035087719301,
+              "signed_increment": -0.16666666666666669
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                0,
+                0
+              ],
+              "positive_increment": [
+                -0.008333333333333325,
+                -0.008333333333333325
+              ],
+              "negative_increment_magnitude": [
+                0.15833333333333335,
+                0.15833333333333335
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.02702229910238808,
+                -0.02702229910238808
+              ],
+              "negative_increment_minus_sampling_reference": [
+                0.1396443675642786,
+                0.1396443675642786
+              ],
+              "noise_corrected_squared_increment": [
+                0.09114035087719301,
+                0.09114035087719301
+              ],
+              "signed_increment": [
+                -0.16666666666666669,
+                -0.16666666666666669
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.1126220684618905,
+            "conditional_amplitude_bootstrap95": [
+              0.1126220684618905,
+              0.1126220684618905
+            ],
+            "by_region": {
+              "Ishigaki-Itona": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": -0.008333333333333325,
+                  "negative_increment_magnitude": 0.15833333333333335,
+                  "positive_increment_minus_sampling_reference": -0.02702229910238808,
+                  "negative_increment_minus_sampling_reference": 0.1396443675642786,
+                  "noise_corrected_squared_increment": 0.09114035087719301,
+                  "signed_increment": -0.16666666666666669
+                },
+                "sampling_adjusted_amplitude_difference": 0.1126220684618905
+              }
+            },
+            "leave_region_out_amplitude": {}
+          },
+          "pair_specific": {
+            "Cymodocea rotundata | Thalassia hemprichii": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.04999999999999993,
+                "positive_increment": -0.04999999999999993,
+                "negative_increment_magnitude": 0,
+                "positive_increment_minus_sampling_reference": -0.05064102564102561,
+                "negative_increment_minus_sampling_reference": -0.0006410256410256769,
+                "noise_corrected_squared_increment": -0.005263157894736836,
+                "signed_increment": -0.04999999999999993
+              },
+              "sampling_adjusted_amplitude_difference": -0.05128205128205128,
+              "conditional_amplitude_bootstrap95": [
+                -0.05128205128205128,
+                -0.05128205128205128
+              ]
+            },
+            "Halodule uninervis | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.05,
+                "negative_increment_magnitude": -0.05,
+                "positive_increment_minus_sampling_reference": 0.03846153846153847,
+                "negative_increment_minus_sampling_reference": -0.06153846153846154,
+                "noise_corrected_squared_increment": -0.004736842105263157,
+                "signed_increment": 0.1
+              },
+              "sampling_adjusted_amplitude_difference": -0.02307692307692307,
+              "conditional_amplitude_bootstrap95": [
+                -0.02307692307692307,
+                -0.02307692307692307
+              ]
+            },
+            "Halophila ovalis | Cymodocea rotundata": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.04999999999999993,
+                "positive_increment": -0.050000000000000044,
+                "negative_increment_magnitude": 0.55,
+                "positive_increment_minus_sampling_reference": -0.08811817935844635,
+                "negative_increment_minus_sampling_reference": 0.5118818206415537,
+                "noise_corrected_squared_increment": 0.2857894736842106,
+                "signed_increment": -0.6000000000000001
+              },
+              "sampling_adjusted_amplitude_difference": 0.4237636412831074,
+              "conditional_amplitude_bootstrap95": [
+                0.4237636412831074,
+                0.4237636412831074
+              ]
+            },
+            "Halophila ovalis | Thalassia hemprichii": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.09999999999999998,
+                "negative_increment_magnitude": 0.55,
+                "positive_increment_minus_sampling_reference": -0.13875920499947195,
+                "negative_increment_minus_sampling_reference": 0.5112407950005281,
+                "noise_corrected_squared_increment": 0.28052631578947373,
+                "signed_increment": -0.65
+              },
+              "sampling_adjusted_amplitude_difference": 0.3724815900010562,
+              "conditional_amplitude_bootstrap95": [
+                0.3724815900010562,
+                0.3724815900010562
+              ]
+            }
+          }
+        },
+        "exact_0.1": {
+          "all": {
+            "pair_year_rows": 5,
+            "stations": 1,
+            "regions": 1,
+            "station_years": 3,
+            "effective_anchor_overlap_mass": 5,
+            "pair_support": {
+              "Halophila ovalis | Cymodocea rotundata": 1,
+              "Cymodocea rotundata | Thalassia hemprichii": 1,
+              "Halophila ovalis | Thalassia hemprichii": 1,
+              "Halophila ovalis | Cymodocea serrulata": 1,
+              "Halodule uninervis | Enhalus acoroides": 1
+            },
+            "fast": {
+              "held_source_frequency": 0.4388888888888889,
+              "positive_increment": 0.2055555555555556,
+              "negative_increment_magnitude": 0.12222222222222223,
+              "positive_increment_minus_sampling_reference": 0.15553263539915377,
+              "negative_increment_minus_sampling_reference": 0.07219930206582041,
+              "noise_corrected_squared_increment": 0.1571929824561404,
+              "signed_increment": 0.08333333333333333
+            },
+            "slow": {
+              "held_source_frequency": 0.47222222222222227,
+              "positive_increment": 0.027777777777777776,
+              "negative_increment_magnitude": 0.16666666666666666,
+              "positive_increment_minus_sampling_reference": -0.007060557060557061,
+              "negative_increment_minus_sampling_reference": 0.13182833182833184,
+              "noise_corrected_squared_increment": 0.06432748538011697,
+              "signed_increment": -0.1388888888888889
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": -0.03333333333333335,
+              "positive_increment": 0.1777777777777778,
+              "negative_increment_magnitude": -0.04444444444444443,
+              "positive_increment_minus_sampling_reference": 0.16259319245971082,
+              "negative_increment_minus_sampling_reference": -0.05962902976251141,
+              "noise_corrected_squared_increment": 0.09286549707602343,
+              "signed_increment": 0.2222222222222222
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                -0.03333333333333335,
+                -0.03333333333333335
+              ],
+              "positive_increment": [
+                0.1777777777777778,
+                0.1777777777777778
+              ],
+              "negative_increment_magnitude": [
+                -0.04444444444444443,
+                -0.04444444444444443
+              ],
+              "positive_increment_minus_sampling_reference": [
+                0.16259319245971082,
+                0.16259319245971082
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.05962902976251141,
+                -0.05962902976251141
+              ],
+              "noise_corrected_squared_increment": [
+                0.09286549707602343,
+                0.09286549707602343
+              ],
+              "signed_increment": [
+                0.2222222222222222,
+                0.2222222222222222
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.10296416269719941,
+            "conditional_amplitude_bootstrap95": [
+              0.10296416269719941,
+              0.10296416269719941
+            ],
+            "by_region": {
+              "Ishigaki-Itona": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": -0.03333333333333335,
+                  "positive_increment": 0.1777777777777778,
+                  "negative_increment_magnitude": -0.04444444444444443,
+                  "positive_increment_minus_sampling_reference": 0.16259319245971082,
+                  "negative_increment_minus_sampling_reference": -0.05962902976251141,
+                  "noise_corrected_squared_increment": 0.09286549707602343,
+                  "signed_increment": 0.2222222222222222
+                },
+                "sampling_adjusted_amplitude_difference": 0.10296416269719941
+              }
+            },
+            "leave_region_out_amplitude": {}
+          },
+          "pair_specific": {
+            "Cymodocea rotundata | Thalassia hemprichii": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.04999999999999993,
+                "positive_increment": -0.04999999999999993,
+                "negative_increment_magnitude": 0,
+                "positive_increment_minus_sampling_reference": -0.05064102564102561,
+                "negative_increment_minus_sampling_reference": -0.0006410256410256769,
+                "noise_corrected_squared_increment": -0.005263157894736836,
+                "signed_increment": -0.04999999999999993
+              },
+              "sampling_adjusted_amplitude_difference": -0.05128205128205128,
+              "conditional_amplitude_bootstrap95": [
+                -0.05128205128205128,
+                -0.05128205128205128
+              ]
+            },
+            "Halodule uninervis | Enhalus acoroides": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.05,
+                "negative_increment_magnitude": -0.05,
+                "positive_increment_minus_sampling_reference": 0.03846153846153847,
+                "negative_increment_minus_sampling_reference": -0.06153846153846154,
+                "noise_corrected_squared_increment": -0.004736842105263157,
+                "signed_increment": 0.1
+              },
+              "sampling_adjusted_amplitude_difference": -0.02307692307692307,
+              "conditional_amplitude_bootstrap95": [
+                -0.02307692307692307,
+                -0.02307692307692307
+              ]
+            },
+            "Halophila ovalis | Cymodocea rotundata": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.04999999999999993,
+                "positive_increment": -0.050000000000000044,
+                "negative_increment_magnitude": 0.55,
+                "positive_increment_minus_sampling_reference": -0.08811817935844635,
+                "negative_increment_minus_sampling_reference": 0.5118818206415537,
+                "noise_corrected_squared_increment": 0.2857894736842106,
+                "signed_increment": -0.6000000000000001
+              },
+              "sampling_adjusted_amplitude_difference": 0.4237636412831074,
+              "conditional_amplitude_bootstrap95": [
+                0.4237636412831074,
+                0.4237636412831074
+              ]
+            },
+            "Halophila ovalis | Cymodocea serrulata": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.10000000000000003,
+                "positive_increment": 0.55,
+                "negative_increment_magnitude": -0.45,
+                "positive_increment_minus_sampling_reference": 0.5418241755839086,
+                "negative_increment_minus_sampling_reference": -0.4581758244160914,
+                "noise_corrected_squared_increment": 0.09631578947368427,
+                "signed_increment": 1
+              },
+              "sampling_adjusted_amplitude_difference": 0.08364835116781721,
+              "conditional_amplitude_bootstrap95": [
+                0.08364835116781721,
+                0.08364835116781721
+              ]
+            },
+            "Halophila ovalis | Thalassia hemprichii": {
+              "pair_year_rows": 1,
+              "stations": 1,
+              "regions": 1,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.09999999999999998,
+                "negative_increment_magnitude": 0.55,
+                "positive_increment_minus_sampling_reference": -0.13875920499947195,
+                "negative_increment_minus_sampling_reference": 0.5112407950005281,
+                "noise_corrected_squared_increment": 0.28052631578947373,
+                "signed_increment": -0.65
+              },
+              "sampling_adjusted_amplitude_difference": 0.3724815900010562,
+              "conditional_amplitude_bootstrap95": [
+                0.3724815900010562,
+                0.3724815900010562
+              ]
+            }
+          }
+        }
+      },
+      "Tampa": {
+        "primary_0.0": {
+          "all": {
+            "pair_year_rows": 54,
+            "stations": 20,
+            "regions": 4,
+            "station_years": 50,
+            "effective_anchor_overlap_mass": 54,
+            "pair_support": {
+              "Syringodium filiforme | Thalassia testudinum": 23,
+              "Halodule wrightii | Syringodium filiforme": 16,
+              "Halodule wrightii | Thalassia testudinum": 15
+            },
+            "fast": {
+              "held_source_frequency": 0.30524921585024817,
+              "positive_increment": 0.05038491830699489,
+              "negative_increment_magnitude": 0.038826448523648534,
+              "positive_increment_minus_sampling_reference": -0.0017963008716327484,
+              "negative_increment_minus_sampling_reference": -0.013354770654979111,
+              "noise_corrected_squared_increment": -0.006698638675171384,
+              "signed_increment": 0.011558469783346362
+            },
+            "slow": {
+              "held_source_frequency": 0.30524921585024817,
+              "positive_increment": 0.04838083245930158,
+              "negative_increment_magnitude": 0.027959817135146708,
+              "positive_increment_minus_sampling_reference": -0.003382067437515105,
+              "negative_increment_minus_sampling_reference": -0.023803082761669973,
+              "noise_corrected_squared_increment": -0.007660233631623202,
+              "signed_increment": 0.02042101532415487
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0,
+              "positive_increment": 0.00200408584769332,
+              "negative_increment_magnitude": 0.010866631388501826,
+              "positive_increment_minus_sampling_reference": 0.0015857665658823579,
+              "negative_increment_minus_sampling_reference": 0.010448312106690859,
+              "noise_corrected_squared_increment": 0.0009615949564518189,
+              "signed_increment": -0.008862545540808507
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                0,
+                0
+              ],
+              "positive_increment": [
+                -0.013186846779055404,
+                0.018258416358794816
+              ],
+              "negative_increment_magnitude": [
+                -0.006674347416768135,
+                0.02880727762709332
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.012746911905155147,
+                0.017220206402130532
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.007727114604785851,
+                0.02902830152069626
+              ],
+              "noise_corrected_squared_increment": [
+                -0.0024299637083745906,
+                0.004387785411152941
+              ],
+              "signed_increment": [
+                -0.0386119002067279,
+                0.020401643230424517
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.012034078672573216,
+            "conditional_amplitude_bootstrap95": [
+              -0.003748986136116558,
+              0.028822164648118574
+            ],
+            "by_region": {
+              "Old Tampa Bay": {
+                "stations": 8,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0.03887937053958675,
+                  "negative_increment_magnitude": -0.014886350153240888,
+                  "positive_increment_minus_sampling_reference": 0.03651177291356614,
+                  "negative_increment_minus_sampling_reference": -0.017253947779261498,
+                  "noise_corrected_squared_increment": 0.0018474259099812813,
+                  "signed_increment": 0.05376572069282763
+                },
+                "sampling_adjusted_amplitude_difference": 0.01925782513430464
+              },
+              "Middle Tampa Bay": {
+                "stations": 6,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": -0.009131316446514522,
+                  "negative_increment_magnitude": -0.010745669935415066,
+                  "positive_increment_minus_sampling_reference": -0.008936800349442275,
+                  "negative_increment_minus_sampling_reference": -0.010551153838342821,
+                  "noise_corrected_squared_increment": -0.00513750826613024,
+                  "signed_increment": 0.0016143534889005464
+                },
+                "sampling_adjusted_amplitude_difference": -0.019487954187785095
+              },
+              "Lower Tampa Bay": {
+                "stations": 5,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": -0.021731710702298946,
+                  "negative_increment_magnitude": 0.02988285936815348,
+                  "positive_increment_minus_sampling_reference": -0.020133682674110316,
+                  "negative_increment_minus_sampling_reference": 0.031480887396342104,
+                  "noise_corrected_squared_increment": 0.0029347815096873323,
+                  "signed_increment": -0.05161457007045243
+                },
+                "sampling_adjusted_amplitude_difference": 0.011347204722231788
+              },
+              "Boca Ciega Bay": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0,
+                  "negative_increment_magnitude": 0.039215686274509776,
+                  "positive_increment_minus_sampling_reference": -0.0010982236264841145,
+                  "negative_increment_minus_sampling_reference": 0.03811746264802565,
+                  "noise_corrected_squared_increment": 0.004201680672268902,
+                  "signed_increment": -0.039215686274509776
+                },
+                "sampling_adjusted_amplitude_difference": 0.037019239021541535
+              }
+            },
+            "leave_region_out_amplitude": {
+              "Old Tampa Bay": 0.00962616318532941,
+              "Middle Tampa Bay": 0.02254142295935932,
+              "Lower Tampa Bay": 0.01226303665602036,
+              "Boca Ciega Bay": 0.0037056918895837774
+            }
+          },
+          "pair_specific": {
+            "Halodule wrightii | Syringodium filiforme": {
+              "pair_year_rows": 16,
+              "stations": 10,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.0518837721264917,
+                "negative_increment_magnitude": 0.03473568330580097,
+                "positive_increment_minus_sampling_reference": -0.05165048153577946,
+                "negative_increment_minus_sampling_reference": 0.034968973896513204,
+                "noise_corrected_squared_increment": -0.00460728014970111,
+                "signed_increment": -0.08661945543229267
+              },
+              "sampling_adjusted_amplitude_difference": -0.016681507639266256,
+              "conditional_amplitude_bootstrap95": [
+                -0.05232642657387276,
+                0.018649592435085606
+              ]
+            },
+            "Halodule wrightii | Thalassia testudinum": {
+              "pair_year_rows": 15,
+              "stations": 11,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.02025722757923775,
+                "negative_increment_magnitude": 0.05006575065625294,
+                "positive_increment_minus_sampling_reference": -0.01902441043628281,
+                "negative_increment_minus_sampling_reference": 0.05129856779920787,
+                "noise_corrected_squared_increment": 0.0073411779586586914,
+                "signed_increment": -0.07032297823549069
+              },
+              "sampling_adjusted_amplitude_difference": 0.03227415736292506,
+              "conditional_amplitude_bootstrap95": [
+                0.0027672794366588524,
+                0.06210811173201823
+              ]
+            },
+            "Syringodium filiforme | Thalassia testudinum": {
+              "pair_year_rows": 23,
+              "stations": 10,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.07396473946481776,
+                "negative_increment_magnitude": -0.07050011365470397,
+                "positive_increment_minus_sampling_reference": 0.06942459403341131,
+                "negative_increment_minus_sampling_reference": -0.07504025908611042,
+                "noise_corrected_squared_increment": -0.0009290771956244025,
+                "signed_increment": 0.14446485311952173
+              },
+              "sampling_adjusted_amplitude_difference": -0.005615665052699115,
+              "conditional_amplitude_bootstrap95": [
+                -0.023102645298104824,
+                0.008948377131416052
+              ]
+            }
+          }
+        },
+        "primary_0.05": {
+          "all": {
+            "pair_year_rows": 155,
+            "stations": 25,
+            "regions": 4,
+            "station_years": 128,
+            "effective_anchor_overlap_mass": 155,
+            "pair_support": {
+              "Syringodium filiforme | Thalassia testudinum": 61,
+              "Halodule wrightii | Syringodium filiforme": 45,
+              "Halodule wrightii | Thalassia testudinum": 49
+            },
+            "fast": {
+              "held_source_frequency": 0.2972003245086864,
+              "positive_increment": 0.050043018362305125,
+              "negative_increment_magnitude": 0.04137297324976391,
+              "positive_increment_minus_sampling_reference": 0.0014186806156087604,
+              "negative_increment_minus_sampling_reference": -0.007251364496932453,
+              "noise_corrected_squared_increment": -0.0033750828480342563,
+              "signed_increment": 0.008670045112541217
+            },
+            "slow": {
+              "held_source_frequency": 0.295334414377533,
+              "positive_increment": 0.052615478522624146,
+              "negative_increment_magnitude": 0.027583188927081566,
+              "positive_increment_minus_sampling_reference": 0.00482938759306794,
+              "negative_increment_minus_sampling_reference": -0.02020290200247464,
+              "noise_corrected_squared_increment": -0.003382908305871932,
+              "signed_increment": 0.02503228959554258
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0.0018659101311533728,
+              "positive_increment": -0.0025724601603190154,
+              "negative_increment_magnitude": 0.013789784322682352,
+              "positive_increment_minus_sampling_reference": -0.0034107069774591786,
+              "negative_increment_minus_sampling_reference": 0.012951537505542185,
+              "noise_corrected_squared_increment": 0.000007825457837675907,
+              "signed_increment": -0.01636224448300137
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                -0.003442984712812651,
+                0.007819366083366827
+              ],
+              "positive_increment": [
+                -0.018920664403295772,
+                0.011967011452236876
+              ],
+              "negative_increment_magnitude": [
+                -0.0014798360592845968,
+                0.02833836026610017
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.019432631647581265,
+                0.010726261433497019
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.002685398814951384,
+                0.02782706547570757
+              ],
+              "noise_corrected_squared_increment": [
+                -0.006337267273710402,
+                0.004875450442649215
+              ],
+              "signed_increment": [
+                -0.04232075596814043,
+                0.008451354842267295
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.009540830528083006,
+            "conditional_amplitude_bootstrap95": [
+              -0.009848936601916389,
+              0.024974187148222877
+            ],
+            "by_region": {
+              "Old Tampa Bay": {
+                "stations": 9,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.006306781266633533,
+                  "positive_increment": 0.0240681038860098,
+                  "negative_increment_magnitude": -0.008376477736898168,
+                  "positive_increment_minus_sampling_reference": 0.021806958291756447,
+                  "negative_increment_minus_sampling_reference": -0.010637623331151515,
+                  "noise_corrected_squared_increment": -0.0012905712643076677,
+                  "signed_increment": 0.03244458162290796
+                },
+                "sampling_adjusted_amplitude_difference": 0.011169334960604932
+              },
+              "Middle Tampa Bay": {
+                "stations": 8,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.005110868633843145,
+                  "positive_increment": 0.01933282922319091,
+                  "negative_increment_magnitude": -0.014281444603961375,
+                  "positive_increment_minus_sampling_reference": 0.017900626636414778,
+                  "negative_increment_minus_sampling_reference": -0.015713647190737506,
+                  "noise_corrected_squared_increment": -0.0005607634841402263,
+                  "signed_increment": 0.033614273827152284
+                },
+                "sampling_adjusted_amplitude_difference": 0.0021869794456772715
+              },
+              "Lower Tampa Bay": {
+                "stations": 7,
+                "fast_minus_slow": {
+                  "held_source_frequency": -0.003954009375863187,
+                  "positive_increment": -0.05369077375047677,
+                  "negative_increment_magnitude": 0.03860137335707917,
+                  "positive_increment_minus_sampling_reference": -0.052252189211523824,
+                  "negative_increment_minus_sampling_reference": 0.04003995789603211,
+                  "noise_corrected_squared_increment": -0.002319044092470305,
+                  "signed_increment": -0.09229214710755594
+                },
+                "sampling_adjusted_amplitude_difference": -0.012212231315491713
+              },
+              "Boca Ciega Bay": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0,
+                  "negative_increment_magnitude": 0.039215686274509776,
+                  "positive_increment_minus_sampling_reference": -0.0010982236264841145,
+                  "negative_increment_minus_sampling_reference": 0.03811746264802565,
+                  "noise_corrected_squared_increment": 0.004201680672268902,
+                  "signed_increment": -0.039215686274509776
+                },
+                "sampling_adjusted_amplitude_difference": 0.037019239021541535
+              }
+            },
+            "leave_region_out_amplitude": {
+              "Old Tampa Bay": 0.008997995717242364,
+              "Middle Tampa Bay": 0.01199211422221825,
+              "Lower Tampa Bay": 0.01679185114260791,
+              "Boca Ciega Bay": 0.00038136103026349677
+            }
+          },
+          "pair_specific": {
+            "Halodule wrightii | Syringodium filiforme": {
+              "pair_year_rows": 45,
+              "stations": 14,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.005266365810450116,
+                "positive_increment": -0.0342252206383481,
+                "negative_increment_magnitude": 0.04232504884106997,
+                "positive_increment_minus_sampling_reference": -0.03460885588748687,
+                "negative_increment_minus_sampling_reference": 0.041941413591931195,
+                "noise_corrected_squared_increment": 0.002066362334283039,
+                "signed_increment": -0.07655026947941806
+              },
+              "sampling_adjusted_amplitude_difference": 0.007332557704444326,
+              "conditional_amplitude_bootstrap95": [
+                -0.010851928974363271,
+                0.030007143784621007
+              ]
+            },
+            "Halodule wrightii | Thalassia testudinum": {
+              "pair_year_rows": 49,
+              "stations": 16,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.000655058827651496,
+                "positive_increment": -0.01754810102128367,
+                "negative_increment_magnitude": 0.025209280713457415,
+                "positive_increment_minus_sampling_reference": -0.017523053439027263,
+                "negative_increment_minus_sampling_reference": 0.025234328295713815,
+                "noise_corrected_squared_increment": -0.0037536066737562587,
+                "signed_increment": -0.042757381734741085
+              },
+              "sampling_adjusted_amplitude_difference": 0.007711274856686552,
+              "conditional_amplitude_bootstrap95": [
+                -0.03572529039515992,
+                0.04393739121385577
+              ]
+            },
+            "Syringodium filiforme | Thalassia testudinum": {
+              "pair_year_rows": 61,
+              "stations": 15,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.008947621497219048,
+                "positive_increment": 0.07403982205497703,
+                "negative_increment_magnitude": -0.05405019174312005,
+                "positive_increment_minus_sampling_reference": 0.07016926073224551,
+                "negative_increment_minus_sampling_reference": -0.05792075306585157,
+                "noise_corrected_squared_increment": 0.0023904271517952227,
+                "signed_increment": 0.12809001379809706
+              },
+              "sampling_adjusted_amplitude_difference": 0.012248507666393939,
+              "conditional_amplitude_bootstrap95": [
+                -0.002747129591879262,
+                0.02659392940566021
+              ]
+            }
+          }
+        },
+        "primary_0.1": {
+          "all": {
+            "pair_year_rows": 308,
+            "stations": 31,
+            "regions": 4,
+            "station_years": 224,
+            "effective_anchor_overlap_mass": 308,
+            "pair_support": {
+              "Syringodium filiforme | Thalassia testudinum": 107,
+              "Halodule wrightii | Syringodium filiforme": 94,
+              "Halodule wrightii | Thalassia testudinum": 107
+            },
+            "fast": {
+              "held_source_frequency": 0.32997699491151705,
+              "positive_increment": 0.05154980839652076,
+              "negative_increment_magnitude": 0.03968239118860652,
+              "positive_increment_minus_sampling_reference": 0.00504272136071184,
+              "negative_increment_minus_sampling_reference": -0.006824695847202409,
+              "noise_corrected_squared_increment": -0.0024103362981403305,
+              "signed_increment": 0.011867417207914246
+            },
+            "slow": {
+              "held_source_frequency": 0.31517529626920726,
+              "positive_increment": 0.0389388899524829,
+              "negative_increment_magnitude": 0.028988405312538202,
+              "positive_increment_minus_sampling_reference": -0.008366689660622928,
+              "negative_increment_minus_sampling_reference": -0.01831717430056762,
+              "noise_corrected_squared_increment": -0.006291294928776671,
+              "signed_increment": 0.009950484639944693
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0.014801698642309758,
+              "positive_increment": 0.012610918444037871,
+              "negative_increment_magnitude": 0.010693985876068318,
+              "positive_increment_minus_sampling_reference": 0.013409411021334767,
+              "negative_increment_minus_sampling_reference": 0.011492478453365214,
+              "noise_corrected_squared_increment": 0.0038809586306363403,
+              "signed_increment": 0.0019169325679695504
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                -0.00621548053955249,
+                0.03493422652721763
+              ],
+              "positive_increment": [
+                -0.013342727092796929,
+                0.03812892320539832
+              ],
+              "negative_increment_magnitude": [
+                -0.015063298248968926,
+                0.03530083122825384
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.013085062190636489,
+                0.03953867161846504
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.013248377641355547,
+                0.035150392243220495
+              ],
+              "noise_corrected_squared_increment": [
+                -0.001990096242734944,
+                0.008439401600299965
+              ],
+              "signed_increment": [
+                -0.046075516446274854,
+                0.05093113063690901
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.02490188947469998,
+            "conditional_amplitude_bootstrap95": [
+              0.00972921894933949,
+              0.03690684866555771
+            ],
+            "by_region": {
+              "Old Tampa Bay": {
+                "stations": 11,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.02105049156260561,
+                  "positive_increment": 0.00903833237134401,
+                  "negative_increment_magnitude": 0.009157343238742536,
+                  "positive_increment_minus_sampling_reference": 0.006347570003743593,
+                  "negative_increment_minus_sampling_reference": 0.0064665808711421215,
+                  "noise_corrected_squared_increment": 0.000994306033345429,
+                  "signed_increment": -0.00011901086739852726
+                },
+                "sampling_adjusted_amplitude_difference": 0.012814150874885716
+              },
+              "Middle Tampa Bay": {
+                "stations": 9,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.007348570841525453,
+                  "positive_increment": 0.017213604908584677,
+                  "negative_increment_magnitude": -0.009942383501442966,
+                  "positive_increment_minus_sampling_reference": 0.016121574050685098,
+                  "negative_increment_minus_sampling_reference": -0.011034414359342548,
+                  "noise_corrected_squared_increment": 0.000017207035987264563,
+                  "signed_increment": 0.027155988410027646
+                },
+                "sampling_adjusted_amplitude_difference": 0.00508715969134255
+              },
+              "Lower Tampa Bay": {
+                "stations": 9,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.0038469478513824523,
+                  "positive_increment": -0.016993487593413053,
+                  "negative_increment_magnitude": 0.010253910937842043,
+                  "positive_increment_minus_sampling_reference": -0.019489832198868923,
+                  "negative_increment_minus_sampling_reference": 0.007757566332386177,
+                  "noise_corrected_squared_increment": -0.006399242473057145,
+                  "signed_increment": -0.027247398531255105
+                },
+                "sampling_adjusted_amplitude_difference": -0.011732265866482745
+              },
+              "Boca Ciega Bay": {
+                "stations": 2,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.02696078431372552,
+                  "positive_increment": 0.04118522408963585,
+                  "negative_increment_magnitude": 0.03330707282913166,
+                  "positive_increment_minus_sampling_reference": 0.0506583322297793,
+                  "negative_increment_minus_sampling_reference": 0.042780180969275106,
+                  "noise_corrected_squared_increment": 0.020911563926269812,
+                  "signed_increment": 0.007878151260504188
+                },
+                "sampling_adjusted_amplitude_difference": 0.09343851319905441
+              }
+            },
+            "leave_region_out_amplitude": {
+              "Old Tampa Bay": 0.028931135674638075,
+              "Middle Tampa Bay": 0.0315067994024858,
+              "Lower Tampa Bay": 0.03711327458842756,
+              "Boca Ciega Bay": 0.002056348233248507
+            }
+          },
+          "pair_specific": {
+            "Halodule wrightii | Syringodium filiforme": {
+              "pair_year_rows": 94,
+              "stations": 21,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.014961842657800557,
+                "positive_increment": -0.023320939397052314,
+                "negative_increment_magnitude": 0.01921384864053571,
+                "positive_increment_minus_sampling_reference": -0.026036321822463675,
+                "negative_increment_minus_sampling_reference": 0.016498466215124345,
+                "noise_corrected_squared_increment": -0.002858200160970401,
+                "signed_increment": -0.04253478803758802
+              },
+              "sampling_adjusted_amplitude_difference": -0.00953785560733933,
+              "conditional_amplitude_bootstrap95": [
+                -0.03086123839816468,
+                0.011326692750992835
+              ]
+            },
+            "Halodule wrightii | Thalassia testudinum": {
+              "pair_year_rows": 107,
+              "stations": 23,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.025358932756315507,
+                "positive_increment": -0.00971511305754292,
+                "negative_increment_magnitude": 0.0219641749355131,
+                "positive_increment_minus_sampling_reference": -0.008151612279695703,
+                "negative_increment_minus_sampling_reference": 0.023527675713360306,
+                "noise_corrected_squared_increment": 0.0004259369543651217,
+                "signed_increment": -0.03167928799305602
+              },
+              "sampling_adjusted_amplitude_difference": 0.015376063433664603,
+              "conditional_amplitude_bootstrap95": [
+                -0.016739748138720548,
+                0.04323139239448293
+              ]
+            },
+            "Syringodium filiforme | Thalassia testudinum": {
+              "pair_year_rows": 107,
+              "stations": 21,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.00521156232702899,
+                "positive_increment": 0.025539376670156325,
+                "negative_increment_magnitude": -0.012862848306053967,
+                "positive_increment_minus_sampling_reference": 0.027364953802216818,
+                "negative_increment_minus_sampling_reference": -0.011037271173993468,
+                "noise_corrected_squared_increment": -0.005043408440663956,
+                "signed_increment": 0.03840222497621029
+              },
+              "sampling_adjusted_amplitude_difference": 0.01632768262822335,
+              "conditional_amplitude_bootstrap95": [
+                -0.01586239466697882,
+                0.047513181269738615
+              ]
+            }
+          }
+        },
+        "season90_0.0": {
+          "all": {
+            "pair_year_rows": 65,
+            "stations": 24,
+            "regions": 4,
+            "station_years": 61,
+            "effective_anchor_overlap_mass": 65,
+            "pair_support": {
+              "Syringodium filiforme | Thalassia testudinum": 26,
+              "Halodule wrightii | Syringodium filiforme": 19,
+              "Halodule wrightii | Thalassia testudinum": 20
+            },
+            "fast": {
+              "held_source_frequency": 0.3008037634360088,
+              "positive_increment": 0.056758888283914025,
+              "negative_increment_magnitude": 0.03539775448350282,
+              "positive_increment_minus_sampling_reference": 0.0029624318269988468,
+              "negative_increment_minus_sampling_reference": -0.018398701973412358,
+              "noise_corrected_squared_increment": -0.006459391533641738,
+              "signed_increment": 0.021361133800411203
+            },
+            "slow": {
+              "held_source_frequency": 0.3008037634360088,
+              "positive_increment": 0.042992049319941876,
+              "negative_increment_magnitude": 0.03409746546466993,
+              "positive_increment_minus_sampling_reference": -0.009658287250653357,
+              "negative_increment_minus_sampling_reference": -0.018552871105925302,
+              "noise_corrected_squared_increment": -0.008556960003380845,
+              "signed_increment": 0.008894583855271948
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0,
+              "positive_increment": 0.013766838963972152,
+              "negative_increment_magnitude": 0.001300289018832895,
+              "positive_increment_minus_sampling_reference": 0.012620719077652203,
+              "negative_increment_minus_sampling_reference": 0.00015416913251294594,
+              "noise_corrected_squared_increment": 0.0020975684697391076,
+              "signed_increment": 0.012466549945139255
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                0,
+                0
+              ],
+              "positive_increment": [
+                -0.004572034231824694,
+                0.03353257744895469
+              ],
+              "negative_increment_magnitude": [
+                -0.01698476629163022,
+                0.018958704579144163
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.00473926809272627,
+                0.03130644223165441
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.019296803663748453,
+                0.018574819066905432
+              ],
+              "noise_corrected_squared_increment": [
+                -0.001429398041683374,
+                0.005638478504249033
+              ],
+              "signed_increment": [
+                -0.02051715250188608,
+                0.04669671965239067
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.012774888210165149,
+            "conditional_amplitude_bootstrap95": [
+              -0.0019094492511637676,
+              0.0281641610092197
+            ],
+            "by_region": {
+              "Old Tampa Bay": {
+                "stations": 8,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0.03674378796270971,
+                  "negative_increment_magnitude": -0.011622996560574167,
+                  "positive_increment_minus_sampling_reference": 0.03457791514507271,
+                  "negative_increment_minus_sampling_reference": -0.013788869378211166,
+                  "noise_corrected_squared_increment": 0.0024665767091468027,
+                  "signed_increment": 0.04836678452328387
+                },
+                "sampling_adjusted_amplitude_difference": 0.020789045766861546
+              },
+              "Middle Tampa Bay": {
+                "stations": 8,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0.01819546048400117,
+                  "negative_increment_magnitude": -0.03250231127204862,
+                  "positive_increment_minus_sampling_reference": 0.016538686974340855,
+                  "negative_increment_minus_sampling_reference": -0.03415908478170893,
+                  "noise_corrected_squared_increment": -0.0009269229215580786,
+                  "signed_increment": 0.05069777175604979
+                },
+                "sampling_adjusted_amplitude_difference": -0.017620397807368078
+              },
+              "Lower Tampa Bay": {
+                "stations": 7,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0.00012810740917772772,
+                  "negative_increment_magnitude": 0.010110777633444592,
+                  "positive_increment_minus_sampling_reference": 0.0004644978176793659,
+                  "negative_increment_minus_sampling_reference": 0.01044716804194623,
+                  "noise_corrected_squared_increment": 0.002648939419098804,
+                  "signed_increment": -0.009982670224266868
+                },
+                "sampling_adjusted_amplitude_difference": 0.010911665859625596
+              },
+              "Boca Ciega Bay": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0,
+                  "negative_increment_magnitude": 0.039215686274509776,
+                  "positive_increment_minus_sampling_reference": -0.0010982236264841145,
+                  "negative_increment_minus_sampling_reference": 0.03811746264802565,
+                  "noise_corrected_squared_increment": 0.004201680672268902,
+                  "signed_increment": -0.039215686274509776
+                },
+                "sampling_adjusted_amplitude_difference": 0.037019239021541535
+              }
+            },
+            "leave_region_out_amplitude": {
+              "Old Tampa Bay": 0.010103502357933017,
+              "Middle Tampa Bay": 0.022906650216009558,
+              "Lower Tampa Bay": 0.013395962327011667,
+              "Boca Ciega Bay": 0.004693437939706354
+            }
+          },
+          "pair_specific": {
+            "Halodule wrightii | Syringodium filiforme": {
+              "pair_year_rows": 19,
+              "stations": 12,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": -0.050102293066833836,
+                "negative_increment_magnitude": 0.03329914307576112,
+                "positive_increment_minus_sampling_reference": -0.04958807026346934,
+                "negative_increment_minus_sampling_reference": 0.03381336587912562,
+                "noise_corrected_squared_increment": -0.00533737572230321,
+                "signed_increment": -0.08340143614259496
+              },
+              "sampling_adjusted_amplitude_difference": -0.015774704384343724,
+              "conditional_amplitude_bootstrap95": [
+                -0.04656674267809021,
+                0.013492013230981549
+              ]
+            },
+            "Halodule wrightii | Thalassia testudinum": {
+              "pair_year_rows": 20,
+              "stations": 13,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.008832760288489686,
+                "negative_increment_magnitude": 0.03739008829497023,
+                "positive_increment_minus_sampling_reference": 0.00816090063510903,
+                "negative_increment_minus_sampling_reference": 0.036718228641589565,
+                "noise_corrected_squared_increment": 0.011630007649998438,
+                "signed_increment": -0.028557328006480538
+              },
+              "sampling_adjusted_amplitude_difference": 0.0448791292766986,
+              "conditional_amplitude_bootstrap95": [
+                0.025780994896567558,
+                0.06398283213654987
+              ]
+            },
+            "Syringodium filiforme | Thalassia testudinum": {
+              "pair_year_rows": 26,
+              "stations": 11,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0,
+                "positive_increment": 0.0709227660491133,
+                "negative_increment_magnitude": -0.06650018289242163,
+                "positive_increment_minus_sampling_reference": 0.06671676679818307,
+                "negative_increment_minus_sampling_reference": -0.07070618214335184,
+                "noise_corrected_squared_increment": 0.00020364181043436985,
+                "signed_increment": 0.13742294894153492
+              },
+              "sampling_adjusted_amplitude_difference": -0.003989415345168765,
+              "conditional_amplitude_bootstrap95": [
+                -0.01882506164766814,
+                0.008619108692216663
+              ]
+            }
+          }
+        },
+        "season90_0.05": {
+          "all": {
+            "pair_year_rows": 197,
+            "stations": 30,
+            "regions": 4,
+            "station_years": 166,
+            "effective_anchor_overlap_mass": 197,
+            "pair_support": {
+              "Syringodium filiforme | Thalassia testudinum": 74,
+              "Halodule wrightii | Syringodium filiforme": 56,
+              "Halodule wrightii | Thalassia testudinum": 67
+            },
+            "fast": {
+              "held_source_frequency": 0.30283404019336446,
+              "positive_increment": 0.052675045809822345,
+              "negative_increment_magnitude": 0.03778049712797489,
+              "positive_increment_minus_sampling_reference": 0.0017498576005577646,
+              "negative_increment_minus_sampling_reference": -0.013144691081289687,
+              "noise_corrected_squared_increment": -0.004959656422538372,
+              "signed_increment": 0.014894548681847454
+            },
+            "slow": {
+              "held_source_frequency": 0.3000896679273745,
+              "positive_increment": 0.052279169182213064,
+              "negative_increment_magnitude": 0.03316707561305382,
+              "positive_increment_minus_sampling_reference": 0.0025392372845834564,
+              "negative_increment_minus_sampling_reference": -0.01657285628457579,
+              "noise_corrected_squared_increment": -0.0030451916675199612,
+              "signed_increment": 0.01911209356915925
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0.002744372265989882,
+              "positive_increment": 0.0003958766276092752,
+              "negative_increment_magnitude": 0.004613421514921072,
+              "positive_increment_minus_sampling_reference": -0.0007893796840256929,
+              "negative_increment_minus_sampling_reference": 0.003428165203286101,
+              "noise_corrected_squared_increment": -0.0019144647550184111,
+              "signed_increment": -0.004217544887311795
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                -0.00195547817575932,
+                0.007432758925433161
+              ],
+              "positive_increment": [
+                -0.016943277046766275,
+                0.017172653317575077
+              ],
+              "negative_increment_magnitude": [
+                -0.01252468394234981,
+                0.020709550274072917
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.017318786928853802,
+                0.015097521708022518
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.014570775220874441,
+                0.020042732823583112
+              ],
+              "noise_corrected_squared_increment": [
+                -0.007972156145062062,
+                0.0030505579690685383
+              ],
+              "signed_increment": [
+                -0.03307046016106979,
+                0.02561653075527464
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.0026387855192604084,
+            "conditional_amplitude_bootstrap95": [
+              -0.014962884046086186,
+              0.017582768786213492
+            ],
+            "by_region": {
+              "Old Tampa Bay": {
+                "stations": 10,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.009398464493075959,
+                  "positive_increment": 0.013359822343402435,
+                  "negative_increment_magnitude": -0.014206506261187784,
+                  "positive_increment_minus_sampling_reference": 0.011533290417205671,
+                  "negative_increment_minus_sampling_reference": -0.016033038187384545,
+                  "noise_corrected_squared_increment": -0.003930568833025841,
+                  "signed_increment": 0.027566328604590223
+                },
+                "sampling_adjusted_amplitude_difference": -0.004499747770178874
+              },
+              "Middle Tampa Bay": {
+                "stations": 10,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.0013247729780738286,
+                  "positive_increment": 0.019422051895326208,
+                  "negative_increment_magnitude": -0.02364871690389568,
+                  "positive_increment_minus_sampling_reference": 0.017652958116879235,
+                  "negative_increment_minus_sampling_reference": -0.025417810682342657,
+                  "noise_corrected_squared_increment": -0.004483052285735384,
+                  "signed_increment": 0.04307076879922189
+                },
+                "sampling_adjusted_amplitude_difference": -0.007764852565463422
+              },
+              "Lower Tampa Bay": {
+                "stations": 9,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.0002542515928097412,
+                  "positive_increment": -0.031198367728291543,
+                  "negative_increment_magnitude": 0.01709322295025798,
+                  "positive_increment_minus_sampling_reference": -0.031245543643703563,
+                  "negative_increment_minus_sampling_reference": 0.017046047034845958,
+                  "noise_corrected_squared_increment": -0.0034459185735813223,
+                  "signed_increment": -0.048291590678549524
+                },
+                "sampling_adjusted_amplitude_difference": -0.014199496608857606
+              },
+              "Boca Ciega Bay": {
+                "stations": 1,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0,
+                  "positive_increment": 0,
+                  "negative_increment_magnitude": 0.039215686274509776,
+                  "positive_increment_minus_sampling_reference": -0.0010982236264841145,
+                  "negative_increment_minus_sampling_reference": 0.03811746264802565,
+                  "noise_corrected_squared_increment": 0.004201680672268902,
+                  "signed_increment": -0.039215686274509776
+                },
+                "sampling_adjusted_amplitude_difference": 0.037019239021541535
+              }
+            },
+            "leave_region_out_amplitude": {
+              "Old Tampa Bay": 0.005018296615740169,
+              "Middle Tampa Bay": 0.006106664880835018,
+              "Lower Tampa Bay": 0.00825154622863308,
+              "Boca Ciega Bay": -0.008821365648166634
+            }
+          },
+          "pair_specific": {
+            "Halodule wrightii | Syringodium filiforme": {
+              "pair_year_rows": 56,
+              "stations": 17,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.004572903836414318,
+                "positive_increment": -0.06669707265412078,
+                "negative_increment_magnitude": 0.04372781317336441,
+                "positive_increment_minus_sampling_reference": -0.06662653868190155,
+                "negative_increment_minus_sampling_reference": 0.043798347145583644,
+                "noise_corrected_squared_increment": -0.012397994346430767,
+                "signed_increment": -0.11042488582748518
+              },
+              "sampling_adjusted_amplitude_difference": -0.022828191536317904,
+              "conditional_amplitude_bootstrap95": [
+                -0.061929579907113785,
+                0.00569445592926701
+              ]
+            },
+            "Halodule wrightii | Thalassia testudinum": {
+              "pair_year_rows": 67,
+              "stations": 20,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.001779580243760149,
+                "positive_increment": 0.0018355919037296355,
+                "negative_increment_magnitude": 0.010685829769621142,
+                "positive_increment_minus_sampling_reference": 0.0005787579609458976,
+                "negative_increment_minus_sampling_reference": 0.009428995826837403,
+                "noise_corrected_squared_increment": -0.0019127823443542968,
+                "signed_increment": -0.008850237865891508
+              },
+              "sampling_adjusted_amplitude_difference": 0.010007753787783302,
+              "conditional_amplitude_bootstrap95": [
+                -0.02469922845784226,
+                0.04004528279470304
+              ]
+            },
+            "Syringodium filiforme | Thalassia testudinum": {
+              "pair_year_rows": 74,
+              "stations": 16,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.0077013816537584625,
+                "positive_increment": 0.0691826701060139,
+                "negative_increment_magnitude": -0.048146700306066936,
+                "positive_increment_minus_sampling_reference": 0.06564908334158284,
+                "negative_increment_minus_sampling_reference": -0.051680287070498,
+                "noise_corrected_squared_increment": 0.0035665058750966854,
+                "signed_increment": 0.11732937041208083
+              },
+              "sampling_adjusted_amplitude_difference": 0.01396879627108484,
+              "conditional_amplitude_bootstrap95": [
+                -0.0001667887711720495,
+                0.026760340127800906
+              ]
+            }
+          }
+        },
+        "season90_0.1": {
+          "all": {
+            "pair_year_rows": 392,
+            "stations": 34,
+            "regions": 4,
+            "station_years": 294,
+            "effective_anchor_overlap_mass": 392,
+            "pair_support": {
+              "Syringodium filiforme | Thalassia testudinum": 136,
+              "Halodule wrightii | Syringodium filiforme": 109,
+              "Halodule wrightii | Thalassia testudinum": 147
+            },
+            "fast": {
+              "held_source_frequency": 0.3446860255129869,
+              "positive_increment": 0.056085201718841085,
+              "negative_increment_magnitude": 0.04246670431360228,
+              "positive_increment_minus_sampling_reference": 0.00739130130154408,
+              "negative_increment_minus_sampling_reference": -0.006227196103694727,
+              "noise_corrected_squared_increment": -0.0014063486715764663,
+              "signed_increment": 0.013618497405238808
+            },
+            "slow": {
+              "held_source_frequency": 0.33026569429200936,
+              "positive_increment": 0.04141022050038265,
+              "negative_increment_magnitude": 0.0379784610839074,
+              "positive_increment_minus_sampling_reference": -0.0067035057561131645,
+              "negative_increment_minus_sampling_reference": -0.01013526517258841,
+              "noise_corrected_squared_increment": -0.004403849073440939,
+              "signed_increment": 0.003431759416475246
+            },
+            "fast_minus_slow": {
+              "held_source_frequency": 0.014420331220977424,
+              "positive_increment": 0.014674981218458437,
+              "negative_increment_magnitude": 0.004488243229694879,
+              "positive_increment_minus_sampling_reference": 0.014094807057657244,
+              "negative_increment_minus_sampling_reference": 0.0039080690688936826,
+              "noise_corrected_squared_increment": 0.002997500401864472,
+              "signed_increment": 0.010186737988763558
+            },
+            "conditional_station_bootstrap95": {
+              "held_source_frequency": [
+                -0.004534496100787468,
+                0.03329537103237926
+              ],
+              "positive_increment": [
+                -0.0049940110558348225,
+                0.03256942869405534
+              ],
+              "negative_increment_magnitude": [
+                -0.018457189540640333,
+                0.027520309959759855
+              ],
+              "positive_increment_minus_sampling_reference": [
+                -0.004586251156857401,
+                0.0312312754241723
+              ],
+              "negative_increment_minus_sampling_reference": [
+                -0.01905863922495455,
+                0.026535045860043818
+              ],
+              "noise_corrected_squared_increment": [
+                -0.0024211779103106507,
+                0.007526752884144557
+              ],
+              "signed_increment": [
+                -0.027162609576793204,
+                0.04809390139288402
+              ]
+            },
+            "sampling_adjusted_amplitude_difference": 0.018002876126550927,
+            "conditional_amplitude_bootstrap95": [
+              0.0017654127006697768,
+              0.033389366422009854
+            ],
+            "by_region": {
+              "Old Tampa Bay": {
+                "stations": 11,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.023713429931309236,
+                  "positive_increment": 0.023029216414370855,
+                  "negative_increment_magnitude": -0.004016047686942431,
+                  "positive_increment_minus_sampling_reference": 0.01972756223355304,
+                  "negative_increment_minus_sampling_reference": -0.007317701867760249,
+                  "noise_corrected_squared_increment": 0.0013612226829511217,
+                  "signed_increment": 0.02704526410131329
+                },
+                "sampling_adjusted_amplitude_difference": 0.01240986036579279
+              },
+              "Middle Tampa Bay": {
+                "stations": 10,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.008248774838724384,
+                  "positive_increment": 0.028939719764075306,
+                  "negative_increment_magnitude": -0.02392063054159987,
+                  "positive_increment_minus_sampling_reference": 0.026429178306974964,
+                  "negative_increment_minus_sampling_reference": -0.026431171998700216,
+                  "noise_corrected_squared_increment": -0.001287495415873461,
+                  "signed_increment": 0.05286035030567517
+                },
+                "sampling_adjusted_amplitude_difference": -0.0000019936917252522113
+              },
+              "Lower Tampa Bay": {
+                "stations": 11,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.0022305580223727865,
+                  "positive_increment": 0.0007640185740057194,
+                  "negative_increment_magnitude": -0.000479590993979144,
+                  "positive_increment_minus_sampling_reference": -0.0020692360975632933,
+                  "negative_increment_minus_sampling_reference": -0.003312845665548153,
+                  "noise_corrected_squared_increment": -0.0030950895680425024,
+                  "signed_increment": 0.0012436095679848628
+                },
+                "sampling_adjusted_amplitude_difference": -0.005382081763111446
+              },
+              "Boca Ciega Bay": {
+                "stations": 2,
+                "fast_minus_slow": {
+                  "held_source_frequency": 0.02348856209150329,
+                  "positive_increment": 0.0059669701213818736,
+                  "negative_increment_magnitude": 0.04636924214130096,
+                  "positive_increment_minus_sampling_reference": 0.012291723787664268,
+                  "negative_increment_minus_sampling_reference": 0.05269399580758335,
+                  "noise_corrected_squared_increment": 0.01501136390842273,
+                  "signed_increment": -0.04040227201991908
+                },
+                "sampling_adjusted_amplitude_difference": 0.06498571959524761
+              }
+            },
+            "leave_region_out_amplitude": {
+              "Old Tampa Bay": 0.019867214713470305,
+              "Middle Tampa Bay": 0.024004499399309653,
+              "Lower Tampa Bay": 0.02579786208977172,
+              "Boca Ciega Bay": 0.0023419283036520307
+            }
+          },
+          "pair_specific": {
+            "Halodule wrightii | Syringodium filiforme": {
+              "pair_year_rows": 109,
+              "stations": 24,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.012685236998827055,
+                "positive_increment": -0.04433317796686574,
+                "negative_increment_magnitude": 0.027381482266331275,
+                "positive_increment_minus_sampling_reference": -0.046424533976267564,
+                "negative_increment_minus_sampling_reference": 0.025290126256929453,
+                "noise_corrected_squared_increment": -0.012085163865131896,
+                "signed_increment": -0.07171466023319703
+              },
+              "sampling_adjusted_amplitude_difference": -0.02113440771933811,
+              "conditional_amplitude_bootstrap95": [
+                -0.056657119174346605,
+                0.003999252562350768
+              ]
+            },
+            "Halodule wrightii | Thalassia testudinum": {
+              "pair_year_rows": 147,
+              "stations": 27,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": 0.0163802389420022,
+                "positive_increment": 0.011968410668617691,
+                "negative_increment_magnitude": 0.009918074170280015,
+                "positive_increment_minus_sampling_reference": 0.012054279441112299,
+                "negative_increment_minus_sampling_reference": 0.010003942942774617,
+                "noise_corrected_squared_increment": 0.0056091291080505165,
+                "signed_increment": 0.0020503364983376765
+              },
+              "sampling_adjusted_amplitude_difference": 0.022058222383886918,
+              "conditional_amplitude_bootstrap95": [
+                -0.011801060835323134,
+                0.05371495935721486
+              ]
+            },
+            "Syringodium filiforme | Thalassia testudinum": {
+              "pair_year_rows": 136,
+              "stations": 22,
+              "regions": 4,
+              "fast_minus_slow": {
+                "held_source_frequency": -0.0012106450922720995,
+                "positive_increment": 0.03854642268324718,
+                "negative_increment_magnitude": -0.009521356630711221,
+                "positive_increment_minus_sampling_reference": 0.03973652501444469,
+                "negative_increment_minus_sampling_reference": -0.008331254299513709,
+                "noise_corrected_squared_increment": 0.0032093197142983396,
+                "signed_increment": 0.04806777931395839
+              },
+              "sampling_adjusted_amplitude_difference": 0.03140527071493098,
+              "conditional_amplitude_bootstrap95": [
+                0.0016844536645189792,
+                0.05875940222676022
+              ]
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Response-open stricter follow-up to 293, not independent confirmation. Match full source survey frequency within 0/5/10 percentage points; both taxa actually detected and neither saturated, same station and year, source and target >=10 sampled points. No source-anchor subsampling. Source eligibility outcome blind. Exact count balance does not guarantee latent-frequency balance, and conditioning on observed frequency can induce regression to the mean.",
+      "Same n for co-sampled species in each year. Sampling-only hypergeometric exchangeability reference and binomial squared-change correction assume independent exchangeable placements; actual spatial autocorrelation and protocol differences unresolved. These are descriptive observed-frequency increments and conditional station-bootstrap contrasts, not demographic rates or recovery after known disturbances.",
+      "Retain all matching species pairs, equal pair/year/station/region weights, report support and source balance. Species classifications imported from 293; no genus extrapolation. No protected manuscript changes."
+    ]
+  }
+}
