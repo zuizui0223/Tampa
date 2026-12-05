@@ -1,0 +1,2325 @@
+{
+  "verified_run": {
+    "run_id": 47505698879,
+    "job_id": 145629352417,
+    "source_commit": "52cc7e331006e3237f21d5b5f6469825737cc228",
+    "artifact_id": 15926496412,
+    "artifact_digest": "sha256:2b17c9e0e61ad3b0c66f0ec730d8c43687d1e926c0a932ee6ade6fb834f81fcd",
+    "verification": "Successful job output parsed; artifact archive bytes not independently downloaded."
+  },
+  "result": {
+    "audit": {
+      "seagrass": {
+        "visits": 1497,
+        "annual_units": 1480,
+        "eligible_pairs": 942,
+        "commit": "6c567beff95ea04f0e397101befb49d5233ace8f",
+        "source_blobs": {
+          "event": "583b4d4e328290ab065346579eb4f29f03ea0f99",
+          "occurrence": "d34aeb5aedb72459d1e04059629cb09450df929e"
+        }
+      },
+      "water_quality": {
+        "parser": {
+          "physical_rows_including_header": 1048576,
+          "sheet_columns": 162,
+          "mapped_1997_2025_raw_rows": 15659,
+          "selected_columns": {
+            "station": "StationNumber",
+            "sample_time": "SampleTime",
+            "total_depth": "TotalDepth",
+            "secchi": "SecchiDepth",
+            "secchi_q": "Secchi_Q",
+            "chlorophyll": "Chlorophyll_a",
+            "total_nitrogen": "Total_Nitrogen",
+            "salinity": "Sal-T",
+            "temperature": "TempWater-T",
+            "turbidity": "Turbidity"
+          },
+          "container_format": "xlsx_openxml_despite_xls_filename"
+        },
+        "physical_rejections": {
+          "temperature": 0,
+          "salinity": 0,
+          "turbidity": 0
+        },
+        "monthly_rows": 1392,
+        "anomaly_support": {
+          "temperature": 1144,
+          "salinity": 1143,
+          "turbidity": 1142
+        },
+        "water_quality_commit": "00aa86030f9245fe0318c186e7137798684dce74",
+        "water_quality_blob": "b681a270e5cddb585fe5f7e03a853aa313bf0831"
+      }
+    },
+    "panels": {
+      "main": {
+        "matched_rows": 331,
+        "pairs": {
+          "Halodule-Syringodium": {
+            "matched_rows": 97,
+            "bay_counts": {
+              "LTB": 15,
+              "MTB": 19,
+              "OTB": 20
+            },
+            "used_bay_years": 54,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 58,
+            "date_shift_mean": 0.5051546391752577,
+            "slopes": {
+              "signed": {
+                "early": 0.02116929820984008,
+                "recent": -0.020165072876227937
+              },
+              "first": {
+                "early": 0.03514726936868949,
+                "recent": -0.001722057702395292
+              },
+              "second": {
+                "early": 0.01397797115884941,
+                "recent": 0.018443015173832643
+              },
+              "sum": {
+                "early": 0.04912524052753891,
+                "recent": 0.01672095747143735
+              },
+              "union": {
+                "early": 0.04540774972473419,
+                "recent": 0.027226027680037877
+              },
+              "overlap": {
+                "early": 0.003717490802804724,
+                "recent": -0.010505070208600534
+              },
+              "all_three_union": {
+                "early": 0.043300166690621755,
+                "recent": 0.044861076822505536
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.027007725538667243,
+                  "recent": -0.020064576803610363
+                },
+                "first": {
+                  "early": 0.032365838002371285,
+                  "recent": 0.005021764907454946
+                },
+                "second": {
+                  "early": 0.005358112463704045,
+                  "recent": 0.025086341711065312
+                },
+                "sum": {
+                  "early": 0.03772395046607532,
+                  "recent": 0.030108106618520262
+                },
+                "union": {
+                  "early": 0.03648028350035073,
+                  "recent": 0.03629584183188635
+                },
+                "overlap": {
+                  "early": 0.0012436669657246097,
+                  "recent": -0.0061877352133661
+                },
+                "all_three_union": {
+                  "early": 0.030443492895138903,
+                  "recent": 0.05016323735623398
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.01027771303213737,
+                  "recent": 0.000716250238113704
+                },
+                "first": {
+                  "early": 0.02884652467048251,
+                  "recent": 0.007287641453150329
+                },
+                "second": {
+                  "early": 0.01856881163834514,
+                  "recent": 0.00657139121503663
+                },
+                "sum": {
+                  "early": 0.04741533630882766,
+                  "recent": 0.013859032668186954
+                },
+                "union": {
+                  "early": 0.045919577724795727,
+                  "recent": 0.031193952300402228
+                },
+                "overlap": {
+                  "early": 0.0014957585840319303,
+                  "recent": -0.01733491963221528
+                },
+                "all_three_union": {
+                  "early": 0.0336329935715326,
+                  "recent": 0.041037057650230115
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.029477550183276243,
+                  "recent": -0.016389250363478707
+                },
+                "first": {
+                  "early": 0.05650885036879343,
+                  "recent": -0.0022157633615346225
+                },
+                "second": {
+                  "early": 0.027031300185517197,
+                  "recent": 0.01417348700194408
+                },
+                "sum": {
+                  "early": 0.08354015055431063,
+                  "recent": 0.011957723640409458
+                },
+                "union": {
+                  "early": 0.07659008971716161,
+                  "recent": 0.02102600991557743
+                },
+                "overlap": {
+                  "early": 0.006950060837149024,
+                  "recent": -0.009068286275167979
+                },
+                "all_three_union": {
+                  "early": 0.10321106917200082,
+                  "recent": 0.051386188487950846
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": true
+          },
+          "Halodule-Thalassia": {
+            "matched_rows": 116,
+            "bay_counts": {
+              "LTB": 12,
+              "MTB": 20,
+              "OTB": 21
+            },
+            "used_bay_years": 53,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 72,
+            "date_shift_mean": 1.4741379310344827,
+            "slopes": {
+              "signed": {
+                "early": 0.06109476490992937,
+                "recent": -0.01760892942547975
+              },
+              "first": {
+                "early": 0.047076396419265545,
+                "recent": -0.009099064388914935
+              },
+              "second": {
+                "early": -0.014018368490663818,
+                "recent": 0.008509865036564809
+              },
+              "sum": {
+                "early": 0.03305802792860173,
+                "recent": -0.0005891993523501294
+              },
+              "union": {
+                "early": 0.016987429013820596,
+                "recent": 0.014918472593577193
+              },
+              "overlap": {
+                "early": 0.01607059891478113,
+                "recent": -0.015507671945927316
+              },
+              "all_three_union": {
+                "early": 0.048445345444742584,
+                "recent": 0.033155306240813656
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.05859301660588938,
+                  "recent": -0.012967192829744383
+                },
+                "first": {
+                  "early": 0.06313169520361248,
+                  "recent": -0.0025396523941607647
+                },
+                "second": {
+                  "early": 0.004538678597723107,
+                  "recent": 0.010427540435583613
+                },
+                "sum": {
+                  "early": 0.06767037380133559,
+                  "recent": 0.007887888041422849
+                },
+                "union": {
+                  "early": 0.0421609357572289,
+                  "recent": 0.021140534512372015
+                },
+                "overlap": {
+                  "early": 0.025509438044106693,
+                  "recent": -0.01325264647094917
+                },
+                "all_three_union": {
+                  "early": 0.052380081866009676,
+                  "recent": 0.03498540026773217
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.08164353998060347,
+                  "recent": -0.020078002005439372
+                },
+                "first": {
+                  "early": 0.04040460570698895,
+                  "recent": -0.012643675323598337
+                },
+                "second": {
+                  "early": -0.04123893427361451,
+                  "recent": 0.00743432668184103
+                },
+                "sum": {
+                  "early": -0.0008343285666255473,
+                  "recent": -0.005209348641757301
+                },
+                "union": {
+                  "early": 0.007953614995806754,
+                  "recent": 0.023711222078077833
+                },
+                "overlap": {
+                  "early": -0.00878794356243231,
+                  "recent": -0.028920570719835136
+                },
+                "all_three_union": {
+                  "early": 0.03278578358878137,
+                  "recent": 0.02008966729964453
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.034237339686499384,
+                  "recent": -0.03172713131705718
+                },
+                "first": {
+                  "early": 0.010441128423605362,
+                  "recent": -0.0308058129874307
+                },
+                "second": {
+                  "early": -0.02379621126289403,
+                  "recent": 0.0009213183296264797
+                },
+                "sum": {
+                  "early": -0.013355082839288667,
+                  "recent": -0.029884494657804225
+                },
+                "union": {
+                  "early": -0.022316851516274872,
+                  "recent": -0.012103212648302754
+                },
+                "overlap": {
+                  "early": 0.008961768676986205,
+                  "recent": -0.017781282009501465
+                },
+                "all_three_union": {
+                  "early": 0.049227189417135914,
+                  "recent": 0.03618275475379765
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": true
+          },
+          "Syringodium-Thalassia": {
+            "matched_rows": 118,
+            "bay_counts": {
+              "LTB": 7,
+              "MTB": 19,
+              "OTB": 22
+            },
+            "used_bay_years": 48,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 70,
+            "date_shift_mean": -2.059322033898305,
+            "slopes": {
+              "signed": {
+                "early": 0.03952392152173309,
+                "recent": -0.012073527172246287
+              },
+              "first": {
+                "early": 0.02681792085095955,
+                "recent": 0.0065030146482078655
+              },
+              "second": {
+                "early": -0.012706000670773548,
+                "recent": 0.018576541820454155
+              },
+              "sum": {
+                "early": 0.014111920180186005,
+                "recent": 0.025079556468662015
+              },
+              "union": {
+                "early": 0.001489040438901034,
+                "recent": 0.03698196087869183
+              },
+              "overlap": {
+                "early": 0.012622879741284966,
+                "recent": -0.011902404410029804
+              },
+              "all_three_union": {
+                "early": 0.020525308214430948,
+                "recent": 0.02061673773136134
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.02898098242372756,
+                  "recent": -0.02002820860008051
+                },
+                "first": {
+                  "early": 0.015771258481845712,
+                  "recent": -0.005202390587315802
+                },
+                "second": {
+                  "early": -0.013209723941881846,
+                  "recent": 0.014825818012764704
+                },
+                "sum": {
+                  "early": 0.0025615345399638625,
+                  "recent": 0.0096234274254489
+                },
+                "union": {
+                  "early": 0.002013053525940502,
+                  "recent": 0.026197935782711814
+                },
+                "overlap": {
+                  "early": 0.0005484810140233588,
+                  "recent": -0.016574508357262898
+                },
+                "all_three_union": {
+                  "early": 0.009819839070612589,
+                  "recent": 0.021333284263478514
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.02319152928500938,
+                  "recent": 0.003960713045719819
+                },
+                "first": {
+                  "early": 0.0217579184040442,
+                  "recent": 0.009761638619688054
+                },
+                "second": {
+                  "early": -0.0014336108809651835,
+                  "recent": 0.005800925573968243
+                },
+                "sum": {
+                  "early": 0.020324307523079014,
+                  "recent": 0.015562564193656283
+                },
+                "union": {
+                  "early": 0.0034216218872494338,
+                  "recent": 0.032302267796683985
+                },
+                "overlap": {
+                  "early": 0.01690268563582957,
+                  "recent": -0.016739703603027654
+                },
+                "all_three_union": {
+                  "early": 0.004403551027222359,
+                  "recent": 0.04590187069482756
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.07689994777118914,
+                  "recent": -0.009377004607774143
+                },
+                "first": {
+                  "early": 0.06229287138928971,
+                  "recent": 0.015134371920583773
+                },
+                "second": {
+                  "early": -0.014607076381899418,
+                  "recent": 0.02451137652835791
+                },
+                "sum": {
+                  "early": 0.04768579500739031,
+                  "recent": 0.03964574844894168
+                },
+                "union": {
+                  "early": 0.0295840344290158,
+                  "recent": 0.061181372818593475
+                },
+                "overlap": {
+                  "early": 0.018101760578374503,
+                  "recent": -0.0215356243696518
+                },
+                "all_three_union": {
+                  "early": 0.09423790250469172,
+                  "recent": 0.05418773339373922
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": false
+          }
+        },
+        "global_union_heat": {
+          "status": "estimated",
+          "calendar_blocks": 9,
+          "draws": 512,
+          "global_p": 0.2202729044834308,
+          "coefficients": {
+            "Halodule-Syringodium:early": 0.045407749724734194,
+            "Halodule-Syringodium:recent": 0.027226027680037877,
+            "Halodule-Thalassia:early": 0.016987429013820592,
+            "Halodule-Thalassia:recent": 0.014918472593577191,
+            "Syringodium-Thalassia:early": 0.0014890404389010358,
+            "Syringodium-Thalassia:recent": 0.03698196087869182
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:early": 0.34502923976608185,
+            "Halodule-Syringodium:recent": 0.7309941520467836,
+            "Halodule-Thalassia:early": 0.8401559454191033,
+            "Halodule-Thalassia:recent": 0.9454191033138402,
+            "Syringodium-Thalassia:early": 1,
+            "Syringodium-Thalassia:recent": 0.2202729044834308
+          }
+        }
+      },
+      "additional_timing_union_controls": {
+        "matched_rows": 331,
+        "pairs": {
+          "Halodule-Syringodium": {
+            "matched_rows": 97,
+            "bay_counts": {
+              "LTB": 15,
+              "MTB": 19,
+              "OTB": 20
+            },
+            "used_bay_years": 54,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 58,
+            "date_shift_mean": 0.5051546391752577,
+            "slopes": {
+              "signed": {
+                "early": 0.02326696773625398,
+                "recent": -0.013471550202065728
+              },
+              "first": {
+                "early": 0.035323536009446314,
+                "recent": 0.000023903322098198405
+              },
+              "second": {
+                "early": 0.012056568273192333,
+                "recent": 0.01349545352416392
+              },
+              "sum": {
+                "early": 0.047380104282638655,
+                "recent": 0.01351935684626212
+              },
+              "union": {
+                "early": 0.04359945520386881,
+                "recent": 0.021271216823890667
+              },
+              "overlap": {
+                "early": 0.003780649078769846,
+                "recent": -0.007751859977628546
+              },
+              "all_three_union": {
+                "early": 0.04070978481295751,
+                "recent": 0.036724053717139736
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.027317054848703025,
+                  "recent": -0.015275763332675971
+                },
+                "first": {
+                  "early": 0.03261270653733231,
+                  "recent": 0.008871730640623177
+                },
+                "second": {
+                  "early": 0.005295651688629277,
+                  "recent": 0.024147493973299145
+                },
+                "sum": {
+                  "early": 0.037908358225961586,
+                  "recent": 0.033019224613922316
+                },
+                "union": {
+                  "early": 0.03694052300657962,
+                  "recent": 0.03666221063101807
+                },
+                "overlap": {
+                  "early": 0.0009678352193819668,
+                  "recent": -0.0036429860170957666
+                },
+                "all_three_union": {
+                  "early": 0.030831866443624033,
+                  "recent": 0.044970909611636516
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.01717228464198081,
+                  "recent": 0.0183511361226093
+                },
+                "first": {
+                  "early": 0.03234391045664433,
+                  "recent": 0.020732257807936007
+                },
+                "second": {
+                  "early": 0.015171625814663513,
+                  "recent": 0.002381121685326705
+                },
+                "sum": {
+                  "early": 0.047515536271307855,
+                  "recent": 0.023113379493262705
+                },
+                "union": {
+                  "early": 0.044857371141811916,
+                  "recent": 0.031106223058024695
+                },
+                "overlap": {
+                  "early": 0.0026581651294959327,
+                  "recent": -0.007992843564762
+                },
+                "all_three_union": {
+                  "early": 0.029681994167185234,
+                  "recent": 0.03769373583283629
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.03217330426199564,
+                  "recent": -0.006350755037905945
+                },
+                "first": {
+                  "early": 0.06073641061569986,
+                  "recent": -0.001792123853079669
+                },
+                "second": {
+                  "early": 0.028563106353704223,
+                  "recent": 0.004558631184826276
+                },
+                "sum": {
+                  "early": 0.08929951696940408,
+                  "recent": 0.002766507331746609
+                },
+                "union": {
+                  "early": 0.07327180821955252,
+                  "recent": 0.006419512378022482
+                },
+                "overlap": {
+                  "early": 0.01602770874985156,
+                  "recent": -0.003653005046275881
+                },
+                "all_three_union": {
+                  "early": 0.10212646943864695,
+                  "recent": 0.04076163319884672
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": false
+          },
+          "Halodule-Thalassia": {
+            "matched_rows": 116,
+            "bay_counts": {
+              "LTB": 12,
+              "MTB": 20,
+              "OTB": 21
+            },
+            "used_bay_years": 53,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 72,
+            "date_shift_mean": 1.4741379310344827,
+            "slopes": {
+              "signed": {
+                "early": 0.05780277896213032,
+                "recent": -0.019313362948105726
+              },
+              "first": {
+                "early": 0.048016142928225175,
+                "recent": -0.010068755075652771
+              },
+              "second": {
+                "early": -0.00978663603390514,
+                "recent": 0.009244607872452956
+              },
+              "sum": {
+                "early": 0.03822950689432004,
+                "recent": -0.0008241472031998206
+              },
+              "union": {
+                "early": 0.023012886146308805,
+                "recent": 0.017969874300556382
+              },
+              "overlap": {
+                "early": 0.015216620748011238,
+                "recent": -0.018794021503756194
+              },
+              "all_three_union": {
+                "early": 0.048412306578547976,
+                "recent": 0.03836632124967272
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.051952110274459284,
+                  "recent": -0.009899130066782077
+                },
+                "first": {
+                  "early": 0.06221908012361302,
+                  "recent": -0.0027013484283763484
+                },
+                "second": {
+                  "early": 0.01026696984915372,
+                  "recent": 0.007197781638405723
+                },
+                "sum": {
+                  "early": 0.07248604997276674,
+                  "recent": 0.004496433210029377
+                },
+                "union": {
+                  "early": 0.047690798391240755,
+                  "recent": 0.01854090567823612
+                },
+                "overlap": {
+                  "early": 0.024795251581525988,
+                  "recent": -0.014044472468206736
+                },
+                "all_three_union": {
+                  "early": 0.052242507513321136,
+                  "recent": 0.035884264041124755
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.08000340839297013,
+                  "recent": -0.03541225167919674
+                },
+                "first": {
+                  "early": 0.043796385581495303,
+                  "recent": -0.011772614102906774
+                },
+                "second": {
+                  "early": -0.03620702281147482,
+                  "recent": 0.02363963757628995
+                },
+                "sum": {
+                  "early": 0.007589362770020487,
+                  "recent": 0.011867023473383174
+                },
+                "union": {
+                  "early": 0.016992583978753334,
+                  "recent": 0.04900176987898518
+                },
+                "overlap": {
+                  "early": -0.00940322120873286,
+                  "recent": -0.03713474640560199
+                },
+                "all_three_union": {
+                  "early": 0.02842729591818533,
+                  "recent": 0.028910311812019404
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.03556706797650393,
+                  "recent": -0.03313412161278852
+                },
+                "first": {
+                  "early": 0.011940727862773278,
+                  "recent": -0.03126841342534838
+                },
+                "second": {
+                  "early": -0.023626340113730656,
+                  "recent": 0.0018657081874401335
+                },
+                "sum": {
+                  "early": -0.011685612250957387,
+                  "recent": -0.029402705237908253
+                },
+                "union": {
+                  "early": -0.0207826430462207,
+                  "recent": -0.009928822447890203
+                },
+                "overlap": {
+                  "early": 0.00909703079526332,
+                  "recent": -0.01947388279001805
+                },
+                "all_three_union": {
+                  "early": 0.04925489532480617,
+                  "recent": 0.04188305100906908
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": true
+          },
+          "Syringodium-Thalassia": {
+            "matched_rows": 118,
+            "bay_counts": {
+              "LTB": 7,
+              "MTB": 19,
+              "OTB": 22
+            },
+            "used_bay_years": 48,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 70,
+            "date_shift_mean": -2.059322033898305,
+            "slopes": {
+              "signed": {
+                "early": 0.03860257521463204,
+                "recent": -0.009217057749044966
+              },
+              "first": {
+                "early": 0.025930132874395627,
+                "recent": 0.006266691689702829
+              },
+              "second": {
+                "early": -0.012672442340236416,
+                "recent": 0.015483749438747795
+              },
+              "sum": {
+                "early": 0.013257690534159212,
+                "recent": 0.02175044112845062
+              },
+              "union": {
+                "early": 0.005149779812434332,
+                "recent": 0.03437752502949949
+              },
+              "overlap": {
+                "early": 0.008107910721724877,
+                "recent": -0.012627083901048858
+              },
+              "all_three_union": {
+                "early": 0.01811717572514758,
+                "recent": 0.024813418485746714
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.0264478249537798,
+                  "recent": -0.01726983728270373
+                },
+                "first": {
+                  "early": 0.018363890039324746,
+                  "recent": -0.011337343405823957
+                },
+                "second": {
+                  "early": -0.008083934914455058,
+                  "recent": 0.005932493876879777
+                },
+                "sum": {
+                  "early": 0.010279955124869688,
+                  "recent": -0.005404849528944184
+                },
+                "union": {
+                  "early": 0.00919840653050635,
+                  "recent": 0.006935930175016208
+                },
+                "overlap": {
+                  "early": 0.0010815485943633345,
+                  "recent": -0.012340779703960383
+                },
+                "all_three_union": {
+                  "early": 0.009255017217271922,
+                  "recent": 0.015847645037288922
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.03168771571743894,
+                  "recent": 0.0027941564185537168
+                },
+                "first": {
+                  "early": 0.02552619867153787,
+                  "recent": 0.014046369220900334
+                },
+                "second": {
+                  "early": -0.006161517045901075,
+                  "recent": 0.01125221280234662
+                },
+                "sum": {
+                  "early": 0.019364681625636787,
+                  "recent": 0.025298582023246956
+                },
+                "union": {
+                  "early": 0.009675337421499668,
+                  "recent": 0.03666421452013405
+                },
+                "overlap": {
+                  "early": 0.009689344204137126,
+                  "recent": -0.0113656324968871
+                },
+                "all_three_union": {
+                  "early": -0.009717651371546343,
+                  "recent": 0.05260310834580645
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": false
+          }
+        },
+        "global_union_heat": {
+          "status": "estimated",
+          "calendar_blocks": 9,
+          "draws": 512,
+          "global_p": 0.27485380116959063,
+          "coefficients": {
+            "Halodule-Syringodium:early": 0.04359945520386881,
+            "Halodule-Syringodium:recent": 0.021271216823890663,
+            "Halodule-Thalassia:early": 0.023012886146308812,
+            "Halodule-Thalassia:recent": 0.01796987430055638,
+            "Syringodium-Thalassia:early": 0.00514977981243433,
+            "Syringodium-Thalassia:recent": 0.03437752502949949
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:early": 0.27485380116959063,
+            "Halodule-Syringodium:recent": 0.8830409356725146,
+            "Halodule-Thalassia:early": 0.8128654970760234,
+            "Halodule-Thalassia:recent": 0.8128654970760234,
+            "Syringodium-Thalassia:early": 0.9844054580896686,
+            "Syringodium-Thalassia:recent": 0.43079922027290446
+          }
+        }
+      },
+      "same_month": {
+        "matched_rows": 200,
+        "pairs": {
+          "Halodule-Syringodium": {
+            "matched_rows": 58,
+            "bay_counts": {
+              "LTB": 13,
+              "MTB": 14,
+              "OTB": 11
+            },
+            "used_bay_years": 38,
+            "used_years": 22,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 58,
+            "date_shift_mean": 2.310344827586207,
+            "slopes": {
+              "signed": {
+                "early": 0.10223723124142316,
+                "recent": 0.02772215359385212
+              },
+              "first": {
+                "early": 0.08442505998838036,
+                "recent": 0.032034876545745446
+              },
+              "second": {
+                "early": -0.01781217125304281,
+                "recent": 0.004312722951893333
+              },
+              "sum": {
+                "early": 0.06661288873533755,
+                "recent": 0.036347599497638786
+              },
+              "union": {
+                "early": 0.06750115779880426,
+                "recent": 0.04567653707437905
+              },
+              "overlap": {
+                "early": -0.0008882690634667203,
+                "recent": -0.009328937576740262
+              },
+              "all_three_union": {
+                "early": 0.09958813076728297,
+                "recent": 0.06936478083081146
+              }
+            },
+            "leave_bay_out": {
+              "OTB": {
+                "signed": {
+                  "early": 0.033519174118983946,
+                  "recent": 0.000702715433266493
+                },
+                "first": {
+                  "early": 0.0528526186317946,
+                  "recent": 0.011010546377383574
+                },
+                "second": {
+                  "early": 0.019333444512810646,
+                  "recent": 0.010307830944117089
+                },
+                "sum": {
+                  "early": 0.07218606314460525,
+                  "recent": 0.021318377321500676
+                },
+                "union": {
+                  "early": 0.07196682679244167,
+                  "recent": 0.03186200164763343
+                },
+                "overlap": {
+                  "early": 0.00021923635216362854,
+                  "recent": -0.010543624326132763
+                },
+                "all_three_union": {
+                  "early": 0.13646486448193276,
+                  "recent": 0.07585980743804017
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": false
+          },
+          "Halodule-Thalassia": {
+            "matched_rows": 72,
+            "bay_counts": {
+              "LTB": 11,
+              "MTB": 15,
+              "OTB": 15
+            },
+            "used_bay_years": 41,
+            "used_years": 21,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 72,
+            "date_shift_mean": 2.388888888888889,
+            "slopes": {
+              "signed": {
+                "early": 0.00697794490066392,
+                "recent": -0.004472734280427125
+              },
+              "first": {
+                "early": 0.017815985957353078,
+                "recent": -0.004013526726113011
+              },
+              "second": {
+                "early": 0.010838041056689167,
+                "recent": 0.0004592075543141108
+              },
+              "sum": {
+                "early": 0.028654027014042238,
+                "recent": -0.003554319171798907
+              },
+              "union": {
+                "early": 0.02022883318337513,
+                "recent": 0.02043528129146526
+              },
+              "overlap": {
+                "early": 0.008425193830667107,
+                "recent": -0.02398960046326415
+              },
+              "all_three_union": {
+                "early": 0.03400172055958409,
+                "recent": 0.03700357319046462
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.035258619947099876,
+                  "recent": 0.004784093572314008
+                },
+                "first": {
+                  "early": 0.08237222226598037,
+                  "recent": 0.009113696966850566
+                },
+                "second": {
+                  "early": 0.047113602318880496,
+                  "recent": 0.004329603394536557
+                },
+                "sum": {
+                  "early": 0.12948582458486088,
+                  "recent": 0.013443300361387122
+                },
+                "union": {
+                  "early": 0.0788288057299895,
+                  "recent": 0.022755287853884948
+                },
+                "overlap": {
+                  "early": 0.05065701885487141,
+                  "recent": -0.009311987492497812
+                },
+                "all_three_union": {
+                  "early": 0.06882641652257633,
+                  "recent": 0.03753445944762329
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": -0.07026873544221737,
+                  "recent": -0.005849812638262813
+                },
+                "first": {
+                  "early": -0.09929337865075712,
+                  "recent": -0.0292645505547845
+                },
+                "second": {
+                  "early": -0.029024643208539744,
+                  "recent": -0.02341473791652169
+                },
+                "sum": {
+                  "early": -0.1283180218592969,
+                  "recent": -0.05267928847130621
+                },
+                "union": {
+                  "early": -0.06271137181482098,
+                  "recent": 0.009549134959745733
+                },
+                "overlap": {
+                  "early": -0.06560665004447588,
+                  "recent": -0.06222842343105191
+                },
+                "all_three_union": {
+                  "early": -0.04324846784215048,
+                  "recent": 0.009909291985065587
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.004677774383692224,
+                  "recent": -0.029835759178105065
+                },
+                "first": {
+                  "early": -0.006590631082382342,
+                  "recent": -0.017944384978191546
+                },
+                "second": {
+                  "early": -0.01126840546607455,
+                  "recent": 0.011891374199913521
+                },
+                "sum": {
+                  "early": -0.017859036548456907,
+                  "recent": -0.006053010778278018
+                },
+                "union": {
+                  "early": -0.009986453265798194,
+                  "recent": 0.01805780181877687
+                },
+                "overlap": {
+                  "early": -0.007872583282658715,
+                  "recent": -0.024110812597054897
+                },
+                "all_three_union": {
+                  "early": 0.046963677772037145,
+                  "recent": 0.05328115810376259
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": true
+          },
+          "Syringodium-Thalassia": {
+            "matched_rows": 70,
+            "bay_counts": {
+              "LTB": 5,
+              "MTB": 13,
+              "OTB": 20
+            },
+            "used_bay_years": 38,
+            "used_years": 21,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 70,
+            "date_shift_mean": 0.2857142857142857,
+            "slopes": {
+              "signed": {
+                "early": -0.005537780336301526,
+                "recent": -0.0009773767416522052
+              },
+              "first": {
+                "early": 0.001073809137436892,
+                "recent": -0.0010506064831134758
+              },
+              "second": {
+                "early": 0.006611589473738415,
+                "recent": -0.00007322974146127016
+              },
+              "sum": {
+                "early": 0.007685398611175311,
+                "recent": -0.0011238362245747507
+              },
+              "union": {
+                "early": -0.012166651452844297,
+                "recent": 0.014013937776078322
+              },
+              "overlap": {
+                "early": 0.019852050064019598,
+                "recent": -0.01513777400065306
+              },
+              "all_three_union": {
+                "early": 0.005438702044092968,
+                "recent": 0.0418399979662758
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": -0.006171778853367978,
+                  "recent": -0.014270384530043503
+                },
+                "first": {
+                  "early": 0.002204301660382578,
+                  "recent": -0.018895070376171393
+                },
+                "second": {
+                  "early": 0.00837608051375055,
+                  "recent": -0.004624685846127893
+                },
+                "sum": {
+                  "early": 0.01058038217413313,
+                  "recent": -0.023519756222299282
+                },
+                "union": {
+                  "early": 0.0064619062319946075,
+                  "recent": 0.012347233905480344
+                },
+                "overlap": {
+                  "early": 0.004118475942138508,
+                  "recent": -0.03586699012777962
+                },
+                "all_three_union": {
+                  "early": 0.018141619795050343,
+                  "recent": 0.08008298677421455
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": false
+          }
+        },
+        "global_union_heat": {
+          "status": "estimated",
+          "calendar_blocks": 9,
+          "draws": 512,
+          "global_p": 0.025341130604288498,
+          "coefficients": {
+            "Halodule-Syringodium:early": 0.06750115779880428,
+            "Halodule-Syringodium:recent": 0.04567653707437905,
+            "Halodule-Thalassia:early": 0.020228833183375143,
+            "Halodule-Thalassia:recent": 0.020435281291465258,
+            "Syringodium-Thalassia:early": -0.012166651452844297,
+            "Syringodium-Thalassia:recent": 0.01401393777607831
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:early": 0.25925925925925924,
+            "Halodule-Syringodium:recent": 0.025341130604288498,
+            "Halodule-Thalassia:early": 0.9532163742690059,
+            "Halodule-Thalassia:recent": 0.6998050682261209,
+            "Syringodium-Thalassia:early": 0.8557504873294347,
+            "Syringodium-Thalassia:recent": 0.949317738791423
+          }
+        }
+      },
+      "freq5": {
+        "matched_rows": 172,
+        "pairs": {
+          "Halodule-Syringodium": {
+            "matched_rows": 52,
+            "bay_counts": {
+              "LTB": 13,
+              "MTB": 15,
+              "OTB": 14
+            },
+            "used_bay_years": 42,
+            "used_years": 22,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 33,
+            "date_shift_mean": 1.0576923076923077,
+            "slopes": {
+              "signed": {
+                "early": -0.009343717925663053,
+                "recent": -0.022476248710899493
+              },
+              "first": {
+                "early": 0.017437572600364715,
+                "recent": -0.0049999668896225395
+              },
+              "second": {
+                "early": 0.026781290526027762,
+                "recent": 0.01747628182127695
+              },
+              "sum": {
+                "early": 0.04421886312639248,
+                "recent": 0.012476314931654403
+              },
+              "union": {
+                "early": 0.030364257751101353,
+                "recent": 0.013572312698993718
+              },
+              "overlap": {
+                "early": 0.013854605375291132,
+                "recent": -0.001095997767339328
+              },
+              "all_three_union": {
+                "early": 0.0303461702074315,
+                "recent": 0.03765508028564787
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.004259216270381608,
+                  "recent": -0.02782716787237255
+                },
+                "first": {
+                  "early": 0.022219261307182298,
+                  "recent": -0.000713036133376443
+                },
+                "second": {
+                  "early": 0.017960045036800685,
+                  "recent": 0.027114131738996097
+                },
+                "sum": {
+                  "early": 0.04017930634398298,
+                  "recent": 0.026401095605619637
+                },
+                "union": {
+                  "early": 0.023652312252741583,
+                  "recent": 0.02390529719952336
+                },
+                "overlap": {
+                  "early": 0.016526994091241427,
+                  "recent": 0.002495798406096274
+                },
+                "all_three_union": {
+                  "early": 0.01351110120060066,
+                  "recent": 0.03549051714554762
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": -0.018911016807135094,
+                  "recent": -0.038691829378166016
+                },
+                "first": {
+                  "early": 0.01675043443337467,
+                  "recent": -0.023270126973960963
+                },
+                "second": {
+                  "early": 0.03566145124050977,
+                  "recent": 0.015421702404205054
+                },
+                "sum": {
+                  "early": 0.05241188567388445,
+                  "recent": -0.007848424569755905
+                },
+                "union": {
+                  "early": 0.03935393674253719,
+                  "recent": -0.0016711026727990151
+                },
+                "overlap": {
+                  "early": 0.013057948931347261,
+                  "recent": -0.006177321896956917
+                },
+                "all_three_union": {
+                  "early": 0.022082436743663218,
+                  "recent": 0.004881693404206286
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": -0.001414206722924996,
+                  "recent": -0.0013309273691150068
+                },
+                "first": {
+                  "early": 0.02909652995736636,
+                  "recent": 0.011282224945036777
+                },
+                "second": {
+                  "early": 0.030510736680291355,
+                  "recent": 0.012613152314151785
+                },
+                "sum": {
+                  "early": 0.05960726663765773,
+                  "recent": 0.02389537725918856
+                },
+                "union": {
+                  "early": 0.057371116567517394,
+                  "recent": 0.028300723627576733
+                },
+                "overlap": {
+                  "early": 0.002236150070140339,
+                  "recent": -0.004405346368388194
+                },
+                "all_three_union": {
+                  "early": 0.10861348011575848,
+                  "recent": 0.0755974500515783
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": true
+          },
+          "Halodule-Thalassia": {
+            "matched_rows": 57,
+            "bay_counts": {
+              "LTB": 8,
+              "MTB": 15,
+              "OTB": 12
+            },
+            "used_bay_years": 35,
+            "used_years": 21,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 32,
+            "date_shift_mean": 1.2280701754385965,
+            "slopes": {
+              "signed": {
+                "early": 0.033552784309270514,
+                "recent": -0.04565990356330356
+              },
+              "first": {
+                "early": 0.02641638409503698,
+                "recent": -0.014840326697911944
+              },
+              "second": {
+                "early": -0.00713640021423353,
+                "recent": 0.030819576865391617
+              },
+              "sum": {
+                "early": 0.019279983880803438,
+                "recent": 0.01597925016747967
+              },
+              "union": {
+                "early": 0.00664927193613199,
+                "recent": 0.023104036791343343
+              },
+              "overlap": {
+                "early": 0.012630711944671478,
+                "recent": -0.007124786623863684
+              },
+              "all_three_union": {
+                "early": 0.03734146643965763,
+                "recent": 0.04342456024894931
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.08680551114689092,
+                  "recent": -0.07133939183850209
+                },
+                "first": {
+                  "early": 0.08236939002416542,
+                  "recent": -0.06769569972907728
+                },
+                "second": {
+                  "early": -0.004436121122725475,
+                  "recent": 0.0036436921094248056
+                },
+                "sum": {
+                  "early": 0.07793326890143996,
+                  "recent": -0.06405200761965249
+                },
+                "union": {
+                  "early": 0.03965583315406282,
+                  "recent": -0.04081914428113391
+                },
+                "overlap": {
+                  "early": 0.038277435747377166,
+                  "recent": -0.023232863338518598
+                },
+                "all_three_union": {
+                  "early": 0.04554723629107765,
+                  "recent": 0.005974342376667747
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": true
+          },
+          "Syringodium-Thalassia": {
+            "matched_rows": 63,
+            "bay_counts": {
+              "LTB": 2,
+              "MTB": 15,
+              "OTB": 21
+            },
+            "used_bay_years": 36,
+            "used_years": 23,
+            "used_bays": 2,
+            "status": "insufficient_support"
+          }
+        },
+        "global_union_heat": {
+          "status": "incomplete_family"
+        }
+      },
+      "season90": {
+        "matched_rows": 367,
+        "pairs": {
+          "Halodule-Syringodium": {
+            "matched_rows": 103,
+            "bay_counts": {
+              "LTB": 15,
+              "MTB": 19,
+              "OTB": 20
+            },
+            "used_bay_years": 54,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 58,
+            "date_shift_mean": -0.1553398058252427,
+            "slopes": {
+              "signed": {
+                "early": 0.017320732275254585,
+                "recent": -0.02481266426178324
+              },
+              "first": {
+                "early": 0.03037784337841808,
+                "recent": -0.0004626922877451977
+              },
+              "second": {
+                "early": 0.013057111103163498,
+                "recent": 0.024349971974038036
+              },
+              "sum": {
+                "early": 0.04343495448158157,
+                "recent": 0.023887279686292836
+              },
+              "union": {
+                "early": 0.04190428044169121,
+                "recent": 0.031879445054819655
+              },
+              "overlap": {
+                "early": 0.0015306740398903641,
+                "recent": -0.00799216536852683
+              },
+              "all_three_union": {
+                "early": 0.038709680968039895,
+                "recent": 0.04739961702110736
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.02264342363946783,
+                  "recent": -0.02123679375283457
+                },
+                "first": {
+                  "early": 0.02883977637070085,
+                  "recent": 0.00829051088831689
+                },
+                "second": {
+                  "early": 0.006196352731233018,
+                  "recent": 0.029527304641151463
+                },
+                "sum": {
+                  "early": 0.03503612910193387,
+                  "recent": 0.03781781552946835
+                },
+                "union": {
+                  "early": 0.03704487476673963,
+                  "recent": 0.04194231771954753
+                },
+                "overlap": {
+                  "early": -0.002008745664805753,
+                  "recent": -0.004124502190079192
+                },
+                "all_three_union": {
+                  "early": 0.029358289360926063,
+                  "recent": 0.04982592208583144
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.0032241948243794004,
+                  "recent": 0.002473677206694204
+                },
+                "first": {
+                  "early": 0.020436989427629143,
+                  "recent": 0.01485288645891808
+                },
+                "second": {
+                  "early": 0.01721279460324974,
+                  "recent": 0.012379209252223883
+                },
+                "sum": {
+                  "early": 0.03764978403087889,
+                  "recent": 0.027232095711141956
+                },
+                "union": {
+                  "early": 0.03770557038133632,
+                  "recent": 0.03873634072923211
+                },
+                "overlap": {
+                  "early": -0.00005578635045743168,
+                  "recent": -0.011504245018090165
+                },
+                "all_three_union": {
+                  "early": 0.02836369083249722,
+                  "recent": 0.05154327543145426
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.03127323619484409,
+                  "recent": -0.03810721833904056
+                },
+                "first": {
+                  "early": 0.04810142026998958,
+                  "recent": -0.016313903799738586
+                },
+                "second": {
+                  "early": 0.01682818407514549,
+                  "recent": 0.021793314539301972
+                },
+                "sum": {
+                  "early": 0.06492960434513506,
+                  "recent": 0.005479410739563385
+                },
+                "union": {
+                  "early": 0.06088227914829852,
+                  "recent": 0.01583377359954421
+                },
+                "overlap": {
+                  "early": 0.004047325196836553,
+                  "recent": -0.010354362859980835
+                },
+                "all_three_union": {
+                  "early": 0.09263745639870886,
+                  "recent": 0.047226447228045594
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": true
+          },
+          "Halodule-Thalassia": {
+            "matched_rows": 135,
+            "bay_counts": {
+              "LTB": 13,
+              "MTB": 21,
+              "OTB": 21
+            },
+            "used_bay_years": 55,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 72,
+            "date_shift_mean": -1.4592592592592593,
+            "slopes": {
+              "signed": {
+                "early": 0.03811116068052868,
+                "recent": 0.009100747031501693
+              },
+              "first": {
+                "early": 0.024087600531737287,
+                "recent": 0.004912785893716654
+              },
+              "second": {
+                "early": -0.014023560148791386,
+                "recent": -0.004187961137785039
+              },
+              "sum": {
+                "early": 0.010064040382945899,
+                "recent": 0.0007248247559316148
+              },
+              "union": {
+                "early": -0.00015936729264993607,
+                "recent": 0.02105431075498519
+              },
+              "overlap": {
+                "early": 0.010223407675595831,
+                "recent": -0.020329485999053577
+              },
+              "all_three_union": {
+                "early": 0.039647677306188005,
+                "recent": 0.03332569517094647
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.03993990544646211,
+                  "recent": 0.03607387270049198
+                },
+                "first": {
+                  "early": 0.04041139052279509,
+                  "recent": 0.02676421306338191
+                },
+                "second": {
+                  "early": 0.00047148507633297705,
+                  "recent": -0.009309659637110066
+                },
+                "sum": {
+                  "early": 0.040882875599128066,
+                  "recent": 0.017454553426271842
+                },
+                "union": {
+                  "early": 0.022850905421494046,
+                  "recent": 0.03723870497539498
+                },
+                "overlap": {
+                  "early": 0.018031970177634027,
+                  "recent": -0.019784151549123136
+                },
+                "all_three_union": {
+                  "early": 0.05047069896750929,
+                  "recent": 0.03603035676472032
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.04236270094465769,
+                  "recent": 0.01163805715850505
+                },
+                "first": {
+                  "early": 0.024691031257869478,
+                  "recent": -0.01241587931394085
+                },
+                "second": {
+                  "early": -0.017671669686788207,
+                  "recent": -0.024053936472445903
+                },
+                "sum": {
+                  "early": 0.007019361571081281,
+                  "recent": -0.03646981578638675
+                },
+                "union": {
+                  "early": 0.004040346594658994,
+                  "recent": 0.005798372778870369
+                },
+                "overlap": {
+                  "early": 0.0029790149764222645,
+                  "recent": -0.04226818856525712
+                },
+                "all_three_union": {
+                  "early": 0.014565973617311451,
+                  "recent": 0.017177618956272678
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.025065186046646364,
+                  "recent": -0.031869447211504094
+                },
+                "first": {
+                  "early": 0.0018432012989113358,
+                  "recent": -0.018466467142558615
+                },
+                "second": {
+                  "early": -0.023221984747735028,
+                  "recent": 0.013402980068945459
+                },
+                "sum": {
+                  "early": -0.021378783448823706,
+                  "recent": -0.005063487073613163
+                },
+                "union": {
+                  "early": -0.022572618469660563,
+                  "recent": 0.008681066648900882
+                },
+                "overlap": {
+                  "early": 0.0011938350208368547,
+                  "recent": -0.013744553722514041
+                },
+                "all_three_union": {
+                  "early": 0.05222668450449334,
+                  "recent": 0.03970978411368927
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": true
+          },
+          "Syringodium-Thalassia": {
+            "matched_rows": 129,
+            "bay_counts": {
+              "LTB": 7,
+              "MTB": 21,
+              "OTB": 23
+            },
+            "used_bay_years": 51,
+            "used_years": 23,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 70,
+            "date_shift_mean": -2.9147286821705425,
+            "slopes": {
+              "signed": {
+                "early": 0.03801587197830214,
+                "recent": -0.010714203743855698
+              },
+              "first": {
+                "early": 0.02389064557597037,
+                "recent": 0.0004261791060152032
+              },
+              "second": {
+                "early": -0.014125226402331768,
+                "recent": 0.011140382849870904
+              },
+              "sum": {
+                "early": 0.009765419173638601,
+                "recent": 0.011566561955886102
+              },
+              "union": {
+                "early": -0.0007233245513654108,
+                "recent": 0.029991937524796293
+              },
+              "overlap": {
+                "early": 0.010488743725004003,
+                "recent": -0.018425375568910184
+              },
+              "all_three_union": {
+                "early": 0.015162787010843188,
+                "recent": 0.016804083525322474
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.02914555790127891,
+                  "recent": -0.019088504943909144
+                },
+                "first": {
+                  "early": 0.016918396054128666,
+                  "recent": -0.010220267184645464
+                },
+                "second": {
+                  "early": -0.012227161847150248,
+                  "recent": 0.00886823775926368
+                },
+                "sum": {
+                  "early": 0.004691234206978414,
+                  "recent": -0.0013520294253817839
+                },
+                "union": {
+                  "early": 0.00567953997055978,
+                  "recent": 0.01766898388381013
+                },
+                "overlap": {
+                  "early": -0.0009883057635813723,
+                  "recent": -0.01902101330919191
+                },
+                "all_three_union": {
+                  "early": 0.013839229132504311,
+                  "recent": 0.009720865783763018
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.019306906930631768,
+                  "recent": 0.01149326114132642
+                },
+                "first": {
+                  "early": 0.01566812959088845,
+                  "recent": 0.01297005129941902
+                },
+                "second": {
+                  "early": -0.003638777339743324,
+                  "recent": 0.0014767901580925904
+                },
+                "sum": {
+                  "early": 0.012029352251145122,
+                  "recent": 0.014446841457511605
+                },
+                "union": {
+                  "early": -0.0005903398445201752,
+                  "recent": 0.032232527884789634
+                },
+                "overlap": {
+                  "early": 0.01261969209566529,
+                  "recent": -0.017785686427278017
+                },
+                "all_three_union": {
+                  "early": 0.004211172333144097,
+                  "recent": 0.0577813543912542
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.10827554406489608,
+                  "recent": 0.0141936124664232
+                },
+                "first": {
+                  "early": 0.07774400827265943,
+                  "recent": 0.030118200550136056
+                },
+                "second": {
+                  "early": -0.030531535792236646,
+                  "recent": 0.01592458808371285
+                },
+                "sum": {
+                  "early": 0.04721247248042278,
+                  "recent": 0.0460427886338489
+                },
+                "union": {
+                  "early": 0.035801722488800175,
+                  "recent": 0.06907864188927956
+                },
+                "overlap": {
+                  "early": 0.011410749991622615,
+                  "recent": -0.023035853255430658
+                },
+                "all_three_union": {
+                  "early": 0.08758554116184517,
+                  "recent": 0.042921514037106506
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": false
+          }
+        },
+        "global_union_heat": {
+          "status": "estimated",
+          "calendar_blocks": 9,
+          "draws": 512,
+          "global_p": 0.38791423001949316,
+          "coefficients": {
+            "Halodule-Syringodium:early": 0.04190428044169122,
+            "Halodule-Syringodium:recent": 0.031879445054819655,
+            "Halodule-Thalassia:early": -0.00015936729264993412,
+            "Halodule-Thalassia:recent": 0.021054310754985185,
+            "Syringodium-Thalassia:early": -0.0007233245513654082,
+            "Syringodium-Thalassia:recent": 0.02999193752479629
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:early": 0.45419103313840153,
+            "Halodule-Syringodium:recent": 0.5048732943469786,
+            "Halodule-Thalassia:early": 1,
+            "Halodule-Thalassia:recent": 0.621832358674464,
+            "Syringodium-Thalassia:early": 1,
+            "Syringodium-Thalassia:recent": 0.38791423001949316
+          }
+        }
+      },
+      "omit2016_17": {
+        "matched_rows": 311,
+        "pairs": {
+          "Halodule-Syringodium": {
+            "matched_rows": 93,
+            "bay_counts": {
+              "LTB": 15,
+              "MTB": 18,
+              "OTB": 18
+            },
+            "used_bay_years": 51,
+            "used_years": 21,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 54,
+            "date_shift_mean": 0.41935483870967744,
+            "slopes": {
+              "signed": {
+                "early": 0.006713981514351753,
+                "recent": -0.010864598321681818
+              },
+              "first": {
+                "early": 0.02714684702365406,
+                "recent": 0.002500528940099366
+              },
+              "second": {
+                "early": 0.020432865509302303,
+                "recent": 0.01336512726178119
+              },
+              "sum": {
+                "early": 0.047579712532956356,
+                "recent": 0.015865656201880553
+              },
+              "union": {
+                "early": 0.04250873462794665,
+                "recent": 0.02856254012273564
+              },
+              "overlap": {
+                "early": 0.005070977905009717,
+                "recent": -0.0126968839208551
+              },
+              "all_three_union": {
+                "early": 0.039750129059393714,
+                "recent": 0.046381149682269834
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.009140132334720177,
+                  "recent": -0.008831803304039324
+                },
+                "first": {
+                  "early": 0.020044232550382214,
+                  "recent": 0.015421755774380482
+                },
+                "second": {
+                  "early": 0.010904100215662038,
+                  "recent": 0.024253559078419813
+                },
+                "sum": {
+                  "early": 0.030948332766044254,
+                  "recent": 0.0396753148528003
+                },
+                "union": {
+                  "early": 0.02894849262321866,
+                  "recent": 0.047409505084209234
+                },
+                "overlap": {
+                  "early": 0.0019998401428256143,
+                  "recent": -0.007734190231408957
+                },
+                "all_three_union": {
+                  "early": 0.023529752167054697,
+                  "recent": 0.057843097439596994
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.0011352124940363136,
+                  "recent": -0.011022824774245297
+                },
+                "first": {
+                  "early": 0.024505857034555635,
+                  "recent": -0.0043461763358629436
+                },
+                "second": {
+                  "early": 0.023370644540519316,
+                  "recent": 0.00667664843838235
+                },
+                "sum": {
+                  "early": 0.04787650157507495,
+                  "recent": 0.002330472102519408
+                },
+                "union": {
+                  "early": 0.04085897912695222,
+                  "recent": 0.029234556237338845
+                },
+                "overlap": {
+                  "early": 0.007017522448122731,
+                  "recent": -0.026904084134819446
+                },
+                "all_three_union": {
+                  "early": 0.027665136338542458,
+                  "recent": 0.03786462845008806
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.002714475438407365,
+                  "recent": -0.001757319921062414
+                },
+                "first": {
+                  "early": 0.04777194849217721,
+                  "recent": 0.002560882885562785
+                },
+                "second": {
+                  "early": 0.04505747305376984,
+                  "recent": 0.004318202806625196
+                },
+                "sum": {
+                  "early": 0.09282942154594705,
+                  "recent": 0.006879085692187982
+                },
+                "union": {
+                  "early": 0.084466225428078,
+                  "recent": 0.01671996246117372
+                },
+                "overlap": {
+                  "early": 0.008363196117869077,
+                  "recent": -0.009840876768985748
+                },
+                "all_three_union": {
+                  "early": 0.10389861586321097,
+                  "recent": 0.0510102923901518
+                }
+              }
+            },
+            "early_opposite_component_signs": false,
+            "recent_opposite_component_signs": false
+          },
+          "Halodule-Thalassia": {
+            "matched_rows": 109,
+            "bay_counts": {
+              "LTB": 11,
+              "MTB": 18,
+              "OTB": 19
+            },
+            "used_bay_years": 48,
+            "used_years": 21,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 67,
+            "date_shift_mean": 1.944954128440367,
+            "slopes": {
+              "signed": {
+                "early": 0.06440657010384432,
+                "recent": -0.015781094131849475
+              },
+              "first": {
+                "early": 0.04606591129337572,
+                "recent": -0.004756015123887739
+              },
+              "second": {
+                "early": -0.018340658810468587,
+                "recent": 0.011025079007961732
+              },
+              "sum": {
+                "early": 0.02772525248290713,
+                "recent": 0.006269063884073996
+              },
+              "union": {
+                "early": 0.016088993262554762,
+                "recent": 0.016814790453918996
+              },
+              "overlap": {
+                "early": 0.01163625922035237,
+                "recent": -0.010545726569844996
+              },
+              "all_three_union": {
+                "early": 0.04835288814246138,
+                "recent": 0.036834356021769446
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.05475516261463729,
+                  "recent": -0.005359259653163986
+                },
+                "first": {
+                  "early": 0.06987081806548857,
+                  "recent": -0.005424819312899643
+                },
+                "second": {
+                  "early": 0.015115655450851292,
+                  "recent": -0.00006555965973565909
+                },
+                "sum": {
+                  "early": 0.08498647351633987,
+                  "recent": -0.005490378972635299
+                },
+                "union": {
+                  "early": 0.06183623644178453,
+                  "recent": 0.0052495739081248535
+                },
+                "overlap": {
+                  "early": 0.023150237074555338,
+                  "recent": -0.01073995288076014
+                },
+                "all_three_union": {
+                  "early": 0.05356547255376462,
+                  "recent": 0.03551421500375307
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.08873057695074198,
+                  "recent": -0.05312857628781833
+                },
+                "first": {
+                  "early": 0.0441519536514973,
+                  "recent": -0.032376830192227556
+                },
+                "second": {
+                  "early": -0.04457862329924468,
+                  "recent": 0.020751746095590776
+                },
+                "sum": {
+                  "early": -0.00042666964774738195,
+                  "recent": -0.011625084096636791
+                },
+                "union": {
+                  "early": 0.005353721561620244,
+                  "recent": 0.024224134726872508
+                },
+                "overlap": {
+                  "early": -0.005780391209367607,
+                  "recent": -0.035849218823509256
+                },
+                "all_three_union": {
+                  "early": 0.0332068151236901,
+                  "recent": 0.013310974608272786
+                }
+              },
+              "OTB": {
+                "signed": {
+                  "early": 0.04267094220501559,
+                  "recent": -0.020892371825133205
+                },
+                "first": {
+                  "early": 0.009701810788379811,
+                  "recent": -0.01240442390886269
+                },
+                "second": {
+                  "early": -0.03296913141663577,
+                  "recent": 0.008487947916270529
+                },
+                "sum": {
+                  "early": -0.02326732062825595,
+                  "recent": -0.003916475992592145
+                },
+                "union": {
+                  "early": -0.021667135941252844,
+                  "recent": 0.005254616458464305
+                },
+                "overlap": {
+                  "early": -0.0016001846870031219,
+                  "recent": -0.009171092451056446
+                },
+                "all_three_union": {
+                  "early": 0.05405237429085011,
+                  "recent": 0.04875503924471824
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": true
+          },
+          "Syringodium-Thalassia": {
+            "matched_rows": 109,
+            "bay_counts": {
+              "LTB": 7,
+              "MTB": 17,
+              "OTB": 20
+            },
+            "used_bay_years": 44,
+            "used_years": 21,
+            "used_bays": 3,
+            "status": "estimated",
+            "same_calendar_month_rows": 62,
+            "date_shift_mean": -2.4128440366972477,
+            "slopes": {
+              "signed": {
+                "early": 0.03994785458821328,
+                "recent": -0.009280945031421283
+              },
+              "first": {
+                "early": 0.023584633420879166,
+                "recent": 0.01660847680846054
+              },
+              "second": {
+                "early": -0.016363221167334113,
+                "recent": 0.025889421839881827
+              },
+              "sum": {
+                "early": 0.007221412253545051,
+                "recent": 0.04249789864834236
+              },
+              "union": {
+                "early": -0.0003323381856437267,
+                "recent": 0.053765992299751056
+              },
+              "overlap": {
+                "early": 0.007553750439188771,
+                "recent": -0.011268093651408696
+              },
+              "all_three_union": {
+                "early": 0.015202369803798126,
+                "recent": 0.026818119364032347
+              }
+            },
+            "leave_bay_out": {
+              "LTB": {
+                "signed": {
+                  "early": 0.02906120879199053,
+                  "recent": -0.012154030350132516
+                },
+                "first": {
+                  "early": 0.01203630938177472,
+                  "recent": 0.007781012780660731
+                },
+                "second": {
+                  "early": -0.017024899410215816,
+                  "recent": 0.019935043130793247
+                },
+                "sum": {
+                  "early": -0.004988590028441096,
+                  "recent": 0.027716055911453978
+                },
+                "union": {
+                  "early": 0.001078774704358877,
+                  "recent": 0.04715287199969294
+                },
+                "overlap": {
+                  "early": -0.006067364732799978,
+                  "recent": -0.01943681608823894
+                },
+                "all_three_union": {
+                  "early": 0.004527150784690648,
+                  "recent": 0.030104796159894205
+                }
+              },
+              "MTB": {
+                "signed": {
+                  "early": 0.02677723352362716,
+                  "recent": 0.019724781686190518
+                },
+                "first": {
+                  "early": 0.023811630758840806,
+                  "recent": 0.03283094195189789
+                },
+                "second": {
+                  "early": -0.002965602764786349,
+                  "recent": 0.013106160265707385
+                },
+                "sum": {
+                  "early": 0.02084602799405446,
+                  "recent": 0.045937102217605275
+                },
+                "union": {
+                  "early": 0.0033321921596974518,
+                  "recent": 0.05846084137705075
+                },
+                "overlap": {
+                  "early": 0.017513835834357002,
+                  "recent": -0.012523739159445465
+                },
+                "all_three_union": {
+                  "early": -0.0006477112989266131,
+                  "recent": 0.06355115352412846
+                }
+              }
+            },
+            "early_opposite_component_signs": true,
+            "recent_opposite_component_signs": false
+          }
+        },
+        "global_union_heat": {
+          "status": "estimated",
+          "calendar_blocks": 9,
+          "draws": 512,
+          "global_p": 0.14230019493177387,
+          "coefficients": {
+            "Halodule-Syringodium:early": 0.042508734627946645,
+            "Halodule-Syringodium:recent": 0.028562540122735642,
+            "Halodule-Thalassia:early": 0.016088993262554772,
+            "Halodule-Thalassia:recent": 0.01681479045391899,
+            "Syringodium-Thalassia:early": -0.0003323381856437284,
+            "Syringodium-Thalassia:recent": 0.053765992299751056
+          },
+          "global_null_max_adjusted_p": {
+            "Halodule-Syringodium:early": 0.38011695906432746,
+            "Halodule-Syringodium:recent": 0.7816764132553606,
+            "Halodule-Thalassia:early": 0.9571150097465887,
+            "Halodule-Thalassia:recent": 0.949317738791423,
+            "Syringodium-Thalassia:early": 1,
+            "Syringodium-Thalassia:recent": 0.14230019493177387
+          }
+        }
+      }
+    },
+    "limits": [
+      "Post-result decomposition of 297 on identical pair-specific matched rows, same exposure units and regression design. Actual co-detected species point incidence from pinned source, source convention missing target taxon record = recorded zero. Union is proportion of sampled points containing at least one of the two named species; overlap both, and sum counts shared points twice. All-three union includes all three named taxa only. Union+overlap=sum exactly.",
+      "Components share same regression design and cohort; coefficient identities checked. Coefficients describe associations with monthly standardized heat anomalies, not causal absolute thermal tolerance, demographic recovery, or replacement. Opposite signs do not prove compensation, small union slope does not establish equivalence. No independent perturbation or total canopy/biomass measure.",
+      "Global union heat null exploratory synchronized 3-year restricted residual reference across all three pairs. Same support gate as 297, leave-one-bay diagnostics. Additional date shift/source union controls and same-month support sensitivity; 5pp, season90 and protocol-year exclusion as before. Small and changing support. All tests response-open, not independent replication; no manuscript or main changes."
+    ]
+  }
+}
