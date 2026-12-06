@@ -1,0 +1,28 @@
+name: Japan occupancy and bounded cover
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/300_japan_occupancy_cover_bounds.py','.github/workflows/japan-occupancy-cover-bounds.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/300_japan_occupancy_cover_bounds.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: japan-occupancy-cover-bounds
+          path: japan_occupancy_cover_bounds/results.json
+          if-no-files-found: warn
