@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""307: verify all 40 plots period by period rather than select consistent treatment histories."""
+import collections as C,importlib.util,itertools,json
+from pathlib import Path
+import numpy as np
+s=importlib.util.spec_from_file_location('m306',Path(__file__).with_name('306_cimon_density_load.py'));m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+O=Path('cimon_period_audit');O.mkdir(exist_ok=True)
+PIN={'fauna':'1dcb6cdeea700f4b779e630691d852817fad007f80c179354870913523ca0f8e','mass':'f23c12989031dc5551c2cffc26fe481f7f76e0b4de892e363a01be1f8de26ef7','density':'cc86685d5eb78b462c46dee246567de8b82361b4ef9fcb63a76a1a5386f19420'}
+def main():
+    parsed={};names={}
+    for k,i in m.DOI.items():
+        a,h,z=m.fetch(i);assert z['sha256']==PIN[k]
+        parsed[k],q,names[k]=m.parse(a,h,k);assert not q
+    rows,jqc=m.describe(parsed['fauna'],parsed['mass'],parsed['density']);assert len(rows)==120 and not jqc
+    p=C.defaultdict(dict)
+    for r in rows:p[r['plot']][r['period']]=r['cell']
+    inconsistent={k:{str(t):c for t,c in v.items()} for k,v in sorted(p.items()) if len(set(v.values()))!=1}
+    baseline={}
+    for k,z in parsed['density'].items():
+        if k[1]==0:baseline[k[0]]=z['cell']
+    out={}
+    for lab in ('period_recorded','baseline_assignment','stable_history'):
+        out[lab]={}
+        for t in (1,2,3):
+            r=[x for x in rows if x['period']==t and (lab!='stable_history' or x['plot'] not in inconsistent)]
+            c=C.defaultdict(list)
+            for x in r:
+                key=baseline[x['plot']] if lab=='baseline_assignment' else x['cell']
+                # Use 306 arithmetic accounting with a single time slice
+                # repeated only as computational input, never as replicates.
+                c[key].append([x,x,x])
+            assert len(c)==8 and min(map(len,c.values()))>=3
+            a,q=m.estimate(c)
+            out[lab][str(t)]={'n':len(r),'cells':{str(k):len(v) for k,v in c.items()},'effects':{k:v['1'] for k,v in a.items()}}
+    data={'source_hashes':PIN,'inconsistent_plot_treatment_labels':inconsistent,'n_plot':len(p),'baseline_assignment_count':len(baseline),
+    'density_assignment_disagreements':{str(t):sum(x['cell']!=baseline[x['plot']] for x in rows if x['period']==t) for t in (1,2,3)},
+    'panels':out,'taxa':names['fauna'],'limits':['306 restricted to 31 consistent plot histories; 307 explicitly diagnoses source assignment inconsistency. Main period-recorded 40 bags per sampling period, separate cell bootstrap; baseline T0 assignment sensitivity conditional on Plot IDs meaning the same physical plots. Neither resolves source label contradictions; provider confirmation needed, do not claim strict randomized intention-to-treat result. Stable-history comparison is selected support.','T1 precedes nutrient/shade manipulation; contrast by assigned future nutrient/shade at T1 is baseline imbalance, not intervention. Counts per bag and ratio of mean counts to mean host mass, not total site abundance. Factor marginal contrasts average remaining assignments; bootstrap within cells, no across-time inference or multiplicity control. Original paper already compares raw/per-mass endpoints. Taxon-level sign reversals descriptive.']}
+    (O/'results.json').write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
+    print('CIMON_PERIOD_JSON '+json.dumps(data,allow_nan=False),flush=True)
+if __name__=='__main__':main()
