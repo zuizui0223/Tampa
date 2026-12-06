@@ -1,0 +1,1897 @@
+{
+  "verified_run": {
+    "run_id": 47616915038,
+    "job_id": 145979036160,
+    "artifact_id": 15973429079,
+    "artifact_digest": "sha256:4e1b11adb6c199416e28b220c7a0e5975e10f790c943d3029d349fc3c4b9d8a7",
+    "source_commit": "889dc696d8fe7d355d7363c65827b400e49df204",
+    "verification": "successful workflow log parsed; artifact archive bytes not independently retrieved"
+  },
+  "result": {
+    "sources": {
+      "ranges": {
+        "file": "ranges.tsv",
+        "bytes": 32346,
+        "sha256": "1cd0d7d1f8244abb5679698cf4a894eaee8300076c206cee869250d917782d54",
+        "url": "https://raw.githubusercontent.com/ftuya/seagrass-ranges/1866988e918bf3e4e322fab9d4fb847b7ba5d115/seagrasses_ranges.txt",
+        "git_blob": "eceae058b0ec51d1444ba3794a7ec2ee8c08d35a"
+      },
+      "traits": {
+        "file": "traits.tsv",
+        "bytes": 3463,
+        "sha256": "6d920e256f1890a0909dd011c9018c6690a50e72ffd17df24a187c5f4802adb3",
+        "url": "https://raw.githubusercontent.com/ftuya/Seagrass-Phylogenetic-Signature/a98bde68aa37d83570e301a8e44f560d552011e4/phylo_traits.txt",
+        "git_blob": "4ffbf5037b120fb950aa096e8f334cf691fa8cd2"
+      },
+      "noaa": {
+        "file": "sst.mon.ltm.1991-2020.nc",
+        "bytes": 45945542,
+        "sha256": "5bcb7c974b5e440466d477d209b02fa538a41f173cebe9611ab6e729c130c346",
+        "url": "https://psl.noaa.gov/thredds/fileServer/Datasets/noaa.oisst.v2.highres/sst.mon.ltm.1991-2020.nc",
+        "sst_units": "degC",
+        "climo_period": "1991/01/01 - 2020/12/31"
+      },
+      "meow": {
+        "file": "meow.geojson",
+        "bytes": 229669,
+        "sha256": "910efd1e74a51105c0917c60182ce52c6570a207fac5087ceec238bc94a47b07",
+        "url": "https://services.arcgis.com/bDAhvQYMG4WL8O5o/ArcGIS/rest/services/MEOW/FeatureServer/0/query?where=1%3D1&outFields=ECO_CODE%2CECOREGION%2CREALM%2CPROVINCE&returnGeometry=true&outSR=4326&maxAllowableOffset=0.025&f=geojson"
+      },
+      "seed": {
+        "sha256": "815938f53f2960b8f3c87ba8a8fea0686f5d95bb7d4c674ccb49995717d5b03a",
+        "url": "https://lifesciences.datastations.nl/api/access/datafile/30876?format=original",
+        "valid_names": 61,
+        "excluded_rows": [
+          [
+            "36",
+            "Hydrocharitaceae",
+            "Halophila  capricornii",
+            "NA",
+            "yes",
+            "NA",
+            ""
+          ]
+        ]
+      }
+    },
+    "range_count_disagreement": [
+      {
+        "species": "Cymodocea nodosa",
+        "reported": 12,
+        "listed": 13
+      },
+      {
+        "species": "Cymodocea rotundata",
+        "reported": 33,
+        "listed": 58
+      },
+      {
+        "species": "Enhalus acoroides",
+        "reported": 35,
+        "listed": 53
+      },
+      {
+        "species": "Halodule pinifolia",
+        "reported": 47,
+        "listed": 48
+      },
+      {
+        "species": "Halodule uninervis",
+        "reported": 52,
+        "listed": 67
+      },
+      {
+        "species": "Halodule wrightii",
+        "reported": 44,
+        "listed": 43
+      },
+      {
+        "species": "Halophila beccarii",
+        "reported": 14,
+        "listed": 15
+      },
+      {
+        "species": "Halophila decipiens",
+        "reported": 49,
+        "listed": 75
+      },
+      {
+        "species": "Halophila minor",
+        "reported": 40,
+        "listed": 41
+      },
+      {
+        "species": "Halophila ovalis",
+        "reported": 75,
+        "listed": 76
+      },
+      {
+        "species": "Oceana serrulata",
+        "reported": 35,
+        "listed": 60
+      },
+      {
+        "species": "Posidonia ostenfeldii",
+        "reported": 3,
+        "listed": 2
+      },
+      {
+        "species": "Thalassia hemprichii",
+        "reported": 58,
+        "listed": 59
+      },
+      {
+        "species": "Thalassodendron ciliatum",
+        "reported": 51,
+        "listed": 52
+      },
+      {
+        "species": "Zostera marina",
+        "reported": 51,
+        "listed": 52
+      },
+      {
+        "species": "Zostera nigricaulis",
+        "reported": 7,
+        "listed": 8
+      },
+      {
+        "species": "Zostera noltii",
+        "reported": 19,
+        "listed": 18
+      }
+    ],
+    "panels": {
+      "3|0|1.0|observed": {
+        "config": {
+          "pool_regions": 165,
+          "width": 3,
+          "offset": 0,
+          "coverage": 1,
+          "pool_mode": "observed"
+        },
+        "range": {
+          "species": 39,
+          "genera": 11,
+          "compact_species": 37,
+          "below_conditional_95": 21,
+          "equal_genus_log_spread": -0.3633799461478775,
+          "equal_genus_ratio": 0.6953221983139203,
+          "equal_genus_province_diff": -0.890706716994861,
+          "by_genus": {
+            "Amphibolis": {
+              "species": 2,
+              "mean_log_spread": -0.4424821154652031,
+              "mean_province_difference": -1.7926463231615806
+            },
+            "Cymodocea": {
+              "species": 3,
+              "mean_log_spread": -0.347541982065521,
+              "mean_province_difference": -0.49207937301984295
+            },
+            "Enhalus": {
+              "species": 1,
+              "mean_log_spread": -0.049200960549448725,
+              "mean_province_difference": 0.2626313156578277
+            },
+            "Halodule": {
+              "species": 4,
+              "mean_log_spread": -0.32315019704633585,
+              "mean_province_difference": -0.7656328164082045
+            },
+            "Halophila": {
+              "species": 12,
+              "mean_log_spread": -0.5430614455397307,
+              "mean_province_difference": -1.3741870935467733
+            },
+            "Oceana": {
+              "species": 1,
+              "mean_log_spread": -0.03401152161770628,
+              "mean_province_difference": 0.07203601800900472
+            },
+            "Posidonia": {
+              "species": 4,
+              "mean_log_spread": -0.44884302484067623,
+              "mean_province_difference": -1.4783641820910456
+            },
+            "Syringodium": {
+              "species": 2,
+              "mean_log_spread": -0.4238080333947518,
+              "mean_province_difference": -1.047023511755878
+            },
+            "Thalassia": {
+              "species": 2,
+              "mean_log_spread": -0.43316987151412406,
+              "mean_province_difference": -1.0605302651325665
+            },
+            "Thalassodendron": {
+              "species": 2,
+              "mean_log_spread": -0.4825222918695118,
+              "mean_province_difference": -0.8916958479239612
+            },
+            "Zostera": {
+              "species": 6,
+              "mean_log_spread": -0.46938796372364355,
+              "mean_province_difference": -1.2302818075704518
+            }
+          },
+          "leave_genus_log_spread": {
+            "Amphibolis": -0.35546972921614495,
+            "Cymodocea": -0.36496374255611325,
+            "Enhalus": -0.39479784470772045,
+            "Halodule": -0.36740292105803174,
+            "Halophila": -0.3454117962086922,
+            "Oceana": -0.39631678860089464,
+            "Posidonia": -0.3548336382785977,
+            "Syringodium": -0.3573371374231901,
+            "Thalassia": -0.3564009536112529,
+            "Thalassodendron": -0.35146571157571416,
+            "Zostera": -0.3527791443903009
+          }
+        },
+        "traits": {
+          "seed": {
+            "complete_species": 21,
+            "complete_genera": 10,
+            "within_species": 20,
+            "within_genera": 9,
+            "group_support": {
+              "Amphibolis": 2,
+              "Cymodocea": 2,
+              "Halodule": 2,
+              "Halophila": 4,
+              "Posidonia": 2,
+              "Syringodium": 2,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 2
+            },
+            "pooled_spearman_descriptive": {
+              "seed": -0.10519480519480517
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "seed": -0.03932872207404673
+            },
+            "leave_genus_out": {
+              "Amphibolis": {
+                "seed": -0.03588204255328613
+              },
+              "Cymodocea": {
+                "seed": -0.07678170706787489
+              },
+              "Halodule": {
+                "seed": -0.03955450541296012
+              },
+              "Halophila": {
+                "seed": -0.030592870613255274
+              },
+              "Posidonia": {
+                "seed": -0.04133607845468396
+              },
+              "Syringodium": {
+                "seed": -0.008244001196695012
+              },
+              "Thalassia": {
+                "seed": -0.041199673888828545
+              },
+              "Thalassodendron": {
+                "seed": -0.02981573659471054
+              },
+              "Zostera": {
+                "seed": -0.04664531019795394
+              }
+            }
+          },
+          "generation": {
+            "complete_species": 37,
+            "complete_genera": 11,
+            "within_species": 24,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 10,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 6
+            },
+            "pooled_spearman_descriptive": {
+              "generation": -0.0746477661881047
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "generation": -0.01209826539467855
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "generation": -0.11008575993959968
+              },
+              "Posidonia": {
+                "generation": 0.027293232012456512
+              },
+              "Thalassia": {
+                "generation": -0.0069363552536996385
+              },
+              "Thalassodendron": {
+                "generation": 0.0027563320600254245
+              },
+              "Zostera": {
+                "generation": 0.004900126341977536
+              }
+            }
+          },
+          "life": {
+            "complete_species": 24,
+            "complete_genera": 10,
+            "within_species": 16,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 5,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 3
+            },
+            "pooled_spearman_descriptive": {
+              "life": -0.303185981091532
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "life": -0.037547693747870925
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "life": -0.10706033801797081
+              },
+              "Posidonia": {
+                "life": -0.01835833835199146
+              },
+              "Thalassia": {
+                "life": -0.06791228420794682
+              },
+              "Thalassodendron": {
+                "life": -0.04671213090006474
+              },
+              "Zostera": {
+                "life": 0.007509814376637861
+              }
+            }
+          }
+        },
+        "seed_no_seedling": {
+          "complete_species": 20,
+          "complete_genera": 10,
+          "within_species": 18,
+          "within_genera": 8,
+          "group_support": {
+            "Cymodocea": 2,
+            "Halodule": 2,
+            "Halophila": 4,
+            "Posidonia": 2,
+            "Syringodium": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.16541353383458643
+          },
+          "status": "descriptive_estimated",
+          "within_coefficients": {
+            "seed": -0.03588204255328613
+          },
+          "leave_genus_out": {
+            "Cymodocea": {
+              "seed": -0.0754137131386734
+            },
+            "Halodule": {
+              "seed": -0.03719247224602284
+            },
+            "Halophila": {
+              "seed": -0.02420720724940553
+            },
+            "Posidonia": {
+              "seed": -0.037908988429803385
+            },
+            "Syringodium": {
+              "seed": 0.0038763689740290053
+            },
+            "Thalassia": {
+              "seed": -0.03753295157966112
+            },
+            "Thalassodendron": {
+              "seed": -0.026280363964766004
+            },
+            "Zostera": {
+              "seed": -0.042655641621300255
+            }
+          }
+        },
+        "seed_reported_only": {
+          "complete_species": 8,
+          "complete_genera": 5,
+          "within_species": 5,
+          "within_genera": 2,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.3571428571428572
+          },
+          "status": "STOP_support"
+        },
+        "joint": {
+          "complete_species": 21,
+          "complete_genera": 10,
+          "within_species": 6,
+          "within_genera": 3,
+          "group_support": {
+            "Posidonia": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.10519480519480517,
+            "generation": -0.2686940051094451
+          },
+          "status": "STOP_support"
+        }
+      },
+      "2|0|1.0|observed": {
+        "config": {
+          "pool_regions": 165,
+          "width": 2,
+          "offset": 0,
+          "coverage": 1,
+          "pool_mode": "observed"
+        },
+        "range": {
+          "species": 36,
+          "genera": 11,
+          "compact_species": 34,
+          "below_conditional_95": 20,
+          "equal_genus_log_spread": -0.3500067542224223,
+          "equal_genus_ratio": 0.7046833301146909,
+          "equal_genus_province_diff": -0.6965027968529719,
+          "by_genus": {
+            "Amphibolis": {
+              "species": 2,
+              "mean_log_spread": -0.4841381170109793,
+              "mean_province_difference": -1.5807903951975986
+            },
+            "Cymodocea": {
+              "species": 2,
+              "mean_log_spread": -0.2888084832419758,
+              "mean_province_difference": -0.29014507253626864
+            },
+            "Enhalus": {
+              "species": 1,
+              "mean_log_spread": -0.06286889938819401,
+              "mean_province_difference": 0.04802401200600315
+            },
+            "Halodule": {
+              "species": 3,
+              "mean_log_spread": -0.020932552731926398,
+              "mean_province_difference": -0.8244122061030517
+            },
+            "Halophila": {
+              "species": 12,
+              "mean_log_spread": -0.5486908914603108,
+              "mean_province_difference": -1.1194347173586794
+            },
+            "Oceana": {
+              "species": 1,
+              "mean_log_spread": -0.046085834261425214,
+              "mean_province_difference": 0.0945472736368167
+            },
+            "Posidonia": {
+              "species": 4,
+              "mean_log_spread": -0.47309596609451354,
+              "mean_province_difference": -1.3147823911955978
+            },
+            "Syringodium": {
+              "species": 2,
+              "mean_log_spread": -0.48871617160490777,
+              "mean_province_difference": -0.4832416208104049
+            },
+            "Thalassia": {
+              "species": 2,
+              "mean_log_spread": -0.5016225285932772,
+              "mean_province_difference": -0.5340170085042519
+            },
+            "Thalassodendron": {
+              "species": 2,
+              "mean_log_spread": -0.46810487730268313,
+              "mean_province_difference": -0.5645322661330658
+            },
+            "Zostera": {
+              "species": 5,
+              "mean_log_spread": -0.4670099747564526,
+              "mean_province_difference": -1.0927463731865932
+            }
+          },
+          "leave_genus_log_spread": {
+            "Amphibolis": -0.3365936179435666,
+            "Cymodocea": -0.356126581320467,
+            "Enhalus": -0.3787205397058452,
+            "Halodule": -0.3829141743714719,
+            "Halophila": -0.33013834049863344,
+            "Oceana": -0.38039884621852205,
+            "Posidonia": -0.3376978330352132,
+            "Syringodium": -0.3361358124841738,
+            "Thalassia": -0.3348451767853368,
+            "Thalassodendron": -0.3381969419143962,
+            "Zostera": -0.3383064321690193
+          }
+        },
+        "traits": {
+          "seed": {
+            "complete_species": 20,
+            "complete_genera": 10,
+            "within_species": 18,
+            "within_genera": 8,
+            "group_support": {
+              "Amphibolis": 2,
+              "Halodule": 2,
+              "Halophila": 4,
+              "Posidonia": 2,
+              "Syringodium": 2,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 2
+            },
+            "pooled_spearman_descriptive": {
+              "seed": -0.09473684210526315
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "seed": -0.09033227187760975
+            },
+            "leave_genus_out": {
+              "Amphibolis": {
+                "seed": -0.08988221262737607
+              },
+              "Halodule": {
+                "seed": -0.08624214539472053
+              },
+              "Halophila": {
+                "seed": -0.09015877507352574
+              },
+              "Posidonia": {
+                "seed": -0.09442699325890119
+              },
+              "Syringodium": {
+                "seed": -0.07075168041948532
+              },
+              "Thalassia": {
+                "seed": -0.08971285751000017
+              },
+              "Thalassodendron": {
+                "seed": -0.07975537328398671
+              },
+              "Zostera": {
+                "seed": -0.10227158019315483
+              }
+            }
+          },
+          "generation": {
+            "complete_species": 34,
+            "complete_genera": 11,
+            "within_species": 23,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 10,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 5
+            },
+            "pooled_spearman_descriptive": {
+              "generation": -0.08391234104347722
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "generation": -0.0174256903389954
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "generation": -0.11438940948764774
+              },
+              "Posidonia": {
+                "generation": 0.04909907736256164
+              },
+              "Thalassia": {
+                "generation": -0.004274192594868295
+              },
+              "Thalassodendron": {
+                "generation": -0.01290029139740352
+              },
+              "Zostera": {
+                "generation": -0.018855800395727124
+              }
+            }
+          },
+          "life": {
+            "complete_species": 23,
+            "complete_genera": 9,
+            "within_species": 16,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 5,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 3
+            },
+            "pooled_spearman_descriptive": {
+              "life": -0.3544475090453275
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "life": -0.01139942228054828
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "life": -0.0803571566433627
+              },
+              "Posidonia": {
+                "life": 0.03761235892560153
+              },
+              "Thalassia": {
+                "life": -0.057094844095110425
+              },
+              "Thalassodendron": {
+                "life": -0.02061144315142262
+              },
+              "Zostera": {
+                "life": 0.010081714678820913
+              }
+            }
+          }
+        },
+        "seed_no_seedling": {
+          "complete_species": 19,
+          "complete_genera": 10,
+          "within_species": 16,
+          "within_genera": 7,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 4,
+            "Posidonia": 2,
+            "Syringodium": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.15263157894736842
+          },
+          "status": "descriptive_estimated",
+          "within_coefficients": {
+            "seed": -0.08988221262737607
+          },
+          "leave_genus_out": {
+            "Halodule": {
+              "seed": -0.08634782895186602
+            },
+            "Halophila": {
+              "seed": -0.08803501394159009
+            },
+            "Posidonia": {
+              "seed": -0.0940686030974257
+            },
+            "Syringodium": {
+              "seed": -0.06507583013993058
+            },
+            "Thalassia": {
+              "seed": -0.08873655831625413
+            },
+            "Thalassodendron": {
+              "seed": -0.07921274744245892
+            },
+            "Zostera": {
+              "seed": -0.10257713206689388
+            }
+          }
+        },
+        "seed_reported_only": {
+          "complete_species": 7,
+          "complete_genera": 4,
+          "within_species": 5,
+          "within_genera": 2,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.39285714285714296
+          },
+          "status": "STOP_support"
+        },
+        "joint": {
+          "complete_species": 20,
+          "complete_genera": 10,
+          "within_species": 6,
+          "within_genera": 3,
+          "group_support": {
+            "Posidonia": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.09473684210526315,
+            "generation": -0.32739103456069124
+          },
+          "status": "STOP_support"
+        }
+      },
+      "4|0|1.0|observed": {
+        "config": {
+          "pool_regions": 165,
+          "width": 4,
+          "offset": 0,
+          "coverage": 1,
+          "pool_mode": "observed"
+        },
+        "range": {
+          "species": 40,
+          "genera": 11,
+          "compact_species": 38,
+          "below_conditional_95": 26,
+          "equal_genus_log_spread": -0.3931280125801425,
+          "equal_genus_ratio": 0.6749423409451708,
+          "equal_genus_province_diff": -0.9209003852575637,
+          "by_genus": {
+            "Amphibolis": {
+              "species": 2,
+              "mean_log_spread": -0.4717668101322515,
+              "mean_province_difference": -1.9057028514257128
+            },
+            "Cymodocea": {
+              "species": 3,
+              "mean_log_spread": -0.3924848142561886,
+              "mean_province_difference": -0.694680673670169
+            },
+            "Enhalus": {
+              "species": 1,
+              "mean_log_spread": -0.07279409517790457,
+              "mean_province_difference": 0.33116558279139596
+            },
+            "Halodule": {
+              "species": 4,
+              "mean_log_spread": -0.27063175219162316,
+              "mean_province_difference": -0.7943971985992997
+            },
+            "Halophila": {
+              "species": 12,
+              "mean_log_spread": -0.5987088459231693,
+              "mean_province_difference": -1.443513423378356
+            },
+            "Oceana": {
+              "species": 1,
+              "mean_log_spread": -0.04823194565011099,
+              "mean_province_difference": 0.0835417708854429
+            },
+            "Posidonia": {
+              "species": 4,
+              "mean_log_spread": -0.4757734596232235,
+              "mean_province_difference": -1.5910455227613807
+            },
+            "Syringodium": {
+              "species": 2,
+              "mean_log_spread": -0.4856534960492993,
+              "mean_province_difference": -0.7736368184092042
+            },
+            "Thalassia": {
+              "species": 2,
+              "mean_log_spread": -0.5041116098075027,
+              "mean_province_difference": -0.7798899449724854
+            },
+            "Thalassodendron": {
+              "species": 2,
+              "mean_log_spread": -0.5233423704056454,
+              "mean_province_difference": -1.2893946973486743
+            },
+            "Zostera": {
+              "species": 7,
+              "mean_log_spread": -0.4809089391646489,
+              "mean_province_difference": -1.272350460944758
+            }
+          },
+          "leave_genus_log_spread": {
+            "Amphibolis": -0.38526413282493166,
+            "Cymodocea": -0.3931923324125379,
+            "Enhalus": -0.4251614043203663,
+            "Halodule": -0.4053776386189945,
+            "Halophila": -0.37256992924583987,
+            "Oceana": -0.4276176192731457,
+            "Posidonia": -0.3848634678758345,
+            "Syringodium": -0.3838754642332268,
+            "Thalassia": -0.38202965285740653,
+            "Thalassodendron": -0.3801065767975923,
+            "Zostera": -0.3843499199216919
+          }
+        },
+        "traits": {
+          "seed": {
+            "complete_species": 22,
+            "complete_genera": 10,
+            "within_species": 21,
+            "within_genera": 9,
+            "group_support": {
+              "Amphibolis": 2,
+              "Cymodocea": 2,
+              "Halodule": 2,
+              "Halophila": 4,
+              "Posidonia": 2,
+              "Syringodium": 2,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 3
+            },
+            "pooled_spearman_descriptive": {
+              "seed": -0.12140033879164315
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "seed": -0.04223738239888775
+            },
+            "leave_genus_out": {
+              "Amphibolis": {
+                "seed": -0.03914338318782444
+              },
+              "Cymodocea": {
+                "seed": -0.06953430466829129
+              },
+              "Halodule": {
+                "seed": -0.041378316574907835
+              },
+              "Halophila": {
+                "seed": -0.03690908204122825
+              },
+              "Posidonia": {
+                "seed": -0.04493852603874883
+              },
+              "Syringodium": {
+                "seed": 0.003701115478924655
+              },
+              "Thalassia": {
+                "seed": -0.046716964184708915
+              },
+              "Thalassodendron": {
+                "seed": -0.021702371700260816
+              },
+              "Zostera": {
+                "seed": -0.06489927901896253
+              }
+            }
+          },
+          "generation": {
+            "complete_species": 38,
+            "complete_genera": 11,
+            "within_species": 25,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 10,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 7
+            },
+            "pooled_spearman_descriptive": {
+              "generation": -0.06667818505467457
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "generation": -0.020387147792024152
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "generation": -0.13022967751891665
+              },
+              "Posidonia": {
+                "generation": 0.01602583544674949
+              },
+              "Thalassia": {
+                "generation": -0.012958929256814893
+              },
+              "Thalassodendron": {
+                "generation": -0.005056226114815626
+              },
+              "Zostera": {
+                "generation": 0.0015454252496288528
+              }
+            }
+          },
+          "life": {
+            "complete_species": 25,
+            "complete_genera": 10,
+            "within_species": 17,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 5,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 4
+            },
+            "pooled_spearman_descriptive": {
+              "life": -0.30461224143551363
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "life": -0.008426953724074803
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "life": -0.024522787263655622
+              },
+              "Posidonia": {
+                "life": 0.037272912414986016
+              },
+              "Thalassia": {
+                "life": -0.04867852098392429
+              },
+              "Thalassodendron": {
+                "life": -0.020088012005446028
+              },
+              "Zostera": {
+                "life": 0.017451481733434564
+              }
+            }
+          }
+        },
+        "seed_no_seedling": {
+          "complete_species": 21,
+          "complete_genera": 10,
+          "within_species": 19,
+          "within_genera": 8,
+          "group_support": {
+            "Cymodocea": 2,
+            "Halodule": 2,
+            "Halophila": 4,
+            "Posidonia": 2,
+            "Syringodium": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.18961038961038962
+          },
+          "status": "descriptive_estimated",
+          "within_coefficients": {
+            "seed": -0.03914338318782444
+          },
+          "leave_genus_out": {
+            "Cymodocea": {
+              "seed": -0.06801220120502798
+            },
+            "Halodule": {
+              "seed": -0.03945952221889471
+            },
+            "Halophila": {
+              "seed": -0.031220637670020184
+            },
+            "Posidonia": {
+              "seed": -0.041889658648760535
+            },
+            "Syringodium": {
+              "seed": 0.018064152860142364
+            },
+            "Thalassia": {
+              "seed": -0.04345046363535348
+            },
+            "Thalassodendron": {
+              "seed": -0.0181305469746071
+            },
+            "Zostera": {
+              "seed": -0.06261265845159734
+            }
+          }
+        },
+        "seed_reported_only": {
+          "complete_species": 8,
+          "complete_genera": 5,
+          "within_species": 5,
+          "within_genera": 2,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.19047619047619052
+          },
+          "status": "STOP_support"
+        },
+        "joint": {
+          "complete_species": 22,
+          "complete_genera": 10,
+          "within_species": 9,
+          "within_genera": 4,
+          "group_support": {
+            "Posidonia": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.12140033879164315,
+            "generation": -0.2399517885011681
+          },
+          "status": "STOP_support"
+        }
+      },
+      "3|1.5|1.0|observed": {
+        "config": {
+          "pool_regions": 165,
+          "width": 3,
+          "offset": 1.5,
+          "coverage": 1,
+          "pool_mode": "observed"
+        },
+        "range": {
+          "species": 37,
+          "genera": 11,
+          "compact_species": 36,
+          "below_conditional_95": 20,
+          "equal_genus_log_spread": -0.33872088906574543,
+          "equal_genus_ratio": 0.7126813384860086,
+          "equal_genus_province_diff": -0.7788697378992531,
+          "by_genus": {
+            "Amphibolis": {
+              "species": 2,
+              "mean_log_spread": -0.4235800920019729,
+              "mean_province_difference": -0.7911455727863932
+            },
+            "Cymodocea": {
+              "species": 3,
+              "mean_log_spread": -0.38611523630807904,
+              "mean_province_difference": -0.6024679006169747
+            },
+            "Enhalus": {
+              "species": 1,
+              "mean_log_spread": -0.08330224226977113,
+              "mean_province_difference": -0.17108554277138666
+            },
+            "Halodule": {
+              "species": 4,
+              "mean_log_spread": -0.29243498719185024,
+              "mean_province_difference": -1.0021260630315156
+            },
+            "Halophila": {
+              "species": 12,
+              "mean_log_spread": -0.580087152486763,
+              "mean_province_difference": -1.2713023178255798
+            },
+            "Oceana": {
+              "species": 1,
+              "mean_log_spread": -0.05772591903298844,
+              "mean_province_difference": -0.25462731365682956
+            },
+            "Posidonia": {
+              "species": 4,
+              "mean_log_spread": -0.4168086173970148,
+              "mean_province_difference": -0.8047773886943471
+            },
+            "Syringodium": {
+              "species": 2,
+              "mean_log_spread": -0.4680448342334717,
+              "mean_province_difference": -0.9212106053026519
+            },
+            "Thalassia": {
+              "species": 2,
+              "mean_log_spread": -0.49588254427174666,
+              "mean_province_difference": -0.8361680840420207
+            },
+            "Thalassodendron": {
+              "species": 1,
+              "mean_log_spread": -0.1341466517804108,
+              "mean_province_difference": -0.7738869434717373
+            },
+            "Zostera": {
+              "species": 5,
+              "mean_log_spread": -0.38780150274913094,
+              "mean_province_difference": -1.1387693846923463
+            }
+          },
+          "leave_genus_log_spread": {
+            "Amphibolis": -0.33023496877212266,
+            "Cymodocea": -0.33398145434151205,
+            "Enhalus": -0.36426275374534284,
+            "Halodule": -0.3433494792531349,
+            "Halophila": -0.31458426272364365,
+            "Oceana": -0.3668203860690211,
+            "Posidonia": -0.33091211623261846,
+            "Syringodium": -0.32578849454897274,
+            "Thalassia": -0.3230047235451453,
+            "Thalassodendron": -0.35917831279427886,
+            "Zostera": -0.3338128276974069
+          }
+        },
+        "traits": {
+          "seed": {
+            "complete_species": 19,
+            "complete_genera": 10,
+            "within_species": 16,
+            "within_genera": 7,
+            "group_support": {
+              "Amphibolis": 2,
+              "Cymodocea": 2,
+              "Halodule": 2,
+              "Halophila": 4,
+              "Posidonia": 2,
+              "Syringodium": 2,
+              "Thalassia": 2
+            },
+            "pooled_spearman_descriptive": {
+              "seed": -0.2
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "seed": -0.02491962887409915
+            },
+            "leave_genus_out": {
+              "Amphibolis": {
+                "seed": -0.020688254505815875
+              },
+              "Cymodocea": {
+                "seed": -0.08688837935043482
+              },
+              "Halodule": {
+                "seed": 0.06310371689075908
+              },
+              "Halophila": {
+                "seed": -0.018157654559184996
+              },
+              "Posidonia": {
+                "seed": -0.03505559675938723
+              },
+              "Syringodium": {
+                "seed": 0.028418674340789537
+              },
+              "Thalassia": {
+                "seed": -0.07342310296682614
+              }
+            }
+          },
+          "generation": {
+            "complete_species": 35,
+            "complete_genera": 11,
+            "within_species": 21,
+            "within_genera": 4,
+            "group_support": {
+              "Halophila": 10,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Zostera": 5
+            },
+            "pooled_spearman_descriptive": {
+              "generation": -0.09414286681840388
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "generation": 0.016080864519408294
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "generation": 0.014922876992011917
+              },
+              "Posidonia": {
+                "generation": 0.03099156475963107
+              },
+              "Thalassia": {
+                "generation": 0.0119214233616417
+              },
+              "Zostera": {
+                "generation": 0.03172536891278631
+              }
+            }
+          },
+          "life": {
+            "complete_species": 22,
+            "complete_genera": 10,
+            "within_species": 13,
+            "within_genera": 4,
+            "group_support": {
+              "Halophila": 5,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Zostera": 2
+            },
+            "pooled_spearman_descriptive": {
+              "life": -0.3694567076795332
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "life": -0.008040808370875818
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "life": 0.0006592485930128425
+              },
+              "Posidonia": {
+                "life": -0.013617372731584674
+              },
+              "Thalassia": {
+                "life": -0.03194386975950599
+              },
+              "Zostera": {
+                "life": -0.0071493752584388835
+              }
+            }
+          }
+        },
+        "seed_no_seedling": {
+          "complete_species": 18,
+          "complete_genera": 10,
+          "within_species": 14,
+          "within_genera": 6,
+          "group_support": {
+            "Cymodocea": 2,
+            "Halodule": 2,
+            "Halophila": 4,
+            "Posidonia": 2,
+            "Syringodium": 2,
+            "Thalassia": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.2982456140350877
+          },
+          "status": "descriptive_estimated",
+          "within_coefficients": {
+            "seed": -0.020688254505815875
+          },
+          "leave_genus_out": {
+            "Cymodocea": {
+              "seed": -0.08840927901587091
+            },
+            "Halodule": {
+              "seed": 0.0689016903246927
+            },
+            "Halophila": {
+              "seed": -0.0066602635634237526
+            },
+            "Posidonia": {
+              "seed": -0.031106206901640305
+            },
+            "Syringodium": {
+              "seed": 0.05120638495992653
+            },
+            "Thalassia": {
+              "seed": -0.07122516585363811
+            }
+          }
+        },
+        "seed_reported_only": {
+          "complete_species": 7,
+          "complete_genera": 4,
+          "within_species": 5,
+          "within_genera": 2,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.642857142857143
+          },
+          "status": "STOP_support"
+        },
+        "joint": {
+          "complete_species": 19,
+          "complete_genera": 10,
+          "within_species": 4,
+          "within_genera": 2,
+          "group_support": {
+            "Posidonia": 2,
+            "Thalassia": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.2,
+            "generation": -0.3419337596577964
+          },
+          "status": "STOP_support"
+        }
+      },
+      "3|0|0.8|observed": {
+        "config": {
+          "pool_regions": 165,
+          "width": 3,
+          "offset": 0,
+          "coverage": 0.8,
+          "pool_mode": "observed"
+        },
+        "range": {
+          "species": 40,
+          "genera": 11,
+          "compact_species": 38,
+          "below_conditional_95": 22,
+          "equal_genus_log_spread": -0.35862171450979524,
+          "equal_genus_ratio": 0.6986385862103766,
+          "equal_genus_province_diff": -0.8948105004883394,
+          "by_genus": {
+            "Amphibolis": {
+              "species": 2,
+              "mean_log_spread": -0.4424821154652031,
+              "mean_province_difference": -1.7926463231615806
+            },
+            "Cymodocea": {
+              "species": 3,
+              "mean_log_spread": -0.347541982065521,
+              "mean_province_difference": -0.49207937301984295
+            },
+            "Enhalus": {
+              "species": 1,
+              "mean_log_spread": -0.049200960549448725,
+              "mean_province_difference": 0.2626313156578277
+            },
+            "Halodule": {
+              "species": 4,
+              "mean_log_spread": -0.32315019704633585,
+              "mean_province_difference": -0.7656328164082045
+            },
+            "Halophila": {
+              "species": 12,
+              "mean_log_spread": -0.5430614455397307,
+              "mean_province_difference": -1.3741870935467733
+            },
+            "Oceana": {
+              "species": 1,
+              "mean_log_spread": -0.03401152161770628,
+              "mean_province_difference": 0.07203601800900472
+            },
+            "Posidonia": {
+              "species": 4,
+              "mean_log_spread": -0.44884302484067623,
+              "mean_province_difference": -1.4783641820910456
+            },
+            "Syringodium": {
+              "species": 2,
+              "mean_log_spread": -0.4238080333947518,
+              "mean_province_difference": -1.047023511755878
+            },
+            "Thalassia": {
+              "species": 2,
+              "mean_log_spread": -0.43316987151412406,
+              "mean_province_difference": -1.0605302651325665
+            },
+            "Thalassodendron": {
+              "species": 2,
+              "mean_log_spread": -0.4825222918695118,
+              "mean_province_difference": -0.8916958479239612
+            },
+            "Zostera": {
+              "species": 7,
+              "mean_log_spread": -0.41704741570473824,
+              "mean_province_difference": -1.2754234259987136
+            }
+          },
+          "leave_genus_log_spread": {
+            "Amphibolis": -0.35023567441425446,
+            "Cymodocea": -0.35972968775422276,
+            "Enhalus": -0.38956378990582996,
+            "Halodule": -0.36216886625614125,
+            "Halophila": -0.34017774140680174,
+            "Oceana": -0.39108273379900416,
+            "Posidonia": -0.3495995834767072,
+            "Syringodium": -0.35210308262129963,
+            "Thalassia": -0.3511668988093624,
+            "Thalassodendron": -0.3462316567738236,
+            "Zostera": -0.3527791443903009
+          }
+        },
+        "traits": {
+          "seed": {
+            "complete_species": 22,
+            "complete_genera": 10,
+            "within_species": 21,
+            "within_genera": 9,
+            "group_support": {
+              "Amphibolis": 2,
+              "Cymodocea": 2,
+              "Halodule": 2,
+              "Halophila": 4,
+              "Posidonia": 2,
+              "Syringodium": 2,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 3
+            },
+            "pooled_spearman_descriptive": {
+              "seed": -0.08977978543195936
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "seed": -0.0342192342554934
+            },
+            "leave_genus_out": {
+              "Amphibolis": {
+                "seed": -0.030447627564217452
+              },
+              "Cymodocea": {
+                "seed": -0.06890837245550756
+              },
+              "Halodule": {
+                "seed": -0.035037217598132116
+              },
+              "Halophila": {
+                "seed": -0.026448383729983968
+              },
+              "Posidonia": {
+                "seed": -0.03619750593489547
+              },
+              "Syringodium": {
+                "seed": -0.0003847160059857897
+              },
+              "Thalassia": {
+                "seed": -0.03685158439721091
+              },
+              "Thalassodendron": {
+                "seed": -0.021567474871821105
+              },
+              "Zostera": {
+                "seed": -0.04664531019795394
+              }
+            }
+          },
+          "generation": {
+            "complete_species": 38,
+            "complete_genera": 11,
+            "within_species": 25,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 10,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 7
+            },
+            "pooled_spearman_descriptive": {
+              "generation": -0.09323739489998192
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "generation": -0.017812895756284225
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "generation": -0.11935829908295904
+              },
+              "Posidonia": {
+                "generation": 0.01379223848209526
+              },
+              "Thalassia": {
+                "generation": -0.014060359432040904
+              },
+              "Thalassodendron": {
+                "generation": 0.0013863087072136658
+              },
+              "Zostera": {
+                "generation": 0.004900126341977536
+              }
+            }
+          },
+          "life": {
+            "complete_species": 25,
+            "complete_genera": 10,
+            "within_species": 17,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 5,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 4
+            },
+            "pooled_spearman_descriptive": {
+              "life": -0.32199607881964143
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "life": -0.039930497024698856
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "life": -0.1009263367066034
+              },
+              "Posidonia": {
+                "life": -0.02362676258599366
+              },
+              "Thalassia": {
+                "life": -0.07424898290673979
+              },
+              "Thalassodendron": {
+                "life": -0.04465624709610195
+              },
+              "Zostera": {
+                "life": 0.007509814376637861
+              }
+            }
+          }
+        },
+        "seed_no_seedling": {
+          "complete_species": 21,
+          "complete_genera": 10,
+          "within_species": 19,
+          "within_genera": 8,
+          "group_support": {
+            "Cymodocea": 2,
+            "Halodule": 2,
+            "Halophila": 4,
+            "Posidonia": 2,
+            "Syringodium": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.15324675324675324
+          },
+          "status": "descriptive_estimated",
+          "within_coefficients": {
+            "seed": -0.030447627564217452
+          },
+          "leave_genus_out": {
+            "Cymodocea": {
+              "seed": -0.06711602351821354
+            },
+            "Halodule": {
+              "seed": -0.03243047820012301
+            },
+            "Halophila": {
+              "seed": -0.019371506973596204
+            },
+            "Posidonia": {
+              "seed": -0.032449744665305834
+            },
+            "Syringodium": {
+              "seed": 0.012990221188366239
+            },
+            "Thalassia": {
+              "seed": -0.03290581727010012
+            },
+            "Thalassodendron": {
+              "seed": -0.017578010936148053
+            },
+            "Zostera": {
+              "seed": -0.042655641621300255
+            }
+          }
+        },
+        "seed_reported_only": {
+          "complete_species": 9,
+          "complete_genera": 5,
+          "within_species": 7,
+          "within_genera": 3,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 3,
+            "Zostera": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.38333333333333336
+          },
+          "status": "STOP_support"
+        },
+        "joint": {
+          "complete_species": 22,
+          "complete_genera": 10,
+          "within_species": 9,
+          "within_genera": 4,
+          "group_support": {
+            "Posidonia": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.08977978543195936,
+            "generation": -0.27175262794108196
+          },
+          "status": "STOP_support"
+        }
+      },
+      "3|0|1.0|all": {
+        "config": {
+          "pool_regions": 232,
+          "width": 3,
+          "offset": 0,
+          "coverage": 1,
+          "pool_mode": "all"
+        },
+        "range": {
+          "species": 39,
+          "genera": 11,
+          "compact_species": 38,
+          "below_conditional_95": 26,
+          "equal_genus_log_spread": -0.390774934854395,
+          "equal_genus_ratio": 0.6765324027696661,
+          "equal_genus_province_diff": -0.9152265526702746,
+          "by_genus": {
+            "Amphibolis": {
+              "species": 2,
+              "mean_log_spread": -0.5207583958714627,
+              "mean_province_difference": -1.8609304652326162
+            },
+            "Cymodocea": {
+              "species": 3,
+              "mean_log_spread": -0.35594491815161544,
+              "mean_province_difference": -0.45089211272302815
+            },
+            "Enhalus": {
+              "species": 1,
+              "mean_log_spread": -0.06614159925567714,
+              "mean_province_difference": 0.5182591295647825
+            },
+            "Halodule": {
+              "species": 4,
+              "mean_log_spread": -0.3259303455334031,
+              "mean_province_difference": -0.9333416708354181
+            },
+            "Halophila": {
+              "species": 12,
+              "mean_log_spread": -0.5638078951544497,
+              "mean_province_difference": -1.4421794230448564
+            },
+            "Oceana": {
+              "species": 1,
+              "mean_log_spread": -0.04826270788652289,
+              "mean_province_difference": 0.28264132066032843
+            },
+            "Posidonia": {
+              "species": 4,
+              "mean_log_spread": -0.5210855314910878,
+              "mean_province_difference": -1.5311405702851426
+            },
+            "Syringodium": {
+              "species": 2,
+              "mean_log_spread": -0.4272682648815103,
+              "mean_province_difference": -1.079539769884942
+            },
+            "Thalassia": {
+              "species": 2,
+              "mean_log_spread": -0.4377262405424585,
+              "mean_province_difference": -1.0895447723861937
+            },
+            "Thalassodendron": {
+              "species": 2,
+              "mean_log_spread": -0.48258678879576705,
+              "mean_province_difference": -1.151325662831415
+            },
+            "Zostera": {
+              "species": 6,
+              "mean_log_spread": -0.5490115958343909,
+              "mean_province_difference": -1.3294980823745206
+            }
+          },
+          "leave_genus_log_spread": {
+            "Amphibolis": -0.37777658875268827,
+            "Cymodocea": -0.394257936524673,
+            "Enhalus": -0.4232382684142668,
+            "Halodule": -0.3972593937864942,
+            "Halophila": -0.37347163882438955,
+            "Oceana": -0.4250261575511822,
+            "Posidonia": -0.3777438751907257,
+            "Syringodium": -0.3871256018516835,
+            "Thalassia": -0.3860798042855887,
+            "Thalassodendron": -0.3815937494602578,
+            "Zostera": -0.37495126875639545
+          }
+        },
+        "traits": {
+          "seed": {
+            "complete_species": 21,
+            "complete_genera": 10,
+            "within_species": 20,
+            "within_genera": 9,
+            "group_support": {
+              "Amphibolis": 2,
+              "Cymodocea": 2,
+              "Halodule": 2,
+              "Halophila": 4,
+              "Posidonia": 2,
+              "Syringodium": 2,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 2
+            },
+            "pooled_spearman_descriptive": {
+              "seed": -0.08051948051948052
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "seed": -0.025184505865785266
+            },
+            "leave_genus_out": {
+              "Amphibolis": {
+                "seed": -0.02297991704041854
+              },
+              "Cymodocea": {
+                "seed": -0.06263471021287446
+              },
+              "Halodule": {
+                "seed": -0.025434185684118333
+              },
+              "Halophila": {
+                "seed": -0.009738263844873106
+              },
+              "Posidonia": {
+                "seed": -0.026601475508221353
+              },
+              "Syringodium": {
+                "seed": 0.012367337911670079
+              },
+              "Thalassia": {
+                "seed": -0.026912114775447547
+              },
+              "Thalassodendron": {
+                "seed": -0.012173313250961893
+              },
+              "Zostera": {
+                "seed": -0.04571457823900598
+              }
+            }
+          },
+          "generation": {
+            "complete_species": 37,
+            "complete_genera": 11,
+            "within_species": 24,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 10,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 6
+            },
+            "pooled_spearman_descriptive": {
+              "generation": -0.08253736749253855
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "generation": -0.02240870098286718
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "generation": -0.10798615557925983
+              },
+              "Posidonia": {
+                "generation": -0.008517562294233776
+              },
+              "Thalassia": {
+                "generation": -0.017650688306516813
+              },
+              "Thalassodendron": {
+                "generation": -0.005947578334430488
+              },
+              "Zostera": {
+                "generation": 0.0053288246022334534
+              }
+            }
+          },
+          "life": {
+            "complete_species": 24,
+            "complete_genera": 10,
+            "within_species": 16,
+            "within_genera": 5,
+            "group_support": {
+              "Halophila": 5,
+              "Posidonia": 4,
+              "Thalassia": 2,
+              "Thalassodendron": 2,
+              "Zostera": 3
+            },
+            "pooled_spearman_descriptive": {
+              "life": -0.26939986003147853
+            },
+            "status": "descriptive_estimated",
+            "within_coefficients": {
+              "life": -0.029624727455817432
+            },
+            "leave_genus_out": {
+              "Halophila": {
+                "life": -0.10369190966252409
+              },
+              "Posidonia": {
+                "life": -0.021811807000936996
+              },
+              "Thalassia": {
+                "life": -0.057131422989417605
+              },
+              "Thalassodendron": {
+                "life": -0.04002747735759119
+              },
+              "Zostera": {
+                "life": 0.02068941476533887
+              }
+            }
+          }
+        },
+        "seed_no_seedling": {
+          "complete_species": 20,
+          "complete_genera": 10,
+          "within_species": 18,
+          "within_genera": 8,
+          "group_support": {
+            "Cymodocea": 2,
+            "Halodule": 2,
+            "Halophila": 4,
+            "Posidonia": 2,
+            "Syringodium": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2,
+            "Zostera": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.13684210526315788
+          },
+          "status": "descriptive_estimated",
+          "within_coefficients": {
+            "seed": -0.02297991704041854
+          },
+          "leave_genus_out": {
+            "Cymodocea": {
+              "seed": -0.0626371476794702
+            },
+            "Halodule": {
+              "seed": -0.02443583380196532
+            },
+            "Halophila": {
+              "seed": -0.00422906779345638
+            },
+            "Posidonia": {
+              "seed": -0.02441098773020092
+            },
+            "Syringodium": {
+              "seed": 0.023058729870841975
+            },
+            "Thalassia": {
+              "seed": -0.024502926886910067
+            },
+            "Thalassodendron": {
+              "seed": -0.009869935745220066
+            },
+            "Zostera": {
+              "seed": -0.04422554763076052
+            }
+          }
+        },
+        "seed_reported_only": {
+          "complete_species": 8,
+          "complete_genera": 5,
+          "within_species": 5,
+          "within_genera": 2,
+          "group_support": {
+            "Halodule": 2,
+            "Halophila": 3
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.261904761904762
+          },
+          "status": "STOP_support"
+        },
+        "joint": {
+          "complete_species": 21,
+          "complete_genera": 10,
+          "within_species": 6,
+          "within_genera": 3,
+          "group_support": {
+            "Posidonia": 2,
+            "Thalassia": 2,
+            "Thalassodendron": 2
+          },
+          "pooled_spearman_descriptive": {
+            "seed": -0.08051948051948052,
+            "generation": -0.22745878650354012
+          },
+          "status": "STOP_support"
+        }
+      }
+    },
+    "limits": [
+      "Mapped range ecoregion lists, not actual occupancy; conditional pool is observed listed ecoregions or all valid MEOW; no coastal habitat or currents. Climate bins are descriptive constraints, range and phylogeny dependent.",
+      "Potential seed number is compiled maximum or calculated, not realized seed export or dispersal. Generation time not clone longevity. Within-genus estimates descriptive, no phylogenetic causality."
+    ]
+  }
+}
