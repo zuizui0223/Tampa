@@ -4,7 +4,7 @@ import collections as C, hashlib, importlib.util, io, json, math, zipfile
 from pathlib import Path
 import numpy as np
 import pandas as pd
-import pyreadr
+import subprocess
 from shapely import points, make_valid
 from shapely.geometry import shape
 from shapely.strtree import STRtree
@@ -15,7 +15,9 @@ SOURCE='https://raw.githubusercontent.com/jorgeassis/marineforestsDB/cefc7360b54
 FLAGS=['flagMachineOnLand','flagMachineSuitableLightBottom','flagHumanCuratedDistribution']
 CORE=['acceptedName','decimalLatitude','decimalLongitude','year','coordinateUncertaintyInMeters','sourceType']+FLAGS
 def load():
+    print('HIST_STAGE download start',flush=True)
     b=m.m.m.get(SOURCE,250_000_000)
+    print('HIST_STAGE downloaded',len(b),hashlib.sha256(b).hexdigest(),flush=True)
     meta={'url':SOURCE,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}
     with zipfile.ZipFile(io.BytesIO(b)) as z:
         info=[x for x in z.infolist() if Path(x.filename).name=='dataSeagrasses.RData' and '__MACOSX' not in Path(x.filename).parts]
@@ -23,14 +25,15 @@ def load():
         p=O/'input.RData'
         with z.open(info[0]) as a,p.open('wb') as f:
             import shutil;shutil.copyfileobj(a,f)
-    try:
-        r=pyreadr.read_r(str(p),use_objects=['finalDataBaseS'])
-    finally:p.unlink()
-    assert list(r)==['finalDataBaseS'],list(r)
-    df=r['finalDataBaseS']
-    assert len(df)>1_000_000 and set(CORE)<=set(df.columns),(len(df),list(df.columns))
-    meta.update(rows=len(df),columns=list(map(str,df.columns)),object='finalDataBaseS')
-    df=df[CORE].copy();del r
+    print('HIST_STAGE native R extraction',p.stat().st_size,flush=True)
+    slim=O/'slim.tsv'
+    schema=O/'columns.txt'
+    subprocess.run(['Rscript',str(Path(__file__).with_name('305_extract_historical.R')),str(p),str(slim),str(schema),*CORE],check=True,timeout=480)
+    print('HIST_STAGE native R extracted',slim.stat().st_size,flush=True)
+    df=pd.read_csv(slim,sep='\t',keep_default_na=False,na_values=['__MISSING__'],low_memory=False)
+    assert len(df)>1_000_000 and set(CORE)==set(df.columns),(len(df),list(df.columns))
+    meta.update(rows=len(df),columns=schema.read_text().splitlines(),object='finalDataBaseS')
+    p.unlink();slim.unlink();schema.unlink()
     for x in CORE[1:5]+FLAGS:
         df[x]=pd.to_numeric(df[x],errors='coerce')
     meta['flags']={x:{str(k):int(v) for k,v in df[x].value_counts(dropna=False).items()} for x in FLAGS}
@@ -60,12 +63,14 @@ def locate(df,ranges,reg):
     tree=STRtree(ge)
     xy=x[['decimalLongitude','decimalLatitude']].drop_duplicates().reset_index(drop=True)
     a=xy.to_numpy(float);result=np.full(len(a),-1,int)
+    print('HIST_STAGE spatial matching',len(a),flush=True)
     for i in range(0,len(a),100_000):
         b=a[i:i+100_000]
         p=tree.query(points(b[:,0],b[:,1]),predicate='covered_by')
         count=np.bincount(p[0],minlength=len(b));valid=count[p[0]]==1
         result[i+p[0,valid]]=p[1,valid]
         result[i+np.flatnonzero(count>1)]=-2
+        print('HIST_STAGE spatial chunk',i+len(b),len(a),flush=True)
     qc['unique_coords']=len(xy);qc['unique_ambiguous']=int((result==-2).sum());qc['unique_unmatched']=int((result==-1).sum())
     xy['region_idx']=result
     x=x.merge(xy,on=['decimalLongitude','decimalLatitude'],validate='many_to_one')
