@@ -1,0 +1,16 @@
+args <- commandArgs(trailingOnly=TRUE)
+stopifnot(length(args) >= 4)
+e <- new.env(parent=emptyenv())
+cat("HIST_R_START\n"); flush.console()
+obj <- load(args[1], envir=e)
+cat("HIST_R_OBJECTS", paste(obj,collapse="|"), "\n"); flush.console()
+stopifnot("finalDataBaseS" %in% obj)
+d <- e[["finalDataBaseS"]]
+cat("HIST_R_DIM", paste(dim(d),collapse="x"), "\n")
+cat("HIST_R_COLUMNS",paste(colnames(d),collapse="|"),"\n"); flush.console()
+writeLines(colnames(d), args[3])
+need <- args[-(1:3)]
+stopifnot(all(need %in% colnames(d)), nrow(d)>1000000)
+d <- as.data.frame(d[,need,drop=FALSE],stringsAsFactors=FALSE)
+write.table(d,args[2],sep="\t",row.names=FALSE,col.names=TRUE,quote=TRUE,na="__MISSING__",qmethod="double")
+cat("HIST_R_FINISH", nrow(d),"\n"); flush.console()
