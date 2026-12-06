@@ -1,0 +1,537 @@
+{
+  "verified_run": {
+    "run_id": 47617797108,
+    "job_id": 145981802835,
+    "artifact_id": 15974655322,
+    "artifact_digest": "sha256:945d607a79cccdf2dae89808fa850a430d00a7acacfa485802bc4ef4cda825c8",
+    "source_commit": "6d7bd32b8b30407642afecbb5324a89f05bf6d40",
+    "verification": "successful workflow log parsed; archived summary and artifact digest; artifact bytes not independently retrieved"
+  },
+  "result": {
+    "status": "EXECUTED",
+    "point_source": {
+      "url": "https://www.dassh.ac.uk/ipt/archive.do?r=seagrassspotter&v=1.1",
+      "bytes": 1047547,
+      "sha256": "49c0d1c809030caa55cfe245a485feccdbaeeab203a5fb89cceecf3644fa5ff1",
+      "core": {
+        "file": "event.txt",
+        "fields": [
+          "coordinateUncertaintyInMeters",
+          "country",
+          "countryCode",
+          "datasetID",
+          "datasetName",
+          "day",
+          "decimalLatitude",
+          "decimalLongitude",
+          "eventDate",
+          "eventID",
+          "geodeticDatum",
+          "institutionCode",
+          "language",
+          "maximumDepthInMeters",
+          "minimumDepthInMeters",
+          "month",
+          "ownerInstitutionCode",
+          "startDayOfYear",
+          "type",
+          "year"
+        ],
+        "defaults": [],
+        "rows": 11482,
+        "rowType": "http://rs.tdwg.org/dwc/terms/Event"
+      },
+      "occ_extension": {
+        "file": "occurrence.txt",
+        "fields": [
+          "associatedMedia",
+          "basisOfRecord",
+          "class",
+          "eventID",
+          "family",
+          "genus",
+          "identificationQualifier",
+          "identifiedBy",
+          "kingdom",
+          "occurrenceID",
+          "occurrenceStatus",
+          "order",
+          "phylum",
+          "recordedBy",
+          "scientificName",
+          "scientificNameID",
+          "specificEpithet",
+          "taxonID",
+          "taxonRank"
+        ],
+        "defaults": [],
+        "rows": 14953,
+        "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence"
+      },
+      "prior_errors": [
+        {
+          "url": "https://obis-open-data.s3.amazonaws.com/dwca/1d6d38fe-c3a8-4195-aae3-65b4fdd10296.zip",
+          "reason": "<HTTPError 404: 'Not Found'>"
+        }
+      ]
+    },
+    "point_qc": {
+      "repaired_region_geometries": 1,
+      "raw_rows": 14953,
+      "status:present": 14953,
+      "matched_points": 11569,
+      "name_unmatched": 3382,
+      "non_species_rank": 2
+    },
+    "error": null,
+    "panels": {
+      "mapped": {
+        "status": "estimated",
+        "matrix_species": 61,
+        "regions": 165,
+        "strata": 66,
+        "incidences": 1097,
+        "eligible_before_variation": 46,
+        "species": 40,
+        "genera": 12,
+        "compact": 31,
+        "below_null_2p5": 10,
+        "equal_genus_ratio": 0.8642776086255561,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8634676286448548,
+          0.8651529731188689
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 38073,
+            "changed_trades": 23440
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 38271,
+            "changed_trades": 23531
+          }
+        ]
+      },
+      "mapped_province": {
+        "status": "estimated",
+        "matrix_species": 61,
+        "regions": 165,
+        "strata": 101,
+        "incidences": 1097,
+        "eligible_before_variation": 46,
+        "species": 26,
+        "genera": 11,
+        "compact": 16,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9722582557999689,
+        "conditional_lower_tail": 0.012531328320802004,
+        "chain_ratios": [
+          0.9717804169193474,
+          0.9727400702087077
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 8441,
+            "changed_trades": 4323
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 8566,
+            "changed_trades": 4535
+          }
+        ]
+      },
+      "point_primary": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 47,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 19,
+        "genera": 9,
+        "compact": 11,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9690066750898747,
+        "conditional_lower_tail": 0.3007518796992481,
+        "chain_ratios": [
+          0.9696899278838909,
+          0.9683547138496985
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 30678,
+            "changed_trades": 17569
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 30908,
+            "changed_trades": 17695
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_province": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 67,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 15,
+        "genera": 9,
+        "compact": 7,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9970853683420855,
+        "conditional_lower_tail": 0.6340852130325815,
+        "chain_ratios": [
+          0.9997131906378635,
+          0.9945068772369831
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 13282,
+            "changed_trades": 6798
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 13447,
+            "changed_trades": 6834
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_effort_proxy": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 83,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 13,
+        "genera": 7,
+        "compact": 8,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9996311937942658,
+        "conditional_lower_tail": 0.47117794486215536,
+        "chain_ratios": [
+          1.0002688692362682,
+          0.998995931548994
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 10331,
+            "changed_trades": 5579
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 10302,
+            "changed_trades": 5590
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_bins_2": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 65,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 19,
+        "genera": 9,
+        "compact": 11,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.9880976410968094,
+        "conditional_lower_tail": 0.5889724310776943,
+        "chain_ratios": [
+          0.989364644125786,
+          0.9868426368456223
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 21064,
+            "changed_trades": 11044
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 21055,
+            "changed_trades": 11118
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_bins_4": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 48,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 21,
+        "genera": 9,
+        "compact": 13,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9395144663641483,
+        "conditional_lower_tail": 0.16290726817042606,
+        "chain_ratios": [
+          0.9397879484385361,
+          0.9392817335698378
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 30613,
+            "changed_trades": 18445
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 30580,
+            "changed_trades": 18367
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_3cells": {
+        "status": "estimated",
+        "matrix_species": 21,
+        "regions": 58,
+        "strata": 34,
+        "incidences": 156,
+        "eligible_before_variation": 16,
+        "species": 10,
+        "genera": 8,
+        "compact": 6,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9782831370382334,
+        "conditional_lower_tail": 0.21804511278195488,
+        "chain_ratios": [
+          0.9771473505556297,
+          0.9794595151465638
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 7297,
+            "changed_trades": 3996
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 7557,
+            "changed_trades": 4134
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 21,
+          "regions": 58,
+          "species_region_incidences": 156,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 3,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_all_years": {
+        "status": "estimated",
+        "matrix_species": 36,
+        "regions": 115,
+        "strata": 52,
+        "incidences": 401,
+        "eligible_before_variation": 26,
+        "species": 21,
+        "genera": 10,
+        "compact": 12,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.976144200492882,
+        "conditional_lower_tail": 0.2656641604010025,
+        "chain_ratios": [
+          0.975459403067206,
+          0.976850145745671
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 40730,
+            "changed_trades": 23857
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 40644,
+            "changed_trades": 23951
+          }
+        ],
+        "point_support": {
+          "records": 11349,
+          "species_before_cell_gate": 36,
+          "species": 36,
+          "regions": 115,
+          "species_region_incidences": 401,
+          "distinct_species_region_cells": 2463,
+          "after": 2004,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_missing_uncertainty": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 47,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 19,
+        "genera": 9,
+        "compact": 11,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9690066750898747,
+        "conditional_lower_tail": 0.3007518796992481,
+        "chain_ratios": [
+          0.9696899278838909,
+          0.9683547138496985
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 30678,
+            "changed_trades": 17569
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 30908,
+            "changed_trades": 17695
+          }
+        ],
+        "point_support": {
+          "records": 9130,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1847,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": true,
+          "implicit_presence_allowed": false
+        }
+      },
+      "point_implicit_presence": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 101,
+        "strata": 47,
+        "incidences": 345,
+        "eligible_before_variation": 26,
+        "species": 19,
+        "genera": 9,
+        "compact": 11,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9690066750898747,
+        "conditional_lower_tail": 0.3007518796992481,
+        "chain_ratios": [
+          0.9696899278838909,
+          0.9683547138496985
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 30678,
+            "changed_trades": 17569
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 30908,
+            "changed_trades": 17695
+          }
+        ],
+        "point_support": {
+          "records": 9077,
+          "species_before_cell_gate": 35,
+          "species": 35,
+          "regions": 101,
+          "species_region_incidences": 345,
+          "distinct_species_region_cells": 1846,
+          "after": 2019,
+          "min_cells": 1,
+          "missing_uncertainty_allowed": false,
+          "implicit_presence_allowed": true
+        }
+      }
+    },
+    "shared_species": {
+      "species": 19,
+      "genera": 9,
+      "mapped_ratio": 0.9293035917808672,
+      "point_ratio": 0.9690066750898747
+    },
+    "limits": [
+      "Observed ecoregion incidence is not true absence, spatial effort or connectivity. Mapped and point data may share records. Fixed margins preserve incidence and regional richness; climate and province strata coarse. Curveball chains have no formal mixing guarantee; conditional tail is not independent population p."
+    ]
+  }
+}
