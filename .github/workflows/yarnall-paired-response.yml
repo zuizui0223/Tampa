@@ -1,0 +1,28 @@
+name: Yarnall paired plant fauna responses
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/308_yarnall_paired_response.py','.github/workflows/yarnall-paired-response.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/308_yarnall_paired_response.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: yarnall-paired-response
+          path: yarnall_paired_response/
+          if-no-files-found: warn
