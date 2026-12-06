@@ -1,0 +1,25 @@
+name: Harvey disturbance source audit
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/302_harvey_source_audit.py','.github/workflows/harvey-source-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile analysis/302_harvey_source_audit.py
+      - run: python analysis/302_harvey_source_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: harvey-source-audit
+          path: harvey_source_audit/
+          if-no-files-found: warn
