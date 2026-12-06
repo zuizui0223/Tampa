@@ -1,0 +1,29 @@
+name: Global range spread and reproductive strategies
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/303_global_range_spread_strategies.py','.github/workflows/global-range-spread-strategies.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  range-spread:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 netCDF4==1.7.2 rasterio==1.4.3
+      - run: python -m py_compile analysis/303_global_range_spread_strategies.py
+      - run: python analysis/303_global_range_spread_strategies.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-range-spread-strategies
+          path: global_range_spread/
+          if-no-files-found: warn
