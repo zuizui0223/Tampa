@@ -1,0 +1,29 @@
+name: Global meadow allocation and climate
+on:
+  push:
+    branches: ['analysis/global-meadow-allocation-climate-20261206']
+    paths: ['analysis/116_global_meadow_allocation_climate.py','.github/workflows/global-meadow-allocation-climate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 scipy==1.15.3 netCDF4==1.7.2
+      - run: python -m py_compile analysis/116_global_meadow_allocation_climate.py
+      - run: python analysis/116_global_meadow_allocation_climate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-meadow-allocation-climate
+          path: global_meadow_allocation_climate/
+          if-no-files-found: warn
