@@ -1,0 +1,929 @@
+{
+  "verified_run": {
+    "run_id": 47609537407,
+    "job_id": 145955797760,
+    "source_commit": "78bbf7c28d0418e744b99ffdcf2f7a34ea225d28",
+    "artifact_id": 15969849202,
+    "artifact_digest": "sha256:8249355bbb1714e01f404c768361039943b2fe54215a98b9a8e1983ee8b39263",
+    "verification": "Successful job log parsed; artifact bytes not independently downloaded."
+  },
+  "result": {
+    "source_hashes": {
+      "cover": "5f8df9c35923122cdaf5445bc08be3e1bbd0f3856df7c6dfc843d60f8b13ecaf",
+      "biomass": "753c0c092b1a8d1a6f507dff6d75ccedd3be1c487976f1fce84bec705eed06f4",
+      "infauna": "6938483a8cafe240d16b22b66a266a7ccb735639175a863d0b51dd814f91711d",
+      "nekton": "4c01b74742d2463f4f130ff8d4d533cf1187ae874803e00b622475a5ec76c769",
+      "squidpop": "845d64a3cf143b51f2dd3a8c5d3bda23b424c777bbdc40f9c3eaec17ac3ba318"
+    },
+    "audit": {
+      "biomass_unique": 119,
+      "biomass_exclusions": {
+        "missing_primary_state": 96,
+        "nonstandard_rep": 10,
+        "ambiguous_keys": 0
+      },
+      "infauna_unique": 40,
+      "infauna_exclusions": {
+        "missing_or_noninteger_counts": 136,
+        "missing_subsample_flag": 2,
+        "invalid_or_outside_date_site": 4,
+        "ambiguous_keys": 0
+      },
+      "infauna_area_subsample": {
+        "63.6_N": 38,
+        "63.6_Y": 2
+      },
+      "exact_composite_key_intersection_before_area_filter": 19,
+      "matched_Q_176_6_not_subsampled": 0,
+      "matched_site_dates": 0,
+      "matched_sites": 0,
+      "matched_months": {},
+      "cover_exclusions": {},
+      "fauna_category_count": 59
+    },
+    "paired_panels": {
+      "all": {
+        "pairs": 0,
+        "sites": 0,
+        "tests": {
+          "fauna": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rich": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rare5": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rare10": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          }
+        }
+      },
+      "both_positive_shoot": {
+        "pairs": 0,
+        "sites": 0,
+        "tests": {
+          "fauna": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rich": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rare5": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rare10": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          }
+        }
+      },
+      "nov2017": {
+        "pairs": 0,
+        "sites": 0,
+        "tests": {
+          "fauna": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rich": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rare5": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          },
+          "rare10": {
+            "ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "ag+bg": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            },
+            "shoot+ag": {
+              "pairs": 0,
+              "sites": 0,
+              "status": "insufficient_support"
+            }
+          }
+        }
+      }
+    },
+    "cover_2017_before_after_2018": [
+      {
+        "site": "CCB13",
+        "pre": 100,
+        "post": 94.25,
+        "year_after": 98,
+        "pre_species": [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          94.25,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          98,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.85478,
+        "lon": -97.11633
+      },
+      {
+        "site": "CCB15",
+        "pre": 99.25,
+        "post": 96.25,
+        "year_after": 87.5,
+        "pre_species": [
+          0,
+          99.25,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          96.25,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          87.5,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.86244,
+        "lon": -97.15057
+      },
+      {
+        "site": "CCB16",
+        "pre": 100,
+        "post": 98,
+        "year_after": 93,
+        "pre_species": [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          98,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          93,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.86017,
+        "lon": -97.13828
+      },
+      {
+        "site": "CCB19",
+        "pre": 96.5,
+        "post": 100,
+        "year_after": 82,
+        "pre_species": [
+          0,
+          96.5,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0.75,
+          99.25,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          82,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.86473,
+        "lon": -97.14556
+      },
+      {
+        "site": "CCB23",
+        "pre": 91.25,
+        "post": 37.5,
+        "year_after": 95.75,
+        "pre_species": [
+          0,
+          91.25,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          2.5,
+          35,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          95.75,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.86798,
+        "lon": -97.10908
+      },
+      {
+        "site": "CCB28",
+        "pre": 94.75,
+        "post": 10.25,
+        "year_after": 78,
+        "pre_species": [
+          0,
+          94.75,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          10.25,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          78,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.88573,
+        "lon": -97.12213
+      },
+      {
+        "site": "CCB29",
+        "pre": 20.5,
+        "post": 0,
+        "year_after": 0.5,
+        "pre_species": [
+          0,
+          20.5,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          0.5,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.88918,
+        "lon": -97.13232
+      },
+      {
+        "site": "CCB8",
+        "pre": 67.5,
+        "post": 23.75,
+        "year_after": 75,
+        "pre_species": [
+          0,
+          67.5,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          23.75,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          75,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.85421,
+        "lon": -97.15224
+      },
+      {
+        "site": "NERR17",
+        "pre": 74,
+        "post": 3,
+        "year_after": 45,
+        "pre_species": [
+          0,
+          74,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          45,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.9099,
+        "lon": -97.1046
+      },
+      {
+        "site": "NERR20",
+        "pre": 85.75,
+        "post": 20.75,
+        "year_after": 90.5,
+        "pre_species": [
+          0,
+          85.75,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          12,
+          8.75,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          69.75,
+          19.25,
+          0,
+          0,
+          1.5
+        ],
+        "lat": 27.9129,
+        "lon": -97.0823
+      },
+      {
+        "site": "NERR23",
+        "pre": 95,
+        "post": 64.25,
+        "year_after": 93,
+        "pre_species": [
+          0,
+          32,
+          63,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          44.25,
+          20,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          74.25,
+          18.75,
+          0,
+          0
+        ],
+        "lat": 27.9175,
+        "lon": -97.0923
+      },
+      {
+        "site": "NERR27",
+        "pre": 77.75,
+        "post": 65.25,
+        "year_after": 74.25,
+        "pre_species": [
+          2.5,
+          75.25,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          65.25,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          74.25,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.9302,
+        "lon": -97.1008
+      },
+      {
+        "site": "NERR32",
+        "pre": 77.75,
+        "post": 100,
+        "year_after": 93.75,
+        "pre_species": [
+          0,
+          77.75,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          100,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          93.75,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.9417,
+        "lon": -97.1017
+      },
+      {
+        "site": "NERR33",
+        "pre": 38.75,
+        "post": 0,
+        "year_after": 0,
+        "pre_species": [
+          0,
+          38.75,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.944,
+        "lon": -97.0843
+      },
+      {
+        "site": "NERR4",
+        "pre": 97.5,
+        "post": 76.25,
+        "year_after": 90.5,
+        "pre_species": [
+          0.25,
+          97.25,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          45,
+          31.25,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          0,
+          90.5,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.8852,
+        "lon": -97.0951
+      },
+      {
+        "site": "NERR6",
+        "pre": 97.5,
+        "post": 72.5,
+        "year_after": 98.5,
+        "pre_species": [
+          36.25,
+          61.25,
+          0,
+          0,
+          0
+        ],
+        "post_species": [
+          7.5,
+          65,
+          0,
+          0,
+          0
+        ],
+        "year_after_species": [
+          3.5,
+          95,
+          0,
+          0,
+          0
+        ],
+        "lat": 27.8952,
+        "lon": -97.094
+      }
+    ],
+    "early_post_site_crosswalk": [],
+    "limits": [
+      "Exploratory source-specific analysis after hurricane; original vegetation impact already published. No pre-event animal core record; no inference of animal recovery or causal hurricane impact. Compatible same canonical site/date/Q1 or Q2, 176.6 cm2 infauna core and no subsampling, only unique composite keys, no nearest-time merge. Site name normalization removes leading zero and spaces, and CCBAY prefix only for cover with coordinate check; not definitive physical core barcode linkage because Sample_ID strings differ.",
+      "Biomass in original dry-mass units and shoot counts, no unverified area conversion; compare log1p Q2-Q1 at same site-date. Taxonomic category count not species richness, mixed ranks. Require all counts recorded and sum matches source Total. No missingness imputation. Rarefaction conditions on observed total, subset changes.",
+      "Equal site-weight regression through zero within-site-date contrasts, joint site-level sign flips conditional on exchangeability and independent site blocks (unverified). Not independent dates, no causal plant effects; multiple exploratory outcomes, no familywide claim. Joint ag/bg and shoot/ag separate diagnostics.",
+      "Cover site-year records use month if date missing, no invented day; observed pre/post 2017 and September 2018 not BACI, no historical seasonal control. Early animal link descriptive ledger, requires both Q cores and coordinates <=100 m. Squidpop and nekton downloaded but not fitted; do not interpret PA or gear without source protocol."
+    ]
+  },
+  "cover_summary": {
+    "sites": 16,
+    "means": [
+      82.109375,
+      53.875,
+      74.703125
+    ],
+    "both_positive_pre_post": 14,
+    "cover_decline_10pp": 11,
+    "cover_within_10pp_year_after": 9,
+    "recovered_site_profiles": [
+      {
+        "site": "CCB13",
+        "cover_diff": -2,
+        "species_abs_change": 2,
+        "relative_bc": 0
+      },
+      {
+        "site": "CCB16",
+        "cover_diff": -7,
+        "species_abs_change": 7,
+        "relative_bc": 0
+      },
+      {
+        "site": "CCB23",
+        "cover_diff": 4.5,
+        "species_abs_change": 4.5,
+        "relative_bc": 0
+      },
+      {
+        "site": "CCB8",
+        "cover_diff": 7.5,
+        "species_abs_change": 7.5,
+        "relative_bc": 0
+      },
+      {
+        "site": "NERR20",
+        "cover_diff": 4.75,
+        "species_abs_change": 137.75,
+        "relative_bc": 0.7872928176795579
+      },
+      {
+        "site": "NERR23",
+        "cover_diff": -2,
+        "species_abs_change": 86.5,
+        "relative_bc": 0.4615449915110356
+      },
+      {
+        "site": "NERR27",
+        "cover_diff": -3.5,
+        "species_abs_change": 3.5,
+        "relative_bc": 0.03215434083601287
+      },
+      {
+        "site": "NERR4",
+        "cover_diff": -7,
+        "species_abs_change": 7,
+        "relative_bc": 0.0025641025641025593
+      },
+      {
+        "site": "NERR6",
+        "cover_diff": 1,
+        "species_abs_change": 66.5,
+        "relative_bc": 0.33626187687101394
+      }
+    ]
+  }
+}
