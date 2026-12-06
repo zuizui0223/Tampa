@@ -1,0 +1,1454 @@
+{
+  "verified_run": {
+    "run_id": 47609518392,
+    "job_id": 145955737634,
+    "artifact_id": 15970453296,
+    "artifact_digest": "sha256:ce20564a9952de1b58ea159d00ed3ef4ee338f3bedb60f7ee12c4a36c7f78aba",
+    "source_commit": "7591088d4b93bfd77f4b261ee59d18ce896b3dce",
+    "verification": "successful log parsed; artifact archive bytes not independently retrieved"
+  },
+  "result": {
+    "source_sha256": "84e067f41637bc1031ee64487b5cb634500d6507698f0b11c42d25a6985946a5",
+    "sst_sha256": "5bcb7c974b5e440466d477d209b02fa538a41f173cebe9611ab6e729c130c346",
+    "audit": {
+      "paired_positive": 1916,
+      "exact_duplicate_extra": 5
+    },
+    "header": {
+      "header_line": 410,
+      "header": [
+        "Latitude",
+        "Longitude",
+        "Seagr bioregion",
+        "Habitat",
+        "Genus",
+        "Year obs [a AD]",
+        "Seagr biom above dm [g/m**2]",
+        "Seagr biom below dm [g/m**2]",
+        "Seagr biom tot dm [g/m**2]",
+        "Seagr shoot dens [#/m**2]",
+        "Seagr cov [%]",
+        "Seagr leaf dens [#/m**2]",
+        "Seagr prod above dm [g/m**2/day]",
+        "Seagr prod below dm [g/m**2/day]",
+        "Seagr prod total dm [g/m**2/day]",
+        "Seagr shoot prod dm [g/m**2/day]",
+        "Seagr leaf prod dm [g/m**2/day]",
+        "Reference"
+      ]
+    },
+    "panels": {
+      "100km|duplicates=False|cell=False": {
+        "across_unadjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 339,
+            "source_rows": 1911,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 31,
+              "Zostera": 124,
+              "Halodule": 34,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 12,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 31,
+              "Temperate North Pacific": 24,
+              "Tropical Atlantic": 64,
+              "Tropical Indo Pacific": 126,
+              "Temperate North Atlantic": 68,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 12.137579121832033,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6725456822094341,
+              "multiplicative_ratio": 1.9592185254082228,
+              "conditional_ci_log": [
+                0.5992192048266601,
+                0.734024568295179
+              ]
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.16675768174099823,
+              "multiplicative_ratio": 1.1814679393646272,
+              "conditional_ci_log": [
+                -0.006077903846105336,
+                0.3258835825380859
+              ]
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.026324759892851487,
+              "multiplicative_ratio": 0.9740187160249527,
+              "conditional_ci_log": [
+                -0.20508354955465677,
+                0.16257980593825783
+              ]
+            }
+          },
+          "bootstrap_valid": 999
+        },
+        "across_adjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 339,
+            "source_rows": 1911,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 31,
+              "Zostera": 124,
+              "Halodule": 34,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 12,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 31,
+              "Temperate North Pacific": 24,
+              "Tropical Atlantic": 64,
+              "Tropical Indo Pacific": 126,
+              "Temperate North Atlantic": 68,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 12.137579121832033,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6459552572891246,
+              "multiplicative_ratio": 1.9078086071738776,
+              "conditional_ci_log": [
+                0.5744195473718163,
+                0.7123552610487045
+              ]
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.018581622904249223,
+              "multiplicative_ratio": 0.9815899510992893,
+              "conditional_ci_log": [
+                -0.22340361934797942,
+                0.18387458655842184
+              ]
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.05696984390785993,
+              "multiplicative_ratio": 0.9446225550618206,
+              "conditional_ci_log": [
+                -0.20454908546432576,
+                0.1017950812116597
+              ]
+            }
+          },
+          "bootstrap_valid": 999
+        },
+        "within_reference_genus": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 26,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 21,
+              "Ruppia": 3,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Atlantic": 3,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.450011651273964,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.5540718775716048,
+              "multiplicative_ratio": 1.740325000308881,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.024382159403987747,
+              "multiplicative_ratio": 0.9759126842750845,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 0.30601771244436077,
+              "multiplicative_ratio": 1.3580063599469618,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_same_support": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 26,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 21,
+              "Ruppia": 3,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Atlantic": 3,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.450011651273964,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.8942419799859986,
+              "multiplicative_ratio": 2.445481362887941,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -1.240954628698692,
+              "multiplicative_ratio": 0.28910809527793535,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 1.2615369567248915,
+              "multiplicative_ratio": 3.5308440737012807,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "held_reference": {
+          "refs": 138,
+          "scored_locations": 338,
+          "excluded_unseen_genus_locations": 1,
+          "mse_base": 0.9312318605481043,
+          "mse_climate": 0.9630296587407866,
+          "skill_pct": -3.414595176540332,
+          "references_improved": 62
+        },
+        "within_leave_genus": {
+          "Halophila": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 24,
+              "source_rows": 54,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 21,
+                "Ruppia": 3
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21,
+                "Tropical Atlantic": 3
+              },
+              "median_ocean_match_km": 10.450011651273964,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5532322532070176,
+                "multiplicative_ratio": 1.7388643943023234,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.046823996589652445,
+                "multiplicative_ratio": 1.0479375522645877,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.26072819786793416,
+                "multiplicative_ratio": 1.2978748523361663,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Ruppia": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 23,
+              "source_rows": 32,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 21,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 10.449453321116726,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5381820848175739,
+                "multiplicative_ratio": 1.7128901410825998,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.012386965434158459,
+                "multiplicative_ratio": 1.0124640016435031,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.22581546513917342,
+                "multiplicative_ratio": 1.2533443582100245,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Zostera": {
+            "status": "STOP_small_n",
+            "support": {
+              "locations": 5,
+              "source_rows": 38,
+              "refs": 2,
+              "genera": 2,
+              "genus_counts": {
+                "Ruppia": 3,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Tropical Atlantic": 3,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 20.574149523433753
+            }
+          }
+        }
+      },
+      "50km|duplicates=False|cell=False": {
+        "across_unadjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 338,
+            "source_rows": 1910,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 31,
+              "Zostera": 123,
+              "Halodule": 34,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 12,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 31,
+              "Temperate North Pacific": 24,
+              "Tropical Atlantic": 64,
+              "Tropical Indo Pacific": 126,
+              "Temperate North Atlantic": 67,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 12.137579121832033,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6726209563915652,
+              "multiplicative_ratio": 1.9593660095311427,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.1635320610637051,
+              "multiplicative_ratio": 1.1776631117142096,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.02944670270527533,
+              "multiplicative_ratio": 0.9709826270093755,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_adjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 338,
+            "source_rows": 1910,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 31,
+              "Zostera": 123,
+              "Halodule": 34,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 12,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 31,
+              "Temperate North Pacific": 24,
+              "Tropical Atlantic": 64,
+              "Tropical Indo Pacific": 126,
+              "Temperate North Atlantic": 67,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 12.137579121832033,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.646093406818991,
+              "multiplicative_ratio": 1.9080721882424148,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.02433222681847194,
+              "multiplicative_ratio": 0.9759614153352718,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.06097287088030781,
+              "multiplicative_ratio": 0.9408487638285118,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "within_reference_genus": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 26,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 21,
+              "Ruppia": 3,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Atlantic": 3,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.450011651273964,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.5540718775716048,
+              "multiplicative_ratio": 1.740325000308881,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.024382159403987747,
+              "multiplicative_ratio": 0.9759126842750845,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 0.30601771244436077,
+              "multiplicative_ratio": 1.3580063599469618,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_same_support": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 26,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 21,
+              "Ruppia": 3,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Atlantic": 3,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.450011651273964,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.8942419799859986,
+              "multiplicative_ratio": 2.445481362887941,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -1.240954628698692,
+              "multiplicative_ratio": 0.28910809527793535,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 1.2615369567248915,
+              "multiplicative_ratio": 3.5308440737012807,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "held_reference": {
+          "refs": 138,
+          "scored_locations": 337,
+          "excluded_unseen_genus_locations": 1,
+          "mse_base": 0.9307949225794817,
+          "mse_climate": 0.9625488704736666,
+          "skill_pct": -3.411487012218133,
+          "references_improved": 61
+        },
+        "within_leave_genus": {
+          "Halophila": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 24,
+              "source_rows": 54,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 21,
+                "Ruppia": 3
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21,
+                "Tropical Atlantic": 3
+              },
+              "median_ocean_match_km": 10.450011651273964,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5532322532070176,
+                "multiplicative_ratio": 1.7388643943023234,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.046823996589652445,
+                "multiplicative_ratio": 1.0479375522645877,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.26072819786793416,
+                "multiplicative_ratio": 1.2978748523361663,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Ruppia": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 23,
+              "source_rows": 32,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 21,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 10.449453321116726,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5381820848175739,
+                "multiplicative_ratio": 1.7128901410825998,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.012386965434158459,
+                "multiplicative_ratio": 1.0124640016435031,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.22581546513917342,
+                "multiplicative_ratio": 1.2533443582100245,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Zostera": {
+            "status": "STOP_small_n",
+            "support": {
+              "locations": 5,
+              "source_rows": 38,
+              "refs": 2,
+              "genera": 2,
+              "genus_counts": {
+                "Ruppia": 3,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Tropical Atlantic": 3,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 20.574149523433753
+            }
+          }
+        }
+      },
+      "25km|duplicates=False|cell=False": {
+        "across_unadjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 325,
+            "source_rows": 1803,
+            "refs": 137,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 30,
+              "Zostera": 114,
+              "Halodule": 33,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 10,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 30,
+              "Temperate North Pacific": 22,
+              "Tropical Atlantic": 61,
+              "Tropical Indo Pacific": 125,
+              "Temperate North Atlantic": 61,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 11.930260323698176,
+            "references_with_within_genus_amp_range_ge_1C": 5
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6897026388846745,
+              "multiplicative_ratio": 1.9931227679055243,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.18445557575495453,
+              "multiplicative_ratio": 1.202563557120073,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 0.0034751896679139213,
+              "multiplicative_ratio": 1.003481235140554,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_adjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 325,
+            "source_rows": 1803,
+            "refs": 137,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 30,
+              "Zostera": 114,
+              "Halodule": 33,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 10,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 30,
+              "Temperate North Pacific": 22,
+              "Tropical Atlantic": 61,
+              "Tropical Indo Pacific": 125,
+              "Temperate North Atlantic": 61,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 11.930260323698176,
+            "references_with_within_genus_amp_range_ge_1C": 5
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6666584102171015,
+              "multiplicative_ratio": 1.9477179597531868,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.009598422050885375,
+              "multiplicative_ratio": 1.0096446346414607,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.04719305576423907,
+              "multiplicative_ratio": 0.9539032232972049,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "within_reference_genus": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 23,
+            "source_rows": 32,
+            "refs": 5,
+            "genera": 2,
+            "genus_counts": {
+              "Zostera": 21,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.449453321116726,
+            "references_with_within_genus_amp_range_ge_1C": 5
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.5381820848175739,
+              "multiplicative_ratio": 1.7128901410825998,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.012386965434158459,
+              "multiplicative_ratio": 1.0124640016435031,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 0.22581546513917342,
+              "multiplicative_ratio": 1.2533443582100245,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_same_support": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 23,
+            "source_rows": 32,
+            "refs": 5,
+            "genera": 2,
+            "genus_counts": {
+              "Zostera": 21,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.449453321116726,
+            "references_with_within_genus_amp_range_ge_1C": 5
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 1.075753654602398,
+              "multiplicative_ratio": 2.9322019354883024,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -1.608684411991219,
+              "multiplicative_ratio": 0.20015075687913103,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 1.0850066825286333,
+              "multiplicative_ratio": 2.9594595953468974,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "held_reference": {
+          "refs": 136,
+          "scored_locations": 324,
+          "excluded_unseen_genus_locations": 1,
+          "mse_base": 0.9019367948073517,
+          "mse_climate": 0.9082946189193469,
+          "skill_pct": -0.7049079435054262,
+          "references_improved": 61
+        },
+        "within_leave_genus": {
+          "Halophila": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 21,
+              "source_rows": 24,
+              "refs": 4,
+              "genera": 1,
+              "genus_counts": {
+                "Zostera": 21
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21
+              },
+              "median_ocean_match_km": 10.449453321116726,
+              "references_with_within_genus_amp_range_ge_1C": 4
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5566154305078163,
+                "multiplicative_ratio": 1.7447572435063858,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.15406347294061018,
+                "multiplicative_ratio": 1.1665649297350555,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.10805475480685735,
+                "multiplicative_ratio": 1.1141087465256336,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Zostera": {
+            "status": "STOP_small_n",
+            "support": {
+              "locations": 2,
+              "source_rows": 8,
+              "refs": 1,
+              "genera": 1,
+              "genus_counts": {
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 14.89123392163388
+            }
+          }
+        }
+      },
+      "100km|duplicates=True|cell=False": {
+        "across_unadjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 339,
+            "source_rows": 1916,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 31,
+              "Zostera": 124,
+              "Halodule": 34,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 12,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 31,
+              "Temperate North Pacific": 24,
+              "Tropical Atlantic": 64,
+              "Tropical Indo Pacific": 126,
+              "Temperate North Atlantic": 68,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 12.137579121832033,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6725815815849376,
+              "multiplicative_ratio": 1.9592888613922612,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.16650537494021952,
+              "multiplicative_ratio": 1.1811698845708305,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.026654276796133237,
+              "multiplicative_ratio": 0.9736978132682548,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_adjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 339,
+            "source_rows": 1916,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 31,
+              "Zostera": 124,
+              "Halodule": 34,
+              "Enhalus": 22,
+              "Halophila": 36,
+              "Thalassia": 56,
+              "Thalassodendron": 10,
+              "Ruppia": 12,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 31,
+              "Temperate North Pacific": 24,
+              "Tropical Atlantic": 64,
+              "Tropical Indo Pacific": 126,
+              "Temperate North Atlantic": 68,
+              "Temperate Southern": 26
+            },
+            "median_ocean_match_km": 12.137579121832033,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6460413565381455,
+              "multiplicative_ratio": 1.9079728751338034,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.018971626428091193,
+              "multiplicative_ratio": 0.9812072022009537,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.05743018631071512,
+              "multiplicative_ratio": 0.9441878053195802,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "within_reference_genus": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 26,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 21,
+              "Ruppia": 3,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Atlantic": 3,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.450011651273964,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.5540718775716048,
+              "multiplicative_ratio": 1.740325000308881,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.024382159403987747,
+              "multiplicative_ratio": 0.9759126842750845,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 0.30601771244436077,
+              "multiplicative_ratio": 1.3580063599469618,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_same_support": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 26,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 21,
+              "Ruppia": 3,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 21,
+              "Tropical Atlantic": 3,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.450011651273964,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.8942419799859986,
+              "multiplicative_ratio": 2.445481362887941,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -1.240954628698692,
+              "multiplicative_ratio": 0.28910809527793535,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 1.2615369567248915,
+              "multiplicative_ratio": 3.5308440737012807,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "held_reference": {
+          "refs": 138,
+          "scored_locations": 338,
+          "excluded_unseen_genus_locations": 1,
+          "mse_base": 0.9312244044485275,
+          "mse_climate": 0.9628132874789432,
+          "skill_pct": -3.392188056875799,
+          "references_improved": 62
+        },
+        "within_leave_genus": {
+          "Halophila": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 24,
+              "source_rows": 54,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 21,
+                "Ruppia": 3
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21,
+                "Tropical Atlantic": 3
+              },
+              "median_ocean_match_km": 10.450011651273964,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5532322532070176,
+                "multiplicative_ratio": 1.7388643943023234,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.046823996589652445,
+                "multiplicative_ratio": 1.0479375522645877,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.26072819786793416,
+                "multiplicative_ratio": 1.2978748523361663,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Ruppia": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 23,
+              "source_rows": 32,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 21,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 21,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 10.449453321116726,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5381820848175739,
+                "multiplicative_ratio": 1.7128901410825998,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.012386965434158459,
+                "multiplicative_ratio": 1.0124640016435031,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.22581546513917342,
+                "multiplicative_ratio": 1.2533443582100245,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Zostera": {
+            "status": "STOP_small_n",
+            "support": {
+              "locations": 5,
+              "source_rows": 38,
+              "refs": 2,
+              "genera": 2,
+              "genus_counts": {
+                "Ruppia": 3,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Tropical Atlantic": 3,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 20.574149523433753
+            }
+          }
+        }
+      },
+      "100km|duplicates=False|cell=True": {
+        "across_unadjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 235,
+            "source_rows": 1911,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 24,
+              "Zostera": 84,
+              "Halodule": 24,
+              "Enhalus": 12,
+              "Halophila": 24,
+              "Thalassia": 36,
+              "Thalassodendron": 8,
+              "Ruppia": 9,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 26,
+              "Temperate North Pacific": 21,
+              "Tropical Atlantic": 46,
+              "Tropical Indo Pacific": 82,
+              "Temperate North Atlantic": 40,
+              "Temperate Southern": 20
+            },
+            "median_ocean_match_km": 12.310040268963132,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.6737232491738101,
+              "multiplicative_ratio": 1.961526995341947,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.18291051294744765,
+              "multiplicative_ratio": 1.2007069555466663,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.014270205445882232,
+              "multiplicative_ratio": 0.9858311313309644,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_adjusted": {
+          "status": "estimated",
+          "support": {
+            "locations": 235,
+            "source_rows": 1911,
+            "refs": 139,
+            "genera": 11,
+            "genus_counts": {
+              "Cymodocea": 24,
+              "Zostera": 84,
+              "Halodule": 24,
+              "Enhalus": 12,
+              "Halophila": 24,
+              "Thalassia": 36,
+              "Thalassodendron": 8,
+              "Ruppia": 9,
+              "Posidonia": 4,
+              "Syringodium": 9,
+              "Phyllospadix": 1
+            },
+            "region_counts": {
+              "Mediterranean": 26,
+              "Temperate North Pacific": 21,
+              "Tropical Atlantic": 46,
+              "Tropical Indo Pacific": 82,
+              "Temperate North Atlantic": 40,
+              "Temperate Southern": 20
+            },
+            "median_ocean_match_km": 12.310040268963132,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.649360471305523,
+              "multiplicative_ratio": 1.9143161773299855,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -0.00818664725637877,
+              "multiplicative_ratio": 0.9918467720806473,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": -0.04687613489522169,
+              "multiplicative_ratio": 0.9542055830452171,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "within_reference_genus": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 23,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 19,
+              "Ruppia": 2,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 19,
+              "Tropical Atlantic": 2,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.449453321116726,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.36054132557040847,
+              "multiplicative_ratio": 1.434105522467836,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": 0.41841523471268877,
+              "multiplicative_ratio": 1.5195515139562488,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 0.20384227835837387,
+              "multiplicative_ratio": 1.2261047549502901,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "across_same_support": {
+          "status": "descriptive_below_gate",
+          "support": {
+            "locations": 23,
+            "source_rows": 62,
+            "refs": 6,
+            "genera": 3,
+            "genus_counts": {
+              "Zostera": 19,
+              "Ruppia": 2,
+              "Halophila": 2
+            },
+            "region_counts": {
+              "Temperate North Atlantic": 19,
+              "Tropical Atlantic": 2,
+              "Tropical Indo Pacific": 1,
+              "Mediterranean": 1
+            },
+            "median_ocean_match_km": 10.449453321116726,
+            "references_with_within_genus_amp_range_ge_1C": 6
+          },
+          "coefficients": {
+            "agb_double": {
+              "log_beta": 0.7732676416738642,
+              "multiplicative_ratio": 2.166835139003729,
+              "conditional_ci_log": null
+            },
+            "mean_sst_5C": {
+              "log_beta": -1.0107228241246795,
+              "multiplicative_ratio": 0.3639558084311058,
+              "conditional_ci_log": null
+            },
+            "seasonal_amplitude_5C": {
+              "log_beta": 1.3605811760695712,
+              "multiplicative_ratio": 3.898458334232212,
+              "conditional_ci_log": null
+            }
+          },
+          "bootstrap_valid": 0
+        },
+        "held_reference": {
+          "refs": 138,
+          "scored_locations": 234,
+          "excluded_unseen_genus_locations": 1,
+          "mse_base": 0.903751782113762,
+          "mse_climate": 0.9374609062816955,
+          "skill_pct": -3.7299095653335455,
+          "references_improved": 56
+        },
+        "within_leave_genus": {
+          "Halophila": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 21,
+              "source_rows": 54,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 19,
+                "Ruppia": 2
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 19,
+                "Tropical Atlantic": 2
+              },
+              "median_ocean_match_km": 10.449453321116726,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.36236682852548385,
+                "multiplicative_ratio": 1.4367258773420883,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": 0.345456388761904,
+                "multiplicative_ratio": 1.4126344830734765,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.2515981592288338,
+                "multiplicative_ratio": 1.2860791344043203,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Ruppia": {
+            "status": "descriptive_below_gate",
+            "support": {
+              "locations": 21,
+              "source_rows": 32,
+              "refs": 5,
+              "genera": 2,
+              "genus_counts": {
+                "Zostera": 19,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Temperate North Atlantic": 19,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 10.449453321116726,
+              "references_with_within_genus_amp_range_ge_1C": 5
+            },
+            "coefficients": {
+              "agb_double": {
+                "log_beta": 0.5713915280831912,
+                "multiplicative_ratio": 1.77072935748107,
+                "conditional_ci_log": null
+              },
+              "mean_sst_5C": {
+                "log_beta": -0.07053706641769086,
+                "multiplicative_ratio": 0.9318931969431382,
+                "conditional_ci_log": null
+              },
+              "seasonal_amplitude_5C": {
+                "log_beta": 0.23822926958842297,
+                "multiplicative_ratio": 1.2690001026064868,
+                "conditional_ci_log": null
+              }
+            },
+            "bootstrap_valid": 0
+          },
+          "Zostera": {
+            "status": "STOP_small_n",
+            "support": {
+              "locations": 4,
+              "source_rows": 38,
+              "refs": 2,
+              "genera": 2,
+              "genus_counts": {
+                "Ruppia": 2,
+                "Halophila": 2
+              },
+              "region_counts": {
+                "Tropical Atlantic": 2,
+                "Tropical Indo Pacific": 1,
+                "Mediterranean": 1
+              },
+              "median_ocean_match_km": 15.096092749124821
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Positive AGB and BGB paired rows, location medians, genus not species; mixed habitat label where source records differ. Reference strings not verified papers. Cross-sectional climatology proxy not disturbance exposure or actual resilience. No causal inference.",
+      "Within model uses only reference-genus groups spanning >=1 C seasonal amplitude, so restricted support differs from global pooled analysis. Conditional reference bootstrap, not independent sites. Duplicate/cell/distance sensitivities are not new independent evidence."
+    ]
+  }
+}
