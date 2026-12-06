@@ -18,7 +18,7 @@ def fetch(url,cap=8_000_000):
     with U.urlopen(U.Request(url,headers={'User-Agent':UA,'Accept-Encoding':'identity'}),timeout=22) as f:
         b=f.read(cap+1)
         if len(b)>cap:raise ValueError('size cap')
-        return b,f.geturl(),str(f.headers.get('Content-Type',''))
+        return b,f.geturl().split('?')[0],str(f.headers.get('Content-Type',''))
 def parse(b):
     txt=b.decode('utf-8-sig')
     if txt.lstrip().startswith(('<','{','[')):raise ValueError('not CSV')
@@ -60,6 +60,7 @@ def ismiss(x):return x is None or str(x).strip().lower() in ('','na','nan','nd',
 def audit(a,h):
     out={};fields=[]
     for k in h:
+        if k in ('Weighed_By','Processed_By','Notes','QC'):continue
         v=[str(r[k]).strip() for r in a if not ismiss(r[k])]
         norm=re.sub(r'[^a-z0-9]','',k.lower())
         c=C.Counter(v)
@@ -68,7 +69,7 @@ def audit(a,h):
         if len(c)<=45:stats['levels']=dict(c)
         out[k]=stats
         if re.search('site|station|bay|location|date|year|month|day|rep|core|sample|lat|lon|treatment|habitat|impact',norm):fields.append(k)
-    return {'header':h,'fields':out,'candidate_key_fields':fields,'first_row':{k:a[0][k] for k in h}}
+    return {'header':h,'fields':out,'candidate_key_fields':fields,'first_row':{k:a[0][k] for k in h if k not in ('Weighed_By','Processed_By','Notes','QC')}}
 def main():
     out={}
     for k,s in SPEC.items():
