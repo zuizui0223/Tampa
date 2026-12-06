@@ -1,0 +1,1016 @@
+{
+  "verified_run": {
+    "run_id": 47609740518,
+    "job_id": 145956439625,
+    "artifact_id": 15970882469,
+    "artifact_digest": "sha256:263e46c452e4da1317b4f003a7c4c203aee69474ec7e97e9e0db23a653d23469",
+    "source_commit": "b54c2dbf6b16333d65bca8031f5f7e5008279400",
+    "verification": "successful job log parsed; archive bytes not independently retrieved"
+  },
+  "result": {
+    "source_sha256": "84e067f41637bc1031ee64487b5cb634500d6507698f0b11c42d25a6985946a5",
+    "audit": {
+      "raw_rows": 6658,
+      "paired_stock": 1916,
+      "paired_production": 86,
+      "four_positive_same_row": 59
+    },
+    "header": {
+      "header_line": 410,
+      "header": [
+        "Latitude",
+        "Longitude",
+        "Seagr bioregion",
+        "Habitat",
+        "Genus",
+        "Year obs [a AD]",
+        "Seagr biom above dm [g/m**2]",
+        "Seagr biom below dm [g/m**2]",
+        "Seagr biom tot dm [g/m**2]",
+        "Seagr shoot dens [#/m**2]",
+        "Seagr cov [%]",
+        "Seagr leaf dens [#/m**2]",
+        "Seagr prod above dm [g/m**2/day]",
+        "Seagr prod below dm [g/m**2/day]",
+        "Seagr prod total dm [g/m**2/day]",
+        "Seagr shoot prod dm [g/m**2/day]",
+        "Seagr leaf prod dm [g/m**2/day]",
+        "Reference"
+      ]
+    },
+    "panels": {
+      "False": {
+        "global": {
+          "locations": 6,
+          "source_rows": 59,
+          "references": 6,
+          "genera": 5,
+          "genus_counts": {
+            "Halophila": 2,
+            "Thalassia": 1,
+            "Cymodocea": 1,
+            "Zostera": 1,
+            "Phyllospadix": 1
+          },
+          "reference_equal_means": {
+            "d": 1.0324653184585584,
+            "stock_bg": 0.6237004368342804,
+            "production_bg": 0.39797518557865175,
+            "ag_bp": 3.1943248072321198,
+            "bg_bp": 4.240680481231897
+          },
+          "reference_equal_medians": {
+            "d": 0.862960120499861,
+            "stock_bg": 0.6108952897196306,
+            "production_bg": 0.3916348124138022,
+            "ag_bp": 3.581432312805421,
+            "bg_bp": 3.7145358499785894
+          },
+          "relative_apparent_stock_flux_ratio": 2.807979873156474,
+          "positive_references": 5,
+          "leave_one_ref_range_d": [
+            0.6880219850171265,
+            1.3068263015425607
+          ],
+          "status": "descriptive_below_gate"
+        },
+        "genus": {
+          "Cymodocea": {
+            "locations": 1,
+            "source_rows": 4,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Cymodocea": 1
+            },
+            "reference_equal_means": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "reference_equal_medians": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "relative_apparent_stock_flux_ratio": 6.735933668045679,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Halophila": {
+            "locations": 2,
+            "source_rows": 14,
+            "references": 2,
+            "genera": 1,
+            "genus_counts": {
+              "Halophila": 2
+            },
+            "reference_equal_means": {
+              "d": 0.7128056835113217,
+              "stock_bg": 0.676548668078683,
+              "production_bg": 0.5340930153246195,
+              "ag_bp": 2.030297957872747,
+              "bg_bp": 2.814525781790768
+            },
+            "reference_equal_medians": {
+              "d": 0.7128056835113217,
+              "stock_bg": 0.676548668078683,
+              "production_bg": 0.5340930153246195,
+              "ag_bp": 2.030297957872747,
+              "bg_bp": 2.814525781790768
+            },
+            "relative_apparent_stock_flux_ratio": 2.0397060075228466,
+            "positive_references": 2,
+            "leave_one_ref_range_d": [
+              0.14607285153621619,
+              1.279538515486427
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Phyllospadix": {
+            "locations": 1,
+            "source_rows": 12,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": -0.33933959696145366,
+              "stock_bg": 0.38395832434135324,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.6771637351955615,
+              "bg_bp": 3.3031276924000403
+            },
+            "reference_equal_medians": {
+              "d": -0.33933959696145366,
+              "stock_bg": 0.38395832434135324,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.6771637351955615,
+              "bg_bp": 3.3031276924000403
+            },
+            "relative_apparent_stock_flux_ratio": 0.7122405332936514,
+            "positive_references": 0,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Thalassia": {
+            "locations": 1,
+            "source_rows": 18,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Thalassia": 1
+            },
+            "reference_equal_means": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "reference_equal_medians": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "relative_apparent_stock_flux_ratio": 15.716042181321336,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Zostera": {
+            "locations": 1,
+            "source_rows": 11,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Zostera": 1
+            },
+            "reference_equal_means": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "relative_apparent_stock_flux_ratio": 1.5626478552527527,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          }
+        },
+        "region": {
+          "Mediterranean": {
+            "locations": 1,
+            "source_rows": 4,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Cymodocea": 1
+            },
+            "reference_equal_means": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "reference_equal_medians": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "relative_apparent_stock_flux_ratio": 6.735933668045679,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Temperate North Atlantic": {
+            "locations": 1,
+            "source_rows": 11,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Zostera": 1
+            },
+            "reference_equal_means": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "relative_apparent_stock_flux_ratio": 1.5626478552527527,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Temperate North Pacific": {
+            "locations": 2,
+            "source_rows": 25,
+            "references": 2,
+            "genera": 2,
+            "genus_counts": {
+              "Halophila": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": -0.09663337271261868,
+              "stock_bg": 0.47194802568909905,
+              "production_bg": 0.49652380800259155,
+              "ag_bp": 2.800811382792337,
+              "bg_bp": 2.7582519275693835
+            },
+            "reference_equal_medians": {
+              "d": -0.09663337271261868,
+              "stock_bg": 0.47194802568909905,
+              "production_bg": 0.49652380800259155,
+              "ag_bp": 2.800811382792337,
+              "bg_bp": 2.7582519275693835
+            },
+            "relative_apparent_stock_flux_ratio": 0.9078888019322306,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [
+              -0.33933959696145366,
+              0.1460728515362163
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Temperate Southern": {
+            "locations": 1,
+            "source_rows": 1,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Halophila": 1
+            },
+            "reference_equal_means": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.7931596091205212,
+              "production_bg": 0.5161290322580645,
+              "ag_bp": 2.136136885356381,
+              "bg_bp": 3.4156754008428085
+            },
+            "reference_equal_medians": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.7931596091205212,
+              "production_bg": 0.5161290322580645,
+              "ag_bp": 2.136136885356381,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 3.594980314960629,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Tropical Atlantic": {
+            "locations": 1,
+            "source_rows": 18,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Thalassia": 1
+            },
+            "reference_equal_means": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "reference_equal_medians": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "relative_apparent_stock_flux_ratio": 15.716042181321336,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          }
+        },
+        "leave_genus_out": {
+          "Cymodocea": {
+            "locations": 5,
+            "source_rows": 55,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Thalassia": 1,
+              "Zostera": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 0.8574670962480404,
+              "stock_bg": 0.6160699537206533,
+              "production_bg": 0.43317823265495486,
+              "ag_bp": 3.1140197582765903,
+              "bg_bp": 3.95040284976945
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.5599377270368449,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 2.3571826092705552,
+            "positive_references": 4,
+            "leave_one_ref_range_d": [
+              0.3831633738936211,
+              1.1566687695504139
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Halophila": {
+            "locations": 4,
+            "source_rows": 45,
+            "references": 4,
+            "genera": 4,
+            "genus_counts": {
+              "Thalassia": 1,
+              "Cymodocea": 1,
+              "Zostera": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 1.1922951359321767,
+              "stock_bg": 0.5972763212120792,
+              "production_bg": 0.3299162707056679,
+              "ag_bp": 3.7763382319118066,
+              "bg_bp": 4.953757830952462
+            },
+            "reference_equal_medians": {
+              "d": 1.1769190775122214,
+              "stock_bg": 0.5605450512978747,
+              "production_bg": 0.3283572575057634,
+              "ag_bp": 3.6365068936026645,
+              "bg_bp": 4.852732468829252
+            },
+            "relative_apparent_stock_flux_ratio": 3.2946341697963515,
+            "positive_references": 3,
+            "leave_one_ref_range_d": [
+              0.6714995193543297,
+              1.7028400468967202
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Phyllospadix": {
+            "locations": 5,
+            "source_rows": 47,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Thalassia": 1,
+              "Cymodocea": 1,
+              "Zostera": 1
+            },
+            "reference_equal_means": {
+              "d": 1.3068263015425607,
+              "stock_bg": 0.6716488593328659,
+              "production_bg": 0.3893720991715804,
+              "ag_bp": 3.0977570216394312,
+              "bg_bp": 4.428191038998269
+            },
+            "reference_equal_medians": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "relative_apparent_stock_flux_ratio": 3.6944300796482032,
+            "positive_references": 5,
+            "leave_one_ref_range_d": [
+              0.9448623805117715,
+              1.597014664044147
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Thalassia": {
+            "locations": 5,
+            "source_rows": 41,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Cymodocea": 1,
+              "Zostera": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 0.6880219850171265,
+              "stock_bg": 0.5716291526188937,
+              "production_bg": 0.41468312113479594,
+              "ag_bp": 2.9801248553103794,
+              "bg_bp": 3.7275288387280154
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.5599377270368449,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 1.9897758317255758,
+            "positive_references": 4,
+            "leave_one_ref_range_d": [
+              0.3831633738936212,
+              0.9448623805117715
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Zostera": {
+            "locations": 5,
+            "source_rows": 48,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Thalassia": 1,
+              "Cymodocea": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 1.149682037047611,
+              "stock_bg": 0.6565930741624699,
+              "production_bg": 0.409114421251663,
+              "ag_bp": 3.1197868539583284,
+              "bg_bp": 4.2861373176554025
+            },
+            "reference_equal_medians": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 3.1571888809784143,
+            "positive_references": 4,
+            "leave_one_ref_range_d": [
+              0.7484320498930845,
+              1.5219374455498773
+            ],
+            "status": "descriptive_below_gate"
+          }
+        }
+      },
+      "True": {
+        "global": {
+          "locations": 6,
+          "source_rows": 59,
+          "references": 6,
+          "genera": 5,
+          "genus_counts": {
+            "Halophila": 2,
+            "Thalassia": 1,
+            "Cymodocea": 1,
+            "Zostera": 1,
+            "Phyllospadix": 1
+          },
+          "reference_equal_means": {
+            "d": 1.0324653184585584,
+            "stock_bg": 0.6237004368342804,
+            "production_bg": 0.39797518557865175,
+            "ag_bp": 3.1943248072321198,
+            "bg_bp": 4.240680481231897
+          },
+          "reference_equal_medians": {
+            "d": 0.862960120499861,
+            "stock_bg": 0.6108952897196306,
+            "production_bg": 0.3916348124138022,
+            "ag_bp": 3.581432312805421,
+            "bg_bp": 3.7145358499785894
+          },
+          "relative_apparent_stock_flux_ratio": 2.807979873156474,
+          "positive_references": 5,
+          "leave_one_ref_range_d": [
+            0.6880219850171265,
+            1.3068263015425607
+          ],
+          "status": "descriptive_below_gate"
+        },
+        "genus": {
+          "Cymodocea": {
+            "locations": 1,
+            "source_rows": 4,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Cymodocea": 1
+            },
+            "reference_equal_means": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "reference_equal_medians": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "relative_apparent_stock_flux_ratio": 6.735933668045679,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Halophila": {
+            "locations": 2,
+            "source_rows": 14,
+            "references": 2,
+            "genera": 1,
+            "genus_counts": {
+              "Halophila": 2
+            },
+            "reference_equal_means": {
+              "d": 0.7128056835113217,
+              "stock_bg": 0.676548668078683,
+              "production_bg": 0.5340930153246195,
+              "ag_bp": 2.030297957872747,
+              "bg_bp": 2.814525781790768
+            },
+            "reference_equal_medians": {
+              "d": 0.7128056835113217,
+              "stock_bg": 0.676548668078683,
+              "production_bg": 0.5340930153246195,
+              "ag_bp": 2.030297957872747,
+              "bg_bp": 2.814525781790768
+            },
+            "relative_apparent_stock_flux_ratio": 2.0397060075228466,
+            "positive_references": 2,
+            "leave_one_ref_range_d": [
+              0.14607285153621619,
+              1.279538515486427
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Phyllospadix": {
+            "locations": 1,
+            "source_rows": 12,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": -0.33933959696145366,
+              "stock_bg": 0.38395832434135324,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.6771637351955615,
+              "bg_bp": 3.3031276924000403
+            },
+            "reference_equal_medians": {
+              "d": -0.33933959696145366,
+              "stock_bg": 0.38395832434135324,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.6771637351955615,
+              "bg_bp": 3.3031276924000403
+            },
+            "relative_apparent_stock_flux_ratio": 0.7122405332936514,
+            "positive_references": 0,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Thalassia": {
+            "locations": 1,
+            "source_rows": 18,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Thalassia": 1
+            },
+            "reference_equal_means": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "reference_equal_medians": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "relative_apparent_stock_flux_ratio": 15.716042181321336,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Zostera": {
+            "locations": 1,
+            "source_rows": 11,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Zostera": 1
+            },
+            "reference_equal_means": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "relative_apparent_stock_flux_ratio": 1.5626478552527527,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          }
+        },
+        "region": {
+          "Mediterranean": {
+            "locations": 1,
+            "source_rows": 4,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Cymodocea": 1
+            },
+            "reference_equal_means": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "reference_equal_medians": {
+              "d": 1.9074564295111478,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.22195995019713632,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 5.692068638544134
+            },
+            "relative_apparent_stock_flux_ratio": 6.735933668045679,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Temperate North Atlantic": {
+            "locations": 1,
+            "source_rows": 11,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Zostera": 1
+            },
+            "reference_equal_means": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.45923725019333306,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "relative_apparent_stock_flux_ratio": 1.5626478552527527,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Temperate North Pacific": {
+            "locations": 2,
+            "source_rows": 25,
+            "references": 2,
+            "genera": 2,
+            "genus_counts": {
+              "Halophila": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": -0.09663337271261868,
+              "stock_bg": 0.47194802568909905,
+              "production_bg": 0.49652380800259155,
+              "ag_bp": 2.800811382792337,
+              "bg_bp": 2.7582519275693835
+            },
+            "reference_equal_medians": {
+              "d": -0.09663337271261868,
+              "stock_bg": 0.47194802568909905,
+              "production_bg": 0.49652380800259155,
+              "ag_bp": 2.800811382792337,
+              "bg_bp": 2.7582519275693835
+            },
+            "relative_apparent_stock_flux_ratio": 0.9078888019322306,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [
+              -0.33933959696145366,
+              0.1460728515362163
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Temperate Southern": {
+            "locations": 1,
+            "source_rows": 1,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Halophila": 1
+            },
+            "reference_equal_means": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.7931596091205212,
+              "production_bg": 0.5161290322580645,
+              "ag_bp": 2.136136885356381,
+              "bg_bp": 3.4156754008428085
+            },
+            "reference_equal_medians": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.7931596091205212,
+              "production_bg": 0.5161290322580645,
+              "ag_bp": 2.136136885356381,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 3.594980314960629,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          },
+          "Tropical Atlantic": {
+            "locations": 1,
+            "source_rows": 18,
+            "references": 1,
+            "genera": 1,
+            "genus_counts": {
+              "Thalassia": 1
+            },
+            "reference_equal_means": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "reference_equal_medians": {
+              "d": 2.7546819856657176,
+              "stock_bg": 0.8840568579112142,
+              "production_bg": 0.31443550779793095,
+              "ag_bp": 4.265324566840821,
+              "bg_bp": 6.806438693751305
+            },
+            "relative_apparent_stock_flux_ratio": 15.716042181321336,
+            "positive_references": 1,
+            "leave_one_ref_range_d": [],
+            "status": "descriptive_below_gate"
+          }
+        },
+        "leave_genus_out": {
+          "Cymodocea": {
+            "locations": 5,
+            "source_rows": 55,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Thalassia": 1,
+              "Zostera": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 0.8574670962480404,
+              "stock_bg": 0.6160699537206533,
+              "production_bg": 0.43317823265495486,
+              "ag_bp": 3.1140197582765903,
+              "bg_bp": 3.95040284976945
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.5599377270368449,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 2.3571826092705552,
+            "positive_references": 4,
+            "leave_one_ref_range_d": [
+              0.3831633738936211,
+              1.1566687695504139
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Halophila": {
+            "locations": 4,
+            "source_rows": 45,
+            "references": 4,
+            "genera": 4,
+            "genus_counts": {
+              "Thalassia": 1,
+              "Cymodocea": 1,
+              "Zostera": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 1.1922951359321767,
+              "stock_bg": 0.5972763212120792,
+              "production_bg": 0.3299162707056679,
+              "ag_bp": 3.7763382319118066,
+              "bg_bp": 4.953757830952462
+            },
+            "reference_equal_medians": {
+              "d": 1.1769190775122214,
+              "stock_bg": 0.5605450512978747,
+              "production_bg": 0.3283572575057634,
+              "ag_bp": 3.6365068936026645,
+              "bg_bp": 4.852732468829252
+            },
+            "relative_apparent_stock_flux_ratio": 3.2946341697963515,
+            "positive_references": 3,
+            "leave_one_ref_range_d": [
+              0.6714995193543297,
+              1.7028400468967202
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Phyllospadix": {
+            "locations": 5,
+            "source_rows": 47,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Thalassia": 1,
+              "Cymodocea": 1,
+              "Zostera": 1
+            },
+            "reference_equal_means": {
+              "d": 1.3068263015425607,
+              "stock_bg": 0.6716488593328659,
+              "production_bg": 0.3893720991715804,
+              "ag_bp": 3.0977570216394312,
+              "bg_bp": 4.428191038998269
+            },
+            "reference_equal_medians": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.3422790072135958,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 4.01339629911437
+            },
+            "relative_apparent_stock_flux_ratio": 3.6944300796482032,
+            "positive_references": 5,
+            "leave_one_ref_range_d": [
+              0.9448623805117715,
+              1.597014664044147
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Thalassia": {
+            "locations": 5,
+            "source_rows": 41,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Cymodocea": 1,
+              "Zostera": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 0.6880219850171265,
+              "stock_bg": 0.5716291526188937,
+              "production_bg": 0.41468312113479594,
+              "ag_bp": 2.9801248553103794,
+              "bg_bp": 3.7275288387280154
+            },
+            "reference_equal_medians": {
+              "d": 0.4463817255132949,
+              "stock_bg": 0.5599377270368449,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.5670145736010754,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 1.9897758317255758,
+            "positive_references": 4,
+            "leave_one_ref_range_d": [
+              0.3831633738936212,
+              0.9448623805117715
+            ],
+            "status": "descriptive_below_gate"
+          },
+          "Zostera": {
+            "locations": 5,
+            "source_rows": 48,
+            "references": 5,
+            "genera": 4,
+            "genus_counts": {
+              "Halophila": 2,
+              "Thalassia": 1,
+              "Cymodocea": 1,
+              "Phyllospadix": 1
+            },
+            "reference_equal_means": {
+              "d": 1.149682037047611,
+              "stock_bg": 0.6565930741624699,
+              "production_bg": 0.409114421251663,
+              "ag_bp": 3.1197868539583284,
+              "bg_bp": 4.2861373176554025
+            },
+            "reference_equal_medians": {
+              "d": 1.2795385154864272,
+              "stock_bg": 0.6618528524024163,
+              "production_bg": 0.44099061761400865,
+              "ag_bp": 3.595850052009767,
+              "bg_bp": 3.4156754008428085
+            },
+            "relative_apparent_stock_flux_ratio": 3.1571888809784143,
+            "positive_references": 4,
+            "leave_one_ref_range_d": [
+              0.7484320498930845,
+              1.5219374455498773
+            ],
+            "status": "descriptive_below_gate"
+          }
+        }
+      }
+    },
+    "limits": [
+      "Same-row positive paired stock and production, not verified same sampling season or measured residence time. Production units dry biomass per area per day. B/P apparent stock-to-flux days, not annual steady-state turnover. Reference strings not unique verified papers.",
+      "Reference-equal location means after medians of same-source rows, bootstrap conditional on observed reference groups and no independent regional inference. No causal reserve or resistance claim."
+    ]
+  }
+}
