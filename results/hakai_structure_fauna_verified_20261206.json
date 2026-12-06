@@ -1,0 +1,2324 @@
+{
+  "verified_run": {
+    "run_id": 47607788510,
+    "job_id": 145950260938,
+    "source_commit": "97593e419e52841b24acf20f87386ee85639f9a8",
+    "artifact_id": 15969722507,
+    "artifact_digest": "sha256:9c52181e9c1013bc4b4e9f3949ccc7d72044e1366baadff8d61f95127bcf86cc",
+    "verification": "Successful workflow log summary parsed; full output artifact archive bytes not independently downloaded."
+  },
+  "result": {
+    "sources": {
+      "density": {
+        "url": "https://raw.githubusercontent.com/HakaiInstitute/seagrass-site-production/afa7695b8bce6743016c00e18d36dc66d4da1695/output/seagrass_density_survey.csv",
+        "git_blob": "5948ac30898b4b65e9dc9f26a32afa9146eb0e37",
+        "sha256": "4755d30122f37ecb63e5c47d2aeb445afe5165e2d3d409434016a59877acb773",
+        "bytes": 1152945,
+        "rows": 4075,
+        "columns": [
+          "Unnamed: 0",
+          "organization",
+          "work_area",
+          "project",
+          "survey",
+          "site_id",
+          "date",
+          "sampling_bout",
+          "dive_supervisor",
+          "surveyor",
+          "hakai_id",
+          "sample_type",
+          "depth",
+          "transect_dist_m",
+          "collected_start",
+          "collected_end",
+          "density",
+          "density__m2_",
+          "canopy_height_cm",
+          "flowering_shoots",
+          "quality_log",
+          "substrate",
+          "decimal_lat",
+          "decimal_long",
+          "end_transect_decimal_lat",
+          "end_transect_decimal_lon"
+        ]
+      },
+      "fish": {
+        "url": "https://raw.githubusercontent.com/HakaiInstitute/seagrass-fish-inverts/9f46d3d8585395b3e74c09a5106d23fe22170d8a/output/seagrass_fish_survey.csv",
+        "git_blob": "9f35ef0ae7049f6eab74ac7861e0a247ae0cdcce",
+        "sha256": "39bd02ec0151180454c3f9d3bb8202afa440191acca11cbc7c1a1901746e741b",
+        "bytes": 462886,
+        "rows": 1635,
+        "columns": [
+          "Unnamed: 0",
+          "organization",
+          "work_area",
+          "project",
+          "survey",
+          "site_id",
+          "date",
+          "sampling_bout",
+          "dive_supervisor",
+          "surveyor",
+          "hakai_id",
+          "sample_type",
+          "collected_start",
+          "collected_end",
+          "species",
+          "quantity",
+          "length_cm",
+          "estimated_quantity",
+          "quality_log",
+          "qc_flag_lengths",
+          "qc_flag_abunds",
+          "substrate",
+          "decimal_lat",
+          "decimal_long",
+          "end_transect_decimal_lat",
+          "end_transect_decimal_lon"
+        ]
+      },
+      "inverts": {
+        "url": "https://raw.githubusercontent.com/HakaiInstitute/seagrass-fish-inverts/9f46d3d8585395b3e74c09a5106d23fe22170d8a/output/seagrass_inverts_survey.csv",
+        "git_blob": "ec4614ee81b929fd8f3176f47d7a54eec44f19f1",
+        "sha256": "47c77e272c02ebf60a1d9329a1c2fcff1774267e9247730fa5c89480acf2c78a",
+        "bytes": 358367,
+        "rows": 1468,
+        "columns": [
+          "Unnamed: 0",
+          "organization",
+          "work_area",
+          "project",
+          "survey",
+          "site_id",
+          "date",
+          "sampling_bout",
+          "dive_supervisor",
+          "surveyor",
+          "hakai_id",
+          "sample_type",
+          "collected_start",
+          "collected_end",
+          "species",
+          "quantity",
+          "size_cm",
+          "quality_log",
+          "qc_flag_sizes",
+          "qc_flag_abunds",
+          "substrate",
+          "decimal_lat",
+          "decimal_long",
+          "end_transect_decimal_lat",
+          "end_transect_decimal_lon"
+        ]
+      }
+    },
+    "audit": {
+      "density_valid_events": 422,
+      "density_exclusions": {
+        "position": 35,
+        "zero_density_positive_height": 92,
+        "insufficient_or_duplicate_sample": 32,
+        "no_detected_grass": 2,
+        "positive_density_missing_or_implausible_height": 3
+      },
+      "fish_valid_events": 155,
+      "fish_audit": {
+        "exclusions": {
+          "not_two_swaths": 8,
+          "invalid_quantity_or_conflicting_zero": 1,
+          "missing_swath_key": 1
+        },
+        "swath_count_distribution": {
+          "1": 8,
+          "2": 156
+        },
+        "category_counts": {
+          "rockfish/cqb": 108,
+          "perch/shiner": 197,
+          "rockfish/black-yellowtail_complex": 84,
+          "rockfish/copper": 54,
+          "tubesnout": 33,
+          "greenling/kelp": 97,
+          "cod/unknown": 2,
+          "perch/striped": 20,
+          "greenling/unknown": 1,
+          "rockfish/bocaccio": 2,
+          "rockfish/black": 9,
+          "herring/pacific": 2,
+          "sandlance/pacific": 6,
+          "flounder/pacific_sanddab": 8,
+          "sole/english": 14,
+          "skate/big": 2,
+          "flounder/starry": 5,
+          "cod/pacific": 4,
+          "greenling/lingcod": 25,
+          "perch/unknown": 2,
+          "rockfish/canary": 1,
+          "rockfish/yellowtail": 1,
+          "sculpin/manacled": 18,
+          "gunnel/penpoint": 10,
+          "pipefish/bay": 7,
+          "sculpin/red_irish_lord": 1,
+          "greenling/white-spotted": 14,
+          "sculpin/buffalo": 11,
+          "sculpin/staghorn": 16,
+          "rockfish/vermillion": 2,
+          "sole/c-o": 3,
+          "greenling/painted": 1,
+          "sculpin/cabezon": 1,
+          "cod/other": 1,
+          "gunnel/crescent": 38,
+          "threespine_stickleback": 30,
+          "sculpin/unknown": 5,
+          "flatfish/unknown": 1,
+          "sculpin/poacher": 1,
+          "sculpin/scalyhead": 1,
+          "perch/kelp": 1,
+          "sculpin/silver-spotted": 1,
+          "rockfish/deacon": 6,
+          "sculpin/padded": 1,
+          "greenling/rock": 1,
+          "perch/pile": 5,
+          "goby/bay": 1,
+          "sculpin/tidepool": 1,
+          "goby/blackeye": 5,
+          "sole/sand": 1,
+          "flounder/unknown": 3,
+          "unknown": 1
+        }
+      },
+      "inverts_valid_events": 150,
+      "inverts_audit": {
+        "exclusions": {
+          "not_two_swaths": 11,
+          "missing_swath_key": 5
+        },
+        "swath_count_distribution": {
+          "1": 10,
+          "2": 150,
+          "3": 1
+        },
+        "category_counts": {
+          "crab/northern_kelp": 51,
+          "crab/red_rock": 85,
+          "seastar/pycnopodia": 43,
+          "crab/pugettia": 25,
+          "crab/cryptic_kelp": 77,
+          "siphon/horse_clam": 19,
+          "seastar/pisaster_brevispinus": 25,
+          "siphon/geoduck": 27,
+          "snail/purple_olive": 1,
+          "snail/moon": 11,
+          "crab/hermit": 47,
+          "seapen/orange": 1,
+          "crab/other": 4,
+          "crab/helmet": 9,
+          "snail/certostoma": 1,
+          "seastar/evasterias": 14,
+          "nudibranch/other": 6,
+          "seacucumber/other": 2,
+          "seastar/dermasterias": 39,
+          "seastar/other": 3,
+          "snail/tegula": 48,
+          "siphon/other": 12,
+          "crab/graceful_kelp": 3,
+          "snail/calliostoma": 5,
+          "crab/dungeness": 60,
+          "shrimp/pandalus": 2,
+          "snail/other": 1,
+          "urchin/sand_dollar": 1,
+          "crab/graceful": 70,
+          "seahare/phyllaplysia_taylori": 2,
+          "seastar/leptasterias": 3,
+          "seacucumber/california": 1,
+          "nudibranch/melibe": 2,
+          "urchin/green": 2,
+          "seastar/pisaster_ochraceus": 1,
+          "crab/decorator": 2,
+          "snail/dire_whelk": 5,
+          "snail/pomaulax": 4
+        }
+      },
+      "joint_density_fish": 109,
+      "joint_density_inverts_audit_only": 108
+    },
+    "panels": {
+      "all": {
+        "rows": 109,
+        "meadows": 7,
+        "transects": 40,
+        "years": {
+          "2019": 28,
+          "2020": 24,
+          "2021": 28,
+          "2022": 29
+        },
+        "meadow_counts": {
+          "CHOKED_PASS": 22,
+          "GOOSE_SOUTHEAST": 3,
+          "GOOSE_SOUTHWEST": 13,
+          "KOEYE_ESTUARY": 15,
+          "MCMULLIN_NORTH": 22,
+          "PRUTH_BAY": 17,
+          "TRIQUET_BAY": 17
+        },
+        "prediction": {
+          "abundance": {
+            "meadow": {
+              "status": "estimated",
+              "scored_rows": 106,
+              "folds": {
+                "CHOKED_PASS": {
+                  "n": 22,
+                  "mse": {
+                    "occupancy": 6.12855178179154,
+                    "plus_density": 5.447610352845439,
+                    "plus_height": 5.722719054366983,
+                    "structure": 4.593368246995269
+                  }
+                },
+                "GOOSE_SOUTHWEST": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 1.0392760998281756,
+                    "plus_density": 1.116834080879693,
+                    "plus_height": 0.9634736407238323,
+                    "structure": 0.9575618822874877
+                  }
+                },
+                "KOEYE_ESTUARY": {
+                  "n": 15,
+                  "mse": {
+                    "occupancy": 0.9139911389744847,
+                    "plus_density": 0.866574000751326,
+                    "plus_height": 0.8602404201671194,
+                    "structure": 0.8432834399510847
+                  }
+                },
+                "MCMULLIN_NORTH": {
+                  "n": 22,
+                  "mse": {
+                    "occupancy": 1.017095269453404,
+                    "plus_density": 0.9315448422265455,
+                    "plus_height": 0.9944426465279569,
+                    "structure": 0.8791874876682244
+                  }
+                },
+                "PRUTH_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 1.9348153446581393,
+                    "plus_density": 1.7982270559828433,
+                    "plus_height": 2.5216552971285435,
+                    "structure": 2.147088882049049
+                  }
+                },
+                "TRIQUET_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.9444567445950808,
+                    "plus_density": 0.8993275199160775,
+                    "plus_height": 0.9280898525497113,
+                    "structure": 0.8573205689191756
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 1.9963643965501372,
+                "plus_density": 1.8433529754336542,
+                "plus_height": 1.9984368185773578,
+                "structure": 1.7129684179783817
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 7.664503603695694,
+                "plus_height": -0.10380980700728237,
+                "structure": 14.19560372151919
+              }
+            },
+            "year": {
+              "status": "estimated",
+              "scored_rows": 109,
+              "folds": {
+                "2019": {
+                  "n": 28,
+                  "mse": {
+                    "occupancy": 3.920470062386123,
+                    "plus_density": 2.6812820792968624,
+                    "plus_height": 4.9369432434849205,
+                    "structure": 3.1613755746302923
+                  }
+                },
+                "2020": {
+                  "n": 24,
+                  "mse": {
+                    "occupancy": 1.236893906416137,
+                    "plus_density": 1.2473162065580814,
+                    "plus_height": 1.272907582010432,
+                    "structure": 1.221447706548874
+                  }
+                },
+                "2021": {
+                  "n": 28,
+                  "mse": {
+                    "occupancy": 2.2289745746037446,
+                    "plus_density": 2.2190151147415333,
+                    "plus_height": 2.1842701325542664,
+                    "structure": 2.1017985610721652
+                  }
+                },
+                "2022": {
+                  "n": 29,
+                  "mse": {
+                    "occupancy": 3.3073522367426396,
+                    "plus_density": 3.2676623970087806,
+                    "plus_height": 3.2573102338225124,
+                    "structure": 3.1894221741267654
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 2.673422695037161,
+                "plus_density": 2.3538189494013144,
+                "plus_height": 2.912857797968033,
+                "structure": 2.4185110040945244
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 11.954852714804387,
+                "plus_height": -8.956125919606727,
+                "structure": 9.535031307089781
+              }
+            },
+            "transect": {
+              "status": "estimated",
+              "scored_rows": 109,
+              "folds": {
+                "0": {
+                  "n": 37,
+                  "mse": {
+                    "occupancy": 1.527824267996428,
+                    "plus_density": 1.5627063867777258,
+                    "plus_height": 1.4853552964111434,
+                    "structure": 1.5058072974774426
+                  }
+                },
+                "1": {
+                  "n": 23,
+                  "mse": {
+                    "occupancy": 1.6853389817212223,
+                    "plus_density": 1.6912352352867344,
+                    "plus_height": 1.6522780424433618,
+                    "structure": 1.6477415902391555
+                  }
+                },
+                "2": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.5957131267571565,
+                    "plus_density": 0.5464203568066317,
+                    "plus_height": 0.516525761014108,
+                    "structure": 0.43311756007208985
+                  }
+                },
+                "3": {
+                  "n": 16,
+                  "mse": {
+                    "occupancy": 0.7095336116620728,
+                    "plus_density": 0.7686221742314787,
+                    "plus_height": 0.7925983341427705,
+                    "structure": 0.9091678696669832
+                  }
+                },
+                "4": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 1.0188023892878932,
+                    "plus_density": 1.010641188649459,
+                    "plus_height": 0.9718625654864163,
+                    "structure": 0.9426500781996497
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 1.1074424754849546,
+                "plus_density": 1.115925068350406,
+                "plus_height": 1.08372399989956,
+                "structure": 1.0876968791310642
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": -0.765962391115349,
+                "plus_height": 2.1417343212348894,
+                "structure": 1.7829907007353762
+              }
+            }
+          },
+          "richness": {
+            "meadow": {
+              "status": "estimated",
+              "scored_rows": 106,
+              "folds": {
+                "CHOKED_PASS": {
+                  "n": 22,
+                  "mse": {
+                    "occupancy": 0.18783899837409265,
+                    "plus_density": 0.22778724838154182,
+                    "plus_height": 0.16839952879076367,
+                    "structure": 0.19414735867616487
+                  }
+                },
+                "GOOSE_SOUTHWEST": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 0.0982359345230621,
+                    "plus_density": 0.11915555876358762,
+                    "plus_height": 0.08004648072379893,
+                    "structure": 0.10221438224676965
+                  }
+                },
+                "KOEYE_ESTUARY": {
+                  "n": 15,
+                  "mse": {
+                    "occupancy": 0.1386846953484551,
+                    "plus_density": 0.12204938419335688,
+                    "plus_height": 0.21353245850409594,
+                    "structure": 0.24103334003581256
+                  }
+                },
+                "MCMULLIN_NORTH": {
+                  "n": 22,
+                  "mse": {
+                    "occupancy": 0.08244767850951071,
+                    "plus_density": 0.07711437724514882,
+                    "plus_height": 0.07283975287177584,
+                    "structure": 0.07023089320192084
+                  }
+                },
+                "PRUTH_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.07875871431595301,
+                    "plus_density": 0.07295715104879658,
+                    "plus_height": 0.06297606227285092,
+                    "structure": 0.08658502531684413
+                  }
+                },
+                "TRIQUET_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.07960905224732656,
+                    "plus_density": 0.07085076865235007,
+                    "plus_height": 0.0706148111085831,
+                    "structure": 0.06567813495780592
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.11092917888640004,
+                "plus_density": 0.11498574804746364,
+                "plus_height": 0.11140151571197805,
+                "structure": 0.126648189072553
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": -3.656900016557274,
+                "plus_height": -0.42580034425543367,
+                "structure": -14.170311494192568
+              }
+            },
+            "year": {
+              "status": "estimated",
+              "scored_rows": 109,
+              "folds": {
+                "2019": {
+                  "n": 28,
+                  "mse": {
+                    "occupancy": 0.5174435024739961,
+                    "plus_density": 0.3439433016028649,
+                    "plus_height": 0.4010849497498417,
+                    "structure": 0.29092424142041484
+                  }
+                },
+                "2020": {
+                  "n": 24,
+                  "mse": {
+                    "occupancy": 0.10496279478500763,
+                    "plus_density": 0.10628456568915035,
+                    "plus_height": 0.09486588566571845,
+                    "structure": 0.09861989708177803
+                  }
+                },
+                "2021": {
+                  "n": 28,
+                  "mse": {
+                    "occupancy": 0.11709969822847008,
+                    "plus_density": 0.10587390141277372,
+                    "plus_height": 0.1010154611434575,
+                    "structure": 0.09534557063096538
+                  }
+                },
+                "2022": {
+                  "n": 29,
+                  "mse": {
+                    "occupancy": 0.22724747611052007,
+                    "plus_density": 0.2208593943826357,
+                    "plus_height": 0.20701668504491574,
+                    "structure": 0.20524674989850925
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.24168836789949846,
+                "plus_density": 0.19424029077185617,
+                "plus_height": 0.20099574540098336,
+                "structure": 0.17253411475791688
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 19.63192417575209,
+                "plus_height": 16.836814635380538,
+                "structure": 28.612983629538213
+              }
+            },
+            "transect": {
+              "status": "estimated",
+              "scored_rows": 109,
+              "folds": {
+                "0": {
+                  "n": 37,
+                  "mse": {
+                    "occupancy": 0.09990399592472471,
+                    "plus_density": 0.09752373655156658,
+                    "plus_height": 0.08923426531479077,
+                    "structure": 0.08879824765240722
+                  }
+                },
+                "1": {
+                  "n": 23,
+                  "mse": {
+                    "occupancy": 0.1406906080627576,
+                    "plus_density": 0.1374381987327916,
+                    "plus_height": 0.13241242948414195,
+                    "structure": 0.13154571621094707
+                  }
+                },
+                "2": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.04821861167176774,
+                    "plus_density": 0.04628577412453848,
+                    "plus_height": 0.026626995117630697,
+                    "structure": 0.025823458392883965
+                  }
+                },
+                "3": {
+                  "n": 16,
+                  "mse": {
+                    "occupancy": 0.0646211599269153,
+                    "plus_density": 0.06450995444982666,
+                    "plus_height": 0.05427386857841739,
+                    "structure": 0.05440575092431809
+                  }
+                },
+                "4": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.07294391907772714,
+                    "plus_density": 0.07116512782289718,
+                    "plus_height": 0.060250760027069195,
+                    "structure": 0.06072841776206403
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.0852756589327785,
+                "plus_density": 0.0833845583363241,
+                "plus_height": 0.07255966370441,
+                "structure": 0.07226031818852408
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 2.2176323468167114,
+                "plus_height": 14.911635263225964,
+                "structure": 15.26266804284001
+              }
+            }
+          }
+        }
+      },
+      "full_occupancy": {
+        "rows": 97,
+        "meadows": 7,
+        "transects": 38,
+        "years": {
+          "2019": 26,
+          "2020": 20,
+          "2021": 26,
+          "2022": 25
+        },
+        "meadow_counts": {
+          "CHOKED_PASS": 20,
+          "GOOSE_SOUTHEAST": 2,
+          "GOOSE_SOUTHWEST": 9,
+          "KOEYE_ESTUARY": 15,
+          "MCMULLIN_NORTH": 20,
+          "PRUTH_BAY": 14,
+          "TRIQUET_BAY": 17
+        },
+        "prediction": {
+          "abundance": {
+            "meadow": {
+              "status": "estimated",
+              "scored_rows": 95,
+              "folds": {
+                "CHOKED_PASS": {
+                  "n": 20,
+                  "mse": {
+                    "occupancy": 5.206335642390509,
+                    "plus_density": 4.588122526741367,
+                    "plus_height": 5.087204871249521,
+                    "structure": 4.058941599468967
+                  }
+                },
+                "GOOSE_SOUTHWEST": {
+                  "n": 9,
+                  "mse": {
+                    "occupancy": 0.9899803314440054,
+                    "plus_density": 1.18887306971523,
+                    "plus_height": 0.9391654930881703,
+                    "structure": 1.0804737236802895
+                  }
+                },
+                "KOEYE_ESTUARY": {
+                  "n": 15,
+                  "mse": {
+                    "occupancy": 0.9479703960147686,
+                    "plus_density": 0.9058863951973907,
+                    "plus_height": 0.9168410127072535,
+                    "structure": 0.8974990069330834
+                  }
+                },
+                "MCMULLIN_NORTH": {
+                  "n": 20,
+                  "mse": {
+                    "occupancy": 0.9151265859819512,
+                    "plus_density": 0.8081800643208588,
+                    "plus_height": 0.893423497370728,
+                    "structure": 0.7489330031202636
+                  }
+                },
+                "PRUTH_BAY": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 1.4902268203493054,
+                    "plus_density": 1.3382532736399868,
+                    "plus_height": 2.0997850712234483,
+                    "structure": 1.642540240723352
+                  }
+                },
+                "TRIQUET_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.8890450635829981,
+                    "plus_density": 0.853191695966924,
+                    "plus_height": 0.8808081434553898,
+                    "structure": 0.8221359039091042
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 1.7397808066272562,
+                "plus_density": 1.613751170930293,
+                "plus_height": 1.8028713481824186,
+                "structure": 1.5417539129725097
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 7.243995060578046,
+                "plus_height": -3.626350015751112,
+                "structure": 11.382289820672408
+              }
+            },
+            "year": {
+              "status": "estimated",
+              "scored_rows": 97,
+              "folds": {
+                "2019": {
+                  "n": 26,
+                  "mse": {
+                    "occupancy": 2.504474195571354,
+                    "plus_density": 1.6302481155037694,
+                    "plus_height": 3.050803823301578,
+                    "structure": 1.7811387601857231
+                  }
+                },
+                "2020": {
+                  "n": 20,
+                  "mse": {
+                    "occupancy": 1.2021221433716802,
+                    "plus_density": 1.2023966382246711,
+                    "plus_height": 1.205394894448056,
+                    "structure": 1.1489115167731607
+                  }
+                },
+                "2021": {
+                  "n": 26,
+                  "mse": {
+                    "occupancy": 2.1017385956603025,
+                    "plus_density": 2.1133430517501517,
+                    "plus_height": 2.155071697375923,
+                    "structure": 2.062979467689622
+                  }
+                },
+                "2022": {
+                  "n": 25,
+                  "mse": {
+                    "occupancy": 3.5490294160082323,
+                    "plus_density": 3.4721815313652242,
+                    "plus_height": 3.4539006419134184,
+                    "structure": 3.2995038388826488
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 2.339341087652892,
+                "plus_density": 2.1045423342109544,
+                "plus_height": 2.4662927642597436,
+                "structure": 2.0731333958827887
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 10.036961034934677,
+                "plus_height": -5.426813442336642,
+                "structure": 11.379601426023555
+              }
+            },
+            "transect": {
+              "status": "estimated",
+              "scored_rows": 97,
+              "folds": {
+                "0": {
+                  "n": 31,
+                  "mse": {
+                    "occupancy": 1.6798681040925187,
+                    "plus_density": 1.6854869318856955,
+                    "plus_height": 1.6611632807440098,
+                    "structure": 1.6362573499839577
+                  }
+                },
+                "1": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 1.6735650500047232,
+                    "plus_density": 1.627661407005416,
+                    "plus_height": 1.6547863369887161,
+                    "structure": 1.5788474754791078
+                  }
+                },
+                "2": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.9314008797161314,
+                    "plus_density": 0.9746705753355485,
+                    "plus_height": 0.9061589157518581,
+                    "structure": 0.931802161108181
+                  }
+                },
+                "3": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.43920215704013205,
+                    "plus_density": 0.42734750037922314,
+                    "plus_height": 0.5990466104250952,
+                    "structure": 0.7566937778913871
+                  }
+                },
+                "4": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.8174396282438382,
+                    "plus_density": 0.7949682486691962,
+                    "plus_height": 0.8215115735897417,
+                    "structure": 0.7844399494941812
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 1.1082951638194687,
+                "plus_density": 1.102026932655016,
+                "plus_height": 1.128533343499884,
+                "structure": 1.137608142791363
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 0.5655741691455773,
+                "plus_height": -1.8260640613705803,
+                "structure": -2.6448711434302608
+              }
+            }
+          },
+          "richness": {
+            "meadow": {
+              "status": "estimated",
+              "scored_rows": 95,
+              "folds": {
+                "CHOKED_PASS": {
+                  "n": 20,
+                  "mse": {
+                    "occupancy": 0.18911339223005383,
+                    "plus_density": 0.2369297942713886,
+                    "plus_height": 0.17563488260543098,
+                    "structure": 0.2279448748238025
+                  }
+                },
+                "GOOSE_SOUTHWEST": {
+                  "n": 9,
+                  "mse": {
+                    "occupancy": 0.06807372477156583,
+                    "plus_density": 0.08344254102025235,
+                    "plus_height": 0.06530067771199057,
+                    "structure": 0.08080059251149745
+                  }
+                },
+                "KOEYE_ESTUARY": {
+                  "n": 15,
+                  "mse": {
+                    "occupancy": 0.13670984282579876,
+                    "plus_density": 0.11567132414956278,
+                    "plus_height": 0.20169422179166124,
+                    "structure": 0.23010128526006318
+                  }
+                },
+                "MCMULLIN_NORTH": {
+                  "n": 20,
+                  "mse": {
+                    "occupancy": 0.07476995159718627,
+                    "plus_density": 0.06955519108377425,
+                    "plus_height": 0.06909931334263039,
+                    "structure": 0.06664952704250574
+                  }
+                },
+                "PRUTH_BAY": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.06115961987545581,
+                    "plus_density": 0.05332608703899807,
+                    "plus_height": 0.047974879677469884,
+                    "structure": 0.06500416275728284
+                  }
+                },
+                "TRIQUET_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.07733136587534098,
+                    "plus_density": 0.06741918005195782,
+                    "plus_height": 0.0710527396144207,
+                    "structure": 0.06490760441393326
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.10119298286256691,
+                "plus_density": 0.10439068626932231,
+                "plus_height": 0.10512611912393395,
+                "structure": 0.12256800780151415
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": -3.160005087604034,
+                "plus_height": -3.8867677877513884,
+                "structure": -21.12303080143143
+              }
+            },
+            "year": {
+              "status": "estimated",
+              "scored_rows": 97,
+              "folds": {
+                "2019": {
+                  "n": 26,
+                  "mse": {
+                    "occupancy": 0.3165142598813535,
+                    "plus_density": 0.19772795428518392,
+                    "plus_height": 0.262235138720404,
+                    "structure": 0.18092463213697652
+                  }
+                },
+                "2020": {
+                  "n": 20,
+                  "mse": {
+                    "occupancy": 0.09226063233487108,
+                    "plus_density": 0.09235966179131712,
+                    "plus_height": 0.09127020871579429,
+                    "structure": 0.09397819103415168
+                  }
+                },
+                "2021": {
+                  "n": 26,
+                  "mse": {
+                    "occupancy": 0.11487754038208595,
+                    "plus_density": 0.09909932999678847,
+                    "plus_height": 0.11031988870054589,
+                    "structure": 0.10089609175071779
+                  }
+                },
+                "2022": {
+                  "n": 25,
+                  "mse": {
+                    "occupancy": 0.28337174888919386,
+                    "plus_density": 0.28148918240167276,
+                    "plus_height": 0.2571927675841036,
+                    "structure": 0.2666936539021112
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.20175604537187608,
+                "plus_density": 0.16766903211874057,
+                "plus_height": 0.18025450093021195,
+                "structure": 0.16062314220598928
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 16.895163260315915,
+                "plus_height": 10.657199590739674,
+                "structure": 20.387445189099918
+              }
+            },
+            "transect": {
+              "status": "estimated",
+              "scored_rows": 97,
+              "folds": {
+                "0": {
+                  "n": 31,
+                  "mse": {
+                    "occupancy": 0.09447669324423481,
+                    "plus_density": 0.0900757390478494,
+                    "plus_height": 0.0846615212030768,
+                    "structure": 0.08334911630933009
+                  }
+                },
+                "1": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.13571925083804928,
+                    "plus_density": 0.130967251474337,
+                    "plus_height": 0.12687478433284535,
+                    "structure": 0.12534487206996797
+                  }
+                },
+                "2": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.04843219115428019,
+                    "plus_density": 0.050223159344292445,
+                    "plus_height": 0.047420427693475105,
+                    "structure": 0.04975167030257062
+                  }
+                },
+                "3": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.060344902861195364,
+                    "plus_density": 0.05703661425168723,
+                    "plus_height": 0.040407748694277476,
+                    "structure": 0.03926823065696431
+                  }
+                },
+                "4": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.07479412660679077,
+                    "plus_density": 0.07569184149624988,
+                    "plus_height": 0.06545265365676818,
+                    "structure": 0.06786868474631534
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.08275343294091009,
+                "plus_density": 0.08079892112288319,
+                "plus_height": 0.07296342711608858,
+                "structure": 0.07311651481702967
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 2.361849833374907,
+                "plus_height": 11.830331959535789,
+                "structure": 11.645339391251152
+              }
+            }
+          }
+        }
+      },
+      "no_SVD": {
+        "rows": 47,
+        "meadows": 7,
+        "transects": 28,
+        "years": {
+          "2019": 6,
+          "2020": 8,
+          "2021": 16,
+          "2022": 17
+        },
+        "meadow_counts": {
+          "CHOKED_PASS": 12,
+          "GOOSE_SOUTHEAST": 1,
+          "GOOSE_SOUTHWEST": 2,
+          "KOEYE_ESTUARY": 10,
+          "MCMULLIN_NORTH": 9,
+          "PRUTH_BAY": 8,
+          "TRIQUET_BAY": 5
+        },
+        "prediction": {
+          "abundance": {
+            "meadow": {
+              "status": "too_few_rows",
+              "rows": 47
+            },
+            "year": {
+              "status": "too_few_rows",
+              "rows": 47
+            },
+            "transect": {
+              "status": "too_few_rows",
+              "rows": 47
+            }
+          },
+          "richness": {
+            "meadow": {
+              "status": "too_few_rows",
+              "rows": 47
+            },
+            "year": {
+              "status": "too_few_rows",
+              "rows": 47
+            },
+            "transect": {
+              "status": "too_few_rows",
+              "rows": 47
+            }
+          }
+        }
+      },
+      "no_known_estimate": {
+        "rows": 98,
+        "meadows": 7,
+        "transects": 40,
+        "years": {
+          "2019": 22,
+          "2020": 24,
+          "2021": 24,
+          "2022": 28
+        },
+        "meadow_counts": {
+          "CHOKED_PASS": 19,
+          "GOOSE_SOUTHEAST": 3,
+          "GOOSE_SOUTHWEST": 13,
+          "KOEYE_ESTUARY": 14,
+          "MCMULLIN_NORTH": 19,
+          "PRUTH_BAY": 13,
+          "TRIQUET_BAY": 17
+        },
+        "prediction": {
+          "abundance": {
+            "meadow": {
+              "status": "estimated",
+              "scored_rows": 95,
+              "folds": {
+                "CHOKED_PASS": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 6.483422154702879,
+                    "plus_density": 5.523478824559162,
+                    "plus_height": 5.827847123306244,
+                    "structure": 4.498874665851697
+                  }
+                },
+                "GOOSE_SOUTHWEST": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 0.8896300270472326,
+                    "plus_density": 0.9651636508543392,
+                    "plus_height": 0.7901319257216468,
+                    "structure": 0.8129070146905735
+                  }
+                },
+                "KOEYE_ESTUARY": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.8952795063706428,
+                    "plus_density": 0.807289950075997,
+                    "plus_height": 0.8339129478075391,
+                    "structure": 0.7510273386632733
+                  }
+                },
+                "MCMULLIN_NORTH": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.875609091136752,
+                    "plus_density": 0.7808547164073115,
+                    "plus_height": 0.8248207047212676,
+                    "structure": 0.7003656559568674
+                  }
+                },
+                "PRUTH_BAY": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 2.6779980145913242,
+                    "plus_density": 2.443050504830675,
+                    "plus_height": 4.26934895396339,
+                    "structure": 3.8615743410594123
+                  }
+                },
+                "TRIQUET_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.9406023740355575,
+                    "plus_density": 0.9210360879535833,
+                    "plus_height": 0.9099312460220411,
+                    "structure": 0.8673368971618605
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 2.127090194647398,
+                "plus_density": 1.9068122891135113,
+                "plus_height": 2.2426654835903546,
+                "structure": 1.915347652230614
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 10.355832869155869,
+                "plus_height": -5.433492629216641,
+                "structure": 9.954563419530215
+              }
+            },
+            "year": {
+              "status": "estimated",
+              "scored_rows": 98,
+              "folds": {
+                "2019": {
+                  "n": 22,
+                  "mse": {
+                    "occupancy": 1.7053905499830302,
+                    "plus_density": 0.7692220286838585,
+                    "plus_height": 2.457989683256727,
+                    "structure": 0.9881785101987707
+                  }
+                },
+                "2020": {
+                  "n": 24,
+                  "mse": {
+                    "occupancy": 0.9179600113985273,
+                    "plus_density": 0.9380849466289799,
+                    "plus_height": 0.9372690775899583,
+                    "structure": 0.9198675959846203
+                  }
+                },
+                "2021": {
+                  "n": 24,
+                  "mse": {
+                    "occupancy": 2.3743954708018373,
+                    "plus_density": 2.3059945681728635,
+                    "plus_height": 2.2691057740323175,
+                    "structure": 2.151540049613284
+                  }
+                },
+                "2022": {
+                  "n": 28,
+                  "mse": {
+                    "occupancy": 3.2164906677858442,
+                    "plus_density": 3.1999531556528695,
+                    "plus_height": 3.1389660106618593,
+                    "structure": 3.103463289836067
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 2.05355917499231,
+                "plus_density": 1.803313674784643,
+                "plus_height": 2.2008326363852153,
+                "structure": 1.7907623614081853
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 12.185940549222495,
+                "plus_height": -7.1716200432089705,
+                "structure": 12.797138586722667
+              }
+            },
+            "transect": {
+              "status": "estimated",
+              "scored_rows": 98,
+              "folds": {
+                "0": {
+                  "n": 33,
+                  "mse": {
+                    "occupancy": 0.9013707430604859,
+                    "plus_density": 0.9400456569618697,
+                    "plus_height": 0.838971197514602,
+                    "structure": 0.8642395437083337
+                  }
+                },
+                "1": {
+                  "n": 18,
+                  "mse": {
+                    "occupancy": 1.4657711413760928,
+                    "plus_density": 1.483866647621074,
+                    "plus_height": 1.4024806519673363,
+                    "structure": 1.4177361461559603
+                  }
+                },
+                "2": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 0.610602429934797,
+                    "plus_density": 0.5804803434763154,
+                    "plus_height": 0.5250123755443095,
+                    "structure": 0.4912458474944557
+                  }
+                },
+                "3": {
+                  "n": 16,
+                  "mse": {
+                    "occupancy": 0.6892231762159842,
+                    "plus_density": 0.7272552621080085,
+                    "plus_height": 0.7234466811386471,
+                    "structure": 0.7801785994022978
+                  }
+                },
+                "4": {
+                  "n": 18,
+                  "mse": {
+                    "occupancy": 1.019933502691533,
+                    "plus_density": 1.0081486851359727,
+                    "plus_height": 1.0098051388775862,
+                    "structure": 0.980187260980261
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.9373801986557785,
+                "plus_density": 0.9479593190606481,
+                "plus_height": 0.899943209008496,
+                "structure": 0.9067174795482617
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": -1.1285837294237933,
+                "plus_height": 3.993789254452762,
+                "structure": 3.2711080468189713
+              }
+            }
+          },
+          "richness": {
+            "meadow": {
+              "status": "estimated",
+              "scored_rows": 95,
+              "folds": {
+                "CHOKED_PASS": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.19270782978891735,
+                    "plus_density": 0.19172079433841355,
+                    "plus_height": 0.1845210746373571,
+                    "structure": 0.1756064479117639
+                  }
+                },
+                "GOOSE_SOUTHWEST": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 0.10437095631093889,
+                    "plus_density": 0.12477226404793565,
+                    "plus_height": 0.09014364875445653,
+                    "structure": 0.11540796056862053
+                  }
+                },
+                "KOEYE_ESTUARY": {
+                  "n": 14,
+                  "mse": {
+                    "occupancy": 0.1535527643450245,
+                    "plus_density": 0.1448276986869777,
+                    "plus_height": 0.21635030872089336,
+                    "structure": 0.24402936267573816
+                  }
+                },
+                "MCMULLIN_NORTH": {
+                  "n": 19,
+                  "mse": {
+                    "occupancy": 0.054556034723253925,
+                    "plus_density": 0.05053941979661625,
+                    "plus_height": 0.05110869979467574,
+                    "structure": 0.04795922408572665
+                  }
+                },
+                "PRUTH_BAY": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 0.06343027134490035,
+                    "plus_density": 0.06518704725125694,
+                    "plus_height": 0.06130845800267993,
+                    "structure": 0.09758904927268362
+                  }
+                },
+                "TRIQUET_BAY": {
+                  "n": 17,
+                  "mse": {
+                    "occupancy": 0.07459863681434972,
+                    "plus_density": 0.06834846706568659,
+                    "plus_height": 0.06844511106965853,
+                    "structure": 0.06454344892206552
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.10720274888789744,
+                "plus_density": 0.10756594853114776,
+                "plus_height": 0.11197955016328687,
+                "structure": 0.12418924890609974
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": -0.3387969497219867,
+                "plus_height": -4.455857079172998,
+                "structure": -15.84520937608156
+              }
+            },
+            "year": {
+              "status": "estimated",
+              "scored_rows": 98,
+              "folds": {
+                "2019": {
+                  "n": 22,
+                  "mse": {
+                    "occupancy": 0.4498846697120796,
+                    "plus_density": 0.27426604913417907,
+                    "plus_height": 0.3282501752469078,
+                    "structure": 0.21907937453488568
+                  }
+                },
+                "2020": {
+                  "n": 24,
+                  "mse": {
+                    "occupancy": 0.11564746975935493,
+                    "plus_density": 0.11544143388408022,
+                    "plus_height": 0.10662214131692001,
+                    "structure": 0.10950879332984985
+                  }
+                },
+                "2021": {
+                  "n": 24,
+                  "mse": {
+                    "occupancy": 0.1276072273917467,
+                    "plus_density": 0.1174134742361389,
+                    "plus_height": 0.11923122613866284,
+                    "structure": 0.11347724177874326
+                  }
+                },
+                "2022": {
+                  "n": 28,
+                  "mse": {
+                    "occupancy": 0.30179738771805587,
+                    "plus_density": 0.28691162200315884,
+                    "plus_height": 0.280570444908182,
+                    "structure": 0.27198761397681726
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.24873418864530927,
+                "plus_density": 0.19850814481438928,
+                "plus_height": 0.20866849690266814,
+                "structure": 0.178513255905074
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 20.19265791504902,
+                "plus_height": 16.107834616886596,
+                "structure": 28.23131517331103
+              }
+            },
+            "transect": {
+              "status": "estimated",
+              "scored_rows": 98,
+              "folds": {
+                "0": {
+                  "n": 33,
+                  "mse": {
+                    "occupancy": 0.0964077328679942,
+                    "plus_density": 0.09408656594835851,
+                    "plus_height": 0.0895248810789139,
+                    "structure": 0.0885488415919315
+                  }
+                },
+                "1": {
+                  "n": 18,
+                  "mse": {
+                    "occupancy": 0.13273903278870258,
+                    "plus_density": 0.12954462885357884,
+                    "plus_height": 0.12758145371806487,
+                    "structure": 0.12607011951251412
+                  }
+                },
+                "2": {
+                  "n": 13,
+                  "mse": {
+                    "occupancy": 0.04062471459407378,
+                    "plus_density": 0.04368877560675578,
+                    "plus_height": 0.024609186833649564,
+                    "structure": 0.025743140627953097
+                  }
+                },
+                "3": {
+                  "n": 16,
+                  "mse": {
+                    "occupancy": 0.06466677297632756,
+                    "plus_density": 0.06374089527681748,
+                    "plus_height": 0.05364132277716683,
+                    "structure": 0.05356549906670878
+                  }
+                },
+                "4": {
+                  "n": 18,
+                  "mse": {
+                    "occupancy": 0.07495459952134781,
+                    "plus_density": 0.0730299242132746,
+                    "plus_height": 0.064159897035653,
+                    "structure": 0.06430567591730575
+                  }
+                }
+              },
+              "equal_fold_mse": {
+                "occupancy": 0.0818785705496892,
+                "plus_density": 0.08081815797975704,
+                "plus_height": 0.07190334828868963,
+                "structure": 0.07164665534328266
+              },
+              "skill_pct": {
+                "occupancy": 0,
+                "plus_density": 1.2951039115767449,
+                "plus_height": 12.182946275235661,
+                "structure": 12.496450704640905
+              }
+            }
+          }
+        }
+      }
+    },
+    "annual": {
+      "same_effort": {
+        "all": {
+          "pairs": 40,
+          "transects": 28,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.06701192902924326,
+            "d_height": -0.014457447153482905,
+            "d_structure_proxy": -0.08108751744525429,
+            "d_abundance": -0.4296992944934206,
+            "d_richness": -0.18153031329744093
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 27,
+            "height": 16,
+            "structure_proxy": 29,
+            "abundance": 35,
+            "richness": 27
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 10,
+            "height": 1,
+            "structure_proxy": 21,
+            "abundance": 33,
+            "richness": 14
+          },
+          "median_fish_bc": 0.6690307328605201,
+          "association": {
+            "density__abundance": {
+              "slope": 0.2857162432822123,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.19323405739011607,
+                "GOOSE_SOUTHWEST": 0.632345616566027,
+                "KOEYE_ESTUARY": -0.00589190537207407,
+                "MCMULLIN_NORTH": 0.5460653568131201,
+                "PRUTH_BAY": -0.14571663716989744,
+                "TRIQUET_BAY": 0.2238364779063584
+              }
+            },
+            "density__richness": {
+              "slope": 0.2954134765224994,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2730067036316056,
+                "GOOSE_SOUTHWEST": 0.2825462391549525,
+                "KOEYE_ESTUARY": 0.3657872564944256,
+                "MCMULLIN_NORTH": 0.38818760272312247,
+                "PRUTH_BAY": 0.19005405286895102,
+                "TRIQUET_BAY": 0.20635994134716756
+              }
+            },
+            "height__abundance": {
+              "slope": 2.0930376000025075,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 2.3354680809897426,
+                "GOOSE_SOUTHWEST": 2.0579878035190373,
+                "KOEYE_ESTUARY": 2.673578851315705,
+                "MCMULLIN_NORTH": 2.2416187640155463,
+                "PRUTH_BAY": 1.2619703391983805,
+                "TRIQUET_BAY": 2.2480572579630818
+              }
+            },
+            "height__richness": {
+              "slope": 0.2324444494361134,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.2039253313059294,
+                "GOOSE_SOUTHWEST": 0.34525423453854587,
+                "KOEYE_ESTUARY": 0.3690527252507919,
+                "MCMULLIN_NORTH": 0.3727450155607107,
+                "PRUTH_BAY": -0.043204989892728585,
+                "TRIQUET_BAY": 0.36381579085282867
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.5249352546032033,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.439978820495921,
+                "GOOSE_SOUTHWEST": 0.7741773368721833,
+                "KOEYE_ESTUARY": 0.3345391739196677,
+                "MCMULLIN_NORTH": 0.7522013033889328,
+                "PRUTH_BAY": -0.006662613087280318,
+                "TRIQUET_BAY": 0.4749569314454033
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.31654050837020264,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.23966594624498902,
+                "GOOSE_SOUTHWEST": 0.30164329121246886,
+                "KOEYE_ESTUARY": 0.3700917948942578,
+                "MCMULLIN_NORTH": 0.3847311128329115,
+                "PRUTH_BAY": 0.22076715045599682,
+                "TRIQUET_BAY": 0.2751265027698424
+              }
+            }
+          }
+        },
+        "stable": {
+          "pairs": 33,
+          "transects": 25,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.07149417782863547,
+            "d_height": -0.015990753649558667,
+            "d_structure_proxy": -0.08355264344834774,
+            "d_abundance": -0.5552163480505659,
+            "d_richness": -0.1888448422968332
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 21,
+            "height": 14,
+            "structure_proxy": 23,
+            "abundance": 29,
+            "richness": 22
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 8,
+            "height": 1,
+            "structure_proxy": 16,
+            "abundance": 27,
+            "richness": 13
+          },
+          "median_fish_bc": 0.6666666666666667,
+          "association": {
+            "density__abundance": {
+              "slope": 0.6671383549491651,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.4980956436150901,
+                "GOOSE_SOUTHWEST": 0.9936155063701755,
+                "KOEYE_ESTUARY": 0.3069393539632648,
+                "MCMULLIN_NORTH": 0.968540285583605,
+                "PRUTH_BAY": 0.27531187580531763,
+                "TRIQUET_BAY": 0.7386161962583168
+              }
+            },
+            "density__richness": {
+              "slope": 0.34791360657948117,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.3424417986108199,
+                "GOOSE_SOUTHWEST": 0.26286186409159107,
+                "KOEYE_ESTUARY": 0.4543613859270032,
+                "MCMULLIN_NORTH": 0.4591156264567714,
+                "PRUTH_BAY": 0.3072382823149733,
+                "TRIQUET_BAY": 0.2270229508658126
+              }
+            },
+            "height__abundance": {
+              "slope": 1.7580352508556014,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 1.5673879325774416,
+                "GOOSE_SOUTHWEST": 1.7444514354234475,
+                "KOEYE_ESTUARY": 2.5918105740072765,
+                "MCMULLIN_NORTH": 2.11513897133213,
+                "PRUTH_BAY": 0.8768714940005182,
+                "TRIQUET_BAY": 1.8549538571763742
+              }
+            },
+            "height__richness": {
+              "slope": 0.07461251672914207,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.43139786288195753,
+                "GOOSE_SOUTHWEST": 0.2140380943598026,
+                "KOEYE_ESTUARY": 0.21970060439669029,
+                "MCMULLIN_NORTH": 0.2240667453539146,
+                "PRUTH_BAY": -0.1511651841900902,
+                "TRIQUET_BAY": 0.18978638966656478
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.9939631193657918,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.7254902573554678,
+                "GOOSE_SOUTHWEST": 1.270423440742166,
+                "KOEYE_ESTUARY": 0.781914323898202,
+                "MCMULLIN_NORTH": 1.2783156092574224,
+                "PRUTH_BAY": 0.4484480482969604,
+                "TRIQUET_BAY": 1.1818423286779298
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.3772436354586685,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2785426611193269,
+                "GOOSE_SOUTHWEST": 0.3090373444874988,
+                "KOEYE_ESTUARY": 0.4811418494010362,
+                "MCMULLIN_NORTH": 0.46054235711370206,
+                "PRUTH_BAY": 0.32859751221810324,
+                "TRIQUET_BAY": 0.3308430878462196
+              }
+            }
+          }
+        },
+        "exact": {
+          "pairs": 33,
+          "transects": 25,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.07149417782863547,
+            "d_height": -0.015990753649558667,
+            "d_structure_proxy": -0.08355264344834774,
+            "d_abundance": -0.5552163480505659,
+            "d_richness": -0.1888448422968332
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 21,
+            "height": 14,
+            "structure_proxy": 23,
+            "abundance": 29,
+            "richness": 22
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 8,
+            "height": 1,
+            "structure_proxy": 16,
+            "abundance": 27,
+            "richness": 13
+          },
+          "median_fish_bc": 0.6666666666666667,
+          "association": {
+            "density__abundance": {
+              "slope": 0.6671383549491651,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.4980956436150901,
+                "GOOSE_SOUTHWEST": 0.9936155063701755,
+                "KOEYE_ESTUARY": 0.3069393539632648,
+                "MCMULLIN_NORTH": 0.968540285583605,
+                "PRUTH_BAY": 0.27531187580531763,
+                "TRIQUET_BAY": 0.7386161962583168
+              }
+            },
+            "density__richness": {
+              "slope": 0.34791360657948117,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.3424417986108199,
+                "GOOSE_SOUTHWEST": 0.26286186409159107,
+                "KOEYE_ESTUARY": 0.4543613859270032,
+                "MCMULLIN_NORTH": 0.4591156264567714,
+                "PRUTH_BAY": 0.3072382823149733,
+                "TRIQUET_BAY": 0.2270229508658126
+              }
+            },
+            "height__abundance": {
+              "slope": 1.7580352508556014,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 1.5673879325774416,
+                "GOOSE_SOUTHWEST": 1.7444514354234475,
+                "KOEYE_ESTUARY": 2.5918105740072765,
+                "MCMULLIN_NORTH": 2.11513897133213,
+                "PRUTH_BAY": 0.8768714940005182,
+                "TRIQUET_BAY": 1.8549538571763742
+              }
+            },
+            "height__richness": {
+              "slope": 0.07461251672914207,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.43139786288195753,
+                "GOOSE_SOUTHWEST": 0.2140380943598026,
+                "KOEYE_ESTUARY": 0.21970060439669029,
+                "MCMULLIN_NORTH": 0.2240667453539146,
+                "PRUTH_BAY": -0.1511651841900902,
+                "TRIQUET_BAY": 0.18978638966656478
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.9939631193657918,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.7254902573554678,
+                "GOOSE_SOUTHWEST": 1.270423440742166,
+                "KOEYE_ESTUARY": 0.781914323898202,
+                "MCMULLIN_NORTH": 1.2783156092574224,
+                "PRUTH_BAY": 0.4484480482969604,
+                "TRIQUET_BAY": 1.1818423286779298
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.3772436354586685,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2785426611193269,
+                "GOOSE_SOUTHWEST": 0.3090373444874988,
+                "KOEYE_ESTUARY": 0.4811418494010362,
+                "MCMULLIN_NORTH": 0.46054235711370206,
+                "PRUTH_BAY": 0.32859751221810324,
+                "TRIQUET_BAY": 0.3308430878462196
+              }
+            }
+          }
+        },
+        "both_full": {
+          "pairs": 32,
+          "transects": 24,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.05907066488568961,
+            "d_height": -0.01153261107137409,
+            "d_structure_proxy": -0.06611650469319219,
+            "d_abundance": -0.3994922573293203,
+            "d_richness": -0.11882530128623588
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 21,
+            "height": 14,
+            "structure_proxy": 23,
+            "abundance": 28,
+            "richness": 21
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 8,
+            "height": 1,
+            "structure_proxy": 16,
+            "abundance": 26,
+            "richness": 12
+          },
+          "median_fish_bc": 0.6654554263565892,
+          "association": {
+            "density__abundance": {
+              "slope": 0.6536249719371098,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.4845043562877782,
+                "GOOSE_SOUTHWEST": 0.9936155063701755,
+                "KOEYE_ESTUARY": 0.3188486323376912,
+                "MCMULLIN_NORTH": 0.9401475809980607,
+                "PRUTH_BAY": 0.2776798367482554,
+                "TRIQUET_BAY": 0.7212061854764205
+              }
+            },
+            "density__richness": {
+              "slope": 0.3394088218013295,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.33417455623969106,
+                "GOOSE_SOUTHWEST": 0.26286186409159107,
+                "KOEYE_ESTUARY": 0.4629538968736465,
+                "MCMULLIN_NORTH": 0.446001371465103,
+                "PRUTH_BAY": 0.308846724716223,
+                "TRIQUET_BAY": 0.2160734637401161
+              }
+            },
+            "height__abundance": {
+              "slope": 1.7806638395865049,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 1.6267648503804195,
+                "GOOSE_SOUTHWEST": 1.7444514354234475,
+                "KOEYE_ESTUARY": 2.5410256709366172,
+                "MCMULLIN_NORTH": 2.131324131992174,
+                "PRUTH_BAY": 0.9392848176982908,
+                "TRIQUET_BAY": 1.8835957136514438
+              }
+            },
+            "height__richness": {
+              "slope": 0.08856776386099059,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.3967619621179488,
+                "GOOSE_SOUTHWEST": 0.2140380943598026,
+                "KOEYE_ESTUARY": 0.18105053707725713,
+                "MCMULLIN_NORTH": 0.2314994458035744,
+                "PRUTH_BAY": -0.11030213939769831,
+                "TRIQUET_BAY": 0.20736502796164796
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.9840206506278852,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.7232734380509234,
+                "GOOSE_SOUTHWEST": 1.270423440742166,
+                "KOEYE_ESTUARY": 0.776639872386219,
+                "MCMULLIN_NORTH": 1.2560985267612081,
+                "PRUTH_BAY": 0.46664184550011456,
+                "TRIQUET_BAY": 1.167599445025094
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.37096052407239427,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2771911731414336,
+                "GOOSE_SOUTHWEST": 0.3090373444874988,
+                "KOEYE_ESTUARY": 0.47735786343345027,
+                "MCMULLIN_NORTH": 0.4502115753459287,
+                "PRUTH_BAY": 0.3409582991863134,
+                "TRIQUET_BAY": 0.32186691896069924
+              }
+            }
+          }
+        }
+      },
+      "same_positions": {
+        "all": {
+          "pairs": 40,
+          "transects": 28,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.06701192902924326,
+            "d_height": -0.014457447153482905,
+            "d_structure_proxy": -0.08108751744525429,
+            "d_abundance": -0.4296992944934206,
+            "d_richness": -0.18153031329744093
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 27,
+            "height": 16,
+            "structure_proxy": 29,
+            "abundance": 35,
+            "richness": 27
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 10,
+            "height": 1,
+            "structure_proxy": 21,
+            "abundance": 33,
+            "richness": 14
+          },
+          "median_fish_bc": 0.6690307328605201,
+          "association": {
+            "density__abundance": {
+              "slope": 0.2857162432822123,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.19323405739011607,
+                "GOOSE_SOUTHWEST": 0.632345616566027,
+                "KOEYE_ESTUARY": -0.00589190537207407,
+                "MCMULLIN_NORTH": 0.5460653568131201,
+                "PRUTH_BAY": -0.14571663716989744,
+                "TRIQUET_BAY": 0.2238364779063584
+              }
+            },
+            "density__richness": {
+              "slope": 0.2954134765224994,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2730067036316056,
+                "GOOSE_SOUTHWEST": 0.2825462391549525,
+                "KOEYE_ESTUARY": 0.3657872564944256,
+                "MCMULLIN_NORTH": 0.38818760272312247,
+                "PRUTH_BAY": 0.19005405286895102,
+                "TRIQUET_BAY": 0.20635994134716756
+              }
+            },
+            "height__abundance": {
+              "slope": 2.0930376000025075,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 2.3354680809897426,
+                "GOOSE_SOUTHWEST": 2.0579878035190373,
+                "KOEYE_ESTUARY": 2.673578851315705,
+                "MCMULLIN_NORTH": 2.2416187640155463,
+                "PRUTH_BAY": 1.2619703391983805,
+                "TRIQUET_BAY": 2.2480572579630818
+              }
+            },
+            "height__richness": {
+              "slope": 0.2324444494361134,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.2039253313059294,
+                "GOOSE_SOUTHWEST": 0.34525423453854587,
+                "KOEYE_ESTUARY": 0.3690527252507919,
+                "MCMULLIN_NORTH": 0.3727450155607107,
+                "PRUTH_BAY": -0.043204989892728585,
+                "TRIQUET_BAY": 0.36381579085282867
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.5249352546032033,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.439978820495921,
+                "GOOSE_SOUTHWEST": 0.7741773368721833,
+                "KOEYE_ESTUARY": 0.3345391739196677,
+                "MCMULLIN_NORTH": 0.7522013033889328,
+                "PRUTH_BAY": -0.006662613087280318,
+                "TRIQUET_BAY": 0.4749569314454033
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.31654050837020264,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.23966594624498902,
+                "GOOSE_SOUTHWEST": 0.30164329121246886,
+                "KOEYE_ESTUARY": 0.3700917948942578,
+                "MCMULLIN_NORTH": 0.3847311128329115,
+                "PRUTH_BAY": 0.22076715045599682,
+                "TRIQUET_BAY": 0.2751265027698424
+              }
+            }
+          }
+        },
+        "stable": {
+          "pairs": 33,
+          "transects": 25,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.07149417782863547,
+            "d_height": -0.015990753649558667,
+            "d_structure_proxy": -0.08355264344834774,
+            "d_abundance": -0.5552163480505659,
+            "d_richness": -0.1888448422968332
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 21,
+            "height": 14,
+            "structure_proxy": 23,
+            "abundance": 29,
+            "richness": 22
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 8,
+            "height": 1,
+            "structure_proxy": 16,
+            "abundance": 27,
+            "richness": 13
+          },
+          "median_fish_bc": 0.6666666666666667,
+          "association": {
+            "density__abundance": {
+              "slope": 0.6671383549491651,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.4980956436150901,
+                "GOOSE_SOUTHWEST": 0.9936155063701755,
+                "KOEYE_ESTUARY": 0.3069393539632648,
+                "MCMULLIN_NORTH": 0.968540285583605,
+                "PRUTH_BAY": 0.27531187580531763,
+                "TRIQUET_BAY": 0.7386161962583168
+              }
+            },
+            "density__richness": {
+              "slope": 0.34791360657948117,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.3424417986108199,
+                "GOOSE_SOUTHWEST": 0.26286186409159107,
+                "KOEYE_ESTUARY": 0.4543613859270032,
+                "MCMULLIN_NORTH": 0.4591156264567714,
+                "PRUTH_BAY": 0.3072382823149733,
+                "TRIQUET_BAY": 0.2270229508658126
+              }
+            },
+            "height__abundance": {
+              "slope": 1.7580352508556014,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 1.5673879325774416,
+                "GOOSE_SOUTHWEST": 1.7444514354234475,
+                "KOEYE_ESTUARY": 2.5918105740072765,
+                "MCMULLIN_NORTH": 2.11513897133213,
+                "PRUTH_BAY": 0.8768714940005182,
+                "TRIQUET_BAY": 1.8549538571763742
+              }
+            },
+            "height__richness": {
+              "slope": 0.07461251672914207,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.43139786288195753,
+                "GOOSE_SOUTHWEST": 0.2140380943598026,
+                "KOEYE_ESTUARY": 0.21970060439669029,
+                "MCMULLIN_NORTH": 0.2240667453539146,
+                "PRUTH_BAY": -0.1511651841900902,
+                "TRIQUET_BAY": 0.18978638966656478
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.9939631193657918,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.7254902573554678,
+                "GOOSE_SOUTHWEST": 1.270423440742166,
+                "KOEYE_ESTUARY": 0.781914323898202,
+                "MCMULLIN_NORTH": 1.2783156092574224,
+                "PRUTH_BAY": 0.4484480482969604,
+                "TRIQUET_BAY": 1.1818423286779298
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.3772436354586685,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2785426611193269,
+                "GOOSE_SOUTHWEST": 0.3090373444874988,
+                "KOEYE_ESTUARY": 0.4811418494010362,
+                "MCMULLIN_NORTH": 0.46054235711370206,
+                "PRUTH_BAY": 0.32859751221810324,
+                "TRIQUET_BAY": 0.3308430878462196
+              }
+            }
+          }
+        },
+        "exact": {
+          "pairs": 33,
+          "transects": 25,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.07149417782863547,
+            "d_height": -0.015990753649558667,
+            "d_structure_proxy": -0.08355264344834774,
+            "d_abundance": -0.5552163480505659,
+            "d_richness": -0.1888448422968332
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 21,
+            "height": 14,
+            "structure_proxy": 23,
+            "abundance": 29,
+            "richness": 22
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 8,
+            "height": 1,
+            "structure_proxy": 16,
+            "abundance": 27,
+            "richness": 13
+          },
+          "median_fish_bc": 0.6666666666666667,
+          "association": {
+            "density__abundance": {
+              "slope": 0.6671383549491651,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.4980956436150901,
+                "GOOSE_SOUTHWEST": 0.9936155063701755,
+                "KOEYE_ESTUARY": 0.3069393539632648,
+                "MCMULLIN_NORTH": 0.968540285583605,
+                "PRUTH_BAY": 0.27531187580531763,
+                "TRIQUET_BAY": 0.7386161962583168
+              }
+            },
+            "density__richness": {
+              "slope": 0.34791360657948117,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.3424417986108199,
+                "GOOSE_SOUTHWEST": 0.26286186409159107,
+                "KOEYE_ESTUARY": 0.4543613859270032,
+                "MCMULLIN_NORTH": 0.4591156264567714,
+                "PRUTH_BAY": 0.3072382823149733,
+                "TRIQUET_BAY": 0.2270229508658126
+              }
+            },
+            "height__abundance": {
+              "slope": 1.7580352508556014,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 1.5673879325774416,
+                "GOOSE_SOUTHWEST": 1.7444514354234475,
+                "KOEYE_ESTUARY": 2.5918105740072765,
+                "MCMULLIN_NORTH": 2.11513897133213,
+                "PRUTH_BAY": 0.8768714940005182,
+                "TRIQUET_BAY": 1.8549538571763742
+              }
+            },
+            "height__richness": {
+              "slope": 0.07461251672914207,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.43139786288195753,
+                "GOOSE_SOUTHWEST": 0.2140380943598026,
+                "KOEYE_ESTUARY": 0.21970060439669029,
+                "MCMULLIN_NORTH": 0.2240667453539146,
+                "PRUTH_BAY": -0.1511651841900902,
+                "TRIQUET_BAY": 0.18978638966656478
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.9939631193657918,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.7254902573554678,
+                "GOOSE_SOUTHWEST": 1.270423440742166,
+                "KOEYE_ESTUARY": 0.781914323898202,
+                "MCMULLIN_NORTH": 1.2783156092574224,
+                "PRUTH_BAY": 0.4484480482969604,
+                "TRIQUET_BAY": 1.1818423286779298
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.3772436354586685,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2785426611193269,
+                "GOOSE_SOUTHWEST": 0.3090373444874988,
+                "KOEYE_ESTUARY": 0.4811418494010362,
+                "MCMULLIN_NORTH": 0.46054235711370206,
+                "PRUTH_BAY": 0.32859751221810324,
+                "TRIQUET_BAY": 0.3308430878462196
+              }
+            }
+          }
+        },
+        "both_full": {
+          "pairs": 32,
+          "transects": 24,
+          "meadows": 6,
+          "years": [
+            2020,
+            2021,
+            2022
+          ],
+          "equal_meadow_log_change": {
+            "d_density": -0.05907066488568961,
+            "d_height": -0.01153261107137409,
+            "d_structure_proxy": -0.06611650469319219,
+            "d_abundance": -0.3994922573293203,
+            "d_richness": -0.11882530128623588
+          },
+          "pairs_abs_change_ge20pct": {
+            "density": 21,
+            "height": 14,
+            "structure_proxy": 23,
+            "abundance": 28,
+            "richness": 21
+          },
+          "pairs_abs_change_ge50pct": {
+            "density": 8,
+            "height": 1,
+            "structure_proxy": 16,
+            "abundance": 26,
+            "richness": 12
+          },
+          "median_fish_bc": 0.6654554263565892,
+          "association": {
+            "density__abundance": {
+              "slope": 0.6536249719371098,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.4845043562877782,
+                "GOOSE_SOUTHWEST": 0.9936155063701755,
+                "KOEYE_ESTUARY": 0.3188486323376912,
+                "MCMULLIN_NORTH": 0.9401475809980607,
+                "PRUTH_BAY": 0.2776798367482554,
+                "TRIQUET_BAY": 0.7212061854764205
+              }
+            },
+            "density__richness": {
+              "slope": 0.3394088218013295,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.33417455623969106,
+                "GOOSE_SOUTHWEST": 0.26286186409159107,
+                "KOEYE_ESTUARY": 0.4629538968736465,
+                "MCMULLIN_NORTH": 0.446001371465103,
+                "PRUTH_BAY": 0.308846724716223,
+                "TRIQUET_BAY": 0.2160734637401161
+              }
+            },
+            "height__abundance": {
+              "slope": 1.7806638395865049,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 1.6267648503804195,
+                "GOOSE_SOUTHWEST": 1.7444514354234475,
+                "KOEYE_ESTUARY": 2.5410256709366172,
+                "MCMULLIN_NORTH": 2.131324131992174,
+                "PRUTH_BAY": 0.9392848176982908,
+                "TRIQUET_BAY": 1.8835957136514438
+              }
+            },
+            "height__richness": {
+              "slope": 0.08856776386099059,
+              "leave_meadow_out": {
+                "CHOKED_PASS": -0.3967619621179488,
+                "GOOSE_SOUTHWEST": 0.2140380943598026,
+                "KOEYE_ESTUARY": 0.18105053707725713,
+                "MCMULLIN_NORTH": 0.2314994458035744,
+                "PRUTH_BAY": -0.11030213939769831,
+                "TRIQUET_BAY": 0.20736502796164796
+              }
+            },
+            "structure_proxy__abundance": {
+              "slope": 0.9840206506278852,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.7232734380509234,
+                "GOOSE_SOUTHWEST": 1.270423440742166,
+                "KOEYE_ESTUARY": 0.776639872386219,
+                "MCMULLIN_NORTH": 1.2560985267612081,
+                "PRUTH_BAY": 0.46664184550011456,
+                "TRIQUET_BAY": 1.167599445025094
+              }
+            },
+            "structure_proxy__richness": {
+              "slope": 0.37096052407239427,
+              "leave_meadow_out": {
+                "CHOKED_PASS": 0.2771911731414336,
+                "GOOSE_SOUTHWEST": 0.3090373444874988,
+                "KOEYE_ESTUARY": 0.47735786343345027,
+                "MCMULLIN_NORTH": 0.4502115753459287,
+                "PRUTH_BAY": 0.3409582991863134,
+                "TRIQUET_BAY": 0.32186691896069924
+              }
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Hakai Institute CC BY4.0, DOI 10.21966/ezev-0v96 and 10.21966/NMNG-SF35, pinned output CSV commits and blob IDs. Provider requests communication/collaboration before manuscripts; exploratory analysis only. Zostera marina density (shoots per m2), canopy height (cm); structure_proxy mean density x height in meters, not measured biomass or canopy volume. No survey missingness imputed.",
+      "Exact organization/work_area/project/survey/site_id/date join, independent density quadrats and two fish swaths at same transect-day. Fish swath key surveyor + collected_start per provider QC. Explicit no_obs may be zero, absent surveys never zero. Abundance mean recorded fish number per swath; richness mean count of provider taxon categories, not species-level richness. Estimates and flags retained primary, sensitivity shown. Invert protocol mixes general and targeted swaths, only audit, not pooled as abundance.",
+      "All primary events positive observed Zostera. Same-effort annual pairs require single visit per transect/year, consecutive years, season gap <=45d, depth difference <=1m, same quadrat count; identical positions sensitivity. Stable within 10pp not equivalence, no actual disturbance identified. Absolute log1p changes thresholds not exact proportional changes when baseline low. Within-meadow/year residual slopes descriptive, correlated transects and years, no p-values.",
+      "Held meadow, year, and within-meadow held transect group ridge alpha5, identical fold support and log1p outcome, equal fold MSE. Includes measured contemporaneous plant and fish sampling attributes; not future prediction or causal effects. Habitat and observer/detection confounding unresolved. No generality from one Canadian monitoring program. No protected manuscript changes."
+    ]
+  }
+}
