@@ -1,0 +1,2275 @@
+{
+  "verified_run": {
+    "run_id": 47616944338,
+    "job_id": 145979130956,
+    "source_commit": "7300da20646f034e70840e2a278b7bc702bb7751",
+    "artifact_id": 15973284733,
+    "artifact_digest": "sha256:65abbdb697eaba4ea8597676b9c2391e4173b0d48cbeb594bdec73985a4b0eb5",
+    "verification": "Successful job log parsed. MD5 and SHA256 verified; artifact bytes not independently downloaded."
+  },
+  "result": {
+    "source": {
+      "url": "https://datadocs.bco-dmo.org/dataset/864783/file/3YY3gJnip0BYL5/comparing_edge_frag_LRR.csv",
+      "md5": "65b4d1f9c32cdd7bb0c450f61ce47f27",
+      "sha256": "e5b4133b50fa94f122eb2aee4421a7d39f7e1ca46e0c64453640ccd3c7189d67",
+      "bytes": 104475,
+      "header": [
+        "study_type",
+        "reference",
+        "month_start",
+        "year_start",
+        "month_end",
+        "year_end",
+        "latitude",
+        "longitude",
+        "location",
+        "global_region",
+        "sg_type",
+        "sg_spp",
+        "frag_def",
+        "cont_def",
+        "edge_def",
+        "int_def",
+        "covariate",
+        "covariate_level",
+        "data_source",
+        "collected",
+        "target_taxon",
+        "broad_taxon",
+        "lowest_taxon",
+        "guild",
+        "biotic_response",
+        "RR",
+        "LRRi",
+        "Vi"
+      ],
+      "header_prefix_lines": 0,
+      "rows": 338
+    },
+    "panels": {
+      "natural": {
+        "all": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 7,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2114168446593137,
+                "second_lrr": -0.6159262504583334,
+                "difference_lrr": 0.8273430951176471,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": 0.431956735,
+                  "second_lrr": 0.0634763555,
+                  "difference_lrr": 0.3684803795,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.07165537152941176,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.6385895738039216,
+                  "opposite_sign_fraction": 0
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1671991091666667,
+                  "second_lrr": -0.36321657900000004,
+                  "difference_lrr": 0.5304156881666668,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.15747896663333333,
+                "second_lrr": -0.6441925001527778,
+                "difference_lrr": 0.801671466786111,
+                "opposite_sign_fraction": 0.3333333333333333
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.7923677775,
+                  "second_lrr": -0.37497029433333334,
+                  "difference_lrr": 1.1673380718333333,
+                  "opposite_sign_fraction": 1
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "estimated",
+              "contrasts": 7,
+              "references": 6,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.07196843864259261,
+                "second_lrr": 0.07656585880555558,
+                "difference_lrr": -0.004597420162962902,
+                "opposite_sign_fraction": 0.4166666666666667
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 2,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4032550868888889,
+                  "second_lrr": 0.6770765005,
+                  "difference_lrr": -0.2738214136111111,
+                  "opposite_sign_fraction": 0
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.007193779200000001,
+                  "second_lrr": -0.08072640000000002,
+                  "difference_lrr": 0.07353262080000002,
+                  "opposite_sign_fraction": 0
+                },
+                "mahoney et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.410292577,
+                  "second_lrr": 0.015420659500000003,
+                  "difference_lrr": 0.39487191750000006,
+                  "opposite_sign_fraction": 0.5
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 1,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  -0.4347700731851851,
+                  0.4244446255648148
+                ],
+                "second_lrr": [
+                  -0.19178857596250004,
+                  0.35596625275
+                ],
+                "difference_lrr": [
+                  -0.6075915638999999,
+                  0.5388989986702757
+                ],
+                "opposite_sign_fraction": [
+                  0.08333333333333333,
+                  0.75
+                ]
+              },
+              "conditional_sign_p": 1,
+              "leave_reference_out_gap": {
+                "gross et al. 2018": 0.04924737852666672,
+                "gross et al. 2019": 0.24879855393777778,
+                "hensgen et al. 2014": -0.020223428355555483,
+                "mahoney et al. 2018": -0.08449128769555551,
+                "yarnall and fodrie 2020": -0.009940353595555474,
+                "yeager et al. 2016": -0.21097538379555547
+              },
+              "BH_exploratory_family": 1
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 6,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.15201811320000003,
+                "second_lrr": 0.8758895122687499,
+                "difference_lrr": -1.02790762546875,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 4,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": -0.020070626,
+                  "second_lrr": 0.5843432975,
+                  "difference_lrr": -0.6044139235,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.6340499860000001,
+                  "second_lrr": 1.7802654317999997,
+                  "difference_lrr": -2.4143154177999997,
+                  "opposite_sign_fraction": 1
+                },
+                "ollivier et al. 2015": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4092647382,
+                  "second_lrr": 0.665391713,
+                  "difference_lrr": -0.2561269748,
+                  "opposite_sign_fraction": 0
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": -0.36321657900000004,
+                  "second_lrr": 0.47355760677500003,
+                  "difference_lrr": -0.8367741857750001,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            }
+          },
+          "BH_family_n": 1,
+          "source_density_rows": 202
+        },
+        "edge effect": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 7,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2114168446593137,
+                "second_lrr": -0.6159262504583334,
+                "difference_lrr": 0.8273430951176471,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": 0.431956735,
+                  "second_lrr": 0.0634763555,
+                  "difference_lrr": 0.3684803795,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.07165537152941176,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.6385895738039216,
+                  "opposite_sign_fraction": 0
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1671991091666667,
+                  "second_lrr": -0.36321657900000004,
+                  "difference_lrr": 0.5304156881666668,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 2,
+              "references": 2,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.25285383875,
+                "second_lrr": -0.9647845049166667,
+                "difference_lrr": 1.2176383436666667,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.7923677775,
+                  "second_lrr": -0.37497029433333334,
+                  "difference_lrr": 1.1673380718333333,
+                  "opposite_sign_fraction": 1
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 4,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.10613494881481478,
+                "second_lrr": 0.27737398011111114,
+                "difference_lrr": -0.38350892892592575,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 1,
+              "negative_reference_gaps": 2,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4032550868888889,
+                  "second_lrr": 0.6770765005,
+                  "difference_lrr": -0.2738214136111111,
+                  "opposite_sign_fraction": 0
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "mahoney et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.410292577,
+                  "second_lrr": 0.015420659500000003,
+                  "difference_lrr": 0.39487191750000006,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 6,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.15201811320000003,
+                "second_lrr": 0.8758895122687499,
+                "difference_lrr": -1.02790762546875,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 4,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": -0.020070626,
+                  "second_lrr": 0.5843432975,
+                  "difference_lrr": -0.6044139235,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.6340499860000001,
+                  "second_lrr": 1.7802654317999997,
+                  "difference_lrr": -2.4143154177999997,
+                  "opposite_sign_fraction": 1
+                },
+                "ollivier et al. 2015": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4092647382,
+                  "second_lrr": 0.665391713,
+                  "difference_lrr": -0.2561269748,
+                  "opposite_sign_fraction": 0
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": -0.36321657900000004,
+                  "second_lrr": 0.47355760677500003,
+                  "difference_lrr": -0.8367741857750001,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 152
+        },
+        "fragmentation": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.0332707776,
+                "second_lrr": -0.003008490625,
+                "difference_lrr": -0.030262286975000004,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2500718261,
+                "second_lrr": -0.12424226250000002,
+                "difference_lrr": 0.3743140886,
+                "opposite_sign_fraction": 0.3333333333333333
+              },
+              "positive_reference_gaps": 3,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.007193779200000001,
+                  "second_lrr": -0.08072640000000002,
+                  "difference_lrr": 0.07353262080000002,
+                  "opposite_sign_fraction": 0
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 1,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 50
+        }
+      },
+      "natural_same_gear": {
+        "all": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 7,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2114168446593137,
+                "second_lrr": -0.6159262504583334,
+                "difference_lrr": 0.8273430951176471,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": 0.431956735,
+                  "second_lrr": 0.0634763555,
+                  "difference_lrr": 0.3684803795,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.07165537152941176,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.6385895738039216,
+                  "opposite_sign_fraction": 0
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1671991091666667,
+                  "second_lrr": -0.36321657900000004,
+                  "difference_lrr": 0.5304156881666668,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 4,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.15747896663333333,
+                "second_lrr": -0.6337567054583334,
+                "difference_lrr": 0.7912356720916667,
+                "opposite_sign_fraction": 0.3333333333333333
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.7923677775,
+                  "second_lrr": -0.34366291025000006,
+                  "difference_lrr": 1.13603068775,
+                  "opposite_sign_fraction": 1
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "estimated",
+              "contrasts": 9,
+              "references": 6,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.06487819846944447,
+                "second_lrr": 0.07656585880555558,
+                "difference_lrr": -0.011687660336111053,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 2,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.36071364585000004,
+                  "second_lrr": 0.6770765005,
+                  "difference_lrr": -0.31636285464999997,
+                  "opposite_sign_fraction": 0.5
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.007193779200000001,
+                  "second_lrr": -0.08072640000000002,
+                  "difference_lrr": 0.07353262080000002,
+                  "opposite_sign_fraction": 0
+                },
+                "mahoney et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.410292577,
+                  "second_lrr": 0.015420659500000003,
+                  "difference_lrr": 0.39487191750000006,
+                  "opposite_sign_fraction": 0.5
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  -0.44094034211666666,
+                  0.41735438539166664
+                ],
+                "second_lrr": [
+                  -0.19178857596250004,
+                  0.35596625275
+                ],
+                "difference_lrr": [
+                  -0.610690807861111,
+                  0.5387561586290277
+                ],
+                "opposite_sign_fraction": [
+                  0.16666666666666666,
+                  0.8333333333333334
+                ]
+              },
+              "conditional_sign_p": 1,
+              "leave_reference_out_gap": {
+                "gross et al. 2018": 0.04924737852666672,
+                "gross et al. 2019": 0.24029026573000004,
+                "hensgen et al. 2014": -0.028731716563333266,
+                "mahoney et al. 2018": -0.0929995759033333,
+                "yarnall and fodrie 2020": -0.018448641803333256,
+                "yeager et al. 2016": -0.21948367200333324
+              },
+              "BH_exploratory_family": 1
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 6,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.15201811320000003,
+                "second_lrr": 0.8758895122687499,
+                "difference_lrr": -1.02790762546875,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 4,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": -0.020070626,
+                  "second_lrr": 0.5843432975,
+                  "difference_lrr": -0.6044139235,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.6340499860000001,
+                  "second_lrr": 1.7802654317999997,
+                  "difference_lrr": -2.4143154177999997,
+                  "opposite_sign_fraction": 1
+                },
+                "ollivier et al. 2015": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4092647382,
+                  "second_lrr": 0.665391713,
+                  "difference_lrr": -0.2561269748,
+                  "opposite_sign_fraction": 0
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": -0.36321657900000004,
+                  "second_lrr": 0.47355760677500003,
+                  "difference_lrr": -0.8367741857750001,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            }
+          },
+          "BH_family_n": 1,
+          "source_density_rows": 202
+        },
+        "edge effect": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 7,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2114168446593137,
+                "second_lrr": -0.6159262504583334,
+                "difference_lrr": 0.8273430951176471,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": 0.431956735,
+                  "second_lrr": 0.0634763555,
+                  "difference_lrr": 0.3684803795,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.07165537152941176,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.6385895738039216,
+                  "opposite_sign_fraction": 0
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1671991091666667,
+                  "second_lrr": -0.36321657900000004,
+                  "difference_lrr": 0.5304156881666668,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 2,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.25285383875,
+                "second_lrr": -0.949130812875,
+                "difference_lrr": 1.2019846516250001,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.7923677775,
+                  "second_lrr": -0.34366291025000006,
+                  "difference_lrr": 1.13603068775,
+                  "opposite_sign_fraction": 1
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 5,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.12031542916111108,
+                "second_lrr": 0.27737398011111114,
+                "difference_lrr": -0.39768940927222207,
+                "opposite_sign_fraction": 0.6666666666666666
+              },
+              "positive_reference_gaps": 1,
+              "negative_reference_gaps": 2,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.36071364585000004,
+                  "second_lrr": 0.6770765005,
+                  "difference_lrr": -0.31636285464999997,
+                  "opposite_sign_fraction": 0.5
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "mahoney et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.410292577,
+                  "second_lrr": 0.015420659500000003,
+                  "difference_lrr": 0.39487191750000006,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 6,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.15201811320000003,
+                "second_lrr": 0.8758895122687499,
+                "difference_lrr": -1.02790762546875,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 4,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": -0.020070626,
+                  "second_lrr": 0.5843432975,
+                  "difference_lrr": -0.6044139235,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.6340499860000001,
+                  "second_lrr": 1.7802654317999997,
+                  "difference_lrr": -2.4143154177999997,
+                  "opposite_sign_fraction": 1
+                },
+                "ollivier et al. 2015": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4092647382,
+                  "second_lrr": 0.665391713,
+                  "difference_lrr": -0.2561269748,
+                  "opposite_sign_fraction": 0
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": -0.36321657900000004,
+                  "second_lrr": 0.47355760677500003,
+                  "difference_lrr": -0.8367741857750001,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 152
+        },
+        "fragmentation": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.0332707776,
+                "second_lrr": -0.003008490625,
+                "difference_lrr": -0.030262286975000004,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 4,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2500718261,
+                "second_lrr": -0.12424226250000002,
+                "difference_lrr": 0.3743140886,
+                "opposite_sign_fraction": 0.3333333333333333
+              },
+              "positive_reference_gaps": 3,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.007193779200000001,
+                  "second_lrr": -0.08072640000000002,
+                  "difference_lrr": 0.07353262080000002,
+                  "opposite_sign_fraction": 0
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 50
+        }
+      },
+      "natural_same_gear_source": {
+        "all": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 2,
+              "regions": [
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.17225425592307692,
+                "second_lrr": -1.0819823891666667,
+                "difference_lrr": 1.2542366450897435,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": 0.026341605846153845,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.7365865511794872,
+                  "opposite_sign_fraction": 1
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 4,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.12285951996666668,
+                "second_lrr": -0.6337567054583334,
+                "difference_lrr": 0.7566162254249998,
+                "opposite_sign_fraction": 0.16666666666666666
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.6885094375,
+                  "second_lrr": -0.34366291025000006,
+                  "difference_lrr": 1.03217234775,
+                  "opposite_sign_fraction": 0.5
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 4,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.1248477509444444,
+                "second_lrr": -0.05079186905555557,
+                "difference_lrr": -0.07405588188888886,
+                "opposite_sign_fraction": 0.6666666666666666
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 2,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.5578550266666666,
+                "second_lrr": 1.9090499826666667,
+                "difference_lrr": -2.4669050093333333,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "bologna 2006": {
+                  "contrasts": 2,
+                  "first_lrr": -0.5578550266666666,
+                  "second_lrr": 1.9090499826666667,
+                  "difference_lrr": -2.4669050093333333,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 202
+        },
+        "edge effect": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 2,
+              "regions": [
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.17225425592307692,
+                "second_lrr": -1.0819823891666667,
+                "difference_lrr": 1.2542366450897435,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": 0.026341605846153845,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.7365865511794872,
+                  "opposite_sign_fraction": 1
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 2,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.20092466875000004,
+                "second_lrr": -0.949130812875,
+                "difference_lrr": 1.150055481625,
+                "opposite_sign_fraction": 0.25
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.6885094375,
+                  "second_lrr": -0.34366291025000006,
+                  "difference_lrr": 1.03217234775,
+                  "opposite_sign_fraction": 0.5
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -1.1319525103333332,
+                "second_lrr": 0.13962478033333334,
+                "difference_lrr": -1.2715772906666665,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 2,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.5578550266666666,
+                "second_lrr": 1.9090499826666667,
+                "difference_lrr": -2.4669050093333333,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "bologna 2006": {
+                  "contrasts": 2,
+                  "first_lrr": -0.5578550266666666,
+                  "second_lrr": 1.9090499826666667,
+                  "difference_lrr": -2.4669050093333333,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 152
+        },
+        "fragmentation": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.0332707776,
+                "second_lrr": -0.003008490625,
+                "difference_lrr": -0.030262286975000004,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 2,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.37870462875,
+                "second_lrr": -0.14600019375,
+                "difference_lrr": 0.5247048225,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "yarnall and fodrie 2020": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 50
+        }
+      },
+      "artificial": {
+        "all": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 2,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.7403143285833333,
+                "second_lrr": 0.39147314,
+                "difference_lrr": 0.34884118858333335,
+                "opposite_sign_fraction": 0.25
+              },
+              "positive_reference_gaps": 1,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11355739050000002,
+                  "second_lrr": 0.675865081,
+                  "difference_lrr": -0.5623076905,
+                  "opposite_sign_fraction": 0
+                },
+                "moore & hovel 2010": {
+                  "contrasts": 2,
+                  "first_lrr": 1.3670712666666667,
+                  "second_lrr": 0.10708119900000002,
+                  "difference_lrr": 1.2599900676666667,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "asia-pacific"
+              ],
+              "means": {
+                "first_lrr": -0.590868331,
+                "second_lrr": 0.579931106,
+                "difference_lrr": -1.1707994369999999,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "macreadie et al. 2009": {
+                  "contrasts": 1,
+                  "first_lrr": -0.590868331,
+                  "second_lrr": 0.579931106,
+                  "difference_lrr": -1.1707994369999999,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.11520682325000003,
+                "second_lrr": 1.1203230055,
+                "difference_lrr": -1.0051161822499999,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11520682325000003,
+                  "second_lrr": 1.1203230055,
+                  "difference_lrr": -1.0051161822499999,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 61
+        },
+        "edge effect": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 2,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 1.3670712666666667,
+                "second_lrr": 0.10708119900000002,
+                "difference_lrr": 1.2599900676666667,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 1,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "moore & hovel 2010": {
+                  "contrasts": 2,
+                  "first_lrr": 1.3670712666666667,
+                  "second_lrr": 0.10708119900000002,
+                  "difference_lrr": 1.2599900676666667,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "fish_minus_invertebrate": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "epifauna_minus_infauna": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 33
+        },
+        "fragmentation": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.11355739050000002,
+                "second_lrr": 0.675865081,
+                "difference_lrr": -0.5623076905,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11355739050000002,
+                  "second_lrr": 0.675865081,
+                  "difference_lrr": -0.5623076905,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "asia-pacific"
+              ],
+              "means": {
+                "first_lrr": -0.590868331,
+                "second_lrr": 0.579931106,
+                "difference_lrr": -1.1707994369999999,
+                "opposite_sign_fraction": 1
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "macreadie et al. 2009": {
+                  "contrasts": 1,
+                  "first_lrr": -0.590868331,
+                  "second_lrr": 0.579931106,
+                  "difference_lrr": -1.1707994369999999,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "no_support",
+              "contrasts": 0,
+              "references": 0
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.11520682325000003,
+                "second_lrr": 1.1203230055,
+                "difference_lrr": -1.0051161822499999,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11520682325000003,
+                  "second_lrr": 1.1203230055,
+                  "difference_lrr": -1.0051161822499999,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 28
+        }
+      },
+      "all_materials": {
+        "all": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "estimated",
+              "contrasts": 10,
+              "references": 6,
+              "regions": [
+                "asia-pacific",
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.3877160059673203,
+                "second_lrr": -0.28012645363888894,
+                "difference_lrr": 0.667842459606209,
+                "opposite_sign_fraction": 0.4166666666666667
+              },
+              "positive_reference_gaps": 5,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": 0.431956735,
+                  "second_lrr": 0.0634763555,
+                  "difference_lrr": 0.3684803795,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.07165537152941176,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.6385895738039216,
+                  "opposite_sign_fraction": 0
+                },
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11355739050000002,
+                  "second_lrr": 0.675865081,
+                  "difference_lrr": -0.5623076905,
+                  "opposite_sign_fraction": 0
+                },
+                "moore & hovel 2010": {
+                  "contrasts": 2,
+                  "first_lrr": 1.3670712666666667,
+                  "second_lrr": 0.10708119900000002,
+                  "difference_lrr": 1.2599900676666667,
+                  "opposite_sign_fraction": 0.5
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1671991091666667,
+                  "second_lrr": -0.36321657900000004,
+                  "difference_lrr": 0.5304156881666668,
+                  "opposite_sign_fraction": 0.5
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  0.09189813979084967,
+                  0.8023211724444446
+                ],
+                "second_lrr": [
+                  -0.8302888521805556,
+                  0.23470721400000003
+                ],
+                "difference_lrr": [
+                  0.09668949157843139,
+                  1.2122221103055557
+                ],
+                "opposite_sign_fraction": [
+                  0.16666666666666666,
+                  0.6666666666666666
+                ]
+              },
+              "conditional_sign_p": 0.13846153846153847,
+              "leave_reference_out_gap": {
+                "bologna & heck 2002": 0.727714875627451,
+                "bologna 2006": 0.6736930367666667,
+                "healey & hovel 2004": 0.913872489627451,
+                "moore & hovel 2010": 0.5494129379941177,
+                "sanchez-jerez et al. 1999": 0.44703360372745105,
+                "tanner 2005": 0.6953278138941176
+              },
+              "BH_exploratory_family": 0.27692307692307694
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "estimated",
+              "contrasts": 5,
+              "references": 5,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.21985213682000002,
+                "second_lrr": -0.422493457225,
+                "difference_lrr": 0.202641320405,
+                "opposite_sign_fraction": 0.4
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 3,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.7923677775,
+                  "second_lrr": -0.37497029433333334,
+                  "difference_lrr": 1.1673380718333333,
+                  "opposite_sign_fraction": 1
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                },
+                "hovel & lipcius 2001": {
+                  "contrasts": 1,
+                  "first_lrr": -0.980829253,
+                  "second_lrr": -0.7598208916666667,
+                  "difference_lrr": -0.22100836133333335,
+                  "opposite_sign_fraction": 0
+                },
+                "macreadie et al. 2009": {
+                  "contrasts": 1,
+                  "first_lrr": -0.590868331,
+                  "second_lrr": 0.579931106,
+                  "difference_lrr": -1.1707994369999999,
+                  "opposite_sign_fraction": 1
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  -0.7031615918,
+                  0.35059284477999997
+                ],
+                "second_lrr": [
+                  -1.0827473470333335,
+                  0.19539278714166666
+                ],
+                "difference_lrr": [
+                  -0.5627755767283333,
+                  0.9680582175383334
+                ],
+                "opposite_sign_fraction": [
+                  0,
+                  0.8
+                ]
+              },
+              "conditional_sign_p": 0.8787878787878788,
+              "leave_reference_out_gap": {
+                "gross et al. 2018": -0.038532867452083286,
+                "gross et al. 2019": -0.06368300336874999,
+                "hensgen et al. 2014": 0.26086722225000003,
+                "hovel & lipcius 2001": 0.3085537408395833,
+                "macreadie et al. 2009": 0.54600150975625
+              },
+              "BH_exploratory_family": 1
+            },
+            "fish_minus_invertebrate": {
+              "status": "estimated",
+              "contrasts": 7,
+              "references": 6,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.07196843864259261,
+                "second_lrr": 0.07656585880555558,
+                "difference_lrr": -0.004597420162962902,
+                "opposite_sign_fraction": 0.4166666666666667
+              },
+              "positive_reference_gaps": 4,
+              "negative_reference_gaps": 2,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4032550868888889,
+                  "second_lrr": 0.6770765005,
+                  "difference_lrr": -0.2738214136111111,
+                  "opposite_sign_fraction": 0
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.007193779200000001,
+                  "second_lrr": -0.08072640000000002,
+                  "difference_lrr": 0.07353262080000002,
+                  "opposite_sign_fraction": 0
+                },
+                "mahoney et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.410292577,
+                  "second_lrr": 0.015420659500000003,
+                  "difference_lrr": 0.39487191750000006,
+                  "opposite_sign_fraction": 0.5
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 1,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  -0.4347700731851851,
+                  0.4244446255648148
+                ],
+                "second_lrr": [
+                  -0.19178857596250004,
+                  0.35596625275
+                ],
+                "difference_lrr": [
+                  -0.6075915638999999,
+                  0.5388989986702757
+                ],
+                "opposite_sign_fraction": [
+                  0.08333333333333333,
+                  0.75
+                ]
+              },
+              "conditional_sign_p": 1,
+              "leave_reference_out_gap": {
+                "gross et al. 2018": 0.04924737852666672,
+                "gross et al. 2019": 0.24879855393777778,
+                "hensgen et al. 2014": -0.020223428355555483,
+                "mahoney et al. 2018": -0.08449128769555551,
+                "yarnall and fodrie 2020": -0.009940353595555474,
+                "yeager et al. 2016": -0.21097538379555547
+              },
+              "BH_exploratory_family": 1
+            },
+            "epifauna_minus_infauna": {
+              "status": "estimated",
+              "contrasts": 7,
+              "references": 5,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.09857312591,
+                "second_lrr": 0.924776210915,
+                "difference_lrr": -1.023349336825,
+                "opposite_sign_fraction": 0.4
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 5,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": -0.020070626,
+                  "second_lrr": 0.5843432975,
+                  "difference_lrr": -0.6044139235,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.6340499860000001,
+                  "second_lrr": 1.7802654317999997,
+                  "difference_lrr": -2.4143154177999997,
+                  "opposite_sign_fraction": 1
+                },
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11520682325000003,
+                  "second_lrr": 1.1203230055,
+                  "difference_lrr": -1.0051161822499999,
+                  "opposite_sign_fraction": 0
+                },
+                "ollivier et al. 2015": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4092647382,
+                  "second_lrr": 0.665391713,
+                  "difference_lrr": -0.2561269748,
+                  "opposite_sign_fraction": 0
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": -0.36321657900000004,
+                  "second_lrr": 0.47355760677500003,
+                  "difference_lrr": -0.8367741857750001,
+                  "opposite_sign_fraction": 0.5
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  -0.4173832604,
+                  0.20577449938
+                ],
+                "second_lrr": [
+                  0.5562387043100001,
+                  1.3869353815349998
+                ],
+                "difference_lrr": [
+                  -1.736826872535,
+                  -0.48838585919
+                ],
+                "opposite_sign_fraction": [
+                  0.1,
+                  0.7
+                ]
+              },
+              "conditional_sign_p": 0.09090909090909091,
+              "leave_reference_out_gap": {
+                "bologna & heck 2002": -1.1280831901562498,
+                "bologna 2006": -0.6756078165812499,
+                "healey & hovel 2004": -1.02790762546875,
+                "ollivier et al. 2015": -1.2151549273312499,
+                "tanner 2005": -1.0699931245874998
+              },
+              "BH_exploratory_family": 0.27692307692307694
+            }
+          },
+          "BH_family_n": 4,
+          "source_density_rows": 271
+        },
+        "edge effect": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "estimated",
+              "contrasts": 9,
+              "references": 5,
+              "regions": [
+                "asia-pacific",
+                "europe",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.44254772906078427,
+                "second_lrr": -0.4713247605666667,
+                "difference_lrr": 0.913872489627451,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 5,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": 0.431956735,
+                  "second_lrr": 0.0634763555,
+                  "difference_lrr": 0.3684803795,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.07165537152941176,
+                  "second_lrr": -0.7102449453333334,
+                  "difference_lrr": 0.6385895738039216,
+                  "opposite_sign_fraction": 0
+                },
+                "moore & hovel 2010": {
+                  "contrasts": 2,
+                  "first_lrr": 1.3670712666666667,
+                  "second_lrr": 0.10708119900000002,
+                  "difference_lrr": 1.2599900676666667,
+                  "opposite_sign_fraction": 0.5
+                },
+                "sanchez-jerez et al. 1999": {
+                  "contrasts": 2,
+                  "first_lrr": 0.31816690599999997,
+                  "second_lrr": -1.453719833,
+                  "difference_lrr": 1.771886739,
+                  "opposite_sign_fraction": 1
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": 0.1671991091666667,
+                  "second_lrr": -0.36321657900000004,
+                  "difference_lrr": 0.5304156881666668,
+                  "opposite_sign_fraction": 0.5
+                }
+              },
+              "bootstrap95": {
+                "first_lrr": [
+                  0.08427353948235293,
+                  0.9400739288333334
+                ],
+                "second_lrr": [
+                  -1.0015856177666669,
+                  -0.0044202940000000026
+                ],
+                "difference_lrr": [
+                  0.4872763418274511,
+                  1.3888261328333333
+                ],
+                "opposite_sign_fraction": [
+                  0.2,
+                  0.8
+                ]
+              },
+              "conditional_sign_p": 0.09090909090909091,
+              "leave_reference_out_gap": {
+                "bologna & heck 2002": 1.0502205171593137,
+                "bologna 2006": 0.9826932185833334,
+                "moore & hovel 2010": 0.8273430951176471,
+                "sanchez-jerez et al. 1999": 0.6993689272843138,
+                "tanner 2005": 1.009736689992647
+              },
+              "BH_exploratory_family": 0.09090909090909091
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 2,
+              "references": 2,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.25285383875,
+                "second_lrr": -0.9647845049166667,
+                "difference_lrr": 1.2176383436666667,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 2,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.7923677775,
+                  "second_lrr": -0.37497029433333334,
+                  "difference_lrr": 1.1673380718333333,
+                  "opposite_sign_fraction": 1
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -0.2866601,
+                  "second_lrr": -1.5545987155,
+                  "difference_lrr": 1.2679386155,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 4,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.10613494881481478,
+                "second_lrr": 0.27737398011111114,
+                "difference_lrr": -0.38350892892592575,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 1,
+              "negative_reference_gaps": 2,
+              "per_reference": {
+                "gross et al. 2018": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4032550868888889,
+                  "second_lrr": 0.6770765005,
+                  "difference_lrr": -0.2738214136111111,
+                  "opposite_sign_fraction": 0
+                },
+                "gross et al. 2019": {
+                  "contrasts": 1,
+                  "first_lrr": -1.1319525103333332,
+                  "second_lrr": 0.13962478033333334,
+                  "difference_lrr": -1.2715772906666665,
+                  "opposite_sign_fraction": 1
+                },
+                "mahoney et al. 2018": {
+                  "contrasts": 2,
+                  "first_lrr": 0.410292577,
+                  "second_lrr": 0.015420659500000003,
+                  "difference_lrr": 0.39487191750000006,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 6,
+              "references": 4,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.15201811320000003,
+                "second_lrr": 0.8758895122687499,
+                "difference_lrr": -1.02790762546875,
+                "opposite_sign_fraction": 0.5
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 4,
+              "per_reference": {
+                "bologna & heck 2002": {
+                  "contrasts": 2,
+                  "first_lrr": -0.020070626,
+                  "second_lrr": 0.5843432975,
+                  "difference_lrr": -0.6044139235,
+                  "opposite_sign_fraction": 0.5
+                },
+                "bologna 2006": {
+                  "contrasts": 1,
+                  "first_lrr": -0.6340499860000001,
+                  "second_lrr": 1.7802654317999997,
+                  "difference_lrr": -2.4143154177999997,
+                  "opposite_sign_fraction": 1
+                },
+                "ollivier et al. 2015": {
+                  "contrasts": 1,
+                  "first_lrr": 0.4092647382,
+                  "second_lrr": 0.665391713,
+                  "difference_lrr": -0.2561269748,
+                  "opposite_sign_fraction": 0
+                },
+                "tanner 2005": {
+                  "contrasts": 2,
+                  "first_lrr": -0.36321657900000004,
+                  "second_lrr": 0.47355760677500003,
+                  "difference_lrr": -0.8367741857750001,
+                  "opposite_sign_fraction": 0.5
+                }
+              }
+            }
+          },
+          "BH_family_n": 1,
+          "source_density_rows": 185
+        },
+        "fragmentation": {
+          "tests": {
+            "small_crustacean_minus_decapod": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.11355739050000002,
+                "second_lrr": 0.675865081,
+                "difference_lrr": -0.5623076905,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11355739050000002,
+                  "second_lrr": 0.675865081,
+                  "difference_lrr": -0.5623076905,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            },
+            "benthic_minus_benthopelagic_fish": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 3,
+              "regions": [
+                "asia-pacific",
+                "north america"
+              ],
+              "means": {
+                "first_lrr": -0.5349894538666667,
+                "second_lrr": -0.06096609209722222,
+                "difference_lrr": -0.47402336176944443,
+                "opposite_sign_fraction": 0.3333333333333333
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 3,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.0332707776,
+                  "second_lrr": -0.003008490625,
+                  "difference_lrr": -0.030262286975000004,
+                  "opposite_sign_fraction": 0
+                },
+                "hovel & lipcius 2001": {
+                  "contrasts": 1,
+                  "first_lrr": -0.980829253,
+                  "second_lrr": -0.7598208916666667,
+                  "difference_lrr": -0.22100836133333335,
+                  "opposite_sign_fraction": 0
+                },
+                "macreadie et al. 2009": {
+                  "contrasts": 1,
+                  "first_lrr": -0.590868331,
+                  "second_lrr": 0.579931106,
+                  "difference_lrr": -1.1707994369999999,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "fish_minus_invertebrate": {
+              "status": "small_support",
+              "contrasts": 3,
+              "references": 3,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.2500718261,
+                "second_lrr": -0.12424226250000002,
+                "difference_lrr": 0.3743140886,
+                "opposite_sign_fraction": 0.3333333333333333
+              },
+              "positive_reference_gaps": 3,
+              "negative_reference_gaps": 0,
+              "per_reference": {
+                "hensgen et al. 2014": {
+                  "contrasts": 1,
+                  "first_lrr": -0.007193779200000001,
+                  "second_lrr": -0.08072640000000002,
+                  "difference_lrr": 0.07353262080000002,
+                  "opposite_sign_fraction": 0
+                },
+                "yarnall and fodrie 2020": {
+                  "contrasts": 1,
+                  "first_lrr": 0.1919910025,
+                  "second_lrr": 0.1698737555,
+                  "difference_lrr": 0.022117247000000007,
+                  "opposite_sign_fraction": 0
+                },
+                "yeager et al. 2016": {
+                  "contrasts": 1,
+                  "first_lrr": 0.565418255,
+                  "second_lrr": -0.461874143,
+                  "difference_lrr": 1.027292398,
+                  "opposite_sign_fraction": 1
+                }
+              }
+            },
+            "epifauna_minus_infauna": {
+              "status": "small_support",
+              "contrasts": 1,
+              "references": 1,
+              "regions": [
+                "north america"
+              ],
+              "means": {
+                "first_lrr": 0.11520682325000003,
+                "second_lrr": 1.1203230055,
+                "difference_lrr": -1.0051161822499999,
+                "opposite_sign_fraction": 0
+              },
+              "positive_reference_gaps": 0,
+              "negative_reference_gaps": 1,
+              "per_reference": {
+                "healey & hovel 2004": {
+                  "contrasts": 1,
+                  "first_lrr": 0.11520682325000003,
+                  "second_lrr": 1.1203230055,
+                  "difference_lrr": -1.0051161822499999,
+                  "opposite_sign_fraction": 0
+                }
+              }
+            }
+          },
+          "BH_family_n": 0,
+          "source_density_rows": 86
+        }
+      }
+    },
+    "limits": [
+      "Reanalysis of Yarnall et al. published effect sizes, not an independent literature review. Exact published comparison metadata including seagrass species/type, study type, location, dates, definitions and covariate levels. Same metadata does not prove shared physical sample, area or gear. Same gear and same source table sensitivity. Natural primary; artificial and mixed material separated.",
+      "Within a context average LRRs of distinct reported taxa in each arm then difference. Average context differences within publication, then equal publication weights. This is a comparison of typical reported taxon responses, NOT total fish vs invertebrate abundance or directly measured co-occurrence. Source broad/lowest taxon and guild labels used, no inferred behavioral traits.",
+      "Reference bootstrap conditional on the literature, no known paired sampling covariance, study-level sign flip symmetry approximate; BH within each four-contrast panel only, repeated panels overlap. Small support retained without formal p or CI. No causal guild effect or temporal population change. Original paper already contrasted pooled guild responses; within-context estimand only. No main/TNC/manuscript changes."
+    ]
+  }
+}
