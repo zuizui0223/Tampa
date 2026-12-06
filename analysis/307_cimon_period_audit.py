@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """307: verify all 40 plots period by period rather than select consistent treatment histories."""
-import collections as C,importlib.util,itertools,json
+import collections as C,importlib.util,itertools,json,re
 from pathlib import Path
 import numpy as np
 s=importlib.util.spec_from_file_location('m306',Path(__file__).with_name('306_cimon_density_load.py'));m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
@@ -12,12 +12,28 @@ def main():
         a,h,z=m.fetch(i);assert z['sha256']==PIN[k]
         parsed[k],q,names[k]=m.parse(a,h,k);assert not q
     rows,jqc=m.describe(parsed['fauna'],parsed['mass'],parsed['density']);assert len(rows)==120 and not jqc
+    def norm(s):
+        z=re.fullmatch(r'P0*(\d+)',s.strip().upper());assert z,s
+        return 'P'+str(int(z.group(1)))
+    alias=C.defaultdict(set)
+    seen=set()
+    for r in rows:
+        old=r['plot'];r['plot']=norm(old);alias[r['plot']].add(old)
+        key=(r['plot'],r['period']);assert key not in seen,key;seen.add(key)
+        dz=[z for k,z in parsed['density'].items() if k[1]==r['period'] and norm(k[0])==r['plot']]
+        assert len(dz)<=1
+        if dz:
+            assert dz[0]['cell']==r['cell'] or r['density'] is None
+            if dz[0]['cell']==r['cell']:r['density']=dz[0]['values'][0]
     p=C.defaultdict(dict)
     for r in rows:p[r['plot']][r['period']]=r['cell']
+    assert len(p)==40 and all(len(v)==3 for v in p.values())
     inconsistent={k:{str(t):c for t,c in v.items()} for k,v in sorted(p.items()) if len(set(v.values()))!=1}
     baseline={}
     for k,z in parsed['density'].items():
-        if k[1]==0:baseline[k[0]]=z['cell']
+        if k[1]==0:
+            key=norm(k[0]);assert key not in baseline;baseline[key]=z['cell']
+    assert set(baseline)==set(p)
     out={}
     for lab in ('period_recorded','baseline_assignment','stable_history'):
         out[lab]={}
@@ -32,9 +48,9 @@ def main():
             assert len(c)==8 and min(map(len,c.values()))>=3
             a,q=m.estimate(c)
             out[lab][str(t)]={'n':len(r),'cells':{str(k):len(v) for k,v in c.items()},'effects':{k:v['1'] for k,v in a.items()}}
-    data={'source_hashes':PIN,'inconsistent_plot_treatment_labels':inconsistent,'n_plot':len(p),'baseline_assignment_count':len(baseline),
+    data={'source_hashes':PIN,'inconsistent_plot_treatment_labels':inconsistent,'n_plot':len(p),'plot_label_aliases':{k:sorted(v) for k,v in alias.items() if len(v)>1},'baseline_assignment_count':len(baseline),
     'density_assignment_disagreements':{str(t):sum(x['cell']!=baseline[x['plot']] for x in rows if x['period']==t) for t in (1,2,3)},
-    'panels':out,'taxa':names['fauna'],'limits':['306 restricted to 31 consistent plot histories; 307 explicitly diagnoses source assignment inconsistency. Main period-recorded 40 bags per sampling period, separate cell bootstrap; baseline T0 assignment sensitivity conditional on Plot IDs meaning the same physical plots. Neither resolves source label contradictions; provider confirmation needed, do not claim strict randomized intention-to-treat result. Stable-history comparison is selected support.','T1 precedes nutrient/shade manipulation; contrast by assigned future nutrient/shade at T1 is baseline imbalance, not intervention. Counts per bag and ratio of mean counts to mean host mass, not total site abundance. Factor marginal contrasts average remaining assignments; bootstrap within cells, no across-time inference or multiplicity control. Original paper already compares raw/per-mass endpoints. Taxon-level sign reversals descriptive.']}
+    'panels':out,'taxa':names['fauna'],'limits':['306 restricted to 31 exact-string plot histories; 307 normalizes P0-prefixed numeric labels only after verifying one-to-one plot-period identity, then audits assignments. Main period-recorded 40 bags per sampling period, separate cell bootstrap; baseline T0 assignment sensitivity conditional on Plot IDs meaning the same physical plots. Any remaining treatment-label contradictions require provider confirmation; do not claim strict randomized intention-to-treat result if they remain. Stable-history comparison is selected support.','T1 precedes nutrient/shade manipulation; contrast by assigned future nutrient/shade at T1 is baseline imbalance, not intervention. Counts per bag and ratio of mean counts to mean host mass, not total site abundance. Factor marginal contrasts average remaining assignments; bootstrap within cells, no across-time inference or multiplicity control. Original paper already compares raw/per-mass endpoints. Taxon-level sign reversals descriptive.']}
     (O/'results.json').write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
     print('CIMON_PERIOD_JSON '+json.dumps(data,allow_nan=False),flush=True)
 if __name__=='__main__':main()
