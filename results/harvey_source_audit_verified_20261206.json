@@ -7,5 +7,6141 @@
     "artifact_digest": "sha256:292fcef3fc31a68736af4101d36a4c94cebbe32b21ca88a6903892c8612e8f7e",
     "verification": "Successful job output parsed, temporary signed query strings and personnel fields excluded. Raw archive not independently retrieved."
   },
-  "result": 0
+  "result": {
+    "datasets": {
+      "cover": {
+        "status": "acquired",
+        "doi": "10.26008/1912/bco-dmo.813480.1",
+        "requested_url": "https://datadocs.bco-dmo.org/dataset/813480/file/qAAoqMKfzKGRmV/seagrass_pct_cover.csv",
+        "final_url": "https://s3.us-east-1.amazonaws.com/bcodmo-files-prod/qAAoqMKfzKGRmV/seagrass_pct_cover.csv",
+        "content_type": "binary/octet-stream",
+        "bytes": 9893,
+        "sha256": "5f8df9c35923122cdaf5445bc08be3e1bbd0f3856df7c6dfc843d60f8b13ecaf",
+        "rows": 128,
+        "attempts": [],
+        "header": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Month",
+          "Day",
+          "Year",
+          "PCovHalodule",
+          "PCovThalassia",
+          "PCovSyringodium",
+          "PCovHalophila",
+          "PCovRuppia",
+          "PCovAllGrass",
+          "PCovBare",
+          "ISO_Date_Local"
+        ],
+        "fields": {
+          "Site_ID": {
+            "nonmissing": 128,
+            "unique": 16,
+            "examples": [
+              "NERR4",
+              "NERR6",
+              "NERR17",
+              "NERR20"
+            ],
+            "levels": {
+              "NERR4": 8,
+              "NERR6": 8,
+              "NERR17": 8,
+              "NERR20": 8,
+              "NERR23": 8,
+              "NERR27": 8,
+              "NERR32": 8,
+              "NERR33": 8,
+              "CCBAY8": 8,
+              "CCBAY13": 8,
+              "CCBAY15": 8,
+              "CCBAY16": 8,
+              "CCBAY19": 8,
+              "CCBAY23": 8,
+              "CCBAY28": 8,
+              "CCBAY29": 8
+            }
+          },
+          "Latitude": {
+            "nonmissing": 128,
+            "unique": 38,
+            "examples": [
+              "27.885209",
+              "27.895159",
+              "27.909936",
+              "27.912947"
+            ],
+            "levels": {
+              "27.885209": 3,
+              "27.895159": 3,
+              "27.909936": 3,
+              "27.912947": 3,
+              "27.917536": 3,
+              "27.930167": 3,
+              "27.941734": 3,
+              "27.943985": 3,
+              "27.854212": 3,
+              "27.854778": 3,
+              "27.862443": 3,
+              "27.860169": 3,
+              "27.86473": 8,
+              "27.867983": 3,
+              "27.88573": 8,
+              "27.889181": 3,
+              "27.8852": 3,
+              "27.8952": 3,
+              "27.9099": 3,
+              "27.9129": 3,
+              "27.9175": 3,
+              "27.9302": 3,
+              "27.9417": 3,
+              "27.944": 3,
+              "27.85421": 5,
+              "27.85478": 5,
+              "27.86244": 5,
+              "27.86017": 5,
+              "27.86798": 5,
+              "27.88918": 5,
+              "27.88520": 2,
+              "27.89520": 2,
+              "27.90990": 2,
+              "27.91290": 2,
+              "27.91750": 2,
+              "27.93020": 2,
+              "27.94170": 2,
+              "27.94400": 2
+            }
+          },
+          "Longitude": {
+            "nonmissing": 128,
+            "unique": 40,
+            "examples": [
+              "-97.095062",
+              "-97.094026",
+              "-97.10459",
+              "-97.08232"
+            ],
+            "levels": {
+              "-97.095062": 3,
+              "-97.094026": 3,
+              "-97.10459": 3,
+              "-97.08232": 3,
+              "-97.092265": 3,
+              "-97.100843": 3,
+              "-97.101717": 3,
+              "-97.084296": 3,
+              "-97.152246": 3,
+              "-97.116331": 3,
+              "-97.150563": 3,
+              "-97.138285": 3,
+              "-97.145563": 3,
+              "-97.109079": 3,
+              "-97.122128": 3,
+              "-97.132317": 3,
+              "-97.0951": 3,
+              "-97.094": 3,
+              "-97.1046": 3,
+              "-97.0823": 3,
+              "-97.0923": 3,
+              "-97.1008": 3,
+              "-97.1017": 3,
+              "-97.0843": 3,
+              "-97.15224": 5,
+              "-97.11633": 5,
+              "-97.15057": 5,
+              "-97.13828": 5,
+              "-97.14556": 5,
+              "-97.10908": 5,
+              "-97.12213": 5,
+              "-97.13232": 5,
+              "-97.09510": 2,
+              "-97.09400": 2,
+              "-97.10460": 2,
+              "-97.08230": 2,
+              "-97.09230": 2,
+              "-97.10080": 2,
+              "-97.10170": 2,
+              "-97.08430": 2
+            }
+          },
+          "Month": {
+            "nonmissing": 128,
+            "unique": 3,
+            "examples": [
+              "8",
+              "9",
+              "7"
+            ],
+            "levels": {
+              "7": 55,
+              "8": 33,
+              "9": 40
+            }
+          },
+          "Day": {
+            "nonmissing": 117,
+            "unique": 18,
+            "examples": [
+              "2",
+              "3",
+              "13",
+              "19"
+            ],
+            "levels": {
+              "1": 8,
+              "2": 5,
+              "3": 12,
+              "5": 6,
+              "12": 2,
+              "13": 8,
+              "15": 5,
+              "17": 2,
+              "18": 6,
+              "19": 10,
+              "21": 11,
+              "22": 8,
+              "23": 9,
+              "24": 8,
+              "25": 7,
+              "26": 5,
+              "27": 3,
+              "29": 2
+            }
+          },
+          "Year": {
+            "nonmissing": 128,
+            "unique": 7,
+            "examples": [
+              "11",
+              "12",
+              "13",
+              "14"
+            ],
+            "levels": {
+              "11": 16,
+              "12": 16,
+              "13": 16,
+              "14": 16,
+              "15": 16,
+              "17": 32,
+              "18": 16
+            }
+          },
+          "PCovHalodule": {
+            "nonmissing": 128,
+            "unique": 26,
+            "examples": [
+              "56.25",
+              "0.0",
+              "5.0",
+              "18.0"
+            ],
+            "levels": {
+              "0": 14,
+              "56.25": 1,
+              "0.0": 84,
+              "5.0": 2,
+              "18.0": 1,
+              "10.0": 2,
+              "100.0": 1,
+              "27.5": 1,
+              "32.5": 1,
+              "17.5": 1,
+              "25.0": 3,
+              "37.5": 2,
+              "0.5": 1,
+              "42.25": 1,
+              "35.0": 1,
+              "15.0": 1,
+              "1.25": 1,
+              "0.25": 1,
+              "36.25": 1,
+              "2.5": 2,
+              "45.0": 1,
+              "7.5": 1,
+              "12.0": 1,
+              "0.75": 1,
+              "3.50": 1,
+              "69.75": 1
+            }
+          },
+          "PCovThalassia": {
+            "nonmissing": 128,
+            "unique": 82,
+            "examples": [
+              "26.25",
+              "68.75",
+              "100.0",
+              "65.0"
+            ]
+          },
+          "PCovSyringodium": {
+            "nonmissing": 128,
+            "unique": 7,
+            "examples": [
+              "0.0",
+              "28.75",
+              "10.0",
+              "20.0"
+            ],
+            "levels": {
+              "0": 15,
+              "0.0": 107,
+              "28.75": 1,
+              "10.0": 1,
+              "20.0": 2,
+              "63.0": 1,
+              "18.75": 1
+            }
+          },
+          "PCovHalophila": {
+            "nonmissing": 128,
+            "unique": 4,
+            "examples": [
+              "0.0",
+              "2.5",
+              "0.25",
+              "0"
+            ],
+            "levels": {
+              "0": 16,
+              "0.0": 110,
+              "2.5": 1,
+              "0.25": 1
+            }
+          },
+          "PCovRuppia": {
+            "nonmissing": 128,
+            "unique": 10,
+            "examples": [
+              "13.75",
+              "0.0",
+              "7.5",
+              "12.5"
+            ],
+            "levels": {
+              "0": 15,
+              "13.75": 1,
+              "0.0": 105,
+              "7.5": 1,
+              "12.5": 1,
+              "22.75": 1,
+              "10.0": 1,
+              "3.75": 1,
+              "85.0": 1,
+              "1.50": 1
+            }
+          },
+          "PCovAllGrass": {
+            "nonmissing": 128,
+            "unique": 69,
+            "examples": [
+              "96.25",
+              "68.75",
+              "100.0",
+              "70.0"
+            ]
+          },
+          "PCovBare": {
+            "nonmissing": 128,
+            "unique": 69,
+            "examples": [
+              "3.75",
+              "31.25",
+              "0.0",
+              "30.0"
+            ]
+          },
+          "ISO_Date_Local": {
+            "nonmissing": 117,
+            "unique": 27,
+            "examples": [
+              "2011-08-02",
+              "2011-08-03",
+              "2011-09-13",
+              "2012-07-19"
+            ],
+            "levels": {
+              "2011-08-02": 4,
+              "2011-08-03": 4,
+              "2011-09-13": 8,
+              "2012-07-19": 1,
+              "2012-07-24": 2,
+              "2012-07-17": 2,
+              "2012-07-23": 3,
+              "2012-07-25": 7,
+              "2012-08-02": 1,
+              "2013-07-23": 6,
+              "2013-07-29": 2,
+              "2013-08-05": 6,
+              "2013-08-12": 2,
+              "2014-07-22": 3,
+              "2014-07-15": 5,
+              "2014-07-21": 8,
+              "2015-07-22": 5,
+              "2015-07-21": 3,
+              "2015-08-03": 8,
+              "2017-07-27": 3,
+              "2017-07-26": 5,
+              "2017-08-01": 8,
+              "2017-09-19": 5,
+              "2017-09-18": 5,
+              "2018-09-18": 1,
+              "2018-09-19": 4,
+              "2018-09-24": 6
+            }
+          }
+        },
+        "candidate_key_fields": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Month",
+          "Day",
+          "Year",
+          "ISO_Date_Local"
+        ]
+      },
+      "biomass": {
+        "status": "acquired",
+        "doi": "10.26008/1912/bco-dmo.813722.1",
+        "requested_url": "https://datadocs.bco-dmo.org/file/EKKyE6YFk3Xm4n/biomass.csv",
+        "final_url": "https://s3.us-east-1.amazonaws.com/bcodmo-files-prod/EKKyE6YFk3Xm4n/biomass.csv",
+        "content_type": "binary/octet-stream",
+        "bytes": 62620,
+        "sha256": "753c0c092b1a8d1a6f507dff6d75ccedd3be1c487976f1fce84bec705eed06f4",
+        "rows": 225,
+        "attempts": [],
+        "header": [
+          "Sample_ID",
+          "Site",
+          "Replicate",
+          "Sampling_Month",
+          "Sampling_Year",
+          "Date_Collected",
+          "Date_Processed",
+          "Date_Weighed",
+          "Weighed_By",
+          "Total_Shoots",
+          "Epiphyte_Foil_Epis_Dry",
+          "Epiphyte_Foil",
+          "Epiphyte_Dry_Biomass",
+          "Remainder_Epiphyte_Foil_Epis_Dry",
+          "Remainder_Epiphyte_Foil",
+          "Remainder_Epiphyte_Dry_Biomass",
+          "Total_Epiphyte_Dry_Biomass",
+          "AboveGround_Shoots_Dry_Biomass",
+          "AboveGround_Remainder_Dry_Biomass",
+          "Total_AboveGround_Dry_Biomass",
+          "AboveGround_Dead_Dry_Biomass",
+          "BelowGround_Root_Dry_Biomass",
+          "BelowGround_Rhizome_Dry_Biomass",
+          "Total_BelowGround_Dry_Biomass",
+          "BelowGround_DeadRoot_Dry_Biomass",
+          "BelowGround_DeadRhizome_Dry_Biomass",
+          "Total_BelowGround_Dead_Dry_Biomass",
+          "Drift_Algae_Wet_Weight",
+          "Apical_Meristems",
+          "QC",
+          "Notes"
+        ],
+        "fields": {
+          "Sample_ID": {
+            "nonmissing": 225,
+            "unique": 225,
+            "examples": [
+              "CCB08_Q1_November_2017",
+              "CCB08_Q2_November_2017",
+              "CCB13_Q1_November_2017",
+              "CCB13_Q2_November_2017"
+            ]
+          },
+          "Site": {
+            "nonmissing": 225,
+            "unique": 21,
+            "examples": [
+              "CCB08",
+              "CCB13",
+              "CCB15",
+              "CCB16"
+            ],
+            "levels": {
+              "CCB08": 11,
+              "CCB13": 9,
+              "CCB15": 12,
+              "CCB16": 12,
+              "CCB19": 12,
+              "CCB23": 15,
+              "CCB28": 13,
+              "CCB29": 12,
+              "NERR04": 12,
+              "NERR06": 11,
+              "NERR17": 12,
+              "NERR20": 12,
+              "NERR23": 12,
+              "NERR27": 12,
+              "NERR32": 12,
+              "NERR33": 13,
+              "NERR6": 1,
+              "CCB34": 8,
+              "CCB37": 8,
+              "CCB39": 8,
+              "CCB41": 8
+            }
+          },
+          "Replicate": {
+            "nonmissing": 225,
+            "unique": 16,
+            "examples": [
+              "Q1",
+              "Q2",
+              "E2",
+              "I1"
+            ],
+            "levels": {
+              "Q1": 71,
+              "Q2": 70,
+              "E2": 19,
+              "I1": 20,
+              "I2": 18,
+              "E1": 17,
+              "E1A": 1,
+              "E1B": 1,
+              "I2A": 1,
+              "I2B": 1,
+              "Q2A": 1,
+              "Q2B": 1,
+              "E2A": 1,
+              "E2B": 1,
+              "Q1A": 1,
+              "Q1B": 1
+            }
+          },
+          "Sampling_Month": {
+            "nonmissing": 225,
+            "unique": 3,
+            "examples": [
+              "November",
+              "March",
+              "July"
+            ],
+            "levels": {
+              "November": 73,
+              "March": 32,
+              "July": 120
+            }
+          },
+          "Sampling_Year": {
+            "nonmissing": 225,
+            "unique": 2,
+            "examples": [
+              "2017",
+              "2018"
+            ],
+            "levels": {
+              "2017": 32,
+              "2018": 193
+            }
+          },
+          "Date_Collected": {
+            "nonmissing": 225,
+            "unique": 16,
+            "examples": [
+              "2017-11-13",
+              "2017-11-03",
+              "2017-11-07",
+              "2017-11-14"
+            ],
+            "levels": {
+              "2017-11-13": 8,
+              "2017-11-03": 8,
+              "2017-11-07": 10,
+              "2017-11-14": 6,
+              "2018-03-15": 8,
+              "2018-03-17": 12,
+              "2018-03-18": 12,
+              "2018-07-26": 18,
+              "2018-07-13": 2,
+              "2018-07-31": 39,
+              "2018-07-23": 43,
+              "2018-07-09": 18,
+              "2018-12-01": 6,
+              "2018-11-30": 14,
+              "2018-11-29": 10,
+              "2018-11-27": 11
+            }
+          },
+          "Date_Processed": {
+            "nonmissing": 221,
+            "unique": 85,
+            "examples": [
+              "2018-06-27",
+              "2018-03-01",
+              "2018-07-17",
+              "2018-04-12"
+            ]
+          },
+          "Date_Weighed": {
+            "nonmissing": 143,
+            "unique": 25,
+            "examples": [
+              "2018-03-09",
+              "2018-07-26",
+              "2018-04-17",
+              "2018-04-05"
+            ],
+            "levels": {
+              "2018-03-09": 6,
+              "2018-07-26": 2,
+              "2018-04-17": 5,
+              "2018-04-05": 4,
+              "2018-07-17": 3,
+              "2018-04-07": 1,
+              "2018-06-27": 1,
+              "2018-04-30": 4,
+              "2018-06-26": 4,
+              "2018-07-02": 1,
+              "2018-10-12": 1,
+              "2019-09-03": 3,
+              "2019-10-15": 24,
+              "2019-07-09": 20,
+              "2019-07-12": 12,
+              "2019-07-13": 10,
+              "2019-09-25": 8,
+              "2018-07-30": 3,
+              "2018-08-08": 7,
+              "2018-08-27": 1,
+              "2019-09-04": 15,
+              "2019-07-11": 4,
+              "2019-07-10": 2,
+              "2018-07-12": 1,
+              "2018-09-04": 1
+            }
+          },
+          "Total_Shoots": {
+            "nonmissing": 224,
+            "unique": 37,
+            "examples": [
+              "7",
+              "6",
+              "16",
+              "22"
+            ],
+            "levels": {
+              "0": 16,
+              "1": 2,
+              "2": 3,
+              "3": 11,
+              "4": 4,
+              "5": 11,
+              "6": 7,
+              "7": 15,
+              "8": 13,
+              "9": 10,
+              "10": 13,
+              "11": 4,
+              "12": 10,
+              "13": 9,
+              "14": 7,
+              "15": 6,
+              "16": 12,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 2,
+              "21": 4,
+              "22": 5,
+              "23": 4,
+              "24": 2,
+              "25": 3,
+              "26": 3,
+              "27": 6,
+              "28": 4,
+              "29": 3,
+              "30": 2,
+              "32": 2,
+              "33": 4,
+              "34": 2,
+              "35": 4,
+              "36": 1,
+              "37": 1
+            }
+          },
+          "Epiphyte_Foil_Epis_Dry": {
+            "nonmissing": 224,
+            "unique": 191,
+            "examples": [
+              "2.5606",
+              "3.0646",
+              "1.5345",
+              "2.6653"
+            ]
+          },
+          "Epiphyte_Foil": {
+            "nonmissing": 224,
+            "unique": 154,
+            "examples": [
+              "2.5079",
+              "2.9937",
+              "1.4249",
+              "2.5386"
+            ]
+          },
+          "Epiphyte_Dry_Biomass": {
+            "nonmissing": 224,
+            "unique": 187,
+            "examples": [
+              "0.0527",
+              "0.0709",
+              "0.1096",
+              "0.1267"
+            ]
+          },
+          "Remainder_Epiphyte_Foil_Epis_Dry": {
+            "nonmissing": 64,
+            "unique": 38,
+            "examples": [
+              "2.5217",
+              "1.363",
+              "2.743",
+              "2.7462"
+            ],
+            "levels": {
+              "0": 27,
+              "2.5217": 1,
+              "1.363": 1,
+              "2.743": 1,
+              "2.7462": 1,
+              "6.5884": 1,
+              "2.6306": 1,
+              "2.6523": 1,
+              "3.0741": 1,
+              "2.5938": 1,
+              "6.8611": 1,
+              "1.6137": 1,
+              "4.0893": 1,
+              "2.5144": 1,
+              "2.6212": 1,
+              "2.5052": 1,
+              "2.6302": 1,
+              "2.6781": 1,
+              "2.1086": 1,
+              "2.6021": 1,
+              "6.6377": 1,
+              "4.5236": 1,
+              "1.7489": 1,
+              "1.5314": 1,
+              "2.7185": 1,
+              "2.6406": 1,
+              "1.9472": 1,
+              "2.5078": 1,
+              "2.5508": 1,
+              "2.8749": 1,
+              "3.9692": 1,
+              "2.5913": 1,
+              "2.5742": 1,
+              "0.3906": 1,
+              "2.6097": 1,
+              "2.7442": 1,
+              "0.953": 1,
+              "2.6267": 1
+            }
+          },
+          "Remainder_Epiphyte_Foil": {
+            "nonmissing": 65,
+            "unique": 39,
+            "examples": [
+              "2.5044",
+              "1.352",
+              "2.5299",
+              "2.5012"
+            ],
+            "levels": {
+              "0": 27,
+              "2.5044": 1,
+              "1.352": 1,
+              "2.5299": 1,
+              "2.5012": 1,
+              "6.4782": 1,
+              "2.5112": 1,
+              "2.4776": 1,
+              "2.5157": 1,
+              "2.521": 1,
+              "6.5643": 1,
+              "1.4198": 1,
+              "3.8593": 1,
+              "2.4971": 1,
+              "2.4753": 1,
+              "2.5069": 1,
+              "2.4822": 1,
+              "2.4733": 1,
+              "2.487": 1,
+              "1.3818": 1,
+              "2.5059": 1,
+              "6.5454": 1,
+              "4.5007": 1,
+              "1.5911": 1,
+              "1.4116": 1,
+              "2.5038": 1,
+              "2.4998": 1,
+              "1.7759": 1,
+              "2.5004": 1,
+              "2.5308": 1,
+              "2.4759": 1,
+              "2.5164": 1,
+              "2.5017": 1,
+              "2.4801": 1,
+              "2.5046": 1,
+              "2.4852": 1,
+              "2.5047": 1,
+              "0.4483": 1,
+              "2.4966": 1
+            }
+          },
+          "Remainder_Epiphyte_Dry_Biomass": {
+            "nonmissing": 81,
+            "unique": 55,
+            "examples": [
+              "0.0173",
+              "0.011",
+              "0.1005",
+              "0.2131"
+            ]
+          },
+          "Total_Epiphyte_Dry_Biomass": {
+            "nonmissing": 81,
+            "unique": 64,
+            "examples": [
+              "0.07",
+              "0.0819",
+              "0.2101",
+              "0.3398"
+            ]
+          },
+          "AboveGround_Shoots_Dry_Biomass": {
+            "nonmissing": 223,
+            "unique": 195,
+            "examples": [
+              "0.2226",
+              "0.3948",
+              "0.3872",
+              "0.4381"
+            ]
+          },
+          "AboveGround_Remainder_Dry_Biomass": {
+            "nonmissing": 119,
+            "unique": 90,
+            "examples": [
+              "0.0709",
+              "0.0592",
+              "0.7152",
+              "0.8807"
+            ]
+          },
+          "Total_AboveGround_Dry_Biomass": {
+            "nonmissing": 120,
+            "unique": 105,
+            "examples": [
+              "0.2935",
+              "0.454",
+              "1.1024",
+              "1.3188"
+            ]
+          },
+          "AboveGround_Dead_Dry_Biomass": {
+            "nonmissing": 59,
+            "unique": 52,
+            "examples": [
+              "0.3988",
+              "0.4266",
+              "0.5539",
+              "3.2696"
+            ]
+          },
+          "BelowGround_Root_Dry_Biomass": {
+            "nonmissing": 56,
+            "unique": 45,
+            "examples": [
+              "0.677",
+              "0.5599",
+              "2.1442",
+              "1.0783"
+            ],
+            "levels": {
+              "0": 12,
+              "0.677": 1,
+              "0.5599": 1,
+              "2.1442": 1,
+              "1.0783": 1,
+              "1.7714": 1,
+              "1.1757": 1,
+              "2.3048": 1,
+              "1.7458": 1,
+              "1.0137": 1,
+              "1.2577": 1,
+              "0.0712": 1,
+              "0.0529": 1,
+              "0.0067": 1,
+              "0.7848": 1,
+              "2.4768": 1,
+              "0.2599": 1,
+              "0.4691": 1,
+              "0.3777": 1,
+              "1.0491": 1,
+              "0.886": 1,
+              "0.5659": 1,
+              "0.897": 1,
+              "1.7548": 1,
+              "1.5477": 1,
+              "1.0916": 1,
+              "0.791": 1,
+              "0.6068": 1,
+              "0.7242": 1,
+              "2.0734": 1,
+              "0.2877": 1,
+              "2.7141": 1,
+              "0.9749": 1,
+              "0.9484": 1,
+              "0.8119": 1,
+              "1.3884": 1,
+              "1.4652": 1,
+              "1.152": 1,
+              "1.0656": 1,
+              "0.327": 1,
+              "0.4125": 1,
+              "1.9508": 1,
+              "1.1754": 1,
+              "2.8552": 1,
+              "2.2496": 1
+            }
+          },
+          "BelowGround_Rhizome_Dry_Biomass": {
+            "nonmissing": 56,
+            "unique": 44,
+            "examples": [
+              "2.8854",
+              "2.6512",
+              "7.6884",
+              "4.4403"
+            ],
+            "levels": {
+              "0": 13,
+              "2.8854": 1,
+              "2.6512": 1,
+              "7.6884": 1,
+              "4.4403": 1,
+              "7.0386": 1,
+              "2.8525": 1,
+              "14.9427": 1,
+              "9.8849": 1,
+              "4.101": 1,
+              "6.5714": 1,
+              "1.1771": 1,
+              "0.0041": 1,
+              "5.4838": 1,
+              "10.6335": 1,
+              "3.9041": 1,
+              "4.8951": 1,
+              "4.0539": 1,
+              "8.3858": 1,
+              "4.4314": 1,
+              "3.9703": 1,
+              "4.9412": 1,
+              "5.8571": 1,
+              "0.5793": 1,
+              "4.3621": 1,
+              "4.436": 1,
+              "1.7331": 1,
+              "5.0402": 1,
+              "9.8714": 1,
+              "3.1362": 1,
+              "11.1878": 1,
+              "3.8561": 1,
+              "3.1218": 1,
+              "4.1841": 1,
+              "8.4955": 1,
+              "2.4034": 1,
+              "5.7663": 1,
+              "5.8744": 1,
+              "2.3069": 1,
+              "2.6423": 1,
+              "11.3645": 1,
+              "6.5434": 1,
+              "12.42101": 1,
+              "8.2746": 1
+            }
+          },
+          "Total_BelowGround_Dry_Biomass": {
+            "nonmissing": 224,
+            "unique": 213,
+            "examples": [
+              "3.5624",
+              "3.2111",
+              "9.1646",
+              "9.8326"
+            ]
+          },
+          "BelowGround_DeadRoot_Dry_Biomass": {
+            "nonmissing": 118,
+            "unique": 43,
+            "examples": [
+              "0.2016",
+              "0.1983",
+              "0.467",
+              "0.7984"
+            ],
+            "levels": {
+              "0": 75,
+              "0.2016": 1,
+              "0.1983": 2,
+              "0.467": 1,
+              "0.7984": 1,
+              "0.1694": 1,
+              "1.0618": 1,
+              "0.5846": 1,
+              "1.3272": 1,
+              "1.0728": 1,
+              "0.3105": 1,
+              "0.013": 1,
+              "0.0393": 1,
+              "0.136": 1,
+              "0.3503": 1,
+              "0.0917": 1,
+              "0.4176": 1,
+              "0.2291": 1,
+              "0.3703": 1,
+              "0.6928": 1,
+              "0.8748": 1,
+              "0.2242": 1,
+              "1.6541": 1,
+              "1.3192": 1,
+              "0.1394": 1,
+              "0.0387": 1,
+              "0.7368": 1,
+              "0.5998": 1,
+              "0.5851": 1,
+              "0.3037": 1,
+              "0.3858": 1,
+              "0.434": 1,
+              "0.4298": 1,
+              "0.5032": 1,
+              "0.3726": 1,
+              "0.0563": 1,
+              "0.2734": 1,
+              "0.2487": 1,
+              "0.2207": 1,
+              "0.1786": 1,
+              "0.0948": 1,
+              "0.2757": 1,
+              "0.774": 1
+            }
+          },
+          "BelowGround_DeadRhizome_Dry_Biomass": {
+            "nonmissing": 118,
+            "unique": 40,
+            "examples": [
+              "0.5933",
+              "0",
+              "1.4475",
+              "3.3457"
+            ],
+            "levels": {
+              "0": 79,
+              "0.5933": 1,
+              "1.4475": 1,
+              "3.3457": 1,
+              "0.5251": 1,
+              "5.1928": 1,
+              "1.1198": 1,
+              "1.5516": 1,
+              "3.1582": 1,
+              "1.6059": 1,
+              "2.0857": 1,
+              "0.7067": 1,
+              "0.877": 1,
+              "1.4171": 1,
+              "1.2975": 1,
+              "1.5868": 1,
+              "0.3638": 1,
+              "0.1015": 1,
+              "0.2757": 1,
+              "2.1299": 1,
+              "1.3178": 1,
+              "0.5308": 1,
+              "0.5873": 1,
+              "4.5157": 1,
+              "0.2502": 1,
+              "0.0554": 1,
+              "1.525": 1,
+              "0.5146": 1,
+              "0.2032": 1,
+              "2.2966": 1,
+              "3.1262": 1,
+              "1.2582": 1,
+              "1.6266": 1,
+              "0.4748": 1,
+              "0.4897": 1,
+              "1.0433": 1,
+              "1.1955": 1,
+              "0.0497": 1,
+              "0.7114": 1,
+              "1.2239": 1
+            }
+          },
+          "Total_BelowGround_Dead_Dry_Biomass": {
+            "nonmissing": 215,
+            "unique": 137,
+            "examples": [
+              "0.7949",
+              "0.1983",
+              "0.1055",
+              "1.9145"
+            ]
+          },
+          "Drift_Algae_Wet_Weight": {
+            "nonmissing": 136,
+            "unique": 87,
+            "examples": [
+              "0",
+              "1.5478",
+              "1.2281",
+              "0.02"
+            ]
+          },
+          "Apical_Meristems": {
+            "nonmissing": 140,
+            "unique": 10,
+            "examples": [
+              "1",
+              "7",
+              "2",
+              "5"
+            ],
+            "levels": {
+              "0": 30,
+              "1": 47,
+              "2": 27,
+              "3": 12,
+              "4": 8,
+              "5": 8,
+              "6": 5,
+              "7": 1,
+              "9": 1,
+              "10": 1
+            }
+          }
+        },
+        "candidate_key_fields": [
+          "Sample_ID",
+          "Site",
+          "Replicate",
+          "Sampling_Month",
+          "Sampling_Year",
+          "Date_Collected",
+          "Date_Processed",
+          "Date_Weighed",
+          "Remainder_Epiphyte_Foil_Epis_Dry",
+          "Remainder_Epiphyte_Foil",
+          "Remainder_Epiphyte_Dry_Biomass"
+        ]
+      },
+      "infauna": {
+        "status": "acquired",
+        "doi": "10.26008/1912/bco-dmo.816622.1",
+        "requested_url": "https://datadocs.bco-dmo.org/file/xooyA96FB79XGk/infauna_concat.csv",
+        "final_url": "https://s3.us-east-1.amazonaws.com/bcodmo-files-prod/xooyA96FB79XGk/infauna_concat.csv",
+        "content_type": "binary/octet-stream",
+        "bytes": 42722,
+        "sha256": "6938483a8cafe240d16b22b66a266a7ccb735639175a863d0b51dd814f91711d",
+        "rows": 182,
+        "attempts": [
+          {
+            "url": "https://www.bco-dmo.org/dataset/816622",
+            "status": "metadata",
+            "links": [
+              "https://datadocs.bco-dmo.org/file/xooyA96FB79XGk/infauna_concat.csv",
+              "https://datadocs.bco-dmo.org/dataset/816622/file/xooyA96FB79XGk/infauna_concat.csv"
+            ]
+          }
+        ],
+        "header": [
+          "Sample_ID",
+          "Site",
+          "resource_name",
+          "Site_Latitude",
+          "Site_Longitude",
+          "Replicate",
+          "Date_Collected",
+          "Core_location",
+          "Core_size",
+          "Date_Processed",
+          "Processed_By",
+          "Subsample",
+          "Random_sample_section_number",
+          "Ratio",
+          "C_atratum_in_subsample",
+          "Extrapolated_C_atratum",
+          "Amphipoda",
+          "Acteocina_spp",
+          "Alpheus_spp",
+          "Amygdalum_papyrium",
+          "Angulus_tampaensis",
+          "Argopecten_irradians_amplicostatus",
+          "Astyris_lunata",
+          "Astyris_multilineata",
+          "Bittolium_varium",
+          "Brachiodontes_exustus",
+          "Bulla_striata",
+          "Calcinus_tibicen",
+          "Calinectes_sapidus",
+          "Calinectes_similis",
+          "Caryocorbula_contracta",
+          "Cerithium_atratum_lutosum",
+          "Cerithium_translirata",
+          "Cirripedia",
+          "Chione_elevata",
+          "Clibanarius_vitattus",
+          "Costoanachis_avara",
+          "Costoanachis_translirata",
+          "Crassostrea_virginica",
+          "Crepidula_convexa",
+          "Crepidula_fornicata",
+          "Panopeidae",
+          "Gobionellus_boleosoma",
+          "Haminoea_antillarum",
+          "Haminoea_cf_elegans",
+          "Hippolyte_spp",
+          "Holothuroidea",
+          "Ischnochiton_papillosus",
+          "Isopoda",
+          "Laevicardium_mortoni",
+          "Laevicardium_pictum",
+          "Laevicardium_serratum",
+          "Lucapina_aegis",
+          "Lyonsia_hyalina",
+          "Macoma_mitchelli",
+          "Macoma_psuedomera",
+          "Macoma_tenta",
+          "Mulinia_lateralis",
+          "Myrophis_punctatus",
+          "Nassarius_vibex",
+          "Neritina_virginea",
+          "Pagurus_annulipes",
+          "Parvilucina_crenella",
+          "Penaus_spp",
+          "Phacoides_pectinata",
+          "Pinnixa_chaetopterana",
+          "Pitar_cf_munda",
+          "Polychaeta_head_or_whole",
+          "Polyplacophora",
+          "Porifera",
+          "Pyrogocythara_plicosa",
+          "Solen_viriduis",
+          "Stenoplax_bahamensis",
+          "Tagelus_divisus",
+          "Unknown",
+          "Total",
+          "Notes"
+        ],
+        "fields": {
+          "Sample_ID": {
+            "nonmissing": 181,
+            "unique": 89,
+            "examples": [
+              "JULY_CCB8_E1",
+              "JULY_CCB13_E1",
+              "JULY_CCB15_E1",
+              "JULY_CCB16_E1"
+            ]
+          },
+          "Site": {
+            "nonmissing": 181,
+            "unique": 20,
+            "examples": [
+              "CCB8",
+              "CCB13",
+              "CCB15",
+              "CCB16"
+            ],
+            "levels": {
+              "CCB8": 10,
+              "CCB13": 9,
+              "CCB15": 10,
+              "CCB16": 10,
+              "CCB19": 10,
+              "CCB28": 11,
+              "CCB29": 10,
+              "CCB34": 7,
+              "CCB37": 5,
+              "CCB39": 5,
+              "CCB41": 5,
+              "NERR4": 10,
+              "NERR6": 10,
+              "NERR17": 10,
+              "NERR20": 10,
+              "NERR23": 10,
+              "NERR27": 10,
+              "NERR32": 10,
+              "NERR33": 10,
+              "CCB23": 9
+            }
+          },
+          "resource_name": {
+            "nonmissing": 182,
+            "unique": 2,
+            "examples": [
+              "edge_interior",
+              "infauna"
+            ],
+            "levels": {
+              "edge_interior": 43,
+              "infauna": 139
+            }
+          },
+          "Site_Latitude": {
+            "nonmissing": 176,
+            "unique": 19,
+            "examples": [
+              "27.85395",
+              "27.85478",
+              "27.86244",
+              "27.85991"
+            ],
+            "levels": {
+              "27.85395": 10,
+              "27.85478": 9,
+              "27.86244": 10,
+              "27.85991": 10,
+              "27.86473": 10,
+              "27.88555": 11,
+              "27.88893": 10,
+              "27.75471": 7,
+              "27.77413": 5,
+              "27.80878": 5,
+              "27.88524": 10,
+              "27.89531": 10,
+              "27.91055": 10,
+              "27.91323": 10,
+              "27.91767": 10,
+              "27.93047": 10,
+              "27.94209": 10,
+              "27.94371": 10,
+              "27.8676": 9
+            }
+          },
+          "Site_Longitude": {
+            "nonmissing": 176,
+            "unique": 19,
+            "examples": [
+              "-97.15231",
+              "-97.11633",
+              "-97.15057",
+              "-97.13837"
+            ],
+            "levels": {
+              "-97.15231": 10,
+              "-97.11633": 9,
+              "-97.15057": 10,
+              "-97.13837": 10,
+              "-97.14556": 10,
+              "-97.1223": 11,
+              "-97.13213": 10,
+              "-97.15306": 7,
+              "-97.12839": 5,
+              "-97.11503": 5,
+              "-97.09516": 10,
+              "-97.0937": 10,
+              "-97.10482": 10,
+              "-97.08205": 10,
+              "-97.09266": 10,
+              "-97.10093": 10,
+              "-97.10166": 10,
+              "-97.08445": 10,
+              "-97.10342": 9
+            }
+          },
+          "Replicate": {
+            "nonmissing": 181,
+            "unique": 6,
+            "examples": [
+              "E1",
+              "E2",
+              "I1",
+              "I2"
+            ],
+            "levels": {
+              "E1": 38,
+              "E2": 1,
+              "I1": 40,
+              "I2": 3,
+              "Q1": 67,
+              "Q2": 32
+            }
+          },
+          "Date_Collected": {
+            "nonmissing": 181,
+            "unique": 32,
+            "examples": [
+              "2018-07-26",
+              "2018-07-31",
+              "2018-07-23",
+              "2018-07-09"
+            ],
+            "levels": {
+              "2018-07-26": 15,
+              "2018-07-31": 32,
+              "2018-07-23": 34,
+              "2018-07-09": 14,
+              "2018-07-24": 2,
+              "2017-11-13": 10,
+              "2017-11-03": 6,
+              "2017-11-07": 8,
+              "2017-11-17": 2,
+              "2017-11-14": 6,
+              "2018-03-15": 8,
+              "2018-03-17": 12,
+              "2018-03-18": 12,
+              "2018-07-13": 1,
+              "2019-07-26": 2,
+              "2019-07-09": 1,
+              "2018-11-01": 1,
+              "2018-11-02": 1,
+              "2018-11-03": 1,
+              "2018-11-04": 1,
+              "2018-11-05": 1,
+              "2018-11-06": 1,
+              "2018-11-07": 1,
+              "2018-11-08": 1,
+              "2018-11-09": 1,
+              "2018-11-10": 1,
+              "2018-11-11": 1,
+              "2018-11-12": 1,
+              "2018-11-13": 1,
+              "2018-11-14": 1,
+              "2018-11-15": 1,
+              "2018-11-16": 1
+            }
+          },
+          "Core_location": {
+            "nonmissing": 43,
+            "unique": 2,
+            "examples": [
+              "Edge",
+              "Interior"
+            ],
+            "levels": {
+              "Edge": 20,
+              "Interior": 23
+            }
+          },
+          "Core_size": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "63.6",
+              "176.6"
+            ],
+            "levels": {
+              "63.6": 43,
+              "176.6": 138
+            }
+          },
+          "Date_Processed": {
+            "nonmissing": 177,
+            "unique": 52,
+            "examples": [
+              "2018-07-27",
+              "2018-08-02",
+              "2018-07-26",
+              "2018-07-25"
+            ]
+          },
+          "Subsample": {
+            "nonmissing": 178,
+            "unique": 2,
+            "examples": [
+              "N",
+              "Y"
+            ],
+            "levels": {
+              "N": 148,
+              "Y": 30
+            }
+          },
+          "Random_sample_section_number": {
+            "nonmissing": 21,
+            "unique": 8,
+            "examples": [
+              "3",
+              "5",
+              "4",
+              "7"
+            ],
+            "levels": {
+              "2": 1,
+              "3": 5,
+              "4": 1,
+              "5": 5,
+              "6": 2,
+              "7": 3,
+              "8": 3,
+              "9": 1
+            }
+          },
+          "Ratio": {
+            "nonmissing": 31,
+            "unique": 3,
+            "examples": [
+              "0.16666666666667",
+              "0.1",
+              "0.10"
+            ],
+            "levels": {
+              "0.16666666666667": 4,
+              "0.1": 25,
+              "0.10": 2
+            }
+          },
+          "C_atratum_in_subsample": {
+            "nonmissing": 31,
+            "unique": 5,
+            "examples": [
+              "0",
+              "2",
+              "1",
+              "5"
+            ],
+            "levels": {
+              "0": 25,
+              "1": 3,
+              "2": 1,
+              "3": 1,
+              "5": 1
+            }
+          },
+          "Extrapolated_C_atratum": {
+            "nonmissing": 29,
+            "unique": 5,
+            "examples": [
+              "0",
+              "20",
+              "10",
+              "50"
+            ],
+            "levels": {
+              "0": 23,
+              "10": 3,
+              "20": 1,
+              "30": 1,
+              "50": 1
+            }
+          },
+          "Amphipoda": {
+            "nonmissing": 181,
+            "unique": 22,
+            "examples": [
+              "0",
+              "1",
+              "7",
+              "10"
+            ],
+            "levels": {
+              "0": 137,
+              "1": 7,
+              "2": 5,
+              "3": 2,
+              "4": 3,
+              "6": 2,
+              "7": 3,
+              "10": 3,
+              "11": 1,
+              "13": 2,
+              "14": 2,
+              "15": 1,
+              "16": 1,
+              "17": 3,
+              "19": 1,
+              "22": 2,
+              "24": 1,
+              "30": 1,
+              "31": 1,
+              "35": 1,
+              "62": 1,
+              "224": 1
+            }
+          },
+          "Acteocina_spp": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 3
+            }
+          },
+          "Alpheus_spp": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Amygdalum_papyrium": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 2,
+              "2": 1
+            }
+          },
+          "Angulus_tampaensis": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 2
+            }
+          },
+          "Argopecten_irradians_amplicostatus": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 2
+            }
+          },
+          "Astyris_lunata": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "5",
+              "1"
+            ],
+            "levels": {
+              "0": 175,
+              "1": 4,
+              "5": 2
+            }
+          },
+          "Astyris_multilineata": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "2",
+              "1"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 1,
+              "2": 2
+            }
+          },
+          "Bittolium_varium": {
+            "nonmissing": 181,
+            "unique": 6,
+            "examples": [
+              "0",
+              "2",
+              "3",
+              "7"
+            ],
+            "levels": {
+              "0": 171,
+              "1": 2,
+              "2": 2,
+              "3": 3,
+              "7": 2,
+              "9": 1
+            }
+          },
+          "Brachiodontes_exustus": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 174,
+              "1": 7
+            }
+          },
+          "Bulla_striata": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 161,
+              "1": 18,
+              "2": 2
+            }
+          },
+          "Calcinus_tibicen": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 2
+            }
+          },
+          "Calinectes_sapidus": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 2,
+              "2": 1
+            }
+          },
+          "Calinectes_similis": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Caryocorbula_contracta": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Cerithium_atratum_lutosum": {
+            "nonmissing": 181,
+            "unique": 22,
+            "examples": [
+              "0",
+              "3",
+              "14",
+              "5"
+            ],
+            "levels": {
+              "0": 103,
+              "1": 12,
+              "2": 10,
+              "3": 11,
+              "4": 9,
+              "5": 8,
+              "6": 4,
+              "8": 2,
+              "10": 2,
+              "11": 1,
+              "12": 1,
+              "13": 2,
+              "14": 2,
+              "15": 1,
+              "16": 2,
+              "17": 2,
+              "19": 2,
+              "25": 1,
+              "27": 1,
+              "29": 1,
+              "39": 2,
+              "42": 2
+            }
+          },
+          "Cerithium_translirata": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Cirripedia": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 2
+            }
+          },
+          "Chione_elevata": {
+            "nonmissing": 181,
+            "unique": 4,
+            "examples": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "levels": {
+              "0": 169,
+              "1": 8,
+              "2": 2,
+              "3": 2
+            }
+          },
+          "Clibanarius_vitattus": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 175,
+              "1": 5,
+              "2": 1
+            }
+          },
+          "Costoanachis_avara": {
+            "nonmissing": 181,
+            "unique": 9,
+            "examples": [
+              "5",
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 108,
+              "1": 22,
+              "2": 18,
+              "3": 11,
+              "4": 5,
+              "5": 10,
+              "6": 2,
+              "8": 1,
+              "9": 4
+            }
+          },
+          "Costoanachis_translirata": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 177,
+              "1": 4
+            }
+          },
+          "Crassostrea_virginica": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 175,
+              "1": 6
+            }
+          },
+          "Crepidula_convexa": {
+            "nonmissing": 181,
+            "unique": 8,
+            "examples": [
+              "0",
+              "8",
+              "2",
+              "5"
+            ],
+            "levels": {
+              "0": 150,
+              "1": 10,
+              "2": 7,
+              "3": 2,
+              "4": 4,
+              "5": 4,
+              "6": 2,
+              "8": 2
+            }
+          },
+          "Crepidula_fornicata": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Panopeidae": {
+            "nonmissing": 181,
+            "unique": 5,
+            "examples": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "levels": {
+              "0": 120,
+              "1": 42,
+              "2": 9,
+              "3": 9,
+              "4": 1
+            }
+          },
+          "Gobionellus_boleosoma": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Haminoea_antillarum": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Haminoea_cf_elegans": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Hippolyte_spp": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 175,
+              "1": 5,
+              "2": 1
+            }
+          },
+          "Holothuroidea": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 165,
+              "1": 13,
+              "2": 3
+            }
+          },
+          "Ischnochiton_papillosus": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Isopoda": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 176,
+              "1": 4,
+              "2": 1
+            }
+          },
+          "Laevicardium_mortoni": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Laevicardium_pictum": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Laevicardium_serratum": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Lucapina_aegis": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Lyonsia_hyalina": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Macoma_mitchelli": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Macoma_psuedomera": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Macoma_tenta": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 3
+            }
+          },
+          "Mulinia_lateralis": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "2",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 1,
+              "2": 1
+            }
+          },
+          "Myrophis_punctatus": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 175,
+              "1": 6
+            }
+          },
+          "Nassarius_vibex": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 156,
+              "1": 20,
+              "2": 5
+            }
+          },
+          "Neritina_virginea": {
+            "nonmissing": 181,
+            "unique": 4,
+            "examples": [
+              "0",
+              "2",
+              "1",
+              "3"
+            ],
+            "levels": {
+              "0": 164,
+              "1": 14,
+              "2": 2,
+              "3": 1
+            }
+          },
+          "Pagurus_annulipes": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 3
+            }
+          },
+          "Parvilucina_crenella": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "1",
+              "0"
+            ],
+            "levels": {
+              "0": 178,
+              "1": 3
+            }
+          },
+          "Penaus_spp": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 2
+            }
+          },
+          "Phacoides_pectinata": {
+            "nonmissing": 181,
+            "unique": 3,
+            "examples": [
+              "0",
+              "1",
+              "2"
+            ],
+            "levels": {
+              "0": 171,
+              "1": 8,
+              "2": 2
+            }
+          },
+          "Pinnixa_chaetopterana": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Pitar_cf_munda": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "2"
+            ],
+            "levels": {
+              "0": 180,
+              "2": 1
+            }
+          },
+          "Polychaeta_head_or_whole": {
+            "nonmissing": 181,
+            "unique": 6,
+            "examples": [
+              "1",
+              "4",
+              "2",
+              "0"
+            ],
+            "levels": {
+              "0": 107,
+              "1": 48,
+              "2": 12,
+              "3": 5,
+              "4": 8,
+              "7": 1
+            }
+          },
+          "Polyplacophora": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Porifera": {
+            "nonmissing": 181,
+            "unique": 5,
+            "examples": [
+              "0",
+              "1",
+              "4",
+              "3"
+            ],
+            "levels": {
+              "0": 166,
+              "1": 11,
+              "2": 1,
+              "3": 1,
+              "4": 2
+            }
+          },
+          "Pyrogocythara_plicosa": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 179,
+              "1": 2
+            }
+          },
+          "Solen_viriduis": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Stenoplax_bahamensis": {
+            "nonmissing": 181,
+            "unique": 2,
+            "examples": [
+              "0",
+              "1"
+            ],
+            "levels": {
+              "0": 180,
+              "1": 1
+            }
+          },
+          "Tagelus_divisus": {
+            "nonmissing": 181,
+            "unique": 1,
+            "examples": [
+              "0"
+            ],
+            "levels": {
+              "0": 181
+            }
+          },
+          "Unknown": {
+            "nonmissing": 43,
+            "unique": 3,
+            "examples": [
+              "0",
+              "forgot to float for amphipods",
+              "1"
+            ],
+            "levels": {
+              "0": 37,
+              "1": 5,
+              "forgot to float for amphipods": 1
+            }
+          },
+          "Total": {
+            "nonmissing": 182,
+            "unique": 40,
+            "examples": [
+              "7",
+              "18",
+              "4",
+              "15"
+            ],
+            "levels": {
+              "0": 22,
+              "1": 15,
+              "2": 5,
+              "3": 14,
+              "4": 13,
+              "5": 10,
+              "6": 8,
+              "7": 16,
+              "8": 8,
+              "9": 1,
+              "10": 5,
+              "11": 4,
+              "12": 6,
+              "13": 1,
+              "14": 1,
+              "15": 5,
+              "16": 5,
+              "17": 2,
+              "18": 3,
+              "19": 3,
+              "20": 3,
+              "21": 2,
+              "22": 5,
+              "23": 4,
+              "24": 2,
+              "25": 2,
+              "26": 2,
+              "27": 1,
+              "34": 1,
+              "35": 1,
+              "36": 1,
+              "37": 2,
+              "40": 1,
+              "41": 2,
+              "44": 1,
+              "45": 1,
+              "52": 1,
+              "69": 1,
+              "72": 1,
+              "231": 1
+            }
+          }
+        },
+        "candidate_key_fields": [
+          "Sample_ID",
+          "Site",
+          "Site_Latitude",
+          "Site_Longitude",
+          "Replicate",
+          "Date_Collected",
+          "Core_location",
+          "Core_size",
+          "Date_Processed",
+          "Subsample",
+          "Random_sample_section_number",
+          "C_atratum_in_subsample",
+          "Extrapolated_C_atratum",
+          "Crepidula_convexa",
+          "Crepidula_fornicata",
+          "Mulinia_lateralis"
+        ]
+      },
+      "nekton": {
+        "status": "acquired",
+        "doi": "10.26008/1912/bco-dmo.813563.1",
+        "requested_url": "https://datadocs.bco-dmo.org/file/zqqADxWfR3wgMG/nekton.csv",
+        "final_url": "https://s3.us-east-1.amazonaws.com/bcodmo-files-prod/zqqADxWfR3wgMG/nekton.csv",
+        "content_type": "binary/octet-stream",
+        "bytes": 93872,
+        "sha256": "4c01b74742d2463f4f130ff8d4d533cf1187ae874803e00b622475a5ec76c769",
+        "rows": 160,
+        "attempts": [
+          {
+            "url": "https://www.bco-dmo.org/dataset/813563",
+            "status": "metadata",
+            "links": [
+              "https://datadocs.bco-dmo.org/file/zqqADxWfR3wgMG/nekton.csv",
+              "https://datadocs.bco-dmo.org/dataset/813563/file/zqqADxWfR3wgMG/nekton.csv"
+            ]
+          }
+        ],
+        "header": [
+          "Unique_id",
+          "Site",
+          "Checked",
+          "Latitude",
+          "Longitude",
+          "Site_rep",
+          "Trap_label",
+          "Month",
+          "Date_set",
+          "Date_retrieved",
+          "Time_set",
+          "Time_retrieved",
+          "Depth_set_cm",
+          "Position_set",
+          "Notes",
+          "Common_name",
+          "Scientific_name",
+          "Total_N",
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5",
+          "L6",
+          "L7",
+          "L8",
+          "L9",
+          "L10",
+          "L11",
+          "L12",
+          "L13",
+          "L14",
+          "L15",
+          "L16",
+          "L17",
+          "L18",
+          "L19",
+          "L20",
+          "L21",
+          "L22",
+          "L23",
+          "L24",
+          "L25",
+          "L26",
+          "L27",
+          "L28",
+          "L29",
+          "L30",
+          "L31",
+          "L32",
+          "L33",
+          "L34",
+          "L35",
+          "L36",
+          "L37",
+          "L38",
+          "L39",
+          "L40",
+          "L41",
+          "L42",
+          "L43",
+          "L44",
+          "L45",
+          "L46",
+          "L47",
+          "L48",
+          "L49",
+          "L50",
+          "L51",
+          "L52",
+          "L53",
+          "L54",
+          "L55",
+          "L56",
+          "L57",
+          "L58",
+          "L59",
+          "L60",
+          "L61",
+          "L62",
+          "L63",
+          "L64",
+          "L65",
+          "L66",
+          "L67",
+          "L68",
+          "L69",
+          "L70",
+          "L71",
+          "L72",
+          "L73",
+          "L74",
+          "L75",
+          "L76",
+          "L77",
+          "L78",
+          "L79",
+          "L80",
+          "L81",
+          "L82",
+          "L83",
+          "L84",
+          "L85",
+          "L86",
+          "L87",
+          "L88",
+          "L89",
+          "L90",
+          "L91",
+          "L92",
+          "L93",
+          "L94",
+          "L95",
+          "L96",
+          "L97",
+          "L98",
+          "L99",
+          "L100",
+          "L101",
+          "L102",
+          "L103",
+          "L104",
+          "L105",
+          "L106",
+          "L107",
+          "L108",
+          "L109",
+          "L110",
+          "L111",
+          "L112",
+          "L113",
+          "L114",
+          "L115",
+          "L116",
+          "L117",
+          "L118",
+          "L119",
+          "L120",
+          "L121",
+          "L122",
+          "L123",
+          "L124",
+          "L125",
+          "L126",
+          "L127",
+          "L128",
+          "L129",
+          "L130",
+          "ISO_DateTime_Set_UTC",
+          "ISO_DateTime_Retrieved_UTC"
+        ],
+        "fields": {
+          "Unique_id": {
+            "nonmissing": 160,
+            "unique": 60,
+            "examples": [
+              "CCB13_1_Edge_August_Min.trap",
+              "CCB13_1_Edge_July_Min.trap",
+              "CCB13_1_Interior_August_Min.trap",
+              "CCB13_1_Interior_July_Min.trap"
+            ]
+          },
+          "Site": {
+            "nonmissing": 160,
+            "unique": 8,
+            "examples": [
+              "CCB13",
+              "CCB16",
+              "CCB19",
+              "CCB8"
+            ],
+            "levels": {
+              "CCB13": 29,
+              "CCB16": 14,
+              "CCB19": 23,
+              "CCB8": 20,
+              "NERR17": 18,
+              "NERR23": 22,
+              "NERR4": 23,
+              "NERR6": 11
+            }
+          },
+          "Checked": {
+            "nonmissing": 160,
+            "unique": 1,
+            "examples": [
+              "Y"
+            ],
+            "levels": {
+              "Y": 160
+            }
+          },
+          "Latitude": {
+            "nonmissing": 160,
+            "unique": 52,
+            "examples": [
+              "27.85486",
+              "27.85493",
+              "27.85485",
+              "27.85496"
+            ]
+          },
+          "Longitude": {
+            "nonmissing": 160,
+            "unique": 51,
+            "examples": [
+              "-97.11641",
+              "-97.11628",
+              "-97.11652",
+              "-97.11623"
+            ]
+          },
+          "Site_rep": {
+            "nonmissing": 160,
+            "unique": 2,
+            "examples": [
+              "1",
+              "2"
+            ],
+            "levels": {
+              "1": 88,
+              "2": 72
+            }
+          },
+          "Trap_label": {
+            "nonmissing": 158,
+            "unique": 44,
+            "examples": [
+              "Tfloat",
+              "O Float",
+              "Bfloat",
+              "P Float"
+            ],
+            "levels": {
+              "Tfloat": 2,
+              "O Float": 3,
+              "Bfloat": 7,
+              "P Float": 4,
+              "AAfloat": 3,
+              "Q Float": 5,
+              "Ffloat": 7,
+              "R Float": 5,
+              "S Float": 2,
+              "Dfloat": 4,
+              "T Float": 2,
+              "Cfloat": 9,
+              "U": 2,
+              "LFloat": 2,
+              "V": 1,
+              "Pfloat": 3,
+              "W": 4,
+              "Xfloat": 3,
+              "X": 3,
+              "Qfloat": 3,
+              "Y": 4,
+              "BBfloat": 2,
+              "Z": 1,
+              "Jfloat": 6,
+              "AA": 4,
+              "Mfloat": 5,
+              "BB": 3,
+              "Hfloat": 7,
+              "DD": 2,
+              "Vfloat": 4,
+              "CC": 2,
+              "Kfloat": 3,
+              "Lfloat": 1,
+              "Zfloat": 3,
+              "Sfloat": 3,
+              "Nfloat": 4,
+              "Yfloat": 5,
+              "Gfloat": 5,
+              "Rfloat": 2,
+              "Ifloat": 3,
+              "Ofloat": 4,
+              "DDfloat": 2,
+              "Afloat": 5,
+              "Efloat": 4
+            }
+          },
+          "Month": {
+            "nonmissing": 160,
+            "unique": 2,
+            "examples": [
+              "August",
+              "July"
+            ],
+            "levels": {
+              "August": 75,
+              "July": 85
+            }
+          },
+          "Date_set": {
+            "nonmissing": 160,
+            "unique": 2,
+            "examples": [
+              "08-08-18",
+              "07-26-18"
+            ],
+            "levels": {
+              "08-08-18": 75,
+              "07-26-18": 85
+            }
+          },
+          "Date_retrieved": {
+            "nonmissing": 160,
+            "unique": 2,
+            "examples": [
+              "08-09-18",
+              "07-27-18"
+            ],
+            "levels": {
+              "08-09-18": 75,
+              "07-27-18": 85
+            }
+          },
+          "Time_set": {
+            "nonmissing": 160,
+            "unique": 59,
+            "examples": [
+              "12:09",
+              "11:19",
+              "12:10",
+              "11:20"
+            ]
+          },
+          "Time_retrieved": {
+            "nonmissing": 135,
+            "unique": 19,
+            "examples": [
+              "10:48",
+              "11:15",
+              "11:20",
+              "11:30"
+            ],
+            "levels": {
+              "10:48": 12,
+              "11:15": 3,
+              "11:20": 4,
+              "11:30": 5,
+              "11:40": 5,
+              "10:16": 7,
+              "10:38": 7,
+              "09:23": 11,
+              "13:25": 12,
+              "09:46": 9,
+              "11:54": 11,
+              "08:59": 11,
+              "08:20": 4,
+              "08:41": 3,
+              "09:18": 5,
+              "08:45": 6,
+              "09:44": 13,
+              "09:30": 4,
+              "09:37": 3
+            }
+          },
+          "Depth_set_cm": {
+            "nonmissing": 160,
+            "unique": 43,
+            "examples": [
+              "59",
+              "38",
+              "51",
+              "27"
+            ],
+            "levels": {
+              "27": 4,
+              "30": 5,
+              "37": 3,
+              "38": 7,
+              "39": 9,
+              "41": 2,
+              "46": 4,
+              "48": 7,
+              "51": 3,
+              "54": 2,
+              "56": 2,
+              "58": 8,
+              "59": 6,
+              "60": 1,
+              "61": 2,
+              "64": 2,
+              "67": 3,
+              "69": 6,
+              "70": 3,
+              "71": 3,
+              "72": 4,
+              "73": 4,
+              "75": 1,
+              "77": 4,
+              "78": 2,
+              "79": 5,
+              "80": 2,
+              "84": 3,
+              "85": 5,
+              "88": 11,
+              "90": 5,
+              "91": 2,
+              "92": 3,
+              "95": 2,
+              "96": 1,
+              "98": 2,
+              "99": 6,
+              "100": 2,
+              "102": 3,
+              "110": 3,
+              "111": 3,
+              "112": 1,
+              "117": 4
+            }
+          },
+          "Position_set": {
+            "nonmissing": 160,
+            "unique": 2,
+            "examples": [
+              "Edge",
+              "Interior"
+            ],
+            "levels": {
+              "Edge": 91,
+              "Interior": 69
+            }
+          },
+          "Common_name": {
+            "nonmissing": 160,
+            "unique": 17,
+            "examples": [
+              "Brown shrimp",
+              "Pinfish",
+              "Longnose killifish",
+              "Sheepshead minnow"
+            ],
+            "levels": {
+              "Brown shrimp": 35,
+              "Pinfish": 59,
+              "Longnose killifish": 2,
+              "Sheepshead minnow": 3,
+              "Spotfin mojarra": 22,
+              "Thinstripe hermit crab": 13,
+              "White shrimp": 9,
+              "Gulf killifish": 2,
+              "Pigfish": 5,
+              "Blue crab": 1,
+              "Highfin goby": 1,
+              "Blackcheek tonguefish": 1,
+              "Naked goby": 1,
+              "Tidewater silverside": 2,
+              "Mud crab": 2,
+              "Spot": 1,
+              "Grey snapper": 1
+            }
+          },
+          "Scientific_name": {
+            "nonmissing": 160,
+            "unique": 17,
+            "examples": [
+              "Farfantepenaeus aztecus",
+              "Lagodon rhomboides",
+              "Fundulus similis",
+              "Cyprinodon variegatus"
+            ],
+            "levels": {
+              "Farfantepenaeus aztecus": 35,
+              "Lagodon rhomboides": 59,
+              "Fundulus similis": 2,
+              "Cyprinodon variegatus": 3,
+              "Eucinostomus argenteus": 22,
+              "Clibanarius vittatus": 13,
+              "Litopenaeus setiferus": 9,
+              "Fundulus grandis": 2,
+              "Orthopristis chrysoptera": 5,
+              "Callinectes sapidus": 1,
+              "Gobionellus oceanicus": 1,
+              "Symphurus plagiusa": 1,
+              "Gobiosoma bosc": 1,
+              "Menidia peninsulae": 2,
+              "Panopeidae": 2,
+              "Leiostomus xanthurus": 1,
+              "Lutjanus griseus": 1
+            }
+          },
+          "Total_N": {
+            "nonmissing": 160,
+            "unique": 41,
+            "examples": [
+              "7",
+              "34",
+              "1",
+              "5"
+            ],
+            "levels": {
+              "1": 54,
+              "2": 22,
+              "3": 12,
+              "4": 3,
+              "5": 6,
+              "6": 4,
+              "7": 5,
+              "8": 3,
+              "9": 2,
+              "10": 2,
+              "11": 1,
+              "15": 2,
+              "16": 2,
+              "17": 2,
+              "20": 1,
+              "21": 3,
+              "22": 4,
+              "24": 1,
+              "25": 1,
+              "26": 1,
+              "29": 1,
+              "31": 2,
+              "32": 1,
+              "34": 3,
+              "35": 2,
+              "36": 2,
+              "37": 3,
+              "38": 1,
+              "40": 1,
+              "48": 2,
+              "49": 1,
+              "50": 1,
+              "51": 1,
+              "53": 1,
+              "57": 1,
+              "62": 1,
+              "71": 1,
+              "86": 1,
+              "105": 1,
+              "113": 1,
+              "117": 1
+            }
+          },
+          "L1": {
+            "nonmissing": 147,
+            "unique": 51,
+            "examples": [
+              "21",
+              "56",
+              "43",
+              "32"
+            ]
+          },
+          "L2": {
+            "nonmissing": 103,
+            "unique": 42,
+            "examples": [
+              "24",
+              "48",
+              "29",
+              "51"
+            ],
+            "levels": {
+              "10": 1,
+              "17": 2,
+              "18": 4,
+              "19": 2,
+              "20": 3,
+              "22": 5,
+              "23": 2,
+              "24": 4,
+              "25": 1,
+              "26": 1,
+              "27": 1,
+              "28": 1,
+              "29": 1,
+              "30": 2,
+              "31": 1,
+              "32": 2,
+              "34": 1,
+              "35": 3,
+              "37": 3,
+              "38": 3,
+              "39": 4,
+              "40": 4,
+              "41": 3,
+              "42": 3,
+              "43": 1,
+              "44": 4,
+              "45": 4,
+              "46": 1,
+              "47": 3,
+              "48": 6,
+              "49": 1,
+              "50": 6,
+              "51": 3,
+              "52": 3,
+              "53": 2,
+              "54": 3,
+              "56": 1,
+              "57": 2,
+              "58": 2,
+              "60": 2,
+              "62": 1,
+              "70": 1
+            }
+          },
+          "L3": {
+            "nonmissing": 83,
+            "unique": 38,
+            "examples": [
+              "20",
+              "45",
+              "27",
+              "56"
+            ],
+            "levels": {
+              "16": 1,
+              "19": 2,
+              "20": 5,
+              "21": 3,
+              "23": 2,
+              "25": 3,
+              "26": 1,
+              "27": 3,
+              "29": 1,
+              "30": 1,
+              "32": 1,
+              "33": 2,
+              "34": 2,
+              "36": 2,
+              "37": 1,
+              "38": 4,
+              "39": 2,
+              "40": 3,
+              "41": 2,
+              "42": 3,
+              "43": 3,
+              "44": 4,
+              "45": 4,
+              "46": 1,
+              "47": 2,
+              "48": 1,
+              "49": 3,
+              "50": 4,
+              "51": 3,
+              "52": 1,
+              "53": 1,
+              "54": 3,
+              "56": 3,
+              "57": 2,
+              "58": 1,
+              "60": 1,
+              "61": 1,
+              "75": 1
+            }
+          },
+          "L4": {
+            "nonmissing": 71,
+            "unique": 33,
+            "examples": [
+              "19",
+              "45",
+              "27",
+              "63"
+            ],
+            "levels": {
+              "19": 2,
+              "21": 2,
+              "22": 2,
+              "24": 1,
+              "26": 2,
+              "27": 1,
+              "29": 1,
+              "32": 2,
+              "33": 1,
+              "35": 1,
+              "37": 1,
+              "38": 2,
+              "39": 3,
+              "40": 1,
+              "41": 3,
+              "42": 5,
+              "43": 3,
+              "44": 4,
+              "45": 5,
+              "46": 2,
+              "47": 2,
+              "48": 1,
+              "49": 2,
+              "50": 2,
+              "51": 6,
+              "52": 2,
+              "53": 1,
+              "54": 4,
+              "55": 2,
+              "56": 1,
+              "57": 2,
+              "59": 1,
+              "63": 1
+            }
+          },
+          "L5": {
+            "nonmissing": 68,
+            "unique": 34,
+            "examples": [
+              "21",
+              "52",
+              "25",
+              "46"
+            ],
+            "levels": {
+              "18": 1,
+              "21": 2,
+              "22": 1,
+              "23": 1,
+              "24": 1,
+              "25": 3,
+              "28": 1,
+              "29": 1,
+              "33": 2,
+              "34": 3,
+              "35": 1,
+              "36": 2,
+              "38": 3,
+              "39": 1,
+              "40": 2,
+              "41": 2,
+              "42": 4,
+              "43": 2,
+              "44": 3,
+              "45": 2,
+              "46": 5,
+              "47": 1,
+              "48": 5,
+              "49": 3,
+              "50": 2,
+              "51": 2,
+              "52": 3,
+              "53": 3,
+              "54": 1,
+              "55": 1,
+              "56": 1,
+              "60": 1,
+              "62": 1,
+              "79": 1
+            }
+          },
+          "L6": {
+            "nonmissing": 63,
+            "unique": 30,
+            "examples": [
+              "20",
+              "48",
+              "41",
+              "43"
+            ],
+            "levels": {
+              "17": 1,
+              "20": 2,
+              "22": 1,
+              "26": 1,
+              "29": 1,
+              "30": 1,
+              "32": 1,
+              "33": 3,
+              "35": 2,
+              "39": 2,
+              "40": 6,
+              "41": 1,
+              "42": 2,
+              "43": 6,
+              "44": 4,
+              "45": 2,
+              "46": 2,
+              "47": 4,
+              "48": 3,
+              "49": 3,
+              "51": 1,
+              "52": 1,
+              "53": 2,
+              "54": 1,
+              "55": 2,
+              "56": 2,
+              "57": 2,
+              "59": 1,
+              "61": 2,
+              "64": 1
+            }
+          },
+          "L7": {
+            "nonmissing": 59,
+            "unique": 29,
+            "examples": [
+              "17",
+              "47",
+              "50",
+              "49"
+            ],
+            "levels": {
+              "17": 1,
+              "18": 1,
+              "22": 1,
+              "29": 1,
+              "31": 1,
+              "32": 1,
+              "33": 2,
+              "35": 1,
+              "36": 1,
+              "37": 1,
+              "38": 3,
+              "39": 3,
+              "41": 7,
+              "43": 4,
+              "44": 3,
+              "45": 2,
+              "46": 1,
+              "47": 4,
+              "48": 4,
+              "49": 1,
+              "50": 3,
+              "51": 3,
+              "52": 1,
+              "53": 1,
+              "54": 3,
+              "55": 2,
+              "58": 1,
+              "59": 1,
+              "61": 1
+            }
+          },
+          "L8": {
+            "nonmissing": 54,
+            "unique": 28,
+            "examples": [
+              "50",
+              "62",
+              "49",
+              "34"
+            ],
+            "levels": {
+              "19": 1,
+              "24": 1,
+              "30": 2,
+              "32": 2,
+              "34": 1,
+              "35": 1,
+              "36": 1,
+              "37": 4,
+              "38": 1,
+              "39": 1,
+              "40": 2,
+              "41": 3,
+              "42": 3,
+              "43": 4,
+              "44": 3,
+              "45": 2,
+              "46": 3,
+              "47": 4,
+              "49": 1,
+              "50": 4,
+              "51": 1,
+              "53": 2,
+              "54": 2,
+              "56": 1,
+              "57": 1,
+              "59": 1,
+              "61": 1,
+              "62": 1
+            }
+          },
+          "L9": {
+            "nonmissing": 51,
+            "unique": 25,
+            "examples": [
+              "44",
+              "52",
+              "58",
+              "30"
+            ],
+            "levels": {
+              "21": 1,
+              "29": 1,
+              "30": 3,
+              "33": 2,
+              "37": 2,
+              "38": 2,
+              "39": 1,
+              "40": 1,
+              "41": 1,
+              "42": 4,
+              "43": 2,
+              "44": 6,
+              "45": 1,
+              "46": 3,
+              "47": 1,
+              "48": 3,
+              "49": 3,
+              "50": 2,
+              "51": 3,
+              "52": 1,
+              "53": 2,
+              "54": 2,
+              "55": 2,
+              "58": 1,
+              "59": 1
+            }
+          },
+          "L10": {
+            "nonmissing": 49,
+            "unique": 23,
+            "examples": [
+              "50",
+              "46",
+              "53",
+              "39"
+            ],
+            "levels": {
+              "27": 1,
+              "28": 2,
+              "30": 1,
+              "32": 2,
+              "36": 3,
+              "39": 1,
+              "40": 2,
+              "41": 3,
+              "42": 4,
+              "43": 1,
+              "44": 3,
+              "45": 2,
+              "46": 8,
+              "47": 2,
+              "49": 2,
+              "50": 4,
+              "51": 1,
+              "52": 1,
+              "53": 1,
+              "54": 1,
+              "56": 2,
+              "57": 1,
+              "61": 1
+            }
+          },
+          "L11": {
+            "nonmissing": 47,
+            "unique": 22,
+            "examples": [
+              "49",
+              "46",
+              "40",
+              "50"
+            ],
+            "levels": {
+              "32": 4,
+              "34": 1,
+              "36": 1,
+              "38": 4,
+              "39": 2,
+              "40": 2,
+              "41": 1,
+              "42": 2,
+              "43": 5,
+              "45": 2,
+              "46": 4,
+              "47": 1,
+              "48": 4,
+              "49": 3,
+              "50": 2,
+              "51": 1,
+              "52": 1,
+              "53": 2,
+              "54": 2,
+              "55": 1,
+              "56": 1,
+              "59": 1
+            }
+          },
+          "L12": {
+            "nonmissing": 46,
+            "unique": 25,
+            "examples": [
+              "47",
+              "40",
+              "59",
+              "43"
+            ],
+            "levels": {
+              "28": 1,
+              "30": 2,
+              "31": 1,
+              "34": 2,
+              "37": 3,
+              "39": 3,
+              "40": 3,
+              "41": 2,
+              "42": 2,
+              "43": 2,
+              "44": 4,
+              "45": 2,
+              "46": 2,
+              "47": 3,
+              "48": 1,
+              "49": 1,
+              "51": 2,
+              "52": 3,
+              "53": 1,
+              "54": 1,
+              "56": 1,
+              "57": 1,
+              "58": 1,
+              "59": 1,
+              "60": 1
+            }
+          },
+          "L13": {
+            "nonmissing": 46,
+            "unique": 20,
+            "examples": [
+              "52",
+              "51",
+              "50",
+              "43"
+            ],
+            "levels": {
+              "31": 1,
+              "36": 2,
+              "37": 3,
+              "38": 2,
+              "39": 3,
+              "40": 2,
+              "41": 2,
+              "42": 4,
+              "43": 5,
+              "44": 3,
+              "45": 2,
+              "47": 3,
+              "48": 2,
+              "50": 1,
+              "51": 2,
+              "52": 3,
+              "53": 1,
+              "56": 2,
+              "61": 2,
+              "62": 1
+            }
+          },
+          "L14": {
+            "nonmissing": 46,
+            "unique": 26,
+            "examples": [
+              "50",
+              "44",
+              "68",
+              "47"
+            ],
+            "levels": {
+              "26": 1,
+              "30": 1,
+              "33": 1,
+              "35": 1,
+              "36": 1,
+              "37": 1,
+              "38": 2,
+              "39": 1,
+              "41": 2,
+              "42": 2,
+              "43": 3,
+              "44": 4,
+              "45": 1,
+              "46": 3,
+              "47": 1,
+              "48": 3,
+              "49": 2,
+              "50": 3,
+              "51": 1,
+              "52": 1,
+              "53": 2,
+              "54": 3,
+              "55": 2,
+              "60": 2,
+              "64": 1,
+              "68": 1
+            }
+          },
+          "L15": {
+            "nonmissing": 46,
+            "unique": 22,
+            "examples": [
+              "38",
+              "50",
+              "52",
+              "49"
+            ],
+            "levels": {
+              "28": 1,
+              "29": 2,
+              "31": 1,
+              "32": 2,
+              "33": 2,
+              "36": 1,
+              "37": 1,
+              "38": 1,
+              "39": 2,
+              "40": 2,
+              "42": 4,
+              "43": 2,
+              "44": 5,
+              "45": 1,
+              "46": 5,
+              "48": 4,
+              "49": 2,
+              "50": 1,
+              "51": 2,
+              "52": 2,
+              "53": 2,
+              "56": 1
+            }
+          },
+          "L16": {
+            "nonmissing": 44,
+            "unique": 26,
+            "examples": [
+              "51",
+              "55",
+              "66",
+              "48"
+            ],
+            "levels": {
+              "26": 1,
+              "31": 2,
+              "33": 2,
+              "34": 1,
+              "36": 1,
+              "37": 1,
+              "40": 1,
+              "41": 1,
+              "42": 2,
+              "43": 3,
+              "44": 3,
+              "45": 3,
+              "46": 3,
+              "47": 3,
+              "48": 4,
+              "49": 1,
+              "50": 1,
+              "51": 2,
+              "53": 2,
+              "55": 1,
+              "56": 1,
+              "58": 1,
+              "59": 1,
+              "60": 1,
+              "64": 1,
+              "66": 1
+            }
+          },
+          "L17": {
+            "nonmissing": 42,
+            "unique": 19,
+            "examples": [
+              "47",
+              "44",
+              "56",
+              "41"
+            ],
+            "levels": {
+              "33": 2,
+              "34": 1,
+              "35": 2,
+              "38": 3,
+              "39": 1,
+              "41": 1,
+              "42": 3,
+              "43": 2,
+              "44": 3,
+              "45": 2,
+              "46": 4,
+              "47": 2,
+              "48": 3,
+              "49": 5,
+              "50": 1,
+              "51": 3,
+              "52": 1,
+              "55": 1,
+              "56": 2
+            }
+          },
+          "L18": {
+            "nonmissing": 40,
+            "unique": 24,
+            "examples": [
+              "48",
+              "42",
+              "66",
+              "51"
+            ],
+            "levels": {
+              "32": 2,
+              "34": 1,
+              "35": 2,
+              "36": 1,
+              "38": 1,
+              "39": 1,
+              "40": 3,
+              "41": 3,
+              "42": 5,
+              "43": 1,
+              "44": 1,
+              "45": 1,
+              "46": 1,
+              "47": 2,
+              "48": 2,
+              "49": 1,
+              "50": 3,
+              "51": 1,
+              "52": 2,
+              "56": 1,
+              "57": 1,
+              "60": 2,
+              "64": 1,
+              "66": 1
+            }
+          },
+          "L19": {
+            "nonmissing": 40,
+            "unique": 20,
+            "examples": [
+              "41",
+              "50",
+              "53",
+              "49"
+            ],
+            "levels": {
+              "30": 1,
+              "31": 1,
+              "34": 1,
+              "35": 3,
+              "36": 2,
+              "37": 2,
+              "39": 2,
+              "40": 2,
+              "41": 3,
+              "42": 1,
+              "43": 3,
+              "44": 4,
+              "45": 2,
+              "46": 3,
+              "47": 1,
+              "48": 1,
+              "49": 1,
+              "50": 2,
+              "52": 3,
+              "53": 2
+            }
+          },
+          "L20": {
+            "nonmissing": 40,
+            "unique": 19,
+            "examples": [
+              "48",
+              "46",
+              "42",
+              "45"
+            ],
+            "levels": {
+              "31": 1,
+              "34": 1,
+              "36": 2,
+              "37": 1,
+              "38": 1,
+              "40": 1,
+              "42": 3,
+              "44": 3,
+              "45": 4,
+              "46": 5,
+              "47": 3,
+              "48": 3,
+              "49": 4,
+              "50": 2,
+              "51": 1,
+              "52": 1,
+              "54": 2,
+              "57": 1,
+              "65": 1
+            }
+          },
+          "L21": {
+            "nonmissing": 39,
+            "unique": 23,
+            "examples": [
+              "47",
+              "42",
+              "58",
+              "50"
+            ],
+            "levels": {
+              "29": 1,
+              "31": 1,
+              "33": 1,
+              "35": 2,
+              "36": 3,
+              "39": 2,
+              "40": 2,
+              "41": 2,
+              "42": 4,
+              "43": 2,
+              "44": 1,
+              "45": 1,
+              "46": 1,
+              "47": 3,
+              "48": 1,
+              "49": 4,
+              "50": 1,
+              "51": 2,
+              "53": 1,
+              "55": 1,
+              "56": 1,
+              "58": 1,
+              "59": 1
+            }
+          },
+          "L22": {
+            "nonmissing": 37,
+            "unique": 24,
+            "examples": [
+              "48",
+              "56",
+              "53",
+              "45"
+            ],
+            "levels": {
+              "30": 1,
+              "31": 1,
+              "33": 2,
+              "34": 1,
+              "35": 2,
+              "36": 2,
+              "38": 1,
+              "39": 1,
+              "40": 2,
+              "42": 3,
+              "43": 2,
+              "44": 2,
+              "45": 4,
+              "46": 1,
+              "47": 1,
+              "48": 2,
+              "49": 1,
+              "50": 1,
+              "51": 1,
+              "52": 1,
+              "53": 2,
+              "55": 1,
+              "56": 1,
+              "58": 1
+            }
+          },
+          "L23": {
+            "nonmissing": 32,
+            "unique": 21,
+            "examples": [
+              "50",
+              "55",
+              "41",
+              "46"
+            ],
+            "levels": {
+              "31": 1,
+              "36": 1,
+              "38": 2,
+              "39": 2,
+              "40": 1,
+              "41": 1,
+              "42": 1,
+              "43": 3,
+              "44": 1,
+              "46": 2,
+              "47": 1,
+              "48": 2,
+              "49": 2,
+              "50": 5,
+              "51": 1,
+              "54": 1,
+              "55": 1,
+              "56": 1,
+              "57": 1,
+              "59": 1,
+              "63": 1
+            }
+          },
+          "L24": {
+            "nonmissing": 32,
+            "unique": 17,
+            "examples": [
+              "39",
+              "51",
+              "56",
+              "59"
+            ],
+            "levels": {
+              "32": 2,
+              "33": 1,
+              "36": 2,
+              "39": 2,
+              "40": 2,
+              "41": 1,
+              "43": 4,
+              "44": 1,
+              "45": 4,
+              "47": 1,
+              "49": 1,
+              "50": 2,
+              "51": 3,
+              "56": 3,
+              "58": 1,
+              "59": 1,
+              "60": 1
+            }
+          },
+          "L25": {
+            "nonmissing": 31,
+            "unique": 17,
+            "examples": [
+              "45",
+              "58",
+              "57",
+              "47"
+            ],
+            "levels": {
+              "36": 1,
+              "38": 2,
+              "39": 2,
+              "40": 1,
+              "41": 4,
+              "42": 4,
+              "44": 1,
+              "45": 4,
+              "46": 1,
+              "47": 1,
+              "49": 2,
+              "50": 2,
+              "51": 1,
+              "53": 2,
+              "57": 1,
+              "58": 1,
+              "63": 1
+            }
+          },
+          "L26": {
+            "nonmissing": 30,
+            "unique": 17,
+            "examples": [
+              "51",
+              "49",
+              "52",
+              "42"
+            ],
+            "levels": {
+              "31": 1,
+              "32": 1,
+              "34": 2,
+              "35": 2,
+              "38": 1,
+              "41": 1,
+              "42": 1,
+              "43": 3,
+              "44": 3,
+              "45": 1,
+              "46": 4,
+              "47": 2,
+              "48": 1,
+              "49": 3,
+              "51": 2,
+              "52": 1,
+              "58": 1
+            }
+          },
+          "L27": {
+            "nonmissing": 29,
+            "unique": 18,
+            "examples": [
+              "45",
+              "43",
+              "51",
+              "48"
+            ],
+            "levels": {
+              "31": 1,
+              "34": 2,
+              "36": 1,
+              "37": 1,
+              "39": 1,
+              "40": 3,
+              "41": 1,
+              "43": 2,
+              "44": 1,
+              "45": 4,
+              "46": 1,
+              "48": 3,
+              "50": 1,
+              "51": 1,
+              "58": 1,
+              "59": 3,
+              "60": 1,
+              "62": 1
+            }
+          },
+          "L28": {
+            "nonmissing": 29,
+            "unique": 18,
+            "examples": [
+              "44",
+              "41",
+              "46",
+              "50"
+            ],
+            "levels": {
+              "28": 1,
+              "33": 1,
+              "34": 1,
+              "36": 1,
+              "37": 1,
+              "38": 3,
+              "39": 1,
+              "40": 3,
+              "41": 1,
+              "42": 4,
+              "43": 1,
+              "44": 3,
+              "45": 2,
+              "46": 1,
+              "50": 1,
+              "51": 1,
+              "53": 1,
+              "54": 2
+            }
+          },
+          "L29": {
+            "nonmissing": 29,
+            "unique": 18,
+            "examples": [
+              "46",
+              "47",
+              "55",
+              "41"
+            ],
+            "levels": {
+              "33": 1,
+              "35": 3,
+              "36": 1,
+              "38": 1,
+              "41": 2,
+              "42": 2,
+              "43": 1,
+              "44": 2,
+              "45": 1,
+              "46": 3,
+              "47": 3,
+              "48": 2,
+              "49": 1,
+              "50": 1,
+              "53": 1,
+              "54": 2,
+              "55": 1,
+              "57": 1
+            }
+          },
+          "L30": {
+            "nonmissing": 28,
+            "unique": 15,
+            "examples": [
+              "43",
+              "52",
+              "50",
+              "56"
+            ],
+            "levels": {
+              "23": 1,
+              "32": 3,
+              "37": 2,
+              "38": 2,
+              "39": 1,
+              "42": 3,
+              "43": 2,
+              "45": 3,
+              "47": 2,
+              "49": 1,
+              "50": 3,
+              "52": 2,
+              "55": 1,
+              "56": 1,
+              "57": 1
+            }
+          },
+          "L31": {
+            "nonmissing": 28,
+            "unique": 14,
+            "examples": [
+              "46",
+              "47",
+              "65",
+              "43"
+            ],
+            "levels": {
+              "32": 1,
+              "36": 1,
+              "40": 3,
+              "41": 4,
+              "42": 3,
+              "43": 3,
+              "44": 1,
+              "45": 1,
+              "46": 4,
+              "47": 2,
+              "50": 1,
+              "53": 2,
+              "61": 1,
+              "65": 1
+            }
+          },
+          "L32": {
+            "nonmissing": 26,
+            "unique": 14,
+            "examples": [
+              "47",
+              "31",
+              "51",
+              "42"
+            ],
+            "levels": {
+              "31": 1,
+              "33": 2,
+              "37": 1,
+              "38": 1,
+              "39": 4,
+              "40": 1,
+              "42": 6,
+              "44": 1,
+              "45": 1,
+              "46": 1,
+              "47": 1,
+              "48": 2,
+              "51": 3,
+              "52": 1
+            }
+          },
+          "L33": {
+            "nonmissing": 25,
+            "unique": 16,
+            "examples": [
+              "42",
+              "43",
+              "52",
+              "38"
+            ],
+            "levels": {
+              "33": 3,
+              "35": 1,
+              "36": 1,
+              "38": 1,
+              "39": 1,
+              "40": 2,
+              "41": 2,
+              "42": 3,
+              "43": 1,
+              "44": 1,
+              "45": 2,
+              "46": 2,
+              "48": 1,
+              "50": 1,
+              "52": 2,
+              "60": 1
+            }
+          },
+          "L34": {
+            "nonmissing": 25,
+            "unique": 17,
+            "examples": [
+              "46",
+              "44",
+              "48",
+              "51"
+            ],
+            "levels": {
+              "29": 1,
+              "30": 1,
+              "33": 1,
+              "35": 1,
+              "36": 4,
+              "39": 4,
+              "40": 1,
+              "43": 2,
+              "44": 1,
+              "45": 2,
+              "46": 1,
+              "48": 1,
+              "49": 1,
+              "50": 1,
+              "51": 1,
+              "52": 1,
+              "56": 1
+            }
+          },
+          "L35": {
+            "nonmissing": 22,
+            "unique": 13,
+            "examples": [
+              "42",
+              "47",
+              "41",
+              "37"
+            ],
+            "levels": {
+              "34": 1,
+              "36": 1,
+              "37": 3,
+              "39": 1,
+              "40": 1,
+              "41": 4,
+              "42": 3,
+              "43": 1,
+              "44": 1,
+              "46": 2,
+              "47": 2,
+              "49": 1,
+              "62": 1
+            }
+          },
+          "L36": {
+            "nonmissing": 20,
+            "unique": 13,
+            "examples": [
+              "48",
+              "43",
+              "49",
+              "50"
+            ],
+            "levels": {
+              "30": 1,
+              "31": 1,
+              "36": 1,
+              "37": 2,
+              "41": 1,
+              "42": 2,
+              "43": 4,
+              "45": 1,
+              "47": 1,
+              "48": 1,
+              "49": 3,
+              "50": 1,
+              "51": 1
+            }
+          },
+          "L37": {
+            "nonmissing": 18,
+            "unique": 16,
+            "examples": [
+              "50",
+              "36",
+              "46",
+              "41"
+            ],
+            "levels": {
+              "33": 1,
+              "34": 1,
+              "35": 1,
+              "36": 1,
+              "40": 1,
+              "41": 1,
+              "43": 1,
+              "44": 1,
+              "46": 1,
+              "47": 2,
+              "48": 1,
+              "50": 2,
+              "51": 1,
+              "53": 1,
+              "55": 1,
+              "56": 1
+            }
+          },
+          "L38": {
+            "nonmissing": 15,
+            "unique": 11,
+            "examples": [
+              "48",
+              "41",
+              "34",
+              "42"
+            ],
+            "levels": {
+              "32": 1,
+              "33": 1,
+              "34": 1,
+              "35": 1,
+              "36": 1,
+              "39": 1,
+              "40": 1,
+              "41": 4,
+              "42": 1,
+              "46": 1,
+              "48": 2
+            }
+          },
+          "L39": {
+            "nonmissing": 14,
+            "unique": 13,
+            "examples": [
+              "52",
+              "51",
+              "40",
+              "46"
+            ],
+            "levels": {
+              "30": 1,
+              "32": 1,
+              "38": 1,
+              "40": 2,
+              "42": 1,
+              "43": 1,
+              "46": 1,
+              "47": 1,
+              "48": 1,
+              "51": 1,
+              "52": 1,
+              "60": 1,
+              "61": 1
+            }
+          },
+          "L40": {
+            "nonmissing": 13,
+            "unique": 11,
+            "examples": [
+              "49",
+              "55",
+              "37",
+              "50"
+            ],
+            "levels": {
+              "30": 1,
+              "35": 1,
+              "36": 1,
+              "37": 1,
+              "38": 1,
+              "40": 1,
+              "47": 1,
+              "49": 1,
+              "50": 1,
+              "52": 3,
+              "55": 1
+            }
+          },
+          "L41": {
+            "nonmissing": 12,
+            "unique": 9,
+            "examples": [
+              "45",
+              "36",
+              "49",
+              "50"
+            ],
+            "levels": {
+              "35": 1,
+              "36": 1,
+              "38": 1,
+              "39": 2,
+              "42": 1,
+              "45": 2,
+              "49": 1,
+              "50": 2,
+              "53": 1
+            }
+          },
+          "L42": {
+            "nonmissing": 12,
+            "unique": 7,
+            "examples": [
+              "44",
+              "40",
+              "29",
+              "49"
+            ],
+            "levels": {
+              "29": 1,
+              "40": 3,
+              "43": 1,
+              "44": 3,
+              "45": 2,
+              "47": 1,
+              "49": 1
+            }
+          },
+          "L43": {
+            "nonmissing": 12,
+            "unique": 8,
+            "examples": [
+              "50",
+              "47",
+              "36",
+              "39"
+            ],
+            "levels": {
+              "36": 3,
+              "38": 1,
+              "39": 2,
+              "41": 2,
+              "45": 1,
+              "47": 1,
+              "50": 1,
+              "56": 1
+            }
+          },
+          "L44": {
+            "nonmissing": 12,
+            "unique": 11,
+            "examples": [
+              "43",
+              "36",
+              "40",
+              "29"
+            ],
+            "levels": {
+              "29": 1,
+              "30": 1,
+              "36": 1,
+              "40": 2,
+              "41": 1,
+              "43": 1,
+              "45": 1,
+              "46": 1,
+              "49": 1,
+              "53": 1,
+              "54": 1
+            }
+          },
+          "L45": {
+            "nonmissing": 12,
+            "unique": 9,
+            "examples": [
+              "39",
+              "42",
+              "43",
+              "36"
+            ],
+            "levels": {
+              "36": 1,
+              "37": 1,
+              "38": 1,
+              "39": 3,
+              "41": 1,
+              "42": 2,
+              "43": 1,
+              "46": 1,
+              "49": 1
+            }
+          },
+          "L46": {
+            "nonmissing": 12,
+            "unique": 10,
+            "examples": [
+              "54",
+              "41",
+              "45",
+              "33"
+            ],
+            "levels": {
+              "26": 1,
+              "32": 1,
+              "33": 1,
+              "40": 2,
+              "41": 1,
+              "44": 2,
+              "45": 1,
+              "46": 1,
+              "54": 1,
+              "55": 1
+            }
+          },
+          "L47": {
+            "nonmissing": 12,
+            "unique": 11,
+            "examples": [
+              "46",
+              "51",
+              "42",
+              "52"
+            ],
+            "levels": {
+              "29": 1,
+              "30": 1,
+              "39": 1,
+              "42": 1,
+              "44": 1,
+              "45": 1,
+              "46": 2,
+              "51": 1,
+              "52": 1,
+              "56": 1,
+              "58": 1
+            }
+          },
+          "L48": {
+            "nonmissing": 12,
+            "unique": 8,
+            "examples": [
+              "43",
+              "33",
+              "44",
+              "42"
+            ],
+            "levels": {
+              "33": 2,
+              "35": 1,
+              "39": 1,
+              "42": 2,
+              "43": 3,
+              "44": 1,
+              "45": 1,
+              "46": 1
+            }
+          },
+          "L49": {
+            "nonmissing": 10,
+            "unique": 7,
+            "examples": [
+              "40",
+              "38",
+              "33",
+              "34"
+            ],
+            "levels": {
+              "28": 1,
+              "30": 1,
+              "33": 2,
+              "34": 1,
+              "38": 3,
+              "39": 1,
+              "40": 1
+            }
+          },
+          "L50": {
+            "nonmissing": 10,
+            "unique": 9,
+            "examples": [
+              "51",
+              "38",
+              "39",
+              "44"
+            ],
+            "levels": {
+              "33": 1,
+              "38": 2,
+              "39": 1,
+              "42": 1,
+              "44": 1,
+              "47": 1,
+              "48": 1,
+              "49": 1,
+              "51": 1
+            }
+          },
+          "L51": {
+            "nonmissing": 9,
+            "unique": 8,
+            "examples": [
+              "40",
+              "48",
+              "34",
+              "54"
+            ],
+            "levels": {
+              "31": 1,
+              "32": 1,
+              "34": 1,
+              "40": 1,
+              "42": 1,
+              "46": 1,
+              "48": 2,
+              "54": 1
+            }
+          },
+          "L52": {
+            "nonmissing": 8,
+            "unique": 6,
+            "examples": [
+              "46",
+              "36",
+              "39",
+              "42"
+            ],
+            "levels": {
+              "35": 2,
+              "36": 1,
+              "39": 1,
+              "42": 2,
+              "43": 1,
+              "46": 1
+            }
+          },
+          "L53": {
+            "nonmissing": 8,
+            "unique": 8,
+            "examples": [
+              "51",
+              "35",
+              "30",
+              "36"
+            ],
+            "levels": {
+              "30": 1,
+              "31": 1,
+              "35": 1,
+              "36": 1,
+              "37": 1,
+              "39": 1,
+              "51": 1,
+              "56": 1
+            }
+          },
+          "L54": {
+            "nonmissing": 7,
+            "unique": 6,
+            "examples": [
+              "47",
+              "39",
+              "40",
+              "38"
+            ],
+            "levels": {
+              "30": 1,
+              "38": 2,
+              "39": 1,
+              "40": 1,
+              "47": 1,
+              "61": 1
+            }
+          },
+          "L55": {
+            "nonmissing": 7,
+            "unique": 7,
+            "examples": [
+              "50",
+              "33",
+              "40",
+              "32"
+            ],
+            "levels": {
+              "32": 1,
+              "33": 1,
+              "35": 1,
+              "36": 1,
+              "40": 1,
+              "48": 1,
+              "50": 1
+            }
+          },
+          "L56": {
+            "nonmissing": 7,
+            "unique": 6,
+            "examples": [
+              "43",
+              "32",
+              "44",
+              "33"
+            ],
+            "levels": {
+              "32": 1,
+              "33": 1,
+              "43": 2,
+              "44": 1,
+              "45": 1,
+              "47": 1
+            }
+          },
+          "L57": {
+            "nonmissing": 7,
+            "unique": 7,
+            "examples": [
+              "32",
+              "42",
+              "36",
+              "40"
+            ],
+            "levels": {
+              "29": 1,
+              "30": 1,
+              "32": 1,
+              "36": 1,
+              "40": 1,
+              "42": 1,
+              "50": 1
+            }
+          },
+          "L58": {
+            "nonmissing": 6,
+            "unique": 6,
+            "examples": [
+              "44",
+              "51",
+              "49",
+              "39"
+            ],
+            "levels": {
+              "34": 1,
+              "36": 1,
+              "39": 1,
+              "44": 1,
+              "49": 1,
+              "51": 1
+            }
+          },
+          "L59": {
+            "nonmissing": 6,
+            "unique": 5,
+            "examples": [
+              "36",
+              "45",
+              "33",
+              "38"
+            ],
+            "levels": {
+              "33": 1,
+              "35": 1,
+              "36": 2,
+              "38": 1,
+              "45": 1
+            }
+          },
+          "L60": {
+            "nonmissing": 6,
+            "unique": 6,
+            "examples": [
+              "40",
+              "36",
+              "30",
+              "41"
+            ],
+            "levels": {
+              "30": 1,
+              "32": 1,
+              "36": 1,
+              "40": 1,
+              "41": 1,
+              "53": 1
+            }
+          },
+          "L61": {
+            "nonmissing": 6,
+            "unique": 6,
+            "examples": [
+              "38",
+              "42",
+              "37",
+              "29"
+            ],
+            "levels": {
+              "29": 1,
+              "37": 1,
+              "38": 1,
+              "42": 1,
+              "43": 1,
+              "52": 1
+            }
+          },
+          "L62": {
+            "nonmissing": 6,
+            "unique": 6,
+            "examples": [
+              "38",
+              "47",
+              "46",
+              "36"
+            ],
+            "levels": {
+              "36": 1,
+              "38": 1,
+              "46": 1,
+              "47": 1,
+              "49": 1,
+              "59": 1
+            }
+          },
+          "L63": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "36",
+              "49",
+              "40",
+              "59"
+            ],
+            "levels": {
+              "30": 1,
+              "36": 1,
+              "40": 1,
+              "49": 1,
+              "59": 1
+            }
+          },
+          "L64": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "34",
+              "42",
+              "45",
+              "44"
+            ],
+            "levels": {
+              "34": 1,
+              "42": 1,
+              "44": 1,
+              "45": 1,
+              "59": 1
+            }
+          },
+          "L65": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "43",
+              "46",
+              "41",
+              "59"
+            ],
+            "levels": {
+              "35": 1,
+              "41": 1,
+              "43": 1,
+              "46": 1,
+              "59": 1
+            }
+          },
+          "L66": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "36",
+              "31",
+              "52",
+              "37"
+            ],
+            "levels": {
+              "31": 1,
+              "36": 1,
+              "37": 1,
+              "52": 1,
+              "53": 1
+            }
+          },
+          "L67": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "36",
+              "38",
+              "32",
+              "46"
+            ],
+            "levels": {
+              "32": 1,
+              "36": 1,
+              "38": 1,
+              "46": 1,
+              "56": 1
+            }
+          },
+          "L68": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "37",
+              "44",
+              "35",
+              "57"
+            ],
+            "levels": {
+              "35": 1,
+              "37": 1,
+              "44": 1,
+              "54": 1,
+              "57": 1
+            }
+          },
+          "L69": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "34",
+              "40",
+              "32",
+              "45"
+            ],
+            "levels": {
+              "32": 1,
+              "34": 1,
+              "36": 1,
+              "40": 1,
+              "45": 1
+            }
+          },
+          "L70": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "35",
+              "38",
+              "34",
+              "46"
+            ],
+            "levels": {
+              "34": 1,
+              "35": 1,
+              "38": 1,
+              "45": 1,
+              "46": 1
+            }
+          },
+          "L71": {
+            "nonmissing": 5,
+            "unique": 5,
+            "examples": [
+              "39",
+              "46",
+              "31",
+              "56"
+            ],
+            "levels": {
+              "31": 1,
+              "32": 1,
+              "39": 1,
+              "46": 1,
+              "56": 1
+            }
+          },
+          "L72": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "42",
+              "43",
+              "38",
+              "29"
+            ],
+            "levels": {
+              "29": 1,
+              "38": 1,
+              "42": 1,
+              "43": 1
+            }
+          },
+          "L73": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "36",
+              "42",
+              "34",
+              "46"
+            ],
+            "levels": {
+              "34": 1,
+              "36": 1,
+              "42": 1,
+              "46": 1
+            }
+          },
+          "L74": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "47",
+              "33",
+              "61",
+              "42"
+            ],
+            "levels": {
+              "33": 1,
+              "42": 1,
+              "47": 1,
+              "61": 1
+            }
+          },
+          "L75": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "36",
+              "55",
+              "48",
+              "33"
+            ],
+            "levels": {
+              "33": 1,
+              "36": 1,
+              "48": 1,
+              "55": 1
+            }
+          },
+          "L76": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "44",
+              "54",
+              "31",
+              "60"
+            ],
+            "levels": {
+              "31": 1,
+              "44": 1,
+              "54": 1,
+              "60": 1
+            }
+          },
+          "L77": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "34",
+              "33",
+              "55",
+              "37"
+            ],
+            "levels": {
+              "33": 1,
+              "34": 1,
+              "37": 1,
+              "55": 1
+            }
+          },
+          "L78": {
+            "nonmissing": 4,
+            "unique": 3,
+            "examples": [
+              "48",
+              "46",
+              "36"
+            ],
+            "levels": {
+              "36": 1,
+              "46": 2,
+              "48": 1
+            }
+          },
+          "L79": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "45",
+              "36",
+              "61",
+              "31"
+            ],
+            "levels": {
+              "31": 1,
+              "36": 1,
+              "45": 1,
+              "61": 1
+            }
+          },
+          "L80": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "47",
+              "36",
+              "50",
+              "52"
+            ],
+            "levels": {
+              "36": 1,
+              "47": 1,
+              "50": 1,
+              "52": 1
+            }
+          },
+          "L81": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "38",
+              "31",
+              "49",
+              "29"
+            ],
+            "levels": {
+              "29": 1,
+              "31": 1,
+              "38": 1,
+              "49": 1
+            }
+          },
+          "L82": {
+            "nonmissing": 4,
+            "unique": 3,
+            "examples": [
+              "37",
+              "51",
+              "54"
+            ],
+            "levels": {
+              "37": 2,
+              "51": 1,
+              "54": 1
+            }
+          },
+          "L83": {
+            "nonmissing": 4,
+            "unique": 2,
+            "examples": [
+              "35",
+              "31"
+            ],
+            "levels": {
+              "31": 1,
+              "35": 3
+            }
+          },
+          "L84": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "47",
+              "44",
+              "37",
+              "29"
+            ],
+            "levels": {
+              "29": 1,
+              "37": 1,
+              "44": 1,
+              "47": 1
+            }
+          },
+          "L85": {
+            "nonmissing": 4,
+            "unique": 4,
+            "examples": [
+              "34",
+              "56",
+              "54",
+              "41"
+            ],
+            "levels": {
+              "34": 1,
+              "41": 1,
+              "54": 1,
+              "56": 1
+            }
+          },
+          "L86": {
+            "nonmissing": 4,
+            "unique": 3,
+            "examples": [
+              "40",
+              "44",
+              "46"
+            ],
+            "levels": {
+              "40": 1,
+              "44": 1,
+              "46": 2
+            }
+          },
+          "L87": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "42",
+              "63",
+              "26"
+            ],
+            "levels": {
+              "26": 1,
+              "42": 1,
+              "63": 1
+            }
+          },
+          "L88": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "35",
+              "52",
+              "50"
+            ],
+            "levels": {
+              "35": 1,
+              "50": 1,
+              "52": 1
+            }
+          },
+          "L89": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "36",
+              "56",
+              "38"
+            ],
+            "levels": {
+              "36": 1,
+              "38": 1,
+              "56": 1
+            }
+          },
+          "L90": {
+            "nonmissing": 3,
+            "unique": 2,
+            "examples": [
+              "36",
+              "56"
+            ],
+            "levels": {
+              "36": 2,
+              "56": 1
+            }
+          },
+          "L91": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "32",
+              "60",
+              "39"
+            ],
+            "levels": {
+              "32": 1,
+              "39": 1,
+              "60": 1
+            }
+          },
+          "L92": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "36",
+              "50",
+              "32"
+            ],
+            "levels": {
+              "32": 1,
+              "36": 1,
+              "50": 1
+            }
+          },
+          "L93": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "50",
+              "32",
+              "34"
+            ],
+            "levels": {
+              "32": 1,
+              "34": 1,
+              "50": 1
+            }
+          },
+          "L94": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "40",
+              "50",
+              "41"
+            ],
+            "levels": {
+              "40": 1,
+              "41": 1,
+              "50": 1
+            }
+          },
+          "L95": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "39",
+              "38",
+              "34"
+            ],
+            "levels": {
+              "34": 1,
+              "38": 1,
+              "39": 1
+            }
+          },
+          "L96": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "32",
+              "49",
+              "42"
+            ],
+            "levels": {
+              "32": 1,
+              "42": 1,
+              "49": 1
+            }
+          },
+          "L97": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "42",
+              "43",
+              "32"
+            ],
+            "levels": {
+              "32": 1,
+              "42": 1,
+              "43": 1
+            }
+          },
+          "L98": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "32",
+              "44",
+              "45"
+            ],
+            "levels": {
+              "32": 1,
+              "44": 1,
+              "45": 1
+            }
+          },
+          "L99": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "45",
+              "46",
+              "35"
+            ],
+            "levels": {
+              "35": 1,
+              "45": 1,
+              "46": 1
+            }
+          },
+          "L100": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "49",
+              "36",
+              "45"
+            ],
+            "levels": {
+              "36": 1,
+              "45": 1,
+              "49": 1
+            }
+          },
+          "L101": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "52",
+              "59",
+              "34"
+            ],
+            "levels": {
+              "34": 1,
+              "52": 1,
+              "59": 1
+            }
+          },
+          "L102": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "46",
+              "47",
+              "31"
+            ],
+            "levels": {
+              "31": 1,
+              "46": 1,
+              "47": 1
+            }
+          },
+          "L103": {
+            "nonmissing": 3,
+            "unique": 2,
+            "examples": [
+              "39",
+              "33"
+            ],
+            "levels": {
+              "33": 1,
+              "39": 2
+            }
+          },
+          "L104": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "41",
+              "49",
+              "46"
+            ],
+            "levels": {
+              "41": 1,
+              "46": 1,
+              "49": 1
+            }
+          },
+          "L105": {
+            "nonmissing": 3,
+            "unique": 3,
+            "examples": [
+              "30",
+              "33",
+              "36"
+            ],
+            "levels": {
+              "30": 1,
+              "33": 1,
+              "36": 1
+            }
+          },
+          "L106": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "43",
+              "45"
+            ],
+            "levels": {
+              "43": 1,
+              "45": 1
+            }
+          },
+          "L107": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "50",
+              "52"
+            ],
+            "levels": {
+              "50": 1,
+              "52": 1
+            }
+          },
+          "L108": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "34",
+              "32"
+            ],
+            "levels": {
+              "32": 1,
+              "34": 1
+            }
+          },
+          "L109": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "44",
+              "31"
+            ],
+            "levels": {
+              "31": 1,
+              "44": 1
+            }
+          },
+          "L110": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "32",
+              "42"
+            ],
+            "levels": {
+              "32": 1,
+              "42": 1
+            }
+          },
+          "L111": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "29",
+              "37"
+            ],
+            "levels": {
+              "29": 1,
+              "37": 1
+            }
+          },
+          "L112": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "33",
+              "49"
+            ],
+            "levels": {
+              "33": 1,
+              "49": 1
+            }
+          },
+          "L113": {
+            "nonmissing": 2,
+            "unique": 2,
+            "examples": [
+              "41",
+              "58"
+            ],
+            "levels": {
+              "41": 1,
+              "58": 1
+            }
+          },
+          "L114": {
+            "nonmissing": 1,
+            "unique": 1,
+            "examples": [
+              "39"
+            ],
+            "levels": {
+              "39": 1
+            }
+          },
+          "L115": {
+            "nonmissing": 1,
+            "unique": 1,
+            "examples": [
+              "27"
+            ],
+            "levels": {
+              "27": 1
+            }
+          },
+          "L116": {
+            "nonmissing": 1,
+            "unique": 1,
+            "examples": [
+              "31"
+            ],
+            "levels": {
+              "31": 1
+            }
+          },
+          "L117": {
+            "nonmissing": 1,
+            "unique": 1,
+            "examples": [
+              "46"
+            ],
+            "levels": {
+              "46": 1
+            }
+          },
+          "L118": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L119": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L120": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L121": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L122": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L123": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L124": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L125": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L126": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L127": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L128": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L129": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "L130": {
+            "nonmissing": 0,
+            "unique": 0,
+            "examples": [],
+            "levels": {}
+          },
+          "ISO_DateTime_Set_UTC": {
+            "nonmissing": 160,
+            "unique": 60,
+            "examples": [
+              "2018-08-08T17:09Z",
+              "2018-07-26T16:19Z",
+              "2018-08-08T17:10Z",
+              "2018-07-26T16:20Z"
+            ]
+          },
+          "ISO_DateTime_Retrieved_UTC": {
+            "nonmissing": 135,
+            "unique": 19,
+            "examples": [
+              "2018-08-09T15:48Z",
+              "2018-07-27T16:15Z",
+              "2018-07-27T16:20Z",
+              "2018-07-27T16:30Z"
+            ],
+            "levels": {
+              "2018-08-09T15:48Z": 12,
+              "2018-07-27T16:15Z": 3,
+              "2018-07-27T16:20Z": 4,
+              "2018-07-27T16:30Z": 5,
+              "2018-07-27T16:40Z": 5,
+              "2018-08-09T15:16Z": 7,
+              "2018-07-27T15:38Z": 7,
+              "2018-08-09T14:23Z": 11,
+              "2018-07-27T18:25Z": 12,
+              "2018-08-09T14:46Z": 9,
+              "2018-07-27T16:54Z": 11,
+              "2018-08-09T13:59Z": 11,
+              "2018-07-27T13:20Z": 4,
+              "2018-07-27T13:41Z": 3,
+              "2018-07-27T14:18Z": 5,
+              "2018-07-27T13:45Z": 6,
+              "2018-07-27T14:44Z": 13,
+              "2018-07-27T14:30Z": 4,
+              "2018-07-27T14:37Z": 3
+            }
+          }
+        },
+        "candidate_key_fields": [
+          "Site",
+          "Latitude",
+          "Longitude",
+          "Site_rep",
+          "Month",
+          "Date_set",
+          "Date_retrieved",
+          "ISO_DateTime_Set_UTC",
+          "ISO_DateTime_Retrieved_UTC"
+        ]
+      },
+      "squidpop": {
+        "status": "acquired",
+        "doi": "10.26008/1912/bco-dmo.815393.1",
+        "requested_url": "https://datadocs.bco-dmo.org/dataset/815393/file/933joO6UYEjrw5/squidpop.csv",
+        "final_url": "https://s3.us-east-1.amazonaws.com/bcodmo-files-prod/933joO6UYEjrw5/squidpop.csv",
+        "content_type": "binary/octet-stream",
+        "bytes": 7469,
+        "sha256": "845d64a3cf143b51f2dd3a8c5d3bda23b424c777bbdc40f9c3eaec17ac3ba318",
+        "rows": 72,
+        "attempts": [],
+        "header": [
+          "Site_ID",
+          "Latitude_Site",
+          "Longitude_Site",
+          "Date",
+          "Squidpop_start_time",
+          "Squidpop_end_time",
+          "PA_Squidpop_1",
+          "Squidpop_cover_1",
+          "PA_Squidpop_2",
+          "Squidpop_cover_2",
+          "PA_Squidpop_3",
+          "Squidpop_cover_3",
+          "PA_Squidpop_4",
+          "Squidpop_cover_4",
+          "PA_Squidpop_5",
+          "Squidpop_cover_5",
+          "PA_Squidpop_6",
+          "Squidpop_cover_6",
+          "PA_Squidpop_7",
+          "Squidpop_cover_7",
+          "PA_Squidpop_8",
+          "Squidpop_cover_8",
+          "PA_Squidpop_9",
+          "Squidpop_cover_9",
+          "PA_Squidpop_10",
+          "Squidpop_cover_10"
+        ],
+        "fields": {
+          "Site_ID": {
+            "nonmissing": 72,
+            "unique": 21,
+            "examples": [
+              "CCB13",
+              "CCB23",
+              "CCB19",
+              "CCB15"
+            ],
+            "levels": {
+              "CCB13": 4,
+              "CCB23": 4,
+              "CCB19": 4,
+              "CCB15": 4,
+              "NERR4": 4,
+              "NERR6": 4,
+              "NERR20": 3,
+              "NERR27": 4,
+              "NERR23": 5,
+              "CCB8": 5,
+              "CCB16": 5,
+              "CCB28": 4,
+              "CCB29": 4,
+              "NERR17": 5,
+              "NERR33": 4,
+              "NERR32": 4,
+              "NERR 20": 1,
+              "CCB34": 1,
+              "CCB37": 1,
+              "CCB39": 1,
+              "CCB41": 1
+            }
+          },
+          "Latitude_Site": {
+            "nonmissing": 71,
+            "unique": 20,
+            "examples": [
+              "27.85478",
+              "27.8676",
+              "27.86473",
+              "27.86244"
+            ],
+            "levels": {
+              "27.85478": 4,
+              "27.8676": 4,
+              "27.86473": 4,
+              "27.86244": 4,
+              "27.88524": 4,
+              "27.89531": 4,
+              "27.91323": 3,
+              "27.93047": 4,
+              "27.91767": 5,
+              "27.85395": 5,
+              "27.85991": 5,
+              "27.88555": 4,
+              "27.88893": 4,
+              "27.91055": 5,
+              "27.94371": 4,
+              "27.94209": 4,
+              "27.91324": 1,
+              "27.75471": 1,
+              "27.77413": 1,
+              "27.80878": 1
+            }
+          },
+          "Longitude_Site": {
+            "nonmissing": 71,
+            "unique": 20,
+            "examples": [
+              "-97.11633",
+              "-97.10342",
+              "-97.14556",
+              "-97.15057"
+            ],
+            "levels": {
+              "-97.11633": 4,
+              "-97.10342": 4,
+              "-97.14556": 4,
+              "-97.15057": 4,
+              "-97.09516": 4,
+              "-97.0937": 4,
+              "-97.08205": 3,
+              "-97.10093": 4,
+              "-97.09266": 5,
+              "-97.15231": 5,
+              "-97.13837": 5,
+              "-97.1223": 4,
+              "-97.13213": 4,
+              "-97.10482": 5,
+              "-97.08445": 4,
+              "-97.10166": 4,
+              "-97.0821": 1,
+              "-97.15306": 1,
+              "-97.12839": 1,
+              "-97.11503": 1
+            }
+          },
+          "Date": {
+            "nonmissing": 72,
+            "unique": 17,
+            "examples": [
+              "2017-11-03",
+              "2017-11-07",
+              "2017-11-13",
+              "2017-11-14"
+            ],
+            "levels": {
+              "2017-11-03": 4,
+              "2017-11-07": 5,
+              "2017-11-13": 4,
+              "2017-11-14": 3,
+              "2018-03-15": 4,
+              "2018-03-17": 6,
+              "2018-03-18": 6,
+              "2018-11-27": 5,
+              "2018-11-29": 5,
+              "2018-12-01": 3,
+              "2018-11-30": 3,
+              "2018-07-23": 3,
+              "2018-07-02": 7,
+              "2018-06-13": 3,
+              "2018-07-26": 4,
+              "2018-07-13": 1,
+              "2018-07-31": 6
+            }
+          },
+          "Squidpop_start_time": {
+            "nonmissing": 69,
+            "unique": 65,
+            "examples": [
+              "10:00",
+              "09:21",
+              "11:05",
+              "12:15"
+            ]
+          },
+          "Squidpop_end_time": {
+            "nonmissing": 56,
+            "unique": 50,
+            "examples": [
+              "11:30",
+              "10:21",
+              "12:05",
+              "13:15"
+            ]
+          },
+          "PA_Squidpop_1": {
+            "nonmissing": 69,
+            "unique": 2,
+            "examples": [
+              "P",
+              "A"
+            ],
+            "levels": {
+              "P": 53,
+              "A": 16
+            }
+          },
+          "Squidpop_cover_1": {
+            "nonmissing": 36,
+            "unique": 5,
+            "examples": [
+              "Tt",
+              "Hw;Tt",
+              "BA",
+              "Hw"
+            ],
+            "levels": {
+              "Tt": 25,
+              "Hw;Tt": 1,
+              "BA": 7,
+              "Hw": 2,
+              "BA; AG": 1
+            }
+          },
+          "PA_Squidpop_2": {
+            "nonmissing": 72,
+            "unique": 2,
+            "examples": [
+              "P",
+              "A"
+            ],
+            "levels": {
+              "P": 48,
+              "A": 24
+            }
+          },
+          "Squidpop_cover_2": {
+            "nonmissing": 36,
+            "unique": 4,
+            "examples": [
+              "Tt",
+              "BA",
+              "Hw",
+              "BA; AG"
+            ],
+            "levels": {
+              "Tt": 28,
+              "BA": 5,
+              "Hw": 2,
+              "BA; AG": 1
+            }
+          },
+          "PA_Squidpop_3": {
+            "nonmissing": 71,
+            "unique": 2,
+            "examples": [
+              "P",
+              "A"
+            ],
+            "levels": {
+              "P": 42,
+              "A": 29
+            }
+          },
+          "Squidpop_cover_3": {
+            "nonmissing": 35,
+            "unique": 6,
+            "examples": [
+              "Tt",
+              "Hw",
+              "BA",
+              "P"
+            ],
+            "levels": {
+              "Tt": 22,
+              "Hw": 4,
+              "BA": 6,
+              "P": 1,
+              "Sf": 1,
+              "BA; AG": 1
+            }
+          },
+          "PA_Squidpop_4": {
+            "nonmissing": 71,
+            "unique": 3,
+            "examples": [
+              "P",
+              "A",
+              "Tt"
+            ],
+            "levels": {
+              "P": 40,
+              "A": 30,
+              "Tt": 1
+            }
+          },
+          "Squidpop_cover_4": {
+            "nonmissing": 35,
+            "unique": 7,
+            "examples": [
+              "Tt;Hw",
+              "Tt",
+              "BA",
+              "Hw"
+            ],
+            "levels": {
+              "Tt;Hw": 1,
+              "Tt": 20,
+              "BA": 7,
+              "Hw": 3,
+              "P": 1,
+              "BA; AG": 2,
+              "Rm": 1
+            }
+          },
+          "PA_Squidpop_5": {
+            "nonmissing": 72,
+            "unique": 3,
+            "examples": [
+              "P",
+              "A",
+              "Tt"
+            ],
+            "levels": {
+              "P": 48,
+              "A": 23,
+              "Tt": 1
+            }
+          },
+          "Squidpop_cover_5": {
+            "nonmissing": 36,
+            "unique": 7,
+            "examples": [
+              "Tt",
+              "BA",
+              "Tt;Rm",
+              "Hw"
+            ],
+            "levels": {
+              "Tt": 23,
+              "BA": 5,
+              "Tt;Rm": 1,
+              "Hw": 4,
+              "P": 1,
+              "B": 1,
+              "BA; AG": 1
+            }
+          },
+          "PA_Squidpop_6": {
+            "nonmissing": 72,
+            "unique": 3,
+            "examples": [
+              "P",
+              "A",
+              "Tt"
+            ],
+            "levels": {
+              "P": 39,
+              "A": 32,
+              "Tt": 1
+            }
+          },
+          "Squidpop_cover_6": {
+            "nonmissing": 36,
+            "unique": 6,
+            "examples": [
+              "Tt",
+              "BA",
+              "Hw",
+              "A"
+            ],
+            "levels": {
+              "Tt": 22,
+              "BA": 4,
+              "Hw": 6,
+              "A": 1,
+              "Tt;BA": 1,
+              "BA; AG": 2
+            }
+          },
+          "PA_Squidpop_7": {
+            "nonmissing": 72,
+            "unique": 3,
+            "examples": [
+              "P",
+              "A",
+              "Tt"
+            ],
+            "levels": {
+              "P": 39,
+              "A": 32,
+              "Tt": 1
+            }
+          },
+          "Squidpop_cover_7": {
+            "nonmissing": 36,
+            "unique": 7,
+            "examples": [
+              "Tt",
+              "Tt;Hw",
+              "BA",
+              "Hw"
+            ],
+            "levels": {
+              "Tt": 19,
+              "Tt;Hw": 2,
+              "BA": 7,
+              "Hw": 5,
+              "A": 1,
+              "BA; AG": 1,
+              "Hw;Tt": 1
+            }
+          },
+          "PA_Squidpop_8": {
+            "nonmissing": 71,
+            "unique": 2,
+            "examples": [
+              "P",
+              "A"
+            ],
+            "levels": {
+              "P": 37,
+              "A": 34
+            }
+          },
+          "Squidpop_cover_8": {
+            "nonmissing": 35,
+            "unique": 4,
+            "examples": [
+              "BA",
+              "Tt",
+              "Hw",
+              "BA; AG"
+            ],
+            "levels": {
+              "BA": 7,
+              "Tt": 22,
+              "Hw": 5,
+              "BA; AG": 1
+            }
+          },
+          "PA_Squidpop_9": {
+            "nonmissing": 71,
+            "unique": 2,
+            "examples": [
+              "P",
+              "A"
+            ],
+            "levels": {
+              "P": 38,
+              "A": 33
+            }
+          },
+          "Squidpop_cover_9": {
+            "nonmissing": 36,
+            "unique": 6,
+            "examples": [
+              "Tt",
+              "BA",
+              "Hw",
+              "Tt;Sf"
+            ],
+            "levels": {
+              "Tt": 21,
+              "BA": 8,
+              "Hw": 4,
+              "Tt;Sf": 1,
+              "BA; AG": 1,
+              "Rm": 1
+            }
+          },
+          "PA_Squidpop_10": {
+            "nonmissing": 70,
+            "unique": 2,
+            "examples": [
+              "P",
+              "A"
+            ],
+            "levels": {
+              "P": 51,
+              "A": 19
+            }
+          },
+          "Squidpop_cover_10": {
+            "nonmissing": 36,
+            "unique": 5,
+            "examples": [
+              "Hw",
+              "Tt",
+              "BA",
+              "Tt;Sf"
+            ],
+            "levels": {
+              "Hw": 6,
+              "Tt": 22,
+              "BA": 6,
+              "Tt;Sf": 1,
+              "BA; AG": 1
+            }
+          }
+        },
+        "candidate_key_fields": [
+          "Site_ID",
+          "Latitude_Site",
+          "Longitude_Site",
+          "Date"
+        ]
+      }
+    },
+    "limitations": [
+      "Acquisition audit only. Source bytes pinned by SHA256 on first acquisition; no unverified numerical data used. CSV download/ERDDAP may differ in formatting. Metadata dates: cover 2011–2018; biomass Nov 2017–Feb 2018; infauna Nov 2017–Nov 2018; squidpop Nov 2017–Dec 2018; nekton July–Aug 2018. Faunal/consumption datasets lack pre-Harvey baseline. No inferred crosswalk, site identity or time pairing; no storm effect or functional recovery estimate.",
+      "Congdon et al. (2019) doi:10.1002/lol2.10112 already established species-specific vegetation impacts. Patrick et al. (2020) doi:10.1007/s12237-019-00690-3 and Correia et al. (2024) doi:10.1007/s12237-023-01276-w already discuss differential ecosystem-component responses. Do not claim novelty for those results."
+    ]
+  }
 }
