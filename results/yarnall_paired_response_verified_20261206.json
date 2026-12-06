@@ -1,0 +1,1296 @@
+{
+  "verified_run": {
+    "run_id": 47616761454,
+    "job_id": 145978542049,
+    "source_commit": "d5c2ba86badb36ed90730ce312ee6e96ea361070",
+    "artifact_id": 15973143786,
+    "artifact_digest": "sha256:198934036c8d3e27b654b984b94390275788b2cc0a326cb415e583dc36bcb5e0",
+    "verification": "Successful log summary parsed; provider MD5 passed. Full artifact bytes not independently downloaded."
+  },
+  "result": {
+    "audit": {
+      "source": {
+        "url": "https://datadocs.bco-dmo.org/dataset/864783/file/3YY3gJnip0BYL5/comparing_edge_frag_LRR.csv",
+        "md5": "65b4d1f9c32cdd7bb0c450f61ce47f27",
+        "sha256": "e5b4133b50fa94f122eb2aee4421a7d39f7e1ca46e0c64453640ccd3c7189d67",
+        "bytes": 104475,
+        "header": [
+          "study_type",
+          "reference",
+          "month_start",
+          "year_start",
+          "month_end",
+          "year_end",
+          "latitude",
+          "longitude",
+          "location",
+          "global_region",
+          "sg_type",
+          "sg_spp",
+          "frag_def",
+          "cont_def",
+          "edge_def",
+          "int_def",
+          "covariate",
+          "covariate_level",
+          "data_source",
+          "collected",
+          "target_taxon",
+          "broad_taxon",
+          "lowest_taxon",
+          "guild",
+          "biotic_response",
+          "RR",
+          "LRRi",
+          "Vi"
+        ],
+        "header_prefix_lines": 0,
+        "rows": 338
+      },
+      "qc": {
+        "response:density": 271,
+        "not_explicit_natural": 84,
+        "response:shoot": 36,
+        "response:survival": 31
+      },
+      "valid_rows": 254,
+      "references": 43,
+      "levels": {
+        "study_type": {
+          "fragmentation": 122,
+          "edge effect": 216
+        },
+        "sg_type": {
+          "artificial": 66,
+          "natural": 254,
+          "natural/artificial": 16,
+          "natural/transplanted": 2
+        },
+        "biotic_response": {
+          "density": 271,
+          "shoot density": 36,
+          "survival": 31
+        },
+        "broad_taxon": {
+          "invertebrate": 228,
+          "": 36,
+          "fish": 72,
+          "nekton": 2
+        },
+        "lowest_taxon": {
+          "small crustacean": 90,
+          "gastropod": 19,
+          "annelid": 20,
+          "bivalve": 27,
+          "": 65,
+          "decapod": 50,
+          "gadiformes": 2,
+          "scorpaeniformes": 2,
+          "pleuronectiformes": 5,
+          "perciformes": 18,
+          "gasterosteiformes": 3,
+          "gobiiformes": 6,
+          "sygnathiformes": 15,
+          "blenniiformes": 3,
+          "eupercaria": 1,
+          "acanthuriformes": 6,
+          "tetraodontiformes": 3,
+          "ovalentaria": 1,
+          "labriformes": 2
+        },
+        "guild": {
+          "pelagic/epifauna": 89,
+          "epifauna": 98,
+          "infauna": 35,
+          "": 44,
+          "pelagic/infauna": 3,
+          "pelagic": 9,
+          "benthic": 18,
+          "benthopelagic": 42
+        },
+        "global_region": {
+          "europe": 50,
+          "north america": 177,
+          "africa": 2,
+          "asia-pacific": 109
+        }
+      },
+      "first_plant_rows": [
+        {
+          "study_type": "edge effect",
+          "reference": "Bologna & Heck 1999",
+          "month_start": "nd",
+          "year_start": "1992",
+          "month_end": "nd",
+          "year_end": "1993",
+          "latitude": "29",
+          "longitude": "-85.5",
+          "location": "St. Joseph Bay FL",
+          "global_region": "North America",
+          "sg_type": "Natural",
+          "sg_spp": "Thalassia testudinum",
+          "frag_def": "NA",
+          "cont_def": "NA",
+          "edge_def": "<1 m from interface",
+          "int_def": "10 m from interface",
+          "covariate": "NA",
+          "covariate_level": "NA",
+          "data_source": "Text pg 301",
+          "collected": "Core",
+          "target_taxon": "NA",
+          "broad_taxon": "NA",
+          "lowest_taxon": "NA",
+          "guild": "NA",
+          "biotic_response": "Shoot density",
+          "RR": "0.795778309",
+          "LRRi": "-0.228434638",
+          "Vi": "0.011585403"
+        },
+        {
+          "study_type": "edge effect",
+          "reference": "Bologna & Heck 2002",
+          "month_start": "07",
+          "year_start": "1994",
+          "month_end": "08",
+          "year_end": "1995",
+          "latitude": "29",
+          "longitude": "-85.5",
+          "location": "St. Joseph Bay FL",
+          "global_region": "North America",
+          "sg_type": "Natural",
+          "sg_spp": "Thalassia testudinum",
+          "frag_def": "NA",
+          "cont_def": "NA",
+          "edge_def": "0.5 m from interface",
+          "int_def": "16-22 m from interface",
+          "covariate": "Month",
+          "covariate_level": "all",
+          "data_source": "Table 1",
+          "collected": "Core",
+          "target_taxon": "NA",
+          "broad_taxon": "NA",
+          "lowest_taxon": "NA",
+          "guild": "NA",
+          "biotic_response": "Shoot density",
+          "RR": "0.807423401",
+          "LRRi": "-0.213907088",
+          "Vi": "0.023830432"
+        },
+        {
+          "study_type": "edge effect",
+          "reference": "Bologna 2006",
+          "month_start": "03",
+          "year_start": "1998",
+          "month_end": "10",
+          "year_end": "1998",
+          "latitude": "NA",
+          "longitude": "NA",
+          "location": "NJ",
+          "global_region": "North America",
+          "sg_type": "Natural",
+          "sg_spp": "Zostera marina",
+          "frag_def": "NA",
+          "cont_def": "NA",
+          "edge_def": "<1 m from interface",
+          "int_def": ">10 m from interface",
+          "covariate": "Month",
+          "covariate_level": "all",
+          "data_source": "Table 1",
+          "collected": "Core (0.01824 m^2)",
+          "target_taxon": "NA",
+          "broad_taxon": "NA",
+          "lowest_taxon": "NA",
+          "guild": "NA",
+          "biotic_response": "Shoot density",
+          "RR": "0.819054147",
+          "LRRi": "-0.199605084",
+          "Vi": "0.010476441"
+        }
+      ]
+    },
+    "strict_support": {
+      "fauna_only_keys": 56,
+      "matched_keys": 23,
+      "plant_only_keys": 8
+    },
+    "relaxed_support": {
+      "fauna_only_keys": 55,
+      "matched_keys": 23,
+      "plant_only_keys": 8
+    },
+    "strict": {
+      "all": {
+        "all_density": {
+          "status": "estimated",
+          "rows": 22,
+          "references": 5,
+          "contrasts": 19,
+          "regions": {
+            "north america": 5,
+            "europe": 12,
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.09720414543333336,
+            "fauna_lrr": 0.2552023790833333,
+            "gap": 0.3524065245166666,
+            "plant_down": 0.65,
+            "fauna_up": 0.6333333333333333,
+            "plant_down_fauna_up": 0.5166666666666667,
+            "plant_up_fauna_down": 0.2333333333333333,
+            "plant_down_fauna_nonnegative": 0.5166666666666667,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7948717948717949,
+          "gap_geometric_ratio": 1.4224866819037023,
+          "reference_positive_gap": 3,
+          "reference_bootstrap95": {
+            "plant_lrr": [
+              -0.24601420736666668,
+              0.07533151
+            ],
+            "fauna_lrr": [
+              -0.0980325787,
+              0.6084373368666667
+            ],
+            "gap": [
+              -0.14039206675,
+              0.8452051157833333
+            ],
+            "plant_down": [
+              0.3,
+              0.95
+            ],
+            "fauna_up": [
+              0.3,
+              0.9333333333333332
+            ],
+            "plant_down_fauna_up": [
+              0.11666666666666667,
+              0.9166666666666667
+            ],
+            "plant_up_fauna_down": [
+              0.03333333333333333,
+              0.4333333333333333
+            ],
+            "plant_down_fauna_nonnegative": [
+              0.11666666666666667,
+              0.9166666666666667
+            ],
+            "strong_opposite": [
+              0,
+              0
+            ]
+          },
+          "conditional_opposite_fraction_bootstrap95": [
+            0.33333333333333337,
+            1
+          ],
+          "leave_reference_out_gap": {
+            "bologna & heck 1999": 0.21011270089583334,
+            "borg et al. 2010": 0.3996138098333333,
+            "hovel & lipcius 2002": 0.5120110515208333,
+            "smith et al. 2008": 0.16309758593749996,
+            "yeager et al. 2016": 0.47719747439583327
+          },
+          "reference_mean_lrr_correlation": -0.7229183703892768
+        },
+        "survival": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 3,
+          "contrasts": 5,
+          "regions": {
+            "europe": 2,
+            "north america": 3
+          },
+          "equal_reference": {
+            "plant_lrr": -0.22586316583333335,
+            "fauna_lrr": -0.104147536,
+            "gap": 0.12171562983333332,
+            "plant_down": 0.6666666666666666,
+            "fauna_up": 0.3333333333333333,
+            "plant_down_fauna_up": 0.3333333333333333,
+            "plant_up_fauna_down": 0.3333333333333333,
+            "plant_down_fauna_nonnegative": 0.3333333333333333,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.1294328790933423,
+          "reference_positive_gap": 1
+        },
+        "fish": {
+          "status": "descriptive_small_support",
+          "rows": 6,
+          "references": 2,
+          "contrasts": 4,
+          "regions": {
+            "asia-pacific": 5,
+            "north america": 1
+          },
+          "equal_reference": {
+            "plant_lrr": -0.054526407333333346,
+            "fauna_lrr": 0.6837391940833333,
+            "gap": 0.7382656014166666,
+            "plant_down": 0.5,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 0.5,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.5,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 2.0923034775176332,
+          "reference_positive_gap": 2
+        },
+        "invertebrate": {
+          "status": "descriptive_small_support",
+          "rows": 16,
+          "references": 4,
+          "contrasts": 16,
+          "regions": {
+            "north america": 4,
+            "europe": 12
+          },
+          "equal_reference": {
+            "plant_lrr": -0.044609645375000014,
+            "fauna_lrr": -0.00992360918750003,
+            "gap": 0.03468603618749996,
+            "plant_down": 0.5625,
+            "fauna_up": 0.41666666666666663,
+            "plant_down_fauna_up": 0.39583333333333337,
+            "plant_up_fauna_down": 0.41666666666666663,
+            "plant_down_fauna_nonnegative": 0.39583333333333337,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7037037037037037,
+          "gap_geometric_ratio": 1.0352946127244205,
+          "reference_positive_gap": 2
+        },
+        "guild:benthopelagic": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 1,
+          "contrasts": 3,
+          "regions": {
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.3075821456666667,
+            "fauna_lrr": 0.8020601331666667,
+            "gap": 1.1096422788333333,
+            "plant_down": 1,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 1,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 1,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 3.0332731343325614,
+          "reference_positive_gap": 1
+        },
+        "guild:epifauna": {
+          "status": "descriptive_small_support",
+          "rows": 16,
+          "references": 4,
+          "contrasts": 16,
+          "regions": {
+            "north america": 4,
+            "europe": 12
+          },
+          "equal_reference": {
+            "plant_lrr": -0.044609645375000014,
+            "fauna_lrr": -0.00992360918750003,
+            "gap": 0.03468603618749996,
+            "plant_down": 0.5625,
+            "fauna_up": 0.41666666666666663,
+            "plant_down_fauna_up": 0.39583333333333337,
+            "plant_up_fauna_down": 0.41666666666666663,
+            "plant_down_fauna_nonnegative": 0.39583333333333337,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7037037037037037,
+          "gap_geometric_ratio": 1.0352946127244205,
+          "reference_positive_gap": 2
+        }
+      },
+      "edge effect": {
+        "all_density": {
+          "status": "descriptive_small_support",
+          "rows": 7,
+          "references": 3,
+          "contrasts": 5,
+          "regions": {
+            "north america": 2,
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.19900095455555555,
+            "fauna_lrr": 0.3403244717222222,
+            "gap": 0.5393254262777777,
+            "plant_down": 1,
+            "fauna_up": 0.6666666666666666,
+            "plant_down_fauna_up": 0.6666666666666666,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.6666666666666666,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.6666666666666666,
+          "gap_geometric_ratio": 1.7148496793949077,
+          "reference_positive_gap": 2
+        },
+        "survival": {
+          "status": "no_support",
+          "rows": 0
+        },
+        "fish": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 1,
+          "contrasts": 3,
+          "regions": {
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.3075821456666667,
+            "fauna_lrr": 0.8020601331666667,
+            "gap": 1.1096422788333333,
+            "plant_down": 1,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 1,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 1,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 3.0332731343325614,
+          "reference_positive_gap": 1
+        },
+        "invertebrate": {
+          "status": "descriptive_small_support",
+          "rows": 2,
+          "references": 2,
+          "contrasts": 2,
+          "regions": {
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": -0.144710359,
+            "fauna_lrr": 0.10945664099999997,
+            "gap": 0.2541669999999999,
+            "plant_down": 1,
+            "fauna_up": 0.5,
+            "plant_down_fauna_up": 0.5,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.5,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.289387113936974,
+          "reference_positive_gap": 1
+        },
+        "guild:benthopelagic": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 1,
+          "contrasts": 3,
+          "regions": {
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.3075821456666667,
+            "fauna_lrr": 0.8020601331666667,
+            "gap": 1.1096422788333333,
+            "plant_down": 1,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 1,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 1,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 3.0332731343325614,
+          "reference_positive_gap": 1
+        },
+        "guild:epifauna": {
+          "status": "descriptive_small_support",
+          "rows": 2,
+          "references": 2,
+          "contrasts": 2,
+          "regions": {
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": -0.144710359,
+            "fauna_lrr": 0.10945664099999997,
+            "gap": 0.2541669999999999,
+            "plant_down": 1,
+            "fauna_up": 0.5,
+            "plant_down_fauna_up": 0.5,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.5,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.289387113936974,
+          "reference_positive_gap": 1
+        }
+      },
+      "fragmentation": {
+        "all_density": {
+          "status": "descriptive_small_support",
+          "rows": 15,
+          "references": 3,
+          "contrasts": 14,
+          "regions": {
+            "europe": 12,
+            "north america": 3
+          },
+          "equal_reference": {
+            "plant_lrr": 0.040162110499999994,
+            "fauna_lrr": -0.0071563027500000055,
+            "gap": -0.04731841325,
+            "plant_down": 0.25,
+            "fauna_up": 0.38888888888888884,
+            "plant_down_fauna_up": 0.19444444444444445,
+            "plant_up_fauna_down": 0.5555555555555556,
+            "plant_down_fauna_nonnegative": 0.19444444444444445,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7777777777777778,
+          "gap_geometric_ratio": 0.9537836518822157,
+          "reference_positive_gap": 1
+        },
+        "survival": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 3,
+          "contrasts": 5,
+          "regions": {
+            "europe": 2,
+            "north america": 3
+          },
+          "equal_reference": {
+            "plant_lrr": -0.22586316583333335,
+            "fauna_lrr": -0.104147536,
+            "gap": 0.12171562983333332,
+            "plant_down": 0.6666666666666666,
+            "fauna_up": 0.3333333333333333,
+            "plant_down_fauna_up": 0.3333333333333333,
+            "plant_up_fauna_down": 0.3333333333333333,
+            "plant_down_fauna_nonnegative": 0.3333333333333333,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.1294328790933423,
+          "reference_positive_gap": 1
+        },
+        "fish": {
+          "status": "descriptive_small_support",
+          "rows": 1,
+          "references": 1,
+          "contrasts": 1,
+          "regions": {
+            "north america": 1
+          },
+          "equal_reference": {
+            "plant_lrr": 0.198529331,
+            "fauna_lrr": 0.565418255,
+            "gap": 0.36688892399999995,
+            "plant_down": 0,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 0,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": null,
+          "gap_geometric_ratio": 1.443237601151818,
+          "reference_positive_gap": 1
+        },
+        "invertebrate": {
+          "status": "descriptive_small_support",
+          "rows": 14,
+          "references": 3,
+          "contrasts": 14,
+          "regions": {
+            "europe": 12,
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": 0.040162110499999994,
+            "fauna_lrr": -0.17837170241666667,
+            "gap": -0.21853381291666665,
+            "plant_down": 0.25,
+            "fauna_up": 0.2222222222222222,
+            "plant_down_fauna_up": 0.19444444444444445,
+            "plant_up_fauna_down": 0.7222222222222223,
+            "plant_down_fauna_nonnegative": 0.19444444444444445,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7777777777777778,
+          "gap_geometric_ratio": 0.8036963036690713,
+          "reference_positive_gap": 1
+        },
+        "guild:epifauna": {
+          "status": "descriptive_small_support",
+          "rows": 14,
+          "references": 3,
+          "contrasts": 14,
+          "regions": {
+            "europe": 12,
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": 0.040162110499999994,
+            "fauna_lrr": -0.17837170241666667,
+            "gap": -0.21853381291666665,
+            "plant_down": 0.25,
+            "fauna_up": 0.2222222222222222,
+            "plant_down_fauna_up": 0.19444444444444445,
+            "plant_up_fauna_down": 0.7222222222222223,
+            "plant_down_fauna_nonnegative": 0.19444444444444445,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7777777777777778,
+          "gap_geometric_ratio": 0.8036963036690713,
+          "reference_positive_gap": 1
+        }
+      }
+    },
+    "relaxed": {
+      "all": {
+        "all_density": {
+          "status": "estimated",
+          "rows": 22,
+          "references": 5,
+          "contrasts": 19,
+          "regions": {
+            "north america": 5,
+            "europe": 12,
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.09720414543333336,
+            "fauna_lrr": 0.2552023790833333,
+            "gap": 0.3524065245166666,
+            "plant_down": 0.65,
+            "fauna_up": 0.6333333333333333,
+            "plant_down_fauna_up": 0.5166666666666667,
+            "plant_up_fauna_down": 0.2333333333333333,
+            "plant_down_fauna_nonnegative": 0.5166666666666667,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7948717948717949,
+          "gap_geometric_ratio": 1.4224866819037023,
+          "reference_positive_gap": 3,
+          "reference_bootstrap95": {
+            "plant_lrr": [
+              -0.24601420736666668,
+              0.07533151
+            ],
+            "fauna_lrr": [
+              -0.0980325787,
+              0.6084373368666667
+            ],
+            "gap": [
+              -0.14039206675,
+              0.8452051157833333
+            ],
+            "plant_down": [
+              0.3,
+              0.95
+            ],
+            "fauna_up": [
+              0.3,
+              0.9333333333333332
+            ],
+            "plant_down_fauna_up": [
+              0.11666666666666667,
+              0.9166666666666667
+            ],
+            "plant_up_fauna_down": [
+              0.03333333333333333,
+              0.4333333333333333
+            ],
+            "plant_down_fauna_nonnegative": [
+              0.11666666666666667,
+              0.9166666666666667
+            ],
+            "strong_opposite": [
+              0,
+              0
+            ]
+          },
+          "conditional_opposite_fraction_bootstrap95": [
+            0.33333333333333337,
+            1
+          ],
+          "leave_reference_out_gap": {
+            "bologna & heck 1999": 0.21011270089583334,
+            "borg et al. 2010": 0.3996138098333333,
+            "hovel & lipcius 2002": 0.5120110515208333,
+            "smith et al. 2008": 0.16309758593749996,
+            "yeager et al. 2016": 0.47719747439583327
+          },
+          "reference_mean_lrr_correlation": -0.7229183703892768
+        },
+        "survival": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 3,
+          "contrasts": 5,
+          "regions": {
+            "europe": 2,
+            "north america": 3
+          },
+          "equal_reference": {
+            "plant_lrr": -0.22586316583333335,
+            "fauna_lrr": -0.104147536,
+            "gap": 0.12171562983333332,
+            "plant_down": 0.6666666666666666,
+            "fauna_up": 0.3333333333333333,
+            "plant_down_fauna_up": 0.3333333333333333,
+            "plant_up_fauna_down": 0.3333333333333333,
+            "plant_down_fauna_nonnegative": 0.3333333333333333,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.1294328790933423,
+          "reference_positive_gap": 1
+        },
+        "fish": {
+          "status": "descriptive_small_support",
+          "rows": 6,
+          "references": 2,
+          "contrasts": 4,
+          "regions": {
+            "asia-pacific": 5,
+            "north america": 1
+          },
+          "equal_reference": {
+            "plant_lrr": -0.054526407333333346,
+            "fauna_lrr": 0.6837391940833333,
+            "gap": 0.7382656014166666,
+            "plant_down": 0.5,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 0.5,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.5,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 2.0923034775176332,
+          "reference_positive_gap": 2
+        },
+        "invertebrate": {
+          "status": "descriptive_small_support",
+          "rows": 16,
+          "references": 4,
+          "contrasts": 16,
+          "regions": {
+            "north america": 4,
+            "europe": 12
+          },
+          "equal_reference": {
+            "plant_lrr": -0.044609645375000014,
+            "fauna_lrr": -0.00992360918750003,
+            "gap": 0.03468603618749996,
+            "plant_down": 0.5625,
+            "fauna_up": 0.41666666666666663,
+            "plant_down_fauna_up": 0.39583333333333337,
+            "plant_up_fauna_down": 0.41666666666666663,
+            "plant_down_fauna_nonnegative": 0.39583333333333337,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7037037037037037,
+          "gap_geometric_ratio": 1.0352946127244205,
+          "reference_positive_gap": 2
+        },
+        "guild:benthopelagic": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 1,
+          "contrasts": 3,
+          "regions": {
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.3075821456666667,
+            "fauna_lrr": 0.8020601331666667,
+            "gap": 1.1096422788333333,
+            "plant_down": 1,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 1,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 1,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 3.0332731343325614,
+          "reference_positive_gap": 1
+        },
+        "guild:epifauna": {
+          "status": "descriptive_small_support",
+          "rows": 16,
+          "references": 4,
+          "contrasts": 16,
+          "regions": {
+            "north america": 4,
+            "europe": 12
+          },
+          "equal_reference": {
+            "plant_lrr": -0.044609645375000014,
+            "fauna_lrr": -0.00992360918750003,
+            "gap": 0.03468603618749996,
+            "plant_down": 0.5625,
+            "fauna_up": 0.41666666666666663,
+            "plant_down_fauna_up": 0.39583333333333337,
+            "plant_up_fauna_down": 0.41666666666666663,
+            "plant_down_fauna_nonnegative": 0.39583333333333337,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7037037037037037,
+          "gap_geometric_ratio": 1.0352946127244205,
+          "reference_positive_gap": 2
+        }
+      },
+      "edge effect": {
+        "all_density": {
+          "status": "descriptive_small_support",
+          "rows": 7,
+          "references": 3,
+          "contrasts": 5,
+          "regions": {
+            "north america": 2,
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.19900095455555555,
+            "fauna_lrr": 0.3403244717222222,
+            "gap": 0.5393254262777777,
+            "plant_down": 1,
+            "fauna_up": 0.6666666666666666,
+            "plant_down_fauna_up": 0.6666666666666666,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.6666666666666666,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.6666666666666666,
+          "gap_geometric_ratio": 1.7148496793949077,
+          "reference_positive_gap": 2
+        },
+        "survival": {
+          "status": "no_support",
+          "rows": 0
+        },
+        "fish": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 1,
+          "contrasts": 3,
+          "regions": {
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.3075821456666667,
+            "fauna_lrr": 0.8020601331666667,
+            "gap": 1.1096422788333333,
+            "plant_down": 1,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 1,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 1,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 3.0332731343325614,
+          "reference_positive_gap": 1
+        },
+        "invertebrate": {
+          "status": "descriptive_small_support",
+          "rows": 2,
+          "references": 2,
+          "contrasts": 2,
+          "regions": {
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": -0.144710359,
+            "fauna_lrr": 0.10945664099999997,
+            "gap": 0.2541669999999999,
+            "plant_down": 1,
+            "fauna_up": 0.5,
+            "plant_down_fauna_up": 0.5,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.5,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.289387113936974,
+          "reference_positive_gap": 1
+        },
+        "guild:benthopelagic": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 1,
+          "contrasts": 3,
+          "regions": {
+            "asia-pacific": 5
+          },
+          "equal_reference": {
+            "plant_lrr": -0.3075821456666667,
+            "fauna_lrr": 0.8020601331666667,
+            "gap": 1.1096422788333333,
+            "plant_down": 1,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 1,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 1,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 1,
+          "gap_geometric_ratio": 3.0332731343325614,
+          "reference_positive_gap": 1
+        },
+        "guild:epifauna": {
+          "status": "descriptive_small_support",
+          "rows": 2,
+          "references": 2,
+          "contrasts": 2,
+          "regions": {
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": -0.144710359,
+            "fauna_lrr": 0.10945664099999997,
+            "gap": 0.2541669999999999,
+            "plant_down": 1,
+            "fauna_up": 0.5,
+            "plant_down_fauna_up": 0.5,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0.5,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.289387113936974,
+          "reference_positive_gap": 1
+        }
+      },
+      "fragmentation": {
+        "all_density": {
+          "status": "descriptive_small_support",
+          "rows": 15,
+          "references": 3,
+          "contrasts": 14,
+          "regions": {
+            "europe": 12,
+            "north america": 3
+          },
+          "equal_reference": {
+            "plant_lrr": 0.040162110499999994,
+            "fauna_lrr": -0.0071563027500000055,
+            "gap": -0.04731841325,
+            "plant_down": 0.25,
+            "fauna_up": 0.38888888888888884,
+            "plant_down_fauna_up": 0.19444444444444445,
+            "plant_up_fauna_down": 0.5555555555555556,
+            "plant_down_fauna_nonnegative": 0.19444444444444445,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7777777777777778,
+          "gap_geometric_ratio": 0.9537836518822157,
+          "reference_positive_gap": 1
+        },
+        "survival": {
+          "status": "descriptive_small_support",
+          "rows": 5,
+          "references": 3,
+          "contrasts": 5,
+          "regions": {
+            "europe": 2,
+            "north america": 3
+          },
+          "equal_reference": {
+            "plant_lrr": -0.22586316583333335,
+            "fauna_lrr": -0.104147536,
+            "gap": 0.12171562983333332,
+            "plant_down": 0.6666666666666666,
+            "fauna_up": 0.3333333333333333,
+            "plant_down_fauna_up": 0.3333333333333333,
+            "plant_up_fauna_down": 0.3333333333333333,
+            "plant_down_fauna_nonnegative": 0.3333333333333333,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.5,
+          "gap_geometric_ratio": 1.1294328790933423,
+          "reference_positive_gap": 1
+        },
+        "fish": {
+          "status": "descriptive_small_support",
+          "rows": 1,
+          "references": 1,
+          "contrasts": 1,
+          "regions": {
+            "north america": 1
+          },
+          "equal_reference": {
+            "plant_lrr": 0.198529331,
+            "fauna_lrr": 0.565418255,
+            "gap": 0.36688892399999995,
+            "plant_down": 0,
+            "fauna_up": 1,
+            "plant_down_fauna_up": 0,
+            "plant_up_fauna_down": 0,
+            "plant_down_fauna_nonnegative": 0,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": null,
+          "gap_geometric_ratio": 1.443237601151818,
+          "reference_positive_gap": 1
+        },
+        "invertebrate": {
+          "status": "descriptive_small_support",
+          "rows": 14,
+          "references": 3,
+          "contrasts": 14,
+          "regions": {
+            "europe": 12,
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": 0.040162110499999994,
+            "fauna_lrr": -0.17837170241666667,
+            "gap": -0.21853381291666665,
+            "plant_down": 0.25,
+            "fauna_up": 0.2222222222222222,
+            "plant_down_fauna_up": 0.19444444444444445,
+            "plant_up_fauna_down": 0.7222222222222223,
+            "plant_down_fauna_nonnegative": 0.19444444444444445,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7777777777777778,
+          "gap_geometric_ratio": 0.8036963036690713,
+          "reference_positive_gap": 1
+        },
+        "guild:epifauna": {
+          "status": "descriptive_small_support",
+          "rows": 14,
+          "references": 3,
+          "contrasts": 14,
+          "regions": {
+            "europe": 12,
+            "north america": 2
+          },
+          "equal_reference": {
+            "plant_lrr": 0.040162110499999994,
+            "fauna_lrr": -0.17837170241666667,
+            "gap": -0.21853381291666665,
+            "plant_down": 0.25,
+            "fauna_up": 0.2222222222222222,
+            "plant_down_fauna_up": 0.19444444444444445,
+            "plant_up_fauna_down": 0.7222222222222223,
+            "plant_down_fauna_nonnegative": 0.19444444444444445,
+            "strong_opposite": 0
+          },
+          "opposite_fraction_given_plant_down": 0.7777777777777778,
+          "gap_geometric_ratio": 0.8036963036690713,
+          "reference_positive_gap": 1
+        }
+      }
+    },
+    "strict_unmatched_plant_keys": [
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "bologna & heck 2002",
+          "month_start": "07",
+          "year_start": "1994",
+          "month_end": "08",
+          "year_end": "1995",
+          "latitude": "29",
+          "longitude": "-85.5",
+          "location": "st. joseph bay fl",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "thalassia testudinum",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "0.5 m from interface",
+          "int_def": "16-22 m from interface",
+          "covariate": "month",
+          "covariate_level": "all"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "bologna 2006",
+          "month_start": "03",
+          "year_start": "1998",
+          "month_end": "10",
+          "year_end": "1998",
+          "latitude": "",
+          "longitude": "",
+          "location": "nj",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "<1 m from interface",
+          "int_def": ">10 m from interface",
+          "covariate": "month",
+          "covariate_level": "all"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "gross et al. 2019",
+          "month_start": "07",
+          "year_start": "2016",
+          "month_end": "08",
+          "year_end": "2016",
+          "latitude": "48",
+          "longitude": "-123",
+          "location": "washington (state)",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "1 m^2 along interface; 0.5 m^2 of sand and seagrass",
+          "int_def": ">2 m from interface",
+          "covariate": "slope type",
+          "covariate_level": "flat"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "gross et al. 2019",
+          "month_start": "07",
+          "year_start": "2016",
+          "month_end": "08",
+          "year_end": "2016",
+          "latitude": "48",
+          "longitude": "-123",
+          "location": "washington (state)",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "1 m^2 along interface; 0.5 m^2 of sand and seagrass",
+          "int_def": ">2 m from interface",
+          "covariate": "slope type",
+          "covariate_level": "fringe"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "mahoney et al. 2018",
+          "month_start": "06",
+          "year_start": "2015",
+          "month_end": "07",
+          "year_end": "2015",
+          "latitude": "34.6725",
+          "longitude": "-76.575",
+          "location": "back sound nc",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "<1 m from interface",
+          "int_def": ">3 m from interface",
+          "covariate": "shoot density_ambient",
+          "covariate_level": "ambient"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "moore & hovel 2010",
+          "month_start": "06",
+          "year_start": "2007",
+          "month_end": "08",
+          "year_end": "2007",
+          "latitude": "32.733333",
+          "longitude": "-117.166667",
+          "location": "san diego bay ca",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "1 m from interface",
+          "int_def": "5 m from interface",
+          "covariate": "month; site",
+          "covariate_level": "ncb"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "moore & hovel 2010",
+          "month_start": "06",
+          "year_start": "2007",
+          "month_end": "08",
+          "year_end": "2007",
+          "latitude": "32.733333",
+          "longitude": "-117.166667",
+          "location": "san diego bay ca",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "1 m from interface",
+          "int_def": "5 m from interface",
+          "covariate": "month; site",
+          "covariate_level": "scb"
+        },
+        "plant_rows": 1
+      },
+      {
+        "key": {
+          "study_type": "edge effect",
+          "reference": "moore & hovel 2010",
+          "month_start": "06",
+          "year_start": "2007",
+          "month_end": "08",
+          "year_end": "2007",
+          "latitude": "32.733333",
+          "longitude": "-117.166667",
+          "location": "san diego bay ca",
+          "global_region": "north america",
+          "sg_type": "natural",
+          "sg_spp": "zostera marina",
+          "frag_def": "",
+          "cont_def": "",
+          "edge_def": "1 m from interface",
+          "int_def": "5 m from interface",
+          "covariate": "month; site",
+          "covariate_level": "si"
+        },
+        "plant_rows": 1
+      }
+    ],
+    "limits": [
+      "Yarnall et al. 2022 Ecology e3603, DOI 10.1002/ecy.3603; public archive DOI 10.26008/1912/bco-dmo.864783.1 CC BY4.0. Original paper already compares average edge/fragmentation and habitat-fauna relationships. Additional same-metadata pairing only, no new literature search or independent meta-analysis.",
+      "Edge vs interior and fragmented vs continuous are spatial contrasts, not temporal declines or recovery. Exact source reference/location/approximate dates/coordinates/species/habitat definition/covariate match does not prove identical plot, observation period or area. Natural seagrass only. Ambiguous plant estimates excluded; repeated identical plant values collapsed. Relaxed key removes date/coordinate fields and is explicitly weaker; not exact co-measurement.",
+      "Average reported faunal LRRs within matched metadata key then within reference; average log response not total abundance across taxa. No inference to per-shoot density without source area/denominator audit. Gap = difference of reported log response ratios only; for survival do not interpret as per-shoot load. Signs include sampling error; 2.2414 marginal SE screen descriptive under approximate normality, not equivalence or corrected significance.",
+      "Bootstrap references conditional on sampled literature; repeated strata and taxa dependent, shared study authors and sites unresolved. No inverse-variance weighting since paired covariance unknown. Cannot infer causal habitat use, ecosystem function, or global population trends. No main/TNC/manuscript changes."
+    ]
+  }
+}
