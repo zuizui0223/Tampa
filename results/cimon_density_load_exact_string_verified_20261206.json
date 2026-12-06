@@ -1,0 +1,2153 @@
+{
+  "verified_run": {
+    "run_id": 47614780728,
+    "job_id": 145972328518,
+    "source_commit": "ce99d67c8f305bacd304e6fbd1f4a39e2d94e801",
+    "artifact_id": 15972937516,
+    "artifact_digest": "sha256:70b08b58b51c0d95b1540bb218ff31d21beb3dcbe27adad65e18c186d8f5b56a",
+    "verification": "Successful log parsed; exact-string plot history restriction is superseded by 307 numeric-ID audit. Raw archive not independently retrieved."
+  },
+  "result": {
+    "sources": {
+      "fauna": {
+        "doi": "10.1594/PANGAEA.930967",
+        "sha256": "1dcb6cdeea700f4b779e630691d852817fad007f80c179354870913523ca0f8e",
+        "rows": 120,
+        "header": [
+          "Latitude",
+          "Longitude",
+          "Date/Time",
+          "Sample label",
+          "Density",
+          "Nutrient",
+          "Shade",
+          "Treat",
+          "Period",
+          "Plot",
+          "N. pelagica [#]",
+          "P. minuta [#]",
+          "C. laeviusculus [#]",
+          "C. bonellii [#]",
+          "G. lawrencianus [#]",
+          "G. oceanicus [#]",
+          "Gammarus sp. juv [#]",
+          "G. tigrinus [#]",
+          "P. holbolli [#]",
+          "P. inermis [#]",
+          "C. irroratus megalopa [#]",
+          "Hippolytidae [#]",
+          "E. triloba [#]",
+          "I. phosphorea [#]",
+          "J. albifrons [#]",
+          "M. gaspensis [#]",
+          "M. stenolepis [#]",
+          "M. arenaria [#]",
+          "M. truncata [#]",
+          "Mytilus spp. [#]",
+          "M. arctatum [#]",
+          "M. balthica [#]",
+          "E. truncata [#]",
+          "L. vincta [#]",
+          "L. saxatilis [#]",
+          "T. testudinalis [#]",
+          "M. costalis [#]",
+          "Mysis sp. [#]",
+          "Polychaeta [#]"
+        ],
+        "examples": [
+          [
+            "49.0875",
+            "-68.3198",
+            "2015-07-17",
+            "T1P01",
+            "Ambient",
+            "Natural",
+            "Yes",
+            "D-N-S+",
+            "T1",
+            "P01",
+            "0",
+            "0",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "34",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "49.0875",
+            "-68.3198",
+            "2015-07-17",
+            "T1P02",
+            "Reduced",
+            "Natural",
+            "Yes",
+            "D+N-S+",
+            "T1",
+            "P02",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "5",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "18",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      "mass": {
+        "doi": "10.1594/PANGAEA.931117",
+        "sha256": "f23c12989031dc5551c2cffc26fe481f7f76e0b4de892e363a01be1f8de26ef7",
+        "rows": 120,
+        "header": [
+          "Date/Time",
+          "Sample label",
+          "Density",
+          "Nutrient",
+          "Shade",
+          "Treat",
+          "Plot",
+          "Period",
+          "Zostera dm [g]"
+        ],
+        "examples": [
+          [
+            "2015-07-17",
+            "T1P01",
+            "Ambient",
+            "Natural",
+            "Yes",
+            "D-N-S+",
+            "P01",
+            "T1",
+            "1.65"
+          ],
+          [
+            "2015-07-17",
+            "T1P02",
+            "Reduced",
+            "Natural",
+            "Yes",
+            "D+N-S+",
+            "P02",
+            "T1",
+            "1.01"
+          ]
+        ]
+      },
+      "density": {
+        "doi": "10.1594/PANGAEA.931119",
+        "sha256": "cc86685d5eb78b462c46dee246567de8b82361b4ef9fcb63a76a1a5386f19420",
+        "rows": 120,
+        "header": [
+          "Date/Time",
+          "Sample label",
+          "Density",
+          "Nutrient",
+          "Shade",
+          "Treat",
+          "Period",
+          "Plot",
+          "Shoot den [#/m**2]"
+        ],
+        "examples": [
+          [
+            "2015-07-01",
+            "T0P01",
+            "Ambient",
+            "Natural",
+            "Yes",
+            "D-N-S+",
+            "T0",
+            "P01",
+            "721.5"
+          ],
+          [
+            "2015-07-01",
+            "T0P02",
+            "Reduced",
+            "Natural",
+            "Yes",
+            "D+N-S+",
+            "T0",
+            "P02",
+            "827.6"
+          ]
+        ]
+      }
+    },
+    "audit": {
+      "valid": {
+        "fauna": 120,
+        "mass": 120,
+        "density": 120
+      },
+      "qc": {
+        "fauna": {},
+        "mass": {},
+        "density": {}
+      },
+      "join_qc": {},
+      "matched_bags": 120,
+      "complete_plots": 31,
+      "plots_per_cell": {
+        "(1, 1, 1)": 5,
+        "(0, 0, 0)": 4,
+        "(0, 1, 1)": 4,
+        "(0, 0, 1)": 3,
+        "(0, 1, 0)": 4,
+        "(1, 1, 0)": 5,
+        "(1, 0, 0)": 3,
+        "(1, 0, 1)": 3
+      },
+      "taxa": [
+        "N. pelagica [#]",
+        "P. minuta [#]",
+        "C. laeviusculus [#]",
+        "C. bonellii [#]",
+        "G. lawrencianus [#]",
+        "G. oceanicus [#]",
+        "Gammarus sp. juv [#]",
+        "G. tigrinus [#]",
+        "P. holbolli [#]",
+        "P. inermis [#]",
+        "C. irroratus megalopa [#]",
+        "Hippolytidae [#]",
+        "E. triloba [#]",
+        "I. phosphorea [#]",
+        "J. albifrons [#]",
+        "M. gaspensis [#]",
+        "M. stenolepis [#]",
+        "M. arenaria [#]",
+        "M. truncata [#]",
+        "Mytilus spp. [#]",
+        "M. arctatum [#]",
+        "M. balthica [#]",
+        "E. truncata [#]",
+        "L. vincta [#]",
+        "L. saxatilis [#]",
+        "T. testudinalis [#]",
+        "M. costalis [#]",
+        "Mysis sp. [#]",
+        "Polychaeta [#]"
+      ]
+    },
+    "effects": {
+      "thinning": {
+        "1": {
+          "control": {
+            "plant_mass_per_bag": 1.8389583333333333,
+            "animal_count_per_bag": 53.416666666666664,
+            "recorded_category_count_per_bag": 4.895833333333333,
+            "animal_count_per_gram": 29.04724141837544
+          },
+          "treated": {
+            "plant_mass_per_bag": 0.985,
+            "animal_count_per_bag": 51.63333333333333,
+            "recorded_category_count_per_bag": 5.4833333333333325,
+            "animal_count_per_gram": 52.41962774957699
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.5356293191344738,
+            "animal_count_per_bag": 0.9666146645865835,
+            "recorded_category_count_per_bag": 1.1199999999999999,
+            "animal_count_per_gram": 1.8046335965113733
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.40140939401199416,
+              0.7182439037369319
+            ],
+            "animal_count_per_bag": [
+              0.6851000476078254,
+              1.3199107159142722
+            ],
+            "recorded_category_count_per_bag": [
+              0.83040881712162,
+              1.5334439178515002
+            ],
+            "animal_count_per_gram": [
+              1.263856900694412,
+              2.4678090540220374
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 6,
+          "observed_taxa": 19,
+          "taxon_ledger": [
+            {
+              "taxon_index": 0,
+              "control_count": 0.41666666666666663,
+              "treated_count": 0.23333333333333334,
+              "change_count": -0.1833333333333333,
+              "per_host_load_control": 0.22657754616517503,
+              "per_host_load_treated": 0.23688663282571912
+            },
+            {
+              "taxon_index": 2,
+              "control_count": 0,
+              "treated_count": 0.26666666666666666,
+              "change_count": 0.26666666666666666,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.2707275803722504
+            },
+            {
+              "taxon_index": 4,
+              "control_count": 0,
+              "treated_count": 0.23333333333333334,
+              "change_count": 0.23333333333333334,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.23688663282571912
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.3125,
+              "treated_count": 0,
+              "change_count": -0.3125,
+              "per_host_load_control": 0.16993315962388128,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.0625,
+              "treated_count": 0.18333333333333335,
+              "change_count": 0.12083333333333335,
+              "per_host_load_control": 0.03398663192477626,
+              "per_host_load_treated": 0.18612521150592218
+            },
+            {
+              "taxon_index": 7,
+              "control_count": 0,
+              "treated_count": 0.7333333333333334,
+              "change_count": 0.7333333333333334,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.7445008460236887
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 1.6458333333333333,
+              "treated_count": 1.1,
+              "change_count": -0.5458333333333332,
+              "per_host_load_control": 0.8949813073524414,
+              "per_host_load_treated": 1.116751269035533
+            },
+            {
+              "taxon_index": 9,
+              "control_count": 0.125,
+              "treated_count": 0,
+              "change_count": -0.125,
+              "per_host_load_control": 0.06797326384955252,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 11,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.05076142131979696
+            },
+            {
+              "taxon_index": 12,
+              "control_count": 0.9375,
+              "treated_count": 1.8833333333333333,
+              "change_count": 0.9458333333333333,
+              "per_host_load_control": 0.5097994788716439,
+              "per_host_load_treated": 1.9120135363790187
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 1.0625,
+              "treated_count": 0.35,
+              "change_count": -0.7125,
+              "per_host_load_control": 0.5777727427211964,
+              "per_host_load_treated": 0.35532994923857864
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 1.125,
+              "treated_count": 0.9,
+              "change_count": -0.22499999999999998,
+              "per_host_load_control": 0.6117593746459726,
+              "per_host_load_treated": 0.9137055837563453
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0.1875,
+              "treated_count": 0.15,
+              "change_count": -0.037500000000000006,
+              "per_host_load_control": 0.10195989577432876,
+              "per_host_load_treated": 0.15228426395939085
+            },
+            {
+              "taxon_index": 17,
+              "control_count": 0.0625,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.02083333333333333,
+              "per_host_load_control": 0.03398663192477626,
+              "per_host_load_treated": 0.08460236886632826
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 0.875,
+              "treated_count": 0.8333333333333333,
+              "change_count": -0.04166666666666674,
+              "per_host_load_control": 0.4758128469468676,
+              "per_host_load_treated": 0.8460236886632825
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.375,
+              "treated_count": 0.9666666666666667,
+              "change_count": 0.5916666666666667,
+              "per_host_load_control": 0.20391979154865753,
+              "per_host_load_treated": 0.9813874788494078
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 5.604166666666667,
+              "treated_count": 19.816666666666666,
+              "change_count": 14.212499999999999,
+              "per_host_load_control": 3.0474679959216044,
+              "per_host_load_treated": 20.11844331641286
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 40.5625,
+              "treated_count": 23.85,
+              "change_count": -16.7125,
+              "per_host_load_control": 22.05732411917979,
+              "per_host_load_treated": 24.21319796954315
+            },
+            {
+              "taxon_index": 28,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.03398663192477626,
+              "per_host_load_treated": 0
+            }
+          ]
+        },
+        "2": {
+          "control": {
+            "plant_mass_per_bag": 1.1416666666666666,
+            "animal_count_per_bag": 50.8125,
+            "recorded_category_count_per_bag": 5.395833333333333,
+            "animal_count_per_gram": 44.507299270073
+          },
+          "treated": {
+            "plant_mass_per_bag": 0.8130000000000001,
+            "animal_count_per_bag": 64.26666666666667,
+            "recorded_category_count_per_bag": 6.4,
+            "animal_count_per_gram": 79.04879048790487
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.712116788321168,
+            "animal_count_per_bag": 1.264780647806478,
+            "recorded_category_count_per_bag": 1.1861003861003863,
+            "animal_count_per_gram": 1.7760859855421018
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.5325227983225759,
+              0.967212597576744
+            ],
+            "animal_count_per_bag": [
+              0.9498635998006439,
+              1.7181165480567437
+            ],
+            "recorded_category_count_per_bag": [
+              0.9382555021502657,
+              1.4988284727415164
+            ],
+            "animal_count_per_gram": [
+              1.4824707097453262,
+              2.163988658707433
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 3,
+          "observed_taxa": 22,
+          "taxon_ledger": [
+            {
+              "taxon_index": 1,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.05474452554744526,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 2,
+              "control_count": 0,
+              "treated_count": 0.13333333333333333,
+              "change_count": 0.13333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.16400164001640016
+            },
+            {
+              "taxon_index": 3,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.072992700729927,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.20833333333333331,
+              "treated_count": 0.44999999999999996,
+              "change_count": 0.24166666666666664,
+              "per_host_load_control": 0.18248175182481752,
+              "per_host_load_treated": 0.5535055350553505
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.5,
+              "treated_count": 0.26666666666666666,
+              "change_count": -0.23333333333333334,
+              "per_host_load_control": 0.43795620437956206,
+              "per_host_load_treated": 0.3280032800328003
+            },
+            {
+              "taxon_index": 7,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.06150061500615006
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 1.4166666666666665,
+              "treated_count": 0.95,
+              "change_count": -0.46666666666666656,
+              "per_host_load_control": 1.2408759124087592,
+              "per_host_load_treated": 1.168511685116851
+            },
+            {
+              "taxon_index": 9,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.05474452554744526,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 10,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.05474452554744526,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 12,
+              "control_count": 0.6875,
+              "treated_count": 1.0333333333333332,
+              "change_count": 0.3458333333333332,
+              "per_host_load_control": 0.6021897810218978,
+              "per_host_load_treated": 1.271012710127101
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 0.6041666666666666,
+              "treated_count": 0.65,
+              "change_count": 0.04583333333333339,
+              "per_host_load_control": 0.5291970802919708,
+              "per_host_load_treated": 0.7995079950799507
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 0.3125,
+              "treated_count": 0.23333333333333334,
+              "change_count": -0.07916666666666666,
+              "per_host_load_control": 0.2737226277372263,
+              "per_host_load_treated": 0.2870028700287003
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.06150061500615006
+            },
+            {
+              "taxon_index": 16,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.06150061500615006
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 0.1875,
+              "treated_count": 0.8333333333333333,
+              "change_count": 0.6458333333333333,
+              "per_host_load_control": 0.1642335766423358,
+              "per_host_load_treated": 1.025010250102501
+            },
+            {
+              "taxon_index": 20,
+              "control_count": 0.4791666666666667,
+              "treated_count": 0.21666666666666667,
+              "change_count": -0.2625,
+              "per_host_load_control": 0.41970802919708033,
+              "per_host_load_treated": 0.26650266502665027
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.3333333333333333,
+              "change_count": 0.25,
+              "per_host_load_control": 0.072992700729927,
+              "per_host_load_treated": 0.41000410004100035
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 4.125,
+              "treated_count": 17.966666666666665,
+              "change_count": 13.841666666666665,
+              "per_host_load_control": 3.613138686131387,
+              "per_host_load_treated": 22.09922099220992
+            },
+            {
+              "taxon_index": 23,
+              "control_count": 8.270833333333332,
+              "treated_count": 7.333333333333333,
+              "change_count": -0.9374999999999991,
+              "per_host_load_control": 7.244525547445255,
+              "per_host_load_treated": 9.020090200902008
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 33.66666666666667,
+              "treated_count": 33.58333333333333,
+              "change_count": -0.08333333333334281,
+              "per_host_load_control": 29.489051094890517,
+              "per_host_load_treated": 41.307913079130785
+            },
+            {
+              "taxon_index": 25,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.10250102501025009
+            },
+            {
+              "taxon_index": 27,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.06150061500615006
+            }
+          ]
+        },
+        "3": {
+          "control": {
+            "plant_mass_per_bag": 1.1445833333333335,
+            "animal_count_per_bag": 69.97916666666666,
+            "recorded_category_count_per_bag": 4.416666666666667,
+            "animal_count_per_gram": 61.13942482708408
+          },
+          "treated": {
+            "plant_mass_per_bag": 0.8593333333333334,
+            "animal_count_per_bag": 65.66666666666667,
+            "recorded_category_count_per_bag": 5.45,
+            "animal_count_per_gram": 76.41582622187742
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.7507826720058245,
+            "animal_count_per_bag": 0.9383745162250672,
+            "recorded_category_count_per_bag": 1.2339622641509433,
+            "animal_count_per_gram": 1.2498617126019491
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.5526170912472794,
+              0.9866628800806672
+            ],
+            "animal_count_per_bag": [
+              0.726395830875642,
+              1.2095823719488117
+            ],
+            "recorded_category_count_per_bag": [
+              1.064143410852713,
+              1.4240149532710278
+            ],
+            "animal_count_per_gram": [
+              1.0117155859787452,
+              1.5713991016533844
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 2,
+          "observed_taxa": 14,
+          "taxon_ledger": [
+            {
+              "taxon_index": 4,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.09697439875872768
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.125,
+              "treated_count": 0.21666666666666667,
+              "change_count": 0.09166666666666667,
+              "per_host_load_control": 0.10921004732435383,
+              "per_host_load_treated": 0.252133436772692
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.09697439875872768
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.09697439875872768
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 0.6458333333333333,
+              "treated_count": 2.833333333333333,
+              "change_count": 2.1875,
+              "per_host_load_control": 0.5642519111758281,
+              "per_host_load_treated": 3.297129557796741
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.07280669821623588,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.05460502366217691,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 18,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.05818463925523662
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 7.25,
+              "treated_count": 5.699999999999999,
+              "change_count": -1.5500000000000007,
+              "per_host_load_control": 6.334182744812522,
+              "per_host_load_treated": 6.633048875096973
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0,
+              "treated_count": 0.18333333333333335,
+              "change_count": 0.18333333333333335,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.21334367726920092
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 1.3125,
+              "treated_count": 3.8166666666666664,
+              "change_count": 2.5041666666666664,
+              "per_host_load_control": 1.146705496905715,
+              "per_host_load_treated": 4.4414274631497275
+            },
+            {
+              "taxon_index": 23,
+              "control_count": 11.5625,
+              "treated_count": 14.75,
+              "change_count": 3.1875,
+              "per_host_load_control": 10.101929377502728,
+              "per_host_load_treated": 17.164468580294802
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 48.9375,
+              "treated_count": 37.68333333333334,
+              "change_count": -11.254166666666663,
+              "per_host_load_control": 42.75573352748452,
+              "per_host_load_treated": 43.851823118696664
+            },
+            {
+              "taxon_index": 26,
+              "control_count": 0,
+              "treated_count": 0.18333333333333335,
+              "change_count": 0.18333333333333335,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.21334367726920092
+            }
+          ]
+        }
+      },
+      "nutrient": {
+        "1": {
+          "control": {
+            "plant_mass_per_bag": 1.5777083333333333,
+            "animal_count_per_bag": 55.31249999999999,
+            "recorded_category_count_per_bag": 4.979166666666666,
+            "animal_count_per_gram": 35.058761389145644
+          },
+          "treated": {
+            "plant_mass_per_bag": 1.2462499999999999,
+            "animal_count_per_bag": 49.7375,
+            "recorded_category_count_per_bag": 5.4,
+            "animal_count_per_gram": 39.90972918756269
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.7899115277961177,
+            "animal_count_per_bag": 0.8992090395480227,
+            "recorded_category_count_per_bag": 1.084518828451883,
+            "animal_count_per_gram": 1.138366776412099
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.5831682161129566,
+              1.0896189041942659
+            ],
+            "animal_count_per_bag": [
+              0.6376957566019772,
+              1.2537378485547488
+            ],
+            "recorded_category_count_per_bag": [
+              0.7891834567106535,
+              1.4677129817444214
+            ],
+            "animal_count_per_gram": [
+              0.8291474645728013,
+              1.5682096572244855
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 4,
+          "observed_taxa": 19,
+          "taxon_ledger": [
+            {
+              "taxon_index": 0,
+              "control_count": 0.3125,
+              "treated_count": 0.3375,
+              "change_count": 0.025000000000000022,
+              "per_host_load_control": 0.19807209824376074,
+              "per_host_load_treated": 0.2708124373119359
+            },
+            {
+              "taxon_index": 2,
+              "control_count": 0.16666666666666666,
+              "treated_count": 0.1,
+              "change_count": -0.06666666666666665,
+              "per_host_load_control": 0.10563845239667238,
+              "per_host_load_treated": 0.08024072216649951
+            },
+            {
+              "taxon_index": 4,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.15,
+              "change_count": 0.06666666666666667,
+              "per_host_load_control": 0.05281922619833619,
+              "per_host_load_treated": 0.12036108324974926
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.3125,
+              "treated_count": 0,
+              "change_count": -0.3125,
+              "per_host_load_control": 0.19807209824376074,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.14583333333333331,
+              "treated_count": 0.1,
+              "change_count": -0.04583333333333331,
+              "per_host_load_control": 0.09243364584708834,
+              "per_host_load_treated": 0.08024072216649951
+            },
+            {
+              "taxon_index": 7,
+              "control_count": 0.5833333333333334,
+              "treated_count": 0.15,
+              "change_count": -0.43333333333333335,
+              "per_host_load_control": 0.3697345833883534,
+              "per_host_load_treated": 0.12036108324974926
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 1.2083333333333333,
+              "treated_count": 1.5375,
+              "change_count": 0.32916666666666683,
+              "per_host_load_control": 0.7658787798758748,
+              "per_host_load_treated": 1.23370110330993
+            },
+            {
+              "taxon_index": 9,
+              "control_count": 0,
+              "treated_count": 0.125,
+              "change_count": 0.125,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.10030090270812439
+            },
+            {
+              "taxon_index": 11,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.040120361083249755
+            },
+            {
+              "taxon_index": 12,
+              "control_count": 1.3958333333333333,
+              "treated_count": 1.4249999999999998,
+              "change_count": 0.029166666666666563,
+              "per_host_load_control": 0.8847220388221313,
+              "per_host_load_treated": 1.143430290872618
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 0.9375,
+              "treated_count": 0.475,
+              "change_count": -0.4625,
+              "per_host_load_control": 0.5942162947312822,
+              "per_host_load_treated": 0.38114343029087266
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 1.0625,
+              "treated_count": 0.9625,
+              "change_count": -0.09999999999999998,
+              "per_host_load_control": 0.6734451340287865,
+              "per_host_load_treated": 0.7723169508525578
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0.125,
+              "treated_count": 0.2125,
+              "change_count": 0.0875,
+              "per_host_load_control": 0.0792288392975043,
+              "per_host_load_treated": 0.17051153460381144
+            },
+            {
+              "taxon_index": 17,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.0625,
+              "change_count": -0.02083333333333333,
+              "per_host_load_control": 0.05281922619833619,
+              "per_host_load_treated": 0.050150451354062195
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 0.7083333333333333,
+              "treated_count": 1,
+              "change_count": 0.29166666666666674,
+              "per_host_load_control": 0.44896342268585765,
+              "per_host_load_treated": 0.8024072216649951
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.7291666666666666,
+              "treated_count": 0.6125,
+              "change_count": -0.11666666666666659,
+              "per_host_load_control": 0.4621682292354417,
+              "per_host_load_treated": 0.4914744232698095
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 12.833333333333332,
+              "treated_count": 12.5875,
+              "change_count": -0.2458333333333318,
+              "per_host_load_control": 8.134160834543774,
+              "per_host_load_treated": 10.100300902708126
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 34.625,
+              "treated_count": 29.7875,
+              "change_count": -4.837499999999999,
+              "per_host_load_control": 21.94638848540869,
+              "per_host_load_treated": 23.901705115346044
+            },
+            {
+              "taxon_index": 28,
+              "control_count": 0,
+              "treated_count": 0.0625,
+              "change_count": 0.0625,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.050150451354062195
+            }
+          ]
+        },
+        "2": {
+          "control": {
+            "plant_mass_per_bag": 1.0147916666666665,
+            "animal_count_per_bag": 64.35416666666667,
+            "recorded_category_count_per_bag": 6.708333333333333,
+            "animal_count_per_gram": 63.41613631697805
+          },
+          "treated": {
+            "plant_mass_per_bag": 0.939875,
+            "animal_count_per_bag": 50.724999999999994,
+            "recorded_category_count_per_bag": 5.0875,
+            "animal_count_per_gram": 53.96994281154408
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.9261753233422296,
+            "animal_count_per_bag": 0.788216251213985,
+            "recorded_category_count_per_bag": 0.758385093167702,
+            "animal_count_per_gram": 0.8510443231953098
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.6968296268720624,
+              1.2787884273753827
+            ],
+            "animal_count_per_bag": [
+              0.583017182386815,
+              1.052445903117582
+            ],
+            "recorded_category_count_per_bag": [
+              0.5980340403694834,
+              0.9591256296905519
+            ],
+            "animal_count_per_gram": [
+              0.6920880138983115,
+              1.02325883680119
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 1,
+          "observed_taxa": 22,
+          "taxon_ledger": [
+            {
+              "taxon_index": 1,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.06158899609936359,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 2,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.05,
+              "change_count": -0.033333333333333326,
+              "per_host_load_control": 0.08211866146581812,
+              "per_host_load_treated": 0.053198563638781754
+            },
+            {
+              "taxon_index": 3,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.08211866146581812,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.3958333333333333,
+              "treated_count": 0.2625,
+              "change_count": -0.1333333333333333,
+              "per_host_load_control": 0.39006364196263604,
+              "per_host_load_treated": 0.27929245910360423
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.47916666666666663,
+              "treated_count": 0.2875,
+              "change_count": -0.19166666666666665,
+              "per_host_load_control": 0.47218230342845413,
+              "per_host_load_treated": 0.30589174092299504
+            },
+            {
+              "taxon_index": 7,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.053198563638781754
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 1.7916666666666665,
+              "treated_count": 0.575,
+              "change_count": -1.2166666666666666,
+              "per_host_load_control": 1.7655512215150895,
+              "per_host_load_treated": 0.6117834818459901
+            },
+            {
+              "taxon_index": 9,
+              "control_count": 0,
+              "treated_count": 0.0625,
+              "change_count": 0.0625,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.06649820454847719
+            },
+            {
+              "taxon_index": 10,
+              "control_count": 0,
+              "treated_count": 0.0625,
+              "change_count": 0.0625,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.06649820454847719
+            },
+            {
+              "taxon_index": 12,
+              "control_count": 1.2083333333333333,
+              "treated_count": 0.5125,
+              "change_count": -0.6958333333333333,
+              "per_host_load_control": 1.1907205912543626,
+              "per_host_load_treated": 0.5452852772975129
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 0.47916666666666663,
+              "treated_count": 0.775,
+              "change_count": 0.2958333333333334,
+              "per_host_load_control": 0.47218230342845413,
+              "per_host_load_treated": 0.8245777364011172
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 0.3958333333333333,
+              "treated_count": 0.15000000000000002,
+              "change_count": -0.2458333333333333,
+              "per_host_load_control": 0.39006364196263604,
+              "per_host_load_treated": 0.1595956909163453
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.053198563638781754
+            },
+            {
+              "taxon_index": 16,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.053198563638781754
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 0.5208333333333333,
+              "treated_count": 0.5,
+              "change_count": -0.02083333333333326,
+              "per_host_load_control": 0.5132416341613631,
+              "per_host_load_treated": 0.5319856363878175
+            },
+            {
+              "taxon_index": 20,
+              "control_count": 0.6458333333333334,
+              "treated_count": 0.05,
+              "change_count": -0.5958333333333333,
+              "per_host_load_control": 0.6364196263600904,
+              "per_host_load_treated": 0.053198563638781754
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.41666666666666663,
+              "treated_count": 0,
+              "change_count": -0.41666666666666663,
+              "per_host_load_control": 0.41059330732909055,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 11.854166666666666,
+              "treated_count": 10.2375,
+              "change_count": -1.6166666666666654,
+              "per_host_load_control": 11.681379593512627,
+              "per_host_load_treated": 10.892405905040565
+            },
+            {
+              "taxon_index": 23,
+              "control_count": 8.229166666666666,
+              "treated_count": 7.375,
+              "change_count": -0.8541666666666661,
+              "per_host_load_control": 8.109217819749539,
+              "per_host_load_treated": 7.846788136720308
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 37.625,
+              "treated_count": 29.625,
+              "change_count": -8,
+              "per_host_load_control": 37.07657565181688,
+              "per_host_load_treated": 31.52014895597819
+            },
+            {
+              "taxon_index": 25,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.08211866146581812,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 27,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.053198563638781754
+            }
+          ]
+        },
+        "3": {
+          "control": {
+            "plant_mass_per_bag": 0.8672916666666667,
+            "animal_count_per_bag": 69.45833333333333,
+            "recorded_category_count_per_bag": 5.354166666666667,
+            "animal_count_per_gram": 80.08647609896708
+          },
+          "treated": {
+            "plant_mass_per_bag": 1.136625,
+            "animal_count_per_bag": 66.1875,
+            "recorded_category_count_per_bag": 4.5125,
+            "animal_count_per_gram": 58.23160673045199
+          },
+          "ratios": {
+            "plant_mass_per_bag": 1.3105452798462647,
+            "animal_count_per_bag": 0.9529094181163767,
+            "recorded_category_count_per_bag": 0.8428015564202335,
+            "animal_count_per_gram": 0.7271091146336883
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              1.003072976795749,
+              1.741038182515738
+            ],
+            "animal_count_per_bag": [
+              0.745354653859287,
+              1.215641501588267
+            ],
+            "recorded_category_count_per_bag": [
+              0.7330985915492958,
+              0.9743589743589743
+            ],
+            "animal_count_per_gram": [
+              0.5849370589723312,
+              0.9016682992964702
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 0,
+          "observed_taxa": 14,
+          "taxon_ledger": [
+            {
+              "taxon_index": 4,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.09608455440787893,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.22916666666666663,
+              "treated_count": 0.1125,
+              "change_count": -0.11666666666666663,
+              "per_host_load_control": 0.264232524621667,
+              "per_host_load_treated": 0.09897723523589574
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.09608455440787893,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.09608455440787893,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 1.7916666666666665,
+              "treated_count": 1.6875,
+              "change_count": -0.10416666666666652,
+              "per_host_load_control": 2.0658179197693967,
+              "per_host_load_treated": 1.4846585285384362
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.09608455440787893,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.07206341580590919,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 18,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.04398988232706478
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 8.0625,
+              "treated_count": 4.887499999999999,
+              "change_count": -3.1750000000000007,
+              "per_host_load_control": 9.296180638962287,
+              "per_host_load_treated": 4.300010997470581
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.1,
+              "change_count": 0.016666666666666677,
+              "per_host_load_control": 0.09608455440787893,
+              "per_host_load_treated": 0.08797976465412956
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 2.5416666666666665,
+              "treated_count": 2.5875,
+              "change_count": 0.04583333333333339,
+              "per_host_load_control": 2.930578909440307,
+              "per_host_load_treated": 2.276476410425602
+            },
+            {
+              "taxon_index": 23,
+              "control_count": 13.1875,
+              "treated_count": 13.125,
+              "change_count": -0.0625,
+              "per_host_load_control": 15.205380735046841,
+              "per_host_load_treated": 11.547344110854503
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 43.083333333333336,
+              "treated_count": 43.5375,
+              "change_count": 0.4541666666666657,
+              "per_host_load_control": 49.67571462887341,
+              "per_host_load_treated": 38.30419003629165
+            },
+            {
+              "taxon_index": 26,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.1,
+              "change_count": 0.016666666666666677,
+              "per_host_load_control": 0.09608455440787893,
+              "per_host_load_treated": 0.08797976465412956
+            }
+          ]
+        }
+      },
+      "shading": {
+        "1": {
+          "control": {
+            "plant_mass_per_bag": 1.3760833333333333,
+            "animal_count_per_bag": 55.87916666666667,
+            "recorded_category_count_per_bag": 5.508333333333333,
+            "animal_count_per_gram": 40.607400230121726
+          },
+          "treated": {
+            "plant_mass_per_bag": 1.447875,
+            "animal_count_per_bag": 49.17083333333333,
+            "recorded_category_count_per_bag": 4.870833333333334,
+            "animal_count_per_gram": 33.96068951624507
+          },
+          "ratios": {
+            "plant_mass_per_bag": 1.0521710167746625,
+            "animal_count_per_bag": 0.8799492953545596,
+            "recorded_category_count_per_bag": 0.884266263237519,
+            "animal_count_per_gram": 0.8363177480900078
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.766713525433206,
+              1.4494948544369899
+            ],
+            "animal_count_per_bag": [
+              0.6383531811509373,
+              1.2503893660813872
+            ],
+            "recorded_category_count_per_bag": [
+              0.6514046477580238,
+              1.2031127820088057
+            ],
+            "animal_count_per_gram": [
+              0.6074774659119566,
+              1.1685838416565077
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 0,
+          "observed_taxa": 19,
+          "taxon_ledger": [
+            {
+              "taxon_index": 0,
+              "control_count": 0.1958333333333333,
+              "treated_count": 0.4541666666666666,
+              "change_count": 0.2583333333333333,
+              "per_host_load_control": 0.14231211772542843,
+              "per_host_load_treated": 0.31367809145586917
+            },
+            {
+              "taxon_index": 2,
+              "control_count": 0.13333333333333333,
+              "treated_count": 0.13333333333333333,
+              "change_count": 0,
+              "per_host_load_control": 0.09689335674922787,
+              "per_host_load_treated": 0.09208898097786987
+            },
+            {
+              "taxon_index": 4,
+              "control_count": 0.15,
+              "treated_count": 0.08333333333333333,
+              "change_count": -0.06666666666666667,
+              "per_host_load_control": 0.10900502634288137,
+              "per_host_load_treated": 0.05755561311116866
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.0625,
+              "treated_count": 0.25,
+              "change_count": 0.1875,
+              "per_host_load_control": 0.04541876097620057,
+              "per_host_load_treated": 0.172666839333506
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.14583333333333331,
+              "treated_count": 0.1,
+              "change_count": -0.04583333333333331,
+              "per_host_load_control": 0.10597710894446798,
+              "per_host_load_treated": 0.0690667357334024
+            },
+            {
+              "taxon_index": 7,
+              "control_count": 0.7333333333333334,
+              "treated_count": 0,
+              "change_count": -0.7333333333333334,
+              "per_host_load_control": 0.5329134621207534,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 1.3125,
+              "treated_count": 1.4333333333333333,
+              "change_count": 0.12083333333333335,
+              "per_host_load_control": 0.9537939805002119,
+              "per_host_load_treated": 0.9899565455121011
+            },
+            {
+              "taxon_index": 9,
+              "control_count": 0,
+              "treated_count": 0.125,
+              "change_count": 0.125,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.086333419666753
+            },
+            {
+              "taxon_index": 11,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.0345333678667012
+            },
+            {
+              "taxon_index": 12,
+              "control_count": 1.5875,
+              "treated_count": 1.2333333333333334,
+              "change_count": -0.3541666666666665,
+              "per_host_load_control": 1.1536365287954944,
+              "per_host_load_treated": 0.8518230740452963
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 1.0791666666666666,
+              "treated_count": 0.3333333333333333,
+              "change_count": -0.7458333333333333,
+              "per_host_load_control": 0.7842306061890632,
+              "per_host_load_treated": 0.23022245244467465
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 1.1875,
+              "treated_count": 0.8375,
+              "change_count": -0.35,
+              "per_host_load_control": 0.8629564585478108,
+              "per_host_load_treated": 0.5784339117672451
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0.1875,
+              "treated_count": 0.15,
+              "change_count": -0.037500000000000006,
+              "per_host_load_control": 0.1362562829286017,
+              "per_host_load_treated": 0.10360010360010359
+            },
+            {
+              "taxon_index": 17,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0.0625,
+              "change_count": -0.02083333333333333,
+              "per_host_load_control": 0.06055834796826742,
+              "per_host_load_treated": 0.0431667098333765
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 0.5041666666666667,
+              "treated_count": 1.2041666666666666,
+              "change_count": 0.7,
+              "per_host_load_control": 0.36637800520801794,
+              "per_host_load_treated": 0.8316786094563872
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.8791666666666667,
+              "treated_count": 0.4625,
+              "change_count": -0.41666666666666663,
+              "per_host_load_control": 0.6388905710652213,
+              "per_host_load_treated": 0.3194336527669861
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 17.379166666666666,
+              "treated_count": 8.041666666666666,
+              "change_count": -9.3375,
+              "per_host_load_control": 12.629443468782172,
+              "per_host_load_treated": 5.554116665227776
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 30.258333333333333,
+              "treated_count": 34.15416666666667,
+              "change_count": 3.8958333333333357,
+              "per_host_load_control": 21.9887361472779,
+              "per_host_load_treated": 23.58916803361248
+            },
+            {
+              "taxon_index": 28,
+              "control_count": 0,
+              "treated_count": 0.0625,
+              "change_count": 0.0625,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.0431667098333765
+            }
+          ]
+        },
+        "2": {
+          "control": {
+            "plant_mass_per_bag": 1.2427916666666667,
+            "animal_count_per_bag": 67.46666666666667,
+            "recorded_category_count_per_bag": 5.379166666666666,
+            "animal_count_per_gram": 54.28638481912361
+          },
+          "treated": {
+            "plant_mass_per_bag": 0.711875,
+            "animal_count_per_bag": 47.6125,
+            "recorded_category_count_per_bag": 6.416666666666666,
+            "animal_count_per_gram": 66.88323090430201
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.572803164917692,
+            "animal_count_per_bag": 0.7057188735177865,
+            "recorded_category_count_per_bag": 1.1928737412858248,
+            "animal_count_per_gram": 1.2320442985317541
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.4188562437491502,
+              0.7654874227725477
+            ],
+            "animal_count_per_bag": [
+              0.5220534220063867,
+              0.9352599170313263
+            ],
+            "recorded_category_count_per_bag": [
+              0.9550870266598744,
+              1.4811763920510441
+            ],
+            "animal_count_per_gram": [
+              1.0086759458242993,
+              1.5222408489477082
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 1,
+          "observed_taxa": 22,
+          "taxon_ledger": [
+            {
+              "taxon_index": 1,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.05029000569953398,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 2,
+              "control_count": 0,
+              "treated_count": 0.13333333333333333,
+              "change_count": 0.13333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.18729880011706174
+            },
+            {
+              "taxon_index": 3,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.11706175007316358
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.2791666666666667,
+              "treated_count": 0.37916666666666665,
+              "change_count": 0.09999999999999998,
+              "per_host_load_control": 0.2246286921245851,
+              "per_host_load_treated": 0.5326309628328944
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0.0625,
+              "treated_count": 0.7041666666666666,
+              "change_count": 0.6416666666666666,
+              "per_host_load_control": 0.05029000569953398,
+              "per_host_load_treated": 0.9891717881182323
+            },
+            {
+              "taxon_index": 7,
+              "control_count": 0.05,
+              "treated_count": 0,
+              "change_count": -0.05,
+              "per_host_load_control": 0.04023200455962719,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 0.85,
+              "treated_count": 1.5166666666666666,
+              "change_count": 0.6666666666666666,
+              "per_host_load_control": 0.683944077513662,
+              "per_host_load_treated": 2.1305238513315774
+            },
+            {
+              "taxon_index": 9,
+              "control_count": 0,
+              "treated_count": 0.0625,
+              "change_count": 0.0625,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.08779631255487269
+            },
+            {
+              "taxon_index": 10,
+              "control_count": 0,
+              "treated_count": 0.0625,
+              "change_count": 0.0625,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.08779631255487269
+            },
+            {
+              "taxon_index": 12,
+              "control_count": 0.3916666666666666,
+              "treated_count": 1.3291666666666666,
+              "change_count": 0.9375,
+              "per_host_load_control": 0.3151507023837462,
+              "per_host_load_treated": 1.867134913666959
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 0.5625,
+              "treated_count": 0.6916666666666667,
+              "change_count": 0.12916666666666665,
+              "per_host_load_control": 0.4526100512958058,
+              "per_host_load_treated": 0.9716125256072577
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 0.4125,
+              "treated_count": 0.13333333333333333,
+              "change_count": -0.2791666666666667,
+              "per_host_load_control": 0.33191403761692423,
+              "per_host_load_treated": 0.18729880011706174
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.07023705004389816
+            },
+            {
+              "taxon_index": 16,
+              "control_count": 0.05,
+              "treated_count": 0,
+              "change_count": -0.05,
+              "per_host_load_control": 0.04023200455962719,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 0.7708333333333333,
+              "treated_count": 0.25,
+              "change_count": -0.5208333333333333,
+              "per_host_load_control": 0.6202434036275857,
+              "per_host_load_treated": 0.35118525021949076
+            },
+            {
+              "taxon_index": 20,
+              "control_count": 0.0625,
+              "treated_count": 0.6333333333333334,
+              "change_count": 0.5708333333333334,
+              "per_host_load_control": 0.05029000569953398,
+              "per_host_load_treated": 0.8896693005560434
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.16666666666666666,
+              "treated_count": 0.25,
+              "change_count": 0.08333333333333334,
+              "per_host_load_control": 0.13410668186542393,
+              "per_host_load_treated": 0.35118525021949076
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 7.954166666666666,
+              "treated_count": 14.1375,
+              "change_count": 6.183333333333334,
+              "per_host_load_control": 6.400241392027357,
+              "per_host_load_treated": 19.859525899912203
+            },
+            {
+              "taxon_index": 23,
+              "control_count": 9.054166666666667,
+              "treated_count": 6.55,
+              "change_count": -2.5041666666666673,
+              "per_host_load_control": 7.285345492339156,
+              "per_host_load_treated": 9.201053555750658
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 46.604166666666664,
+              "treated_count": 20.645833333333336,
+              "change_count": -25.95833333333333,
+              "per_host_load_control": 37.499580916619166,
+              "per_host_load_treated": 29.002048580626283
+            },
+            {
+              "taxon_index": 25,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.06705334093271197,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 27,
+              "control_count": 0.05,
+              "treated_count": 0,
+              "change_count": -0.05,
+              "per_host_load_control": 0.04023200455962719,
+              "per_host_load_treated": 0
+            }
+          ]
+        },
+        "3": {
+          "control": {
+            "plant_mass_per_bag": 1.1010416666666667,
+            "animal_count_per_bag": 71.45,
+            "recorded_category_count_per_bag": 4.9208333333333325,
+            "animal_count_per_gram": 64.89309366130558
+          },
+          "treated": {
+            "plant_mass_per_bag": 0.902875,
+            "animal_count_per_bag": 64.19583333333333,
+            "recorded_category_count_per_bag": 4.945833333333334,
+            "animal_count_per_gram": 71.10157367668097
+          },
+          "ratios": {
+            "plant_mass_per_bag": 0.8200189214758751,
+            "animal_count_per_bag": 0.8984721250291577,
+            "recorded_category_count_per_bag": 1.0050804403048266,
+            "animal_count_per_gram": 1.0956724308410861
+          },
+          "bootstrap95": {
+            "plant_mass_per_bag": [
+              0.6127708966247627,
+              1.070569379232296
+            ],
+            "animal_count_per_bag": [
+              0.6907625250256269,
+              1.1462663751286586
+            ],
+            "recorded_category_count_per_bag": [
+              0.8657657240106171,
+              1.1663925730091886
+            ],
+            "animal_count_per_gram": [
+              0.891400830684687,
+              1.3577461472631485
+            ]
+          },
+          "observed_reversal_count_down_load_up_taxa": 1,
+          "observed_taxa": 14,
+          "taxon_ledger": [
+            {
+              "taxon_index": 4,
+              "control_count": 0.08333333333333333,
+              "treated_count": 0,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.07568590350047304,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 5,
+              "control_count": 0.1958333333333333,
+              "treated_count": 0.14583333333333331,
+              "change_count": -0.04999999999999999,
+              "per_host_load_control": 0.1778618732261116,
+              "per_host_load_treated": 0.16152106696201946
+            },
+            {
+              "taxon_index": 6,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.09229775254972541
+            },
+            {
+              "taxon_index": 8,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.09229775254972541
+            },
+            {
+              "taxon_index": 13,
+              "control_count": 1.5291666666666666,
+              "treated_count": 1.95,
+              "change_count": 0.4208333333333334,
+              "per_host_load_control": 1.38883632923368,
+              "per_host_load_treated": 2.1597674096635746
+            },
+            {
+              "taxon_index": 14,
+              "control_count": 0,
+              "treated_count": 0.08333333333333333,
+              "change_count": 0.08333333333333333,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.09229775254972541
+            },
+            {
+              "taxon_index": 15,
+              "control_count": 0.0625,
+              "treated_count": 0,
+              "change_count": -0.0625,
+              "per_host_load_control": 0.056764427625354774,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 18,
+              "control_count": 0,
+              "treated_count": 0.05,
+              "change_count": 0.05,
+              "per_host_load_control": 0,
+              "per_host_load_treated": 0.05537865152983525
+            },
+            {
+              "taxon_index": 19,
+              "control_count": 7.508333333333334,
+              "treated_count": 5.441666666666666,
+              "change_count": -2.0666666666666673,
+              "per_host_load_control": 6.81929990539262,
+              "per_host_load_treated": 6.027043241497069
+            },
+            {
+              "taxon_index": 21,
+              "control_count": 0.18333333333333335,
+              "treated_count": 0,
+              "change_count": -0.18333333333333335,
+              "per_host_load_control": 0.1665089877010407,
+              "per_host_load_treated": 0
+            },
+            {
+              "taxon_index": 22,
+              "control_count": 3.4625,
+              "treated_count": 1.6666666666666665,
+              "change_count": -1.7958333333333334,
+              "per_host_load_control": 3.1447492904446546,
+              "per_host_load_treated": 1.8459550509945082
+            },
+            {
+              "taxon_index": 23,
+              "control_count": 11.695833333333333,
+              "treated_count": 14.616666666666667,
+              "change_count": 2.9208333333333343,
+              "per_host_load_control": 10.62251655629139,
+              "per_host_load_treated": 16.189025797221838
+            },
+            {
+              "taxon_index": 24,
+              "control_count": 46.59583333333334,
+              "treated_count": 40.025,
+              "change_count": -6.57083333333334,
+              "per_host_load_control": 42.319772942289504,
+              "per_host_load_treated": 44.330610549633114
+            },
+            {
+              "taxon_index": 26,
+              "control_count": 0.13333333333333333,
+              "treated_count": 0.05,
+              "change_count": -0.08333333333333333,
+              "per_host_load_control": 0.12109744560075686,
+              "per_host_load_treated": 0.05537865152983525
+            }
+          ]
+        }
+      }
+    },
+    "cell_support": {
+      "(0, 0, 0)": {
+        "1": {
+          "plot_n": 4,
+          "density_mean": null,
+          "rare10_support": 4,
+          "rare10_mean": 2.409074710957399
+        },
+        "2": {
+          "plot_n": 4,
+          "density_mean": 729.475,
+          "rare10_support": 4,
+          "rare10_mean": 2.7788247904634216
+        },
+        "3": {
+          "plot_n": 4,
+          "density_mean": 728.125,
+          "rare10_support": 4,
+          "rare10_mean": 2.9351495638488885
+        }
+      },
+      "(0, 0, 1)": {
+        "1": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 1.9562877632371098
+        },
+        "2": {
+          "plot_n": 3,
+          "density_mean": 668.4666666666666,
+          "rare10_support": 3,
+          "rare10_mean": 4.283979471159396
+        },
+        "3": {
+          "plot_n": 3,
+          "density_mean": 753.3666666666667,
+          "rare10_support": 3,
+          "rare10_mean": 2.768803721825302
+        }
+      },
+      "(0, 1, 0)": {
+        "1": {
+          "plot_n": 4,
+          "density_mean": null,
+          "rare10_support": 4,
+          "rare10_mean": 2.2513471547727013
+        },
+        "2": {
+          "plot_n": 4,
+          "density_mean": 891.25,
+          "rare10_support": 4,
+          "rare10_mean": 2.525752769000982
+        },
+        "3": {
+          "plot_n": 4,
+          "density_mean": 765.2750000000001,
+          "rare10_support": 4,
+          "rare10_mean": 2.4255829951689125
+        }
+      },
+      "(0, 1, 1)": {
+        "1": {
+          "plot_n": 4,
+          "density_mean": null,
+          "rare10_support": 4,
+          "rare10_mean": 2.7581323206355775
+        },
+        "2": {
+          "plot_n": 4,
+          "density_mean": 615.3999999999999,
+          "rare10_support": 4,
+          "rare10_mean": 2.8271286505410638
+        },
+        "3": {
+          "plot_n": 4,
+          "density_mean": 644.575,
+          "rare10_support": 4,
+          "rare10_mean": 2.744955365371594
+        }
+      },
+      "(1, 0, 0)": {
+        "1": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 3.2310727903718246
+        },
+        "2": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 2.9663578958624086
+        },
+        "3": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 3.570122463616965
+        }
+      },
+      "(1, 0, 1)": {
+        "1": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 2.728729358264591
+        },
+        "2": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 3.5799242504264526
+        },
+        "3": {
+          "plot_n": 3,
+          "density_mean": null,
+          "rare10_support": 3,
+          "rare10_mean": 2.9729075091453887
+        }
+      },
+      "(1, 1, 0)": {
+        "1": {
+          "plot_n": 5,
+          "density_mean": null,
+          "rare10_support": 5,
+          "rare10_mean": 3.024353248583214
+        },
+        "2": {
+          "plot_n": 5,
+          "density_mean": null,
+          "rare10_support": 5,
+          "rare10_mean": 3.008189941554269
+        },
+        "3": {
+          "plot_n": 5,
+          "density_mean": null,
+          "rare10_support": 5,
+          "rare10_mean": 3.3548538163083186
+        }
+      },
+      "(1, 1, 1)": {
+        "1": {
+          "plot_n": 5,
+          "density_mean": null,
+          "rare10_support": 5,
+          "rare10_mean": 3.060133902274912
+        },
+        "2": {
+          "plot_n": 5,
+          "density_mean": null,
+          "rare10_support": 5,
+          "rare10_mean": 3.6395516396179532
+        },
+        "3": {
+          "plot_n": 5,
+          "density_mean": null,
+          "rare10_support": 5,
+          "rare10_mean": 3.410587735907259
+        }
+      }
+    },
+    "limits": [
+      "Cimon, Deslauriers and Cusson 2021 PANGAEA 930967/931117/931119, CC BY4.0, original MEPS 657:93-108 doi:10.3354/meps13546. Original paper and supplement already analyze per-mass and raw abundance; do not claim novel general thinning result. New descriptive endpoint is matched-denominator accounting and taxon-level count/load sign reversals, not new independent study.",
+      "Density reduction, enrichment and shade are assigned factors; T1 precedes nutrient and shade application, T2 during, T3 after shade removal. Factor contrasts averaged over other assignments, not independent tests of separate factors. Need provider verification of exact factorial labels and same-bag IDs; same plot-period, sample label and date required. Plant density separately observed on hoop samples, not same bag. Only complete repeated plot histories with positive bag host mass; if exclusions, complete-case selection may change randomized estimand.",
+      "Count per mesh bag (nominal diameter about 18cm), not validated per area or total meadow density; animal canopy samples exclude sediment fauna. Count/host gram defined as ratio of mean counts to mean host mass on identical cell support; not mean of individual ratios. Exact arithmetic identity count ratio=mass ratio x load ratio. Category richness includes mixed ranks. Bootstrap within eight assigned cells, resample whole plot histories, conditional on this one experiment; intervals descriptive, no adjustment over factors/times/taxa. No proof of concentration by migration, survival, grazing or predator mechanisms. No main/manuscript changes."
+    ]
+  }
+}
