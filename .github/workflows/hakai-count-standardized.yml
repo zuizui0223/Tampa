@@ -1,0 +1,28 @@
+name: Hakai count standardized fauna
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/301_hakai_count_standardized.py','.github/workflows/hakai-count-standardized.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hakai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 scikit-learn==1.6.1
+      - run: python analysis/301_hakai_count_standardized.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hakai-count-standardized
+          path: hakai_count_standardized/results.json
+          if-no-files-found: warn
