@@ -18,7 +18,7 @@ def load():
     b=m.m.m.get(SOURCE,250_000_000)
     meta={'url':SOURCE,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}
     with zipfile.ZipFile(io.BytesIO(b)) as z:
-        info=[x for x in z.infolist() if x.filename.endswith('dataSeagrasses.RData')]
+        info=[x for x in z.infolist() if Path(x.filename).name=='dataSeagrasses.RData' and '__MACOSX' not in Path(x.filename).parts]
         assert len(info)==1 and info[0].file_size<2_000_000_000,[(i.filename,i.file_size) for i in z.infolist()]
         p=O/'input.RData'
         with z.open(info[0]) as a,p.open('wb') as f:
