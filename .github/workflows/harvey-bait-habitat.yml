@@ -1,0 +1,25 @@
+name: Harvey bait habitat contrast
+on:
+  push:
+    branches: ['analysis/australia-meadow-turnover-20261201']
+    paths: ['analysis/305_harvey_bait_habitat.py','.github/workflows/harvey-bait-habitat.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/305_harvey_bait_habitat.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: harvey-bait-habitat
+          path: harvey_bait_habitat/results.json
+          if-no-files-found: warn
