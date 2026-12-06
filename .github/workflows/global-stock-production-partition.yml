@@ -1,0 +1,26 @@
+name: Global stock production partition
+on:
+  push:
+    branches: ['analysis/global-meadow-allocation-climate-20261206']
+    paths: ['analysis/117_global_stock_production_partition.py','.github/workflows/global-stock-production-partition.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  partition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python -m py_compile analysis/117_global_stock_production_partition.py
+      - run: python analysis/117_global_stock_production_partition.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-stock-production-partition
+          path: global_stock_production/
+          if-no-files-found: warn
