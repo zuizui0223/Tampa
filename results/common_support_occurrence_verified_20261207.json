@@ -1,0 +1,1562 @@
+{
+  "verified_run": {
+    "run_id": 47730345294,
+    "job_id": 146338036959,
+    "artifact_id": 16021870512,
+    "artifact_digest": "sha256:3d1eaa35c651b684005de808a3859dfce82bf3175f66666527f805f277d3e8f6",
+    "source_commit": "3f7bbf1b7cd505ff2f14c8b353797b5c7337ef84",
+    "verification": "successful log parsed; archive bytes not independently retrieved"
+  },
+  "result": {
+    "source_status_audit": {
+      "absent": 1479422,
+      "present": 158720,
+      "": 25213,
+      "unknown": 1,
+      "comum": 1
+    },
+    "historical_source": {
+      "url": "https://raw.githubusercontent.com/jorgeassis/marineforestsDB/cefc7360b54607ca9252bf55cd2a0ba3be8d8211/Data/dataSeagrasses.RData.zip",
+      "bytes": 55839987,
+      "sha256": "d85b5ebc22397763ebca9eac342c00a7bb7c99bfcb014dd1016efedf754a7f8d",
+      "rows": 1663357,
+      "columns": [
+        "id",
+        "occurrenceID",
+        "recordNumber",
+        "modified",
+        "license",
+        "rightsHolder",
+        "accessRights",
+        "bibliographicCitation",
+        "bibliographicCitationDOI",
+        "sourceBibliographicCitation",
+        "institutionID",
+        "collectionID",
+        "datasetID",
+        "institutionCode",
+        "collectionCode",
+        "datasetName",
+        "ownerInstitutionCode",
+        "basisOfRecord",
+        "dataGeneralizations",
+        "dynamicProperties",
+        "catalogNumber",
+        "recordedBy",
+        "individualCount",
+        "organismQuantity",
+        "organismQuantityType",
+        "sex",
+        "lifeStage",
+        "reproductiveCondition",
+        "establishmentMeans",
+        "occurrenceStatus",
+        "preparations",
+        "disposition",
+        "associatedMedia",
+        "associatedReferences",
+        "associatedSequences",
+        "occurrenceRemarks",
+        "materialSample",
+        "materialSampleID",
+        "eventID",
+        "parentEventID",
+        "fieldNumber",
+        "eventDate",
+        "eventTime",
+        "startDayOfYear",
+        "endDayOfYear",
+        "year",
+        "month",
+        "day",
+        "verbatimEventDate",
+        "habitat",
+        "samplingProtocol",
+        "sampleSizeValue",
+        "sampleSizeUnit",
+        "samplingEffort",
+        "fieldNotes",
+        "eventRemarks",
+        "locationID",
+        "higherGeographyID",
+        "higherGeography",
+        "continent",
+        "waterBody",
+        "islandGroup",
+        "island",
+        "country",
+        "countryCode",
+        "stateProvince",
+        "county",
+        "municipality",
+        "locality",
+        "verbatimLocality",
+        "minimumDepthInMeters",
+        "maximumDepthInMeters",
+        "verbatimDepth",
+        "depthAccuracy",
+        "decimalLatitude",
+        "decimalLongitude",
+        "geodeticDatum",
+        "coordinateUncertaintyInMeters",
+        "coordinatePrecision",
+        "pointRadiusSpatialFit",
+        "georeferencedBy",
+        "georeferencedDate",
+        "georeferenceProtocol",
+        "georeferenceSources",
+        "georeferenceVerificationStatus",
+        "georeferenceRemarks",
+        "identification",
+        "identificationID",
+        "identificationQualifier",
+        "typeStatus",
+        "identifiedBy",
+        "dateIdentified",
+        "identificationReferences",
+        "identificationVerificationStatus",
+        "previousIdentifications",
+        "identificationRemarks",
+        "aphiaID",
+        "parentAphiaID",
+        "acceptedAphiaID",
+        "name",
+        "scientificNameAuthorship",
+        "acceptedName",
+        "kingdom",
+        "phylum",
+        "class",
+        "order",
+        "family",
+        "genus",
+        "taxonRank",
+        "taxonomicStatus",
+        "flagHumanCuratedDistribution",
+        "flagMachineOnLand",
+        "flagMachineSuitableLightBottom",
+        "additionalRecordNotes",
+        "sourceType"
+      ],
+      "object": "finalDataBaseS",
+      "flags": {
+        "flagMachineOnLand": {
+          "1": 1656388,
+          "-1": 6969
+        },
+        "flagMachineSuitableLightBottom": {
+          "1": 1546936,
+          "-1": 116421
+        },
+        "flagHumanCuratedDistribution": {
+          "1": 1594905,
+          "-1": 68452
+        }
+      },
+      "source_type_counts": {
+        "External Biodiversity Information Facility": 1660359,
+        "Literature": 2376,
+        "Herbarium": 622
+      },
+      "year_range": [
+        1770,
+        2019
+      ]
+    },
+    "modern_source": {
+      "url": "https://www.dassh.ac.uk/ipt/archive.do?r=seagrassspotter&v=1.1",
+      "bytes": 1047547,
+      "sha256": "49c0d1c809030caa55cfe245a485feccdbaeeab203a5fb89cceecf3644fa5ff1",
+      "core": {
+        "file": "event.txt",
+        "fields": [
+          "coordinateUncertaintyInMeters",
+          "country",
+          "countryCode",
+          "datasetID",
+          "datasetName",
+          "day",
+          "decimalLatitude",
+          "decimalLongitude",
+          "eventDate",
+          "eventID",
+          "geodeticDatum",
+          "institutionCode",
+          "language",
+          "maximumDepthInMeters",
+          "minimumDepthInMeters",
+          "month",
+          "ownerInstitutionCode",
+          "startDayOfYear",
+          "type",
+          "year"
+        ],
+        "defaults": [],
+        "rows": 11482,
+        "rowType": "http://rs.tdwg.org/dwc/terms/Event"
+      },
+      "occ_extension": {
+        "file": "occurrence.txt",
+        "fields": [
+          "associatedMedia",
+          "basisOfRecord",
+          "class",
+          "eventID",
+          "family",
+          "genus",
+          "identificationQualifier",
+          "identifiedBy",
+          "kingdom",
+          "occurrenceID",
+          "occurrenceStatus",
+          "order",
+          "phylum",
+          "recordedBy",
+          "scientificName",
+          "scientificNameID",
+          "specificEpithet",
+          "taxonID",
+          "taxonRank"
+        ],
+        "defaults": [],
+        "rows": 14953,
+        "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence"
+      },
+      "prior_errors": [
+        {
+          "url": "https://obis-open-data.s3.amazonaws.com/dwca/1d6d38fe-c3a8-4195-aae3-65b4fdd10296.zip",
+          "reason": "<HTTPError 404: 'Not Found'>"
+        }
+      ]
+    },
+    "historical_qc": {
+      "source_rows": 1663357,
+      "exact_name_rows": 1399771,
+      "exact_name_species": 46,
+      "unmatched_names": {
+        "Cymodocea serrulata": 132390,
+        "Zostera muelleri subsp. capricorni": 105913,
+        "Zostera subg. Zostera marina": 22684,
+        "Zostera noltei": 1827,
+        "Zostera muelleri subsp. mucronata": 335,
+        "Halophila engelmannii": 142,
+        "Zostera subg. Zosterella capensis": 125,
+        "Zostera novazelandica": 99,
+        "Halophila ovata": 29,
+        "Halodule beaudettei": 26,
+        "Thalassodendron pachyrizum": 8,
+        "Halophila gaudichaudii": 5,
+        "Thalassodendron leptocaule": 3
+      },
+      "valid_coords": 1399771,
+      "unique_coords": 93954,
+      "unique_ambiguous": 0,
+      "unique_unmatched": 90,
+      "region_matched_records": 1399312
+    },
+    "modern_qc": {
+      "repaired_region_geometries": 1,
+      "raw_rows": 14953,
+      "status:present": 14953,
+      "matched_points": 11569,
+      "name_unmatched": 3382,
+      "non_species_rank": 2
+    },
+    "source_cohorts": {
+      "historical_all_uncertainty": {
+        "records": 108529,
+        "status_counts": {
+          "present": 99177,
+          "": 9352
+        },
+        "cells": 7142
+      },
+      "historical_1km": {
+        "records": 43077,
+        "status_counts": {
+          "present": 41855,
+          "": 1222
+        },
+        "cells": 3744
+      },
+      "historical_explicit_1km": {
+        "records": 41855,
+        "status_counts": {
+          "present": 41855
+        },
+        "cells": 3280
+      },
+      "modern_1km": {
+        "records": 9077,
+        "cells": 1846
+      }
+    },
+    "panels": {
+      "matched_uncertainty": {
+        "common_full": {
+          "historical_support": {
+            "species": 24,
+            "regions": 46,
+            "pooled_cells": 1123,
+            "species_region_cells": 2047,
+            "incidences": 207
+          },
+          "modern_support": {
+            "species": 24,
+            "regions": 46,
+            "pooled_cells": 551,
+            "species_region_cells": 1109,
+            "incidences": 188
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 24,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 207,
+            "eligible_before_variation": 21,
+            "species": 17,
+            "genera": 9,
+            "compact": 10,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9715652802468246,
+            "conditional_lower_tail": 0.05764411027568922,
+            "chain_ratios": [
+              0.9709588212674377,
+              0.9721994186795373
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 12892,
+                "changed_trades": 7217
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 13103,
+                "changed_trades": 7442
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 24,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 188,
+            "eligible_before_variation": 20,
+            "species": 16,
+            "genera": 8,
+            "compact": 11,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9857772422552031,
+            "conditional_lower_tail": 0.5538847117794486,
+            "chain_ratios": [
+              0.9826452438805687,
+              0.9889740786961552
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 14373,
+                "changed_trades": 7848
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 14308,
+                "changed_trades": 7824
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 13,
+            "genera": 7,
+            "historical_ratio": 0.9969051751393766,
+            "modern_ratio": 1.0055434703639794,
+            "log_ratio_difference": -0.00862778561558841,
+            "adequate_support": true
+          }
+        },
+        "exact_shared_cells": {
+          "historical_support": {
+            "species": 21,
+            "regions": 28,
+            "pooled_cells": 86,
+            "species_region_cells": 194,
+            "incidences": 88
+          },
+          "modern_support": {
+            "species": 22,
+            "regions": 28,
+            "pooled_cells": 86,
+            "species_region_cells": 159,
+            "incidences": 73
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 21,
+            "regions": 28,
+            "strata": 14,
+            "incidences": 88,
+            "eligible_before_variation": 12,
+            "species": 8,
+            "genera": 5,
+            "compact": 4,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 1.0031706398907172,
+            "conditional_lower_tail": 0.6340852130325815,
+            "chain_ratios": [
+              1.0035088416270532,
+              1.0028538585424267
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 7705,
+                "changed_trades": 4564
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 7743,
+                "changed_trades": 4604
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 22,
+            "regions": 28,
+            "strata": 14,
+            "incidences": 73,
+            "eligible_before_variation": 11,
+            "species": 8,
+            "genera": 7,
+            "compact": 3,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 1.0469826183981084,
+            "conditional_lower_tail": 0.8796992481203008,
+            "chain_ratios": [
+              1.0442965834999867,
+              1.049829065432177
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 11416,
+                "changed_trades": 6272
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 11363,
+                "changed_trades": 6348
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 6,
+            "genera": 5,
+            "historical_ratio": 1.0043997275848167,
+            "modern_ratio": 1.0170657309172464,
+            "log_ratio_difference": -0.012531670068755869,
+            "adequate_support": false
+          }
+        },
+        "rarefied_0": {
+          "historical_support": {
+            "species": 24,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 530,
+            "incidences": 159
+          },
+          "modern_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 511,
+            "incidences": 162
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 24,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 159,
+            "eligible_before_variation": 16,
+            "species": 13,
+            "genera": 9,
+            "compact": 9,
+            "below_null_2p5": 1,
+            "equal_genus_ratio": 0.9874920355667334,
+            "conditional_lower_tail": 0.23558897243107768,
+            "chain_ratios": [
+              0.9873293373561457,
+              0.987660861198833
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 13083,
+                "changed_trades": 7451
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 13138,
+                "changed_trades": 7535
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 162,
+            "eligible_before_variation": 19,
+            "species": 15,
+            "genera": 8,
+            "compact": 7,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9933586062167302,
+            "conditional_lower_tail": 0.6165413533834586,
+            "chain_ratios": [
+              0.9944977760788217,
+              0.9922720159305415
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 16740,
+                "changed_trades": 9213
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 16915,
+                "changed_trades": 9340
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 10,
+            "genera": 7,
+            "historical_ratio": 1.0064811886978255,
+            "modern_ratio": 1.0122045553898749,
+            "log_ratio_difference": -0.00567040416698667,
+            "adequate_support": true
+          }
+        },
+        "rarefied_1": {
+          "historical_support": {
+            "species": 22,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 529,
+            "incidences": 166
+          },
+          "modern_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 495,
+            "incidences": 147
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 22,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 166,
+            "eligible_before_variation": 17,
+            "species": 13,
+            "genera": 9,
+            "compact": 5,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 1.0029217601745322,
+            "conditional_lower_tail": 0.6240601503759399,
+            "chain_ratios": [
+              1.0025307661795386,
+              1.0033180378961917
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 11991,
+                "changed_trades": 7171
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 12138,
+                "changed_trades": 7191
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 147,
+            "eligible_before_variation": 20,
+            "species": 14,
+            "genera": 8,
+            "compact": 7,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9867925446031508,
+            "conditional_lower_tail": 0.5112781954887218,
+            "chain_ratios": [
+              0.9887333174364611,
+              0.9848788820096966
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 15460,
+                "changed_trades": 9239
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 15754,
+                "changed_trades": 9348
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 11,
+            "genera": 7,
+            "historical_ratio": 1.0134770482642972,
+            "modern_ratio": 0.9934612435035591,
+            "log_ratio_difference": 0.019947268452006436,
+            "adequate_support": true
+          }
+        },
+        "rarefied_2": {
+          "historical_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 507,
+            "incidences": 155
+          },
+          "modern_support": {
+            "species": 24,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 494,
+            "incidences": 149
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 155,
+            "eligible_before_variation": 16,
+            "species": 12,
+            "genera": 8,
+            "compact": 6,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.973255982431283,
+            "conditional_lower_tail": 0.13784461152882205,
+            "chain_ratios": [
+              0.9724089702151613,
+              0.9741202115986813
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 13015,
+                "changed_trades": 7637
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 12877,
+                "changed_trades": 7521
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 24,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 149,
+            "eligible_before_variation": 18,
+            "species": 16,
+            "genera": 8,
+            "compact": 9,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9885567154789696,
+            "conditional_lower_tail": 0.5889724310776943,
+            "chain_ratios": [
+              0.9839071692973781,
+              0.9934313684127898
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 16751,
+                "changed_trades": 9002
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 16656,
+                "changed_trades": 8972
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 10,
+            "genera": 7,
+            "historical_ratio": 0.9713545594355152,
+            "modern_ratio": 1.020301242379916,
+            "log_ratio_difference": -0.04916164795191986,
+            "adequate_support": true
+          }
+        },
+        "rarefied_3": {
+          "historical_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 528,
+            "incidences": 160
+          },
+          "modern_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 485,
+            "incidences": 144
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 160,
+            "eligible_before_variation": 18,
+            "species": 13,
+            "genera": 8,
+            "compact": 11,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9671547520076674,
+            "conditional_lower_tail": 0.045112781954887216,
+            "chain_ratios": [
+              0.9665981601194373,
+              0.9677215389610607
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 15512,
+                "changed_trades": 9036
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 15854,
+                "changed_trades": 9158
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 144,
+            "eligible_before_variation": 19,
+            "species": 14,
+            "genera": 8,
+            "compact": 8,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9692171931269205,
+            "conditional_lower_tail": 0.39097744360902253,
+            "chain_ratios": [
+              0.9714117703542127,
+              0.9670900502795299
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 17666,
+                "changed_trades": 9998
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 17719,
+                "changed_trades": 9865
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 10,
+            "genera": 7,
+            "historical_ratio": 0.9716933016543484,
+            "modern_ratio": 0.9826426447299117,
+            "log_ratio_difference": -0.011205297288841167,
+            "adequate_support": true
+          }
+        },
+        "rarefied_4": {
+          "historical_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 549,
+            "incidences": 163
+          },
+          "modern_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 490,
+            "incidences": 145
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 163,
+            "eligible_before_variation": 18,
+            "species": 13,
+            "genera": 9,
+            "compact": 8,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9971805350636184,
+            "conditional_lower_tail": 0.531328320802005,
+            "chain_ratios": [
+              0.9964711257687531,
+              0.9979051731336669
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 12382,
+                "changed_trades": 7287
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 12306,
+                "changed_trades": 7130
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 145,
+            "eligible_before_variation": 17,
+            "species": 13,
+            "genera": 8,
+            "compact": 7,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9737886603526873,
+            "conditional_lower_tail": 0.44110275689223055,
+            "chain_ratios": [
+              0.9720046858387915,
+              0.9755988814747487
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 15854,
+                "changed_trades": 8538
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 15893,
+                "changed_trades": 8403
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 9,
+            "genera": 7,
+            "historical_ratio": 1.009319351267901,
+            "modern_ratio": 0.9952349633776323,
+            "log_ratio_difference": 0.01405261964130701,
+            "adequate_support": false
+          }
+        },
+        "rarefied_5": {
+          "historical_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 513,
+            "incidences": 163
+          },
+          "modern_support": {
+            "species": 23,
+            "regions": 46,
+            "pooled_cells": 281,
+            "species_region_cells": 497,
+            "incidences": 151
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 163,
+            "eligible_before_variation": 18,
+            "species": 13,
+            "genera": 9,
+            "compact": 9,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9854724038667533,
+            "conditional_lower_tail": 0.2531328320802005,
+            "chain_ratios": [
+              0.9864507375025244,
+              0.9845021457638452
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 14389,
+                "changed_trades": 8092
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 14538,
+                "changed_trades": 8297
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 23,
+            "regions": 46,
+            "strata": 21,
+            "incidences": 151,
+            "eligible_before_variation": 18,
+            "species": 13,
+            "genera": 8,
+            "compact": 7,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9924786826080999,
+            "conditional_lower_tail": 0.6090225563909775,
+            "chain_ratios": [
+              0.9947692294455002,
+              0.9902308815731276
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 14014,
+                "changed_trades": 7608
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 14179,
+                "changed_trades": 7741
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 10,
+            "genera": 7,
+            "historical_ratio": 0.9873158389951757,
+            "modern_ratio": 1.0202334701435374,
+            "log_ratio_difference": -0.03279678515738884,
+            "adequate_support": true
+          }
+        }
+      },
+      "all_historical_uncertainty": {
+        "common_full": {
+          "historical_support": {
+            "species": 29,
+            "regions": 76,
+            "pooled_cells": 2326,
+            "species_region_cells": 4711,
+            "incidences": 362
+          },
+          "modern_support": {
+            "species": 29,
+            "regions": 76,
+            "pooled_cells": 656,
+            "species_region_cells": 1281,
+            "incidences": 267
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 29,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 362,
+            "eligible_before_variation": 25,
+            "species": 21,
+            "genera": 9,
+            "compact": 12,
+            "below_null_2p5": 2,
+            "equal_genus_ratio": 0.9245379735799911,
+            "conditional_lower_tail": 0.002506265664160401,
+            "chain_ratios": [
+              0.9248493091823161,
+              0.9242539203592786
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 20663,
+                "changed_trades": 11815
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 20784,
+                "changed_trades": 11913
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 29,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 267,
+            "eligible_before_variation": 23,
+            "species": 18,
+            "genera": 8,
+            "compact": 11,
+            "below_null_2p5": 1,
+            "equal_genus_ratio": 0.9640709839680822,
+            "conditional_lower_tail": 0.2681704260651629,
+            "chain_ratios": [
+              0.9617565268479517,
+              0.9664184672432169
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 25227,
+                "changed_trades": 13904
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 25311,
+                "changed_trades": 13911
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 18,
+            "genera": 8,
+            "historical_ratio": 0.9359726831522743,
+            "modern_ratio": 0.9640709839680822,
+            "log_ratio_difference": -0.029578635335959468,
+            "adequate_support": true
+          }
+        },
+        "exact_shared_cells": {
+          "historical_support": {
+            "species": 26,
+            "regions": 50,
+            "pooled_cells": 175,
+            "species_region_cells": 418,
+            "incidences": 159
+          },
+          "modern_support": {
+            "species": 27,
+            "regions": 50,
+            "pooled_cells": 175,
+            "species_region_cells": 340,
+            "incidences": 146
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 26,
+            "regions": 50,
+            "strata": 24,
+            "incidences": 159,
+            "eligible_before_variation": 23,
+            "species": 20,
+            "genera": 9,
+            "compact": 13,
+            "below_null_2p5": 2,
+            "equal_genus_ratio": 0.9221011214611067,
+            "conditional_lower_tail": 0.06265664160401002,
+            "chain_ratios": [
+              0.9244929482288146,
+              0.9200480132234018
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 19714,
+                "changed_trades": 10986
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 19619,
+                "changed_trades": 10864
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 27,
+            "regions": 50,
+            "strata": 24,
+            "incidences": 146,
+            "eligible_before_variation": 19,
+            "species": 16,
+            "genera": 8,
+            "compact": 7,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 1.0121586475872388,
+            "conditional_lower_tail": 0.7593984962406015,
+            "chain_ratios": [
+              1.0181475476989206,
+              1.0064118802805955
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 19103,
+                "changed_trades": 10507
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 19153,
+                "changed_trades": 10566
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 13,
+            "genera": 6,
+            "historical_ratio": 0.8786395029026336,
+            "modern_ratio": 0.9739171261103626,
+            "log_ratio_difference": -0.10295152217130735,
+            "adequate_support": true
+          }
+        },
+        "rarefied_0": {
+          "historical_support": {
+            "species": 26,
+            "regions": 76,
+            "pooled_cells": 518,
+            "species_region_cells": 1013,
+            "incidences": 273
+          },
+          "modern_support": {
+            "species": 29,
+            "regions": 76,
+            "pooled_cells": 518,
+            "species_region_cells": 941,
+            "incidences": 248
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 26,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 273,
+            "eligible_before_variation": 23,
+            "species": 19,
+            "genera": 9,
+            "compact": 13,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.8978489606481285,
+            "conditional_lower_tail": 0.002506265664160401,
+            "chain_ratios": [
+              0.8994859562988212,
+              0.896236912931545
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 24637,
+                "changed_trades": 14303
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 25005,
+                "changed_trades": 14538
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 29,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 248,
+            "eligible_before_variation": 23,
+            "species": 18,
+            "genera": 8,
+            "compact": 10,
+            "below_null_2p5": 1,
+            "equal_genus_ratio": 0.9503549618373431,
+            "conditional_lower_tail": 0.21052631578947367,
+            "chain_ratios": [
+              0.9476722894111733,
+              0.953112145334299
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 29121,
+                "changed_trades": 16150
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 28951,
+                "changed_trades": 16168
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 17,
+            "genera": 8,
+            "historical_ratio": 0.8967230805651988,
+            "modern_ratio": 0.955504198833976,
+            "log_ratio_difference": -0.06349206097756356,
+            "adequate_support": true
+          }
+        },
+        "rarefied_1": {
+          "historical_support": {
+            "species": 26,
+            "regions": 76,
+            "pooled_cells": 518,
+            "species_region_cells": 1019,
+            "incidences": 269
+          },
+          "modern_support": {
+            "species": 28,
+            "regions": 76,
+            "pooled_cells": 518,
+            "species_region_cells": 963,
+            "incidences": 251
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 26,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 269,
+            "eligible_before_variation": 24,
+            "species": 20,
+            "genera": 10,
+            "compact": 13,
+            "below_null_2p5": 1,
+            "equal_genus_ratio": 0.8841458830508353,
+            "conditional_lower_tail": 0.002506265664160401,
+            "chain_ratios": [
+              0.8834974196736924,
+              0.8848403474571161
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 21800,
+                "changed_trades": 12662
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 22161,
+                "changed_trades": 12956
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 28,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 251,
+            "eligible_before_variation": 23,
+            "species": 18,
+            "genera": 8,
+            "compact": 10,
+            "below_null_2p5": 1,
+            "equal_genus_ratio": 0.9511461693616527,
+            "conditional_lower_tail": 0.14536340852130325,
+            "chain_ratios": [
+              0.950514641660426,
+              0.9517994029582818
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 25877,
+                "changed_trades": 14178
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 26090,
+                "changed_trades": 14392
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 17,
+            "genera": 8,
+            "historical_ratio": 0.9229222081820719,
+            "modern_ratio": 0.9563393767007843,
+            "log_ratio_difference": -0.03556789714588471,
+            "adequate_support": true
+          }
+        },
+        "rarefied_2": {
+          "historical_support": {
+            "species": 27,
+            "regions": 76,
+            "pooled_cells": 518,
+            "species_region_cells": 1007,
+            "incidences": 277
+          },
+          "modern_support": {
+            "species": 28,
+            "regions": 76,
+            "pooled_cells": 518,
+            "species_region_cells": 947,
+            "incidences": 250
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 27,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 277,
+            "eligible_before_variation": 24,
+            "species": 19,
+            "genera": 9,
+            "compact": 14,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9144764016458556,
+            "conditional_lower_tail": 0.002506265664160401,
+            "chain_ratios": [
+              0.9143838704618842,
+              0.9146293237571427
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 22532,
+                "changed_trades": 12767
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 22133,
+                "changed_trades": 12552
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 28,
+            "regions": 76,
+            "strata": 33,
+            "incidences": 250,
+            "eligible_before_variation": 22,
+            "species": 17,
+            "genera": 8,
+            "compact": 11,
+            "below_null_2p5": 1,
+            "equal_genus_ratio": 0.9475732289966772,
+            "conditional_lower_tail": 0.17543859649122806,
+            "chain_ratios": [
+              0.9453100104615934,
+              0.949980290228638
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 25116,
+                "changed_trades": 13879
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 25130,
+                "changed_trades": 13872
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 16,
+            "genera": 8,
+            "historical_ratio": 0.9244643835742611,
+            "modern_ratio": 0.9525558751054141,
+            "log_ratio_difference": -0.029934241791662937,
+            "adequate_support": true
+          }
+        }
+      },
+      "explicit_historical_presence": {
+        "common_full": {
+          "historical_support": {
+            "species": 24,
+            "regions": 45,
+            "pooled_cells": 1052,
+            "species_region_cells": 1940,
+            "incidences": 201
+          },
+          "modern_support": {
+            "species": 24,
+            "regions": 45,
+            "pooled_cells": 546,
+            "species_region_cells": 1104,
+            "incidences": 187
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 24,
+            "regions": 45,
+            "strata": 21,
+            "incidences": 201,
+            "eligible_before_variation": 21,
+            "species": 18,
+            "genera": 9,
+            "compact": 10,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.972934636827513,
+            "conditional_lower_tail": 0.047619047619047616,
+            "chain_ratios": [
+              0.9733290406899199,
+              0.9725704103637658
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 12985,
+                "changed_trades": 7425
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 12994,
+                "changed_trades": 7333
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 24,
+            "regions": 45,
+            "strata": 21,
+            "incidences": 187,
+            "eligible_before_variation": 20,
+            "species": 16,
+            "genera": 8,
+            "compact": 11,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 0.9871086869081921,
+            "conditional_lower_tail": 0.5588972431077694,
+            "chain_ratios": [
+              0.9834569179607511,
+              0.9909036871967826
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 14349,
+                "changed_trades": 7913
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 14430,
+                "changed_trades": 7950
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 13,
+            "genera": 7,
+            "historical_ratio": 0.9971811455903169,
+            "modern_ratio": 1.006072275283932,
+            "log_ratio_difference": -0.008876748177239643,
+            "adequate_support": true
+          }
+        },
+        "exact_shared_cells": {
+          "historical_support": {
+            "species": 21,
+            "regions": 26,
+            "pooled_cells": 76,
+            "species_region_cells": 174,
+            "incidences": 82
+          },
+          "modern_support": {
+            "species": 22,
+            "regions": 26,
+            "pooled_cells": 76,
+            "species_region_cells": 146,
+            "incidences": 69
+          },
+          "historical": {
+            "status": "estimated",
+            "matrix_species": 21,
+            "regions": 26,
+            "strata": 14,
+            "incidences": 82,
+            "eligible_before_variation": 10,
+            "species": 8,
+            "genera": 5,
+            "compact": 4,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 1.0016613251202284,
+            "conditional_lower_tail": 0.6240601503759399,
+            "chain_ratios": [
+              1.001452610398608,
+              1.0019039416639874
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 9021,
+                "changed_trades": 5263
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 9020,
+                "changed_trades": 5212
+              }
+            ]
+          },
+          "modern": {
+            "status": "estimated",
+            "matrix_species": 22,
+            "regions": 26,
+            "strata": 14,
+            "incidences": 69,
+            "eligible_before_variation": 9,
+            "species": 8,
+            "genera": 7,
+            "compact": 3,
+            "below_null_2p5": 0,
+            "equal_genus_ratio": 1.0440235113508332,
+            "conditional_lower_tail": 0.8395989974937343,
+            "chain_ratios": [
+              1.0502668955242236,
+              1.037954913753832
+            ],
+            "chains": [
+              {
+                "chain": 0,
+                "nontrivial_attempts": 10305,
+                "changed_trades": 5721
+              },
+              {
+                "chain": 1,
+                "nontrivial_attempts": 10364,
+                "changed_trades": 5792
+              }
+            ]
+          },
+          "common_scored": {
+            "species": 6,
+            "genera": 5,
+            "historical_ratio": 1.004588039667294,
+            "modern_ratio": 1.012990861902456,
+            "log_ratio_difference": -0.008329657703224655,
+            "adequate_support": false
+          }
+        }
+      }
+    }
+  }
+}
