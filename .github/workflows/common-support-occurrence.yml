@@ -1,0 +1,60 @@
+name: Common-support seagrass occurrence geography
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/306_common_support_occurrence_geography.py','.github/workflows/common-support-occurrence.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  common-support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+          use-public-rspm: true
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 netCDF4==1.7.2 rasterio==1.4.3 shapely==2.1.1
+      - run: python -m py_compile analysis/306_common_support_occurrence_geography.py
+      - name: Reuse exact archived climate sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/15330743772/zip -o pinned_climate.zip
+          echo '680794e7151576f9bd8cf4272a3a86555dab9075fe82cbdd01730b66164de8f1  pinned_climate.zip' | sha256sum -c -
+          unzip -q pinned_climate.zip -d pinned_climate
+      - name: Run common-support point comparison
+        run: |
+          python - <<'PY'
+          import importlib.util
+          from pathlib import Path
+          spec=importlib.util.spec_from_file_location("common306", "analysis/306_common_support_occurrence_geography.py")
+          p=importlib.util.module_from_spec(spec);spec.loader.exec_module(p)
+          base=p.m.m.m;original=base.get
+          def cached_get(url,cap):
+              names={base.NOAA:'sst.mon.ltm.1991-2020.nc', **{v[0]:k+'.tsv' for k,v in base.SOURCES.items()}}
+              name='meow.geojson' if url.startswith(base.MEOW+'?') else names.get(url)
+              if name is None:return original(url,cap)
+              files=list(Path('pinned_climate').rglob(name))
+              assert len(files)==1,(name,files)
+              b=files[0].read_bytes()
+              assert len(b)<=cap
+              return b
+          base.get=cached_get
+          p.main()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: common-support-occurrence
+          path: common_support_occurrence/results.json
+          if-no-files-found: warn
