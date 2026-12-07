@@ -1,0 +1,1136 @@
+{
+  "verified_run": {
+    "run_id": 47730910486,
+    "job_id": 146339821838,
+    "artifact_id": 16021970922,
+    "artifact_digest": "sha256:d7696737e42a161677754afcd79ff39c89a21ba6814d1a6ed508c57d96ba8280",
+    "source_commit": "3dc67ad869011fb34d49497a9a6c407d91b31214",
+    "verification": "successful workflow log parsed; artifact archive bytes not independently retrieved"
+  },
+  "result": {
+    "source": {
+      "url": "https://raw.githubusercontent.com/jorgeassis/marineforestsDB/cefc7360b54607ca9252bf55cd2a0ba3be8d8211/Data/dataSeagrasses.RData.zip",
+      "bytes": 55839987,
+      "sha256": "d85b5ebc22397763ebca9eac342c00a7bb7c99bfcb014dd1016efedf754a7f8d",
+      "rows": 1663357,
+      "columns": [
+        "id",
+        "occurrenceID",
+        "recordNumber",
+        "modified",
+        "license",
+        "rightsHolder",
+        "accessRights",
+        "bibliographicCitation",
+        "bibliographicCitationDOI",
+        "sourceBibliographicCitation",
+        "institutionID",
+        "collectionID",
+        "datasetID",
+        "institutionCode",
+        "collectionCode",
+        "datasetName",
+        "ownerInstitutionCode",
+        "basisOfRecord",
+        "dataGeneralizations",
+        "dynamicProperties",
+        "catalogNumber",
+        "recordedBy",
+        "individualCount",
+        "organismQuantity",
+        "organismQuantityType",
+        "sex",
+        "lifeStage",
+        "reproductiveCondition",
+        "establishmentMeans",
+        "occurrenceStatus",
+        "preparations",
+        "disposition",
+        "associatedMedia",
+        "associatedReferences",
+        "associatedSequences",
+        "occurrenceRemarks",
+        "materialSample",
+        "materialSampleID",
+        "eventID",
+        "parentEventID",
+        "fieldNumber",
+        "eventDate",
+        "eventTime",
+        "startDayOfYear",
+        "endDayOfYear",
+        "year",
+        "month",
+        "day",
+        "verbatimEventDate",
+        "habitat",
+        "samplingProtocol",
+        "sampleSizeValue",
+        "sampleSizeUnit",
+        "samplingEffort",
+        "fieldNotes",
+        "eventRemarks",
+        "locationID",
+        "higherGeographyID",
+        "higherGeography",
+        "continent",
+        "waterBody",
+        "islandGroup",
+        "island",
+        "country",
+        "countryCode",
+        "stateProvince",
+        "county",
+        "municipality",
+        "locality",
+        "verbatimLocality",
+        "minimumDepthInMeters",
+        "maximumDepthInMeters",
+        "verbatimDepth",
+        "depthAccuracy",
+        "decimalLatitude",
+        "decimalLongitude",
+        "geodeticDatum",
+        "coordinateUncertaintyInMeters",
+        "coordinatePrecision",
+        "pointRadiusSpatialFit",
+        "georeferencedBy",
+        "georeferencedDate",
+        "georeferenceProtocol",
+        "georeferenceSources",
+        "georeferenceVerificationStatus",
+        "georeferenceRemarks",
+        "identification",
+        "identificationID",
+        "identificationQualifier",
+        "typeStatus",
+        "identifiedBy",
+        "dateIdentified",
+        "identificationReferences",
+        "identificationVerificationStatus",
+        "previousIdentifications",
+        "identificationRemarks",
+        "aphiaID",
+        "parentAphiaID",
+        "acceptedAphiaID",
+        "name",
+        "scientificNameAuthorship",
+        "acceptedName",
+        "kingdom",
+        "phylum",
+        "class",
+        "order",
+        "family",
+        "genus",
+        "taxonRank",
+        "taxonomicStatus",
+        "flagHumanCuratedDistribution",
+        "flagMachineOnLand",
+        "flagMachineSuitableLightBottom",
+        "additionalRecordNotes",
+        "sourceType"
+      ],
+      "object": "finalDataBaseS",
+      "flags": {
+        "flagMachineOnLand": {
+          "1": 1656388,
+          "-1": 6969
+        },
+        "flagMachineSuitableLightBottom": {
+          "1": 1546936,
+          "-1": 116421
+        },
+        "flagHumanCuratedDistribution": {
+          "1": 1594905,
+          "-1": 68452
+        }
+      },
+      "source_type_counts": {
+        "External Biodiversity Information Facility": 1660359,
+        "Literature": 2376,
+        "Herbarium": 622
+      },
+      "year_range": [
+        1770,
+        2019
+      ]
+    },
+    "point_qc": {
+      "source_rows": 1663357,
+      "exact_name_rows": 1399771,
+      "exact_name_species": 46,
+      "unmatched_names": {
+        "Cymodocea serrulata": 132390,
+        "Zostera muelleri subsp. capricorni": 105913,
+        "Zostera subg. Zostera marina": 22684,
+        "Zostera noltei": 1827,
+        "Zostera muelleri subsp. mucronata": 335,
+        "Halophila engelmannii": 142,
+        "Zostera subg. Zosterella capensis": 125,
+        "Zostera novazelandica": 99,
+        "Halophila ovata": 29,
+        "Halodule beaudettei": 26,
+        "Thalassodendron pachyrizum": 8,
+        "Halophila gaudichaudii": 5,
+        "Thalassodendron leptocaule": 3
+      },
+      "valid_coords": 1399771,
+      "unique_coords": 93954,
+      "unique_ambiguous": 0,
+      "unique_unmatched": 90,
+      "region_matched_records": 1399312
+    },
+    "source_status_audit": {
+      "absent": 1479422,
+      "present": 158720,
+      "": 25213,
+      "unknown": 1,
+      "comum": 1
+    },
+    "supersedes": "305 withdrawn as presence-range analysis",
+    "panels": {
+      "primary": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 100,
+        "strata": 48,
+        "incidences": 439,
+        "eligible_before_variation": 36,
+        "species": 33,
+        "genera": 10,
+        "compact": 25,
+        "below_null_2p5": 3,
+        "equal_genus_ratio": 0.9027591371404887,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.9018240027054707,
+          0.9037473032292409
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 32610,
+            "changed_trades": 19143
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 32877,
+            "changed_trades": 19467
+          }
+        ],
+        "support": {
+          "records": 99177,
+          "status_counts": {
+            "present": 99177
+          },
+          "species": 42,
+          "regions": 100,
+          "incidences": 439,
+          "species_region_cells": 5538,
+          "pooled_cells": 2738,
+          "geography_flagged_records": 13816
+        }
+      },
+      "primary_province": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 100,
+        "strata": 68,
+        "incidences": 439,
+        "eligible_before_variation": 36,
+        "species": 29,
+        "genera": 10,
+        "compact": 21,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.9512033606762326,
+        "conditional_lower_tail": 0.007518796992481203,
+        "chain_ratios": [
+          0.9509691853109917,
+          0.9514724245428527
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 15009,
+            "changed_trades": 8055
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 15176,
+            "changed_trades": 8113
+          }
+        ],
+        "support": {
+          "records": 99177,
+          "status_counts": {
+            "present": 99177
+          },
+          "species": 42,
+          "regions": 100,
+          "incidences": 439,
+          "species_region_cells": 5538,
+          "pooled_cells": 2738,
+          "geography_flagged_records": 13816
+        }
+      },
+      "primary_effort": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 100,
+        "strata": 80,
+        "incidences": 439,
+        "eligible_before_variation": 36,
+        "species": 23,
+        "genera": 9,
+        "compact": 16,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9769782891596914,
+        "conditional_lower_tail": 0.10275689223057644,
+        "chain_ratios": [
+          0.9780527452690445,
+          0.9759396689705698
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 11944,
+            "changed_trades": 6074
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 12049,
+            "changed_trades": 6123
+          }
+        ],
+        "support": {
+          "records": 99177,
+          "status_counts": {
+            "present": 99177
+          },
+          "species": 42,
+          "regions": 100,
+          "incidences": 439,
+          "species_region_cells": 5538,
+          "pooled_cells": 2738,
+          "geography_flagged_records": 13816
+        }
+      },
+      "primary_bins2": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 100,
+        "strata": 63,
+        "incidences": 439,
+        "eligible_before_variation": 36,
+        "species": 29,
+        "genera": 9,
+        "compact": 24,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9372358492015321,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.9369614437336452,
+          0.9375929083337953
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 22031,
+            "changed_trades": 12104
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 22037,
+            "changed_trades": 12116
+          }
+        ],
+        "support": {
+          "records": 99177,
+          "status_counts": {
+            "present": 99177
+          },
+          "species": 42,
+          "regions": 100,
+          "incidences": 439,
+          "species_region_cells": 5538,
+          "pooled_cells": 2738,
+          "geography_flagged_records": 13816
+        }
+      },
+      "primary_bins4": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 100,
+        "strata": 45,
+        "incidences": 439,
+        "eligible_before_variation": 36,
+        "species": 34,
+        "genera": 10,
+        "compact": 28,
+        "below_null_2p5": 4,
+        "equal_genus_ratio": 0.82505923674087,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8255026652205328,
+          0.8247160092804978
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 35184,
+            "changed_trades": 21574
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 35279,
+            "changed_trades": 21472
+          }
+        ],
+        "support": {
+          "records": 99177,
+          "status_counts": {
+            "present": 99177
+          },
+          "species": 42,
+          "regions": 100,
+          "incidences": 439,
+          "species_region_cells": 5538,
+          "pooled_cells": 2738,
+          "geography_flagged_records": 13816
+        }
+      },
+      "1km": {
+        "status": "estimated",
+        "matrix_species": 34,
+        "regions": 75,
+        "strata": 36,
+        "incidences": 312,
+        "eligible_before_variation": 30,
+        "species": 27,
+        "genera": 9,
+        "compact": 21,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.8784610097763438,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8767514889413418,
+          0.8802545500256159
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 26004,
+            "changed_trades": 16027
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 26450,
+            "changed_trades": 16376
+          }
+        ],
+        "support": {
+          "records": 41855,
+          "status_counts": {
+            "present": 41855
+          },
+          "species": 34,
+          "regions": 75,
+          "incidences": 312,
+          "species_region_cells": 3280,
+          "pooled_cells": 1930,
+          "geography_flagged_records": 6226
+        }
+      },
+      "three_cells": {
+        "status": "estimated",
+        "matrix_species": 36,
+        "regions": 72,
+        "strata": 34,
+        "incidences": 272,
+        "eligible_before_variation": 27,
+        "species": 24,
+        "genera": 9,
+        "compact": 18,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9332142150419576,
+        "conditional_lower_tail": 0.022556390977443608,
+        "chain_ratios": [
+          0.9324633098684998,
+          0.9340386056520165
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 18661,
+            "changed_trades": 11185
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 18445,
+            "changed_trades": 10922
+          }
+        ],
+        "support": {
+          "records": 99177,
+          "status_counts": {
+            "present": 99177
+          },
+          "species": 36,
+          "regions": 72,
+          "incidences": 272,
+          "species_region_cells": 5538,
+          "pooled_cells": 2738,
+          "geography_flagged_records": 13816
+        }
+      },
+      "2000_plus": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 96,
+        "strata": 48,
+        "incidences": 408,
+        "eligible_before_variation": 36,
+        "species": 33,
+        "genera": 10,
+        "compact": 25,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.9160170391575302,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.916213279246978,
+          0.9158811268501433
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 30078,
+            "changed_trades": 17534
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 30354,
+            "changed_trades": 17769
+          }
+        ],
+        "support": {
+          "records": 76799,
+          "status_counts": {
+            "present": 76799
+          },
+          "species": 42,
+          "regions": 96,
+          "incidences": 408,
+          "species_region_cells": 4608,
+          "pooled_cells": 2396,
+          "geography_flagged_records": 13201
+        }
+      },
+      "all_years": {
+        "status": "estimated",
+        "matrix_species": 43,
+        "regions": 106,
+        "strata": 48,
+        "incidences": 483,
+        "eligible_before_variation": 36,
+        "species": 33,
+        "genera": 10,
+        "compact": 25,
+        "below_null_2p5": 3,
+        "equal_genus_ratio": 0.9080973592725052,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.9068820582741426,
+          0.9093578731944768
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 40197,
+            "changed_trades": 23899
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 40015,
+            "changed_trades": 23636
+          }
+        ],
+        "support": {
+          "records": 105982,
+          "status_counts": {
+            "present": 105982
+          },
+          "species": 43,
+          "regions": 106,
+          "incidences": 483,
+          "species_region_cells": 6449,
+          "pooled_cells": 3048,
+          "geography_flagged_records": 13820
+        }
+      },
+      "no_physical_flags": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 104,
+        "strata": 51,
+        "incidences": 454,
+        "eligible_before_variation": 36,
+        "species": 33,
+        "genera": 10,
+        "compact": 25,
+        "below_null_2p5": 3,
+        "equal_genus_ratio": 0.9009614385807813,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.9001549062337987,
+          0.9018003707327298
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 37556,
+            "changed_trades": 22176
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 37599,
+            "changed_trades": 22028
+          }
+        ],
+        "support": {
+          "records": 105238,
+          "status_counts": {
+            "present": 105238
+          },
+          "species": 42,
+          "regions": 104,
+          "incidences": 454,
+          "species_region_cells": 5935,
+          "pooled_cells": 2987,
+          "geography_flagged_records": 14930
+        }
+      },
+      "geo_pruned": {
+        "status": "estimated",
+        "matrix_species": 42,
+        "regions": 85,
+        "strata": 35,
+        "incidences": 388,
+        "eligible_before_variation": 35,
+        "species": 32,
+        "genera": 10,
+        "compact": 24,
+        "below_null_2p5": 3,
+        "equal_genus_ratio": 0.9053998907326442,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.9042936567013515,
+          0.9065644541474526
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 28761,
+            "changed_trades": 16735
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 28938,
+            "changed_trades": 16872
+          }
+        ],
+        "support": {
+          "records": 85361,
+          "status_counts": {
+            "present": 85361
+          },
+          "species": 42,
+          "regions": 85,
+          "incidences": 388,
+          "species_region_cells": 4463,
+          "pooled_cells": 1881,
+          "geography_flagged_records": 0
+        }
+      },
+      "blank_sensitivity": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 128,
+        "strata": 57,
+        "incidences": 558,
+        "eligible_before_variation": 39,
+        "species": 31,
+        "genera": 9,
+        "compact": 25,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.8400537150738222,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8381188584375062,
+          0.8422100753328642
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 43399,
+            "changed_trades": 26521
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 43408,
+            "changed_trades": 26635
+          }
+        ],
+        "support": {
+          "records": 108529,
+          "status_counts": {
+            "present": 99177,
+            "": 9352
+          },
+          "species": 44,
+          "regions": 128,
+          "incidences": 558,
+          "species_region_cells": 7142,
+          "pooled_cells": 3958,
+          "geography_flagged_records": 15382
+        }
+      }
+    },
+    "assessment": {
+      "primary": {
+        "audit": {
+          "records": 1202351,
+          "status_counts": {
+            "absent": 1103174,
+            "present": 99177
+          },
+          "present_species_region": 439,
+          "absent_species_region": 39,
+          "mixed_species_region": 34,
+          "assessed_species_region": 444,
+          "present_species_region_cell": 5538,
+          "absent_species_region_cell": 16017,
+          "mixed_species_region_cell": 1503,
+          "fraction_present_cells_mixed": 0.271397616468039,
+          "dataset": {
+            "groups": 60,
+            "top": {
+              "": {
+                "absent": 608953,
+                "present": 73197,
+                "_total": 682150
+              },
+              "Collation of spatial seagrass data from 1984 - 2014 for the Great Barrier Reef World Heritage Area (GBRWHA) (NESP TWQ 3.1, TropWATER, JCU), Australia (1984-2014)": {
+                "absent": 494221,
+                "present": 20849,
+                "_total": 515070
+              },
+              "Australian Seagrass distribution Points Dataset 2005": {
+                "absent": 0,
+                "present": 1437,
+                "_total": 1437
+              },
+              "Occurrence data of seagrasses in Southeast Asia extracted from literature": {
+                "absent": 0,
+                "present": 826,
+                "_total": 826
+              },
+              "MEL AVH data": {
+                "absent": 0,
+                "present": 668,
+                "_total": 668
+              },
+              "iNaturalist research-grade observations": {
+                "absent": 0,
+                "present": 477,
+                "_total": 477
+              },
+              "Survey data of seagrass beds on the Monitoring sites 1000 project, BDCJ": {
+                "absent": 0,
+                "present": 304,
+                "_total": 304
+              },
+              "Victorian Biodiversity Atlas": {
+                "absent": 0,
+                "present": 215,
+                "_total": 215
+              },
+              "BRI AVH data": {
+                "absent": 0,
+                "present": 214,
+                "_total": 214
+              },
+              "WildNet - Queensland Wildlife Data": {
+                "absent": 0,
+                "present": 213,
+                "_total": 213
+              },
+              "CSIRO, Benthic Plant Invertebrate and Fish Biodiversity, Great Barrier Reef, Northeast Australia, 2003-2006": {
+                "absent": 0,
+                "present": 119,
+                "_total": 119
+              },
+              "Tasmanian Natural Values Atlas": {
+                "absent": 0,
+                "present": 114,
+                "_total": 114
+              },
+              "CSIRO, Benthic Plant Invertebrate and Fish Biodiversity, Great Barrier Reef, Northeast Australia, 2003-2006 - Version 7": {
+                "absent": 0,
+                "present": 100,
+                "_total": 100
+              },
+              "Données d'observation flore du réseau des CBN issues du SI de la FCBN": {
+                "absent": 0,
+                "present": 70,
+                "_total": 70
+              },
+              "iNaturalist": {
+                "absent": 0,
+                "present": 48,
+                "_total": 48
+              },
+              "CSIRO, SRFME, Algal Biomass, Perth region, Southwest Australia, 2003-2005": {
+                "absent": 0,
+                "present": 38,
+                "_total": 38
+              },
+              "CSIRO, SRFME, Algal Biomass, Perth region, Southwest Australia, 2003-2005 - Version 6": {
+                "absent": 0,
+                "present": 34,
+                "_total": 34
+              },
+              "Kartleggingsmidler Sabima": {
+                "absent": 0,
+                "present": 28,
+                "_total": 28
+              },
+              "OEH Atlas of NSW Wildlife": {
+                "absent": 0,
+                "present": 24,
+                "_total": 24
+              },
+              "Condition of rocky reef communities around Tasmania: algal surveys, Australia (1992-1995 and 2006-2007)": {
+                "absent": 0,
+                "present": 22,
+                "_total": 22
+              },
+              "HO AVH data": {
+                "absent": 0,
+                "present": 17,
+                "_total": 17
+              },
+              "Florakartlegging Østfold": {
+                "absent": 0,
+                "present": 14,
+                "_total": 14
+              },
+              "Moscow Digital Herbarium": {
+                "absent": 0,
+                "present": 13,
+                "_total": 13
+              },
+              "MEDITS-Spain: Demersal and mega-benthic species from the MEDITS (Mediterranean International Trawl Survey) project on the Spanish continental shelf between 1994 and 2010": {
+                "absent": 0,
+                "present": 11,
+                "_total": 11
+              },
+              "Survey data of algal beds on the Monitoring sites 1000 project, BDCJ": {
+                "absent": 0,
+                "present": 10,
+                "_total": 10
+              }
+            }
+          },
+          "basis": {
+            "groups": 6,
+            "top": {
+              "HumanObservation": {
+                "absent": 1103174,
+                "present": 95396,
+                "_total": 1198570
+              },
+              "PreservedSpecimen": {
+                "absent": 0,
+                "present": 2877,
+                "_total": 2877
+              },
+              "": {
+                "absent": 0,
+                "present": 634,
+                "_total": 634
+              },
+              "Occurrence": {
+                "absent": 0,
+                "present": 149,
+                "_total": 149
+              },
+              "LivingSpecimen": {
+                "absent": 0,
+                "present": 120,
+                "_total": 120
+              },
+              "MachineObservation": {
+                "absent": 0,
+                "present": 1,
+                "_total": 1
+              }
+            }
+          },
+          "source_type": {
+            "groups": 1,
+            "top": {
+              "External Biodiversity Information Facility": {
+                "absent": 1103174,
+                "present": 99177,
+                "_total": 1202351
+              }
+            }
+          },
+          "rank": {
+            "groups": 1,
+            "top": {
+              "Species": {
+                "absent": 1103174,
+                "present": 99177,
+                "_total": 1202351
+              }
+            }
+          }
+        },
+        "restricted": {
+          "status": "STOP_no_variable_species",
+          "chains": [
+            {
+              "attempts": 37880,
+              "accepted": 0
+            },
+            {
+              "attempts": 37839,
+              "accepted": 0
+            }
+          ],
+          "eligible": 36
+        },
+        "common_scored": null
+      },
+      "1km": {
+        "audit": {
+          "records": 536136,
+          "status_counts": {
+            "absent": 494281,
+            "present": 41855
+          },
+          "present_species_region": 312,
+          "absent_species_region": 28,
+          "mixed_species_region": 23,
+          "assessed_species_region": 317,
+          "present_species_region_cell": 3280,
+          "absent_species_region_cell": 12279,
+          "mixed_species_region_cell": 869,
+          "fraction_present_cells_mixed": 0.2649390243902439,
+          "dataset": {
+            "groups": 40,
+            "top": {
+              "Collation of spatial seagrass data from 1984 - 2014 for the Great Barrier Reef World Heritage Area (GBRWHA) (NESP TWQ 3.1, TropWATER, JCU), Australia (1984-2014)": {
+                "absent": 494221,
+                "present": 20849,
+                "_total": 515070
+              },
+              "": {
+                "absent": 60,
+                "present": 17570,
+                "_total": 17630
+              },
+              "Australian Seagrass distribution Points Dataset 2005": {
+                "absent": 0,
+                "present": 1437,
+                "_total": 1437
+              },
+              "Occurrence data of seagrasses in Southeast Asia extracted from literature": {
+                "absent": 0,
+                "present": 630,
+                "_total": 630
+              },
+              "iNaturalist research-grade observations": {
+                "absent": 0,
+                "present": 296,
+                "_total": 296
+              },
+              "Victorian Biodiversity Atlas": {
+                "absent": 0,
+                "present": 215,
+                "_total": 215
+              },
+              "BRI AVH data": {
+                "absent": 0,
+                "present": 197,
+                "_total": 197
+              },
+              "WildNet - Queensland Wildlife Data": {
+                "absent": 0,
+                "present": 196,
+                "_total": 196
+              },
+              "MEL AVH data": {
+                "absent": 0,
+                "present": 150,
+                "_total": 150
+              },
+              "Tasmanian Natural Values Atlas": {
+                "absent": 0,
+                "present": 112,
+                "_total": 112
+              },
+              "iNaturalist": {
+                "absent": 0,
+                "present": 34,
+                "_total": 34
+              },
+              "Kartleggingsmidler Sabima": {
+                "absent": 0,
+                "present": 28,
+                "_total": 28
+              },
+              "Condition of rocky reef communities around Tasmania: algal surveys, Australia (1992-1995 and 2006-2007)": {
+                "absent": 0,
+                "present": 22,
+                "_total": 22
+              },
+              "OEH Atlas of NSW Wildlife": {
+                "absent": 0,
+                "present": 20,
+                "_total": 20
+              },
+              "HO AVH data": {
+                "absent": 0,
+                "present": 17,
+                "_total": 17
+              },
+              "Florakartlegging Østfold": {
+                "absent": 0,
+                "present": 14,
+                "_total": 14
+              },
+              "Statens naturoppsyn": {
+                "absent": 0,
+                "present": 9,
+                "_total": 9
+              },
+              "Lizard Island Research Station": {
+                "absent": 0,
+                "present": 9,
+                "_total": 9
+              },
+              "Survey of algae, sponges, and ascidians of Fiji, 2007": {
+                "absent": 0,
+                "present": 9,
+                "_total": 9
+              },
+              "Prosjekt Saltens flora": {
+                "absent": 0,
+                "present": 5,
+                "_total": 5
+              },
+              "Queensland Museum provider for OZCAM": {
+                "absent": 0,
+                "present": 4,
+                "_total": 4
+              },
+              "Diveboard - Scuba diving citizen science": {
+                "absent": 0,
+                "present": 4,
+                "_total": 4
+              },
+              "SA Flora (BDBSA)": {
+                "absent": 0,
+                "present": 4,
+                "_total": 4
+              },
+              "Marinkurs SABIMA": {
+                "absent": 0,
+                "present": 3,
+                "_total": 3
+              },
+              "Moscow Digital Herbarium": {
+                "absent": 0,
+                "present": 3,
+                "_total": 3
+              }
+            }
+          },
+          "basis": {
+            "groups": 5,
+            "top": {
+              "HumanObservation": {
+                "absent": 494281,
+                "present": 40570,
+                "_total": 534851
+              },
+              "PreservedSpecimen": {
+                "absent": 0,
+                "present": 1004,
+                "_total": 1004
+              },
+              "": {
+                "absent": 0,
+                "present": 196,
+                "_total": 196
+              },
+              "LivingSpecimen": {
+                "absent": 0,
+                "present": 84,
+                "_total": 84
+              },
+              "MachineObservation": {
+                "absent": 0,
+                "present": 1,
+                "_total": 1
+              }
+            }
+          },
+          "source_type": {
+            "groups": 1,
+            "top": {
+              "External Biodiversity Information Facility": {
+                "absent": 494281,
+                "present": 41855,
+                "_total": 536136
+              }
+            }
+          },
+          "rank": {
+            "groups": 1,
+            "top": {
+              "Species": {
+                "absent": 494281,
+                "present": 41855,
+                "_total": 536136
+              }
+            }
+          }
+        },
+        "restricted": {
+          "status": "STOP_no_variable_species",
+          "chains": [
+            {
+              "attempts": 29212,
+              "accepted": 0
+            },
+            {
+              "attempts": 28838,
+              "accepted": 0
+            }
+          ],
+          "eligible": 30
+        },
+        "common_scored": null
+      }
+    },
+    "pruned_common": {
+      "species": 32,
+      "genera": 10,
+      "mapped_ratio": 0.9026118869927936,
+      "point_ratio": 0.9053998907326442
+    }
+  }
+}
