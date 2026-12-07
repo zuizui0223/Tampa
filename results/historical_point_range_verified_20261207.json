@@ -1,0 +1,739 @@
+{
+  "verified_run": {
+    "run_id": 47628760434,
+    "job_id": 146016168293,
+    "artifact_id": 15977784988,
+    "artifact_digest": "sha256:66edb1d0b03f94b531e1baa88f5fc69f7ac45df279cc3566abb8fcc730d22d57",
+    "source_commit": "0807649f51ea097082d41af9b45e5052241e5253",
+    "verification": "successful workflow log parsed; archive bytes not independently retrieved"
+  },
+  "result": {
+    "source": {
+      "url": "https://raw.githubusercontent.com/jorgeassis/marineforestsDB/cefc7360b54607ca9252bf55cd2a0ba3be8d8211/Data/dataSeagrasses.RData.zip",
+      "bytes": 55839987,
+      "sha256": "d85b5ebc22397763ebca9eac342c00a7bb7c99bfcb014dd1016efedf754a7f8d",
+      "rows": 1663357,
+      "columns": [
+        "id",
+        "occurrenceID",
+        "recordNumber",
+        "modified",
+        "license",
+        "rightsHolder",
+        "accessRights",
+        "bibliographicCitation",
+        "bibliographicCitationDOI",
+        "sourceBibliographicCitation",
+        "institutionID",
+        "collectionID",
+        "datasetID",
+        "institutionCode",
+        "collectionCode",
+        "datasetName",
+        "ownerInstitutionCode",
+        "basisOfRecord",
+        "dataGeneralizations",
+        "dynamicProperties",
+        "catalogNumber",
+        "recordedBy",
+        "individualCount",
+        "organismQuantity",
+        "organismQuantityType",
+        "sex",
+        "lifeStage",
+        "reproductiveCondition",
+        "establishmentMeans",
+        "occurrenceStatus",
+        "preparations",
+        "disposition",
+        "associatedMedia",
+        "associatedReferences",
+        "associatedSequences",
+        "occurrenceRemarks",
+        "materialSample",
+        "materialSampleID",
+        "eventID",
+        "parentEventID",
+        "fieldNumber",
+        "eventDate",
+        "eventTime",
+        "startDayOfYear",
+        "endDayOfYear",
+        "year",
+        "month",
+        "day",
+        "verbatimEventDate",
+        "habitat",
+        "samplingProtocol",
+        "sampleSizeValue",
+        "sampleSizeUnit",
+        "samplingEffort",
+        "fieldNotes",
+        "eventRemarks",
+        "locationID",
+        "higherGeographyID",
+        "higherGeography",
+        "continent",
+        "waterBody",
+        "islandGroup",
+        "island",
+        "country",
+        "countryCode",
+        "stateProvince",
+        "county",
+        "municipality",
+        "locality",
+        "verbatimLocality",
+        "minimumDepthInMeters",
+        "maximumDepthInMeters",
+        "verbatimDepth",
+        "depthAccuracy",
+        "decimalLatitude",
+        "decimalLongitude",
+        "geodeticDatum",
+        "coordinateUncertaintyInMeters",
+        "coordinatePrecision",
+        "pointRadiusSpatialFit",
+        "georeferencedBy",
+        "georeferencedDate",
+        "georeferenceProtocol",
+        "georeferenceSources",
+        "georeferenceVerificationStatus",
+        "georeferenceRemarks",
+        "identification",
+        "identificationID",
+        "identificationQualifier",
+        "typeStatus",
+        "identifiedBy",
+        "dateIdentified",
+        "identificationReferences",
+        "identificationVerificationStatus",
+        "previousIdentifications",
+        "identificationRemarks",
+        "aphiaID",
+        "parentAphiaID",
+        "acceptedAphiaID",
+        "name",
+        "scientificNameAuthorship",
+        "acceptedName",
+        "kingdom",
+        "phylum",
+        "class",
+        "order",
+        "family",
+        "genus",
+        "taxonRank",
+        "taxonomicStatus",
+        "flagHumanCuratedDistribution",
+        "flagMachineOnLand",
+        "flagMachineSuitableLightBottom",
+        "additionalRecordNotes",
+        "sourceType"
+      ],
+      "object": "finalDataBaseS",
+      "flags": {
+        "flagMachineOnLand": {
+          "1": 1656388,
+          "-1": 6969
+        },
+        "flagMachineSuitableLightBottom": {
+          "1": 1546936,
+          "-1": 116421
+        },
+        "flagHumanCuratedDistribution": {
+          "1": 1594905,
+          "-1": 68452
+        }
+      },
+      "source_type_counts": {
+        "External Biodiversity Information Facility": 1660359,
+        "Literature": 2376,
+        "Herbarium": 622
+      },
+      "year_range": [
+        1770,
+        2019
+      ]
+    },
+    "point_qc": {
+      "source_rows": 1663357,
+      "exact_name_rows": 1399771,
+      "exact_name_species": 46,
+      "unmatched_names": {
+        "Cymodocea serrulata": 132390,
+        "Zostera muelleri subsp. capricorni": 105913,
+        "Zostera subg. Zostera marina": 22684,
+        "Zostera noltei": 1827,
+        "Zostera muelleri subsp. mucronata": 335,
+        "Halophila engelmannii": 142,
+        "Zostera subg. Zosterella capensis": 125,
+        "Zostera novazelandica": 99,
+        "Halophila ovata": 29,
+        "Halodule beaudettei": 26,
+        "Thalassodendron pachyrizum": 8,
+        "Halophila gaudichaudii": 5,
+        "Thalassodendron leptocaule": 3
+      },
+      "valid_coords": 1399771,
+      "unique_coords": 93954,
+      "unique_ambiguous": 0,
+      "unique_unmatched": 90,
+      "region_matched_records": 1399312
+    },
+    "panels": {
+      "primary": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 128,
+        "strata": 57,
+        "incidences": 563,
+        "eligible_before_variation": 39,
+        "species": 31,
+        "genera": 9,
+        "compact": 26,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.838848061601018,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8410146087410141,
+          0.8367786095736992
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 45282,
+            "changed_trades": 27553
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 45586,
+            "changed_trades": 27564
+          }
+        ],
+        "support": {
+          "records": 1211704,
+          "geography_flagged_records": 56974,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 128,
+          "incidences": 563,
+          "distinct_species_region_cells": 21649,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1209857,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "primary_province": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 128,
+        "strata": 82,
+        "incidences": 563,
+        "eligible_before_variation": 39,
+        "species": 25,
+        "genera": 9,
+        "compact": 16,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9418646275216833,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.9418376704522031,
+          0.9418939993772728
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 24587,
+            "changed_trades": 13167
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 24704,
+            "changed_trades": 13250
+          }
+        ],
+        "support": {
+          "records": 1211704,
+          "geography_flagged_records": 56974,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 128,
+          "incidences": 563,
+          "distinct_species_region_cells": 21649,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1209857,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "primary_effort": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 128,
+        "strata": 98,
+        "incidences": 563,
+        "eligible_before_variation": 39,
+        "species": 28,
+        "genera": 9,
+        "compact": 17,
+        "below_null_2p5": 0,
+        "equal_genus_ratio": 0.9562227606110899,
+        "conditional_lower_tail": 0.02756892230576441,
+        "chain_ratios": [
+          0.9553607792923063,
+          0.9571807944739796
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 25469,
+            "changed_trades": 13353
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 25200,
+            "changed_trades": 13045
+          }
+        ],
+        "support": {
+          "records": 1211704,
+          "geography_flagged_records": 56974,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 128,
+          "incidences": 563,
+          "distinct_species_region_cells": 21649,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1209857,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "primary_bins_2": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 128,
+        "strata": 80,
+        "incidences": 563,
+        "eligible_before_variation": 39,
+        "species": 31,
+        "genera": 9,
+        "compact": 25,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.924247217874289,
+        "conditional_lower_tail": 0.007518796992481203,
+        "chain_ratios": [
+          0.9256138177899077,
+          0.9229375028973632
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 31210,
+            "changed_trades": 17831
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 31417,
+            "changed_trades": 17997
+          }
+        ],
+        "support": {
+          "records": 1211704,
+          "geography_flagged_records": 56974,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 128,
+          "incidences": 563,
+          "distinct_species_region_cells": 21649,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1209857,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "primary_bins_4": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 128,
+        "strata": 57,
+        "incidences": 563,
+        "eligible_before_variation": 39,
+        "species": 34,
+        "genera": 10,
+        "compact": 29,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.8230398743118881,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8224675258447376,
+          0.823715249127761
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 45800,
+            "changed_trades": 28627
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 46020,
+            "changed_trades": 28836
+          }
+        ],
+        "support": {
+          "records": 1211704,
+          "geography_flagged_records": 56974,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 128,
+          "incidences": 563,
+          "distinct_species_region_cells": 21649,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1209857,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "geo_pruned": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 105,
+        "strata": 39,
+        "incidences": 490,
+        "eligible_before_variation": 39,
+        "species": 30,
+        "genera": 9,
+        "compact": 25,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.8285912897975604,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8271784134274293,
+          0.8301066646951928
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 40740,
+            "changed_trades": 24557
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 41068,
+            "changed_trades": 24669
+          }
+        ],
+        "support": {
+          "records": 1154730,
+          "geography_flagged_records": 0,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 105,
+          "incidences": 490,
+          "distinct_species_region_cells": 18880,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1152883,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "2000_plus": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 122,
+        "strata": 57,
+        "incidences": 519,
+        "eligible_before_variation": 39,
+        "species": 31,
+        "genera": 9,
+        "compact": 24,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.8558347762858741,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8552161802076136,
+          0.8564910120232836
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 43295,
+            "changed_trades": 26270
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 43583,
+            "changed_trades": 26463
+          }
+        ],
+        "support": {
+          "records": 959084,
+          "geography_flagged_records": 52389,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 122,
+          "incidences": 519,
+          "distinct_species_region_cells": 16632,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 957301,
+            "Literature": 1736,
+            "Herbarium": 47
+          },
+          "year_min": 2000,
+          "year_max": 2018
+        }
+      },
+      "all_years": {
+        "status": "estimated",
+        "matrix_species": 46,
+        "regions": 133,
+        "strata": 58,
+        "incidences": 640,
+        "eligible_before_variation": 39,
+        "species": 31,
+        "genera": 9,
+        "compact": 26,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.8557805277714876,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8566230397701985,
+          0.8551824122482704
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 51258,
+            "changed_trades": 31246
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 51079,
+            "changed_trades": 31164
+          }
+        ],
+        "support": {
+          "records": 1280168,
+          "geography_flagged_records": 56986,
+          "geography_flag_missing": 0,
+          "species": 46,
+          "regions": 133,
+          "incidences": 640,
+          "distinct_species_region_cells": 23664,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1278192,
+            "Literature": 1807,
+            "Herbarium": 169
+          },
+          "year_min": 1770,
+          "year_max": 2018
+        }
+      },
+      "known_uncertainty_1km": {
+        "status": "estimated",
+        "matrix_species": 35,
+        "regions": 77,
+        "strata": 37,
+        "incidences": 328,
+        "eligible_before_variation": 31,
+        "species": 26,
+        "genera": 9,
+        "compact": 21,
+        "below_null_2p5": 1,
+        "equal_genus_ratio": 0.8676419150744673,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8650090145118802,
+          0.8703481420258035
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 27359,
+            "changed_trades": 16738
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 27005,
+            "changed_trades": 16486
+          }
+        ],
+        "support": {
+          "records": 537358,
+          "geography_flagged_records": 6931,
+          "geography_flag_missing": 0,
+          "species": 35,
+          "regions": 77,
+          "incidences": 328,
+          "distinct_species_region_cells": 15154,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 537357,
+            "Herbarium": 1
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "three_cells": {
+        "status": "estimated",
+        "matrix_species": 39,
+        "regions": 97,
+        "strata": 47,
+        "incidences": 359,
+        "eligible_before_variation": 33,
+        "species": 29,
+        "genera": 10,
+        "compact": 20,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.8876118940358346,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.888285800185925,
+          0.8870938980314664
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 29410,
+            "changed_trades": 17514
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 29482,
+            "changed_trades": 17591
+          }
+        ],
+        "support": {
+          "records": 1211704,
+          "geography_flagged_records": 56974,
+          "geography_flag_missing": 0,
+          "species": 39,
+          "regions": 97,
+          "incidences": 359,
+          "distinct_species_region_cells": 21649,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1209857,
+            "Literature": 1789,
+            "Herbarium": 58
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "no_physical_flags": {
+        "status": "estimated",
+        "matrix_species": 44,
+        "regions": 141,
+        "strata": 61,
+        "incidences": 609,
+        "eligible_before_variation": 39,
+        "species": 32,
+        "genera": 9,
+        "compact": 24,
+        "below_null_2p5": 2,
+        "equal_genus_ratio": 0.8370386008288824,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8347219221045468,
+          0.8395026880686841
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 65537,
+            "changed_trades": 39652
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 65666,
+            "changed_trades": 39548
+          }
+        ],
+        "support": {
+          "records": 1307843,
+          "geography_flagged_records": 62046,
+          "geography_flag_missing": 0,
+          "species": 44,
+          "regions": 141,
+          "incidences": 609,
+          "distinct_species_region_cells": 22401,
+          "source_type_counts": {
+            "External Biodiversity Information Facility": 1305923,
+            "Literature": 1846,
+            "Herbarium": 74
+          },
+          "year_min": 1990,
+          "year_max": 2018
+        }
+      },
+      "mapped": {
+        "status": "estimated",
+        "matrix_species": 61,
+        "regions": 165,
+        "strata": 66,
+        "incidences": 1097,
+        "eligible_before_variation": 46,
+        "species": 40,
+        "genera": 12,
+        "compact": 31,
+        "below_null_2p5": 10,
+        "equal_genus_ratio": 0.8642776086255561,
+        "conditional_lower_tail": 0.002506265664160401,
+        "chain_ratios": [
+          0.8634676286448548,
+          0.8651529731188689
+        ],
+        "chains": [
+          {
+            "chain": 0,
+            "nontrivial_attempts": 38073,
+            "changed_trades": 23440
+          },
+          {
+            "chain": 1,
+            "nontrivial_attempts": 38271,
+            "changed_trades": 23531
+          }
+        ]
+      }
+    },
+    "geographic_flag_removed_incidences": 73,
+    "geographic_pruned_common_species": {
+      "species": 30,
+      "genera": 9,
+      "mapped_ratio": 0.8377150238730875,
+      "point_ratio": 0.8285912897975604
+    },
+    "mapped_historical_common_species": {
+      "species": 28,
+      "genera": 9,
+      "mapped_ratio": 0.8655669566470416,
+      "point_ratio": 0.8528829982578648
+    },
+    "limits": [
+      "Primary excludes land and light flags, but retains geographic flags; no manual range constraint. Geographic flags can be misidentification or floating fragments, not proof of colonization.",
+      "Reference preserves observed region richness and species counts in realm/SST strata, not sampling completeness or suitable habitat. Species and sources dependent. Province and effort proxy alter eligible taxa. No dispersal or absence inference.",
+      "Original historical data and maps may overlap. Source-specific history and sampling differ from modern citizen-science observations."
+    ]
+  }
+}
