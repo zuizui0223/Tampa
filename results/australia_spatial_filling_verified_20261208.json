@@ -1,0 +1,3049 @@
+{
+  "verified_run": {
+    "run_id": 47736216304,
+    "job_id": 146356766914,
+    "artifact_id": 16024331126,
+    "artifact_digest": "sha256:2cc934676dc036b934d1059a5fcac7520d455d676ab3b8cc812c36e0aae9060f",
+    "source_commit": "a04dabad996043fc00e1cf43821c7b34755217fe",
+    "verification": "successful workflow log parsed; full artifact archive not independently downloaded"
+  },
+  "result": {
+    "panels": {
+      "primary": {
+        "audit": {
+          "strata": 28,
+          "stratum_cells": 243,
+          "stratum_points": 28935,
+          "some_draws_zero": 33
+        },
+        "species": 11,
+        "taxon_stratum_rows": 103,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.16499432453362328,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.2079203944052419
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.12206825466200463
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.41313896530811534,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.45932620937740015
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.3669517212388306
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.5472722077447525,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.6347037857012359
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.45984062978826923
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.1341332424366372,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.17537757632383572
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.0928889085494387
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.39848386646895906,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.46770287381700426
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.3292648591209138
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.027441397477232427,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": -0.022182765422097052
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 6,
+                "rows": 15,
+                "mean": -0.0327000295323678
+              }
+            },
+            "pairs": 20,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.00026891604734509525
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.05467070198543675,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.07740899198279864
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 44,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018474404291648856
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.05055578627853402,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 22,
+                "mean": -0.07273793201492336
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 39,
+                "mean": -0.02837364054214468
+              }
+            },
+            "pairs": 61,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": 0.006320148866982601
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.05714902697552904,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.07740899198279864
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 21,
+                "mean": -0.03688906196825943
+              }
+            },
+            "pairs": 37,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.0015238047110391504
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.04709449343344876,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 11,
+                "mean": -0.062256574878822656
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 39,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.005092052412503017
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.060254659084544325,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 9,
+                "mean": -0.0741495482143045
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 13,
+                "mean": -0.04635976995478415
+              }
+            },
+            "pairs": 22,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.012380962195312028
+          },
+          "Halophila": {
+            "sources": 2,
+            "equal_source_mean": -0.016914187354781566,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": -0.033712929264196494
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 5,
+                "mean": -0.00011544544536664046
+              }
+            },
+            "pairs": 14,
+            "species": 5,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.01718981785035726
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.05281748431159096,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.07370255663510705
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 38,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.009820615580873767
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.07235584778010262,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 5,
+                "rows": 9,
+                "mean": -0.11238823717095783
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 17,
+                "mean": -0.03232345838924741
+              }
+            },
+            "pairs": 26,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.004400336919762983
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.05467070198543675,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.07740899198279864
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 44,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018474404291648856
+          }
+        }
+      },
+      "fine": {
+        "audit": {
+          "strata": 93,
+          "stratum_cells": 1333,
+          "stratum_points": 83686,
+          "some_draws_zero": 33
+        },
+        "species": 11,
+        "taxon_stratum_rows": 300,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 6,
+            "equal_source_mean": 0.1584241572051993,
+            "positive_sources": 6,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.10400000000000001
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 26,
+                "rows": 93,
+                "mean": 0.2138795308271793
+              },
+              "Seagrass baseline survey for Orman Reef, Torres Strait, 2017 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.27643229166666666
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 62,
+                "rows": 196,
+                "mean": 0.18013937073734998
+              },
+              "Subtidal benthic habitats of Yanyuwa Sea Country, Barni-Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.054218749999999996
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.12187500000000001
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 6,
+            "equal_source_mean": 0.4087465689558392,
+            "positive_sources": 6,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.3614583333333333
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 26,
+                "rows": 93,
+                "mean": 0.47475717772636383
+              },
+              "Seagrass baseline survey for Orman Reef, Torres Strait, 2017 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.5240885416666667
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 62,
+                "rows": 196,
+                "mean": 0.44265613023944056
+              },
+              "Subtidal benthic habitats of Yanyuwa Sea Country, Barni-Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.24296874999999998
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.4065504807692308
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 6,
+            "equal_source_mean": 0.4778923375060773,
+            "positive_sources": 6,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.4256477092934984
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 26,
+                "rows": 93,
+                "mean": 0.6194063331299179
+              },
+              "Seagrass baseline survey for Orman Reef, Torres Strait, 2017 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.5539203448012715
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 62,
+                "rows": 196,
+                "mean": 0.5515978052661091
+              },
+              "Subtidal benthic habitats of Yanyuwa Sea Country, Barni-Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.24490830161824964
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.471873530927417
+              }
+            }
+          },
+          "deficit": {
+            "sources": 6,
+            "equal_source_mean": 0.06914576855023807,
+            "positive_sources": 6,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.06418937596016508
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 26,
+                "rows": 93,
+                "mean": 0.144649155403554
+              },
+              "Seagrass baseline survey for Orman Reef, Torres Strait, 2017 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.029831803134604876
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 62,
+                "rows": 196,
+                "mean": 0.10894167502666872
+              },
+              "Subtidal benthic habitats of Yanyuwa Sea Country, Barni-Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.0019395516182496133
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.06532305015818617
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 6,
+            "equal_source_mean": 0.3351062737275024,
+            "positive_sources": 6,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.29016216422466423
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 26,
+                "rows": 93,
+                "mean": 0.42906732135750053
+              },
+              "Seagrass baseline survey for Orman Reef, Torres Strait, 2017 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.382734375
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 62,
+                "rows": 196,
+                "mean": 0.37652086308696214
+              },
+              "Subtidal benthic habitats of Yanyuwa Sea Country, Barni-Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.2233643353174603
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": 0.30878858337842713
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 3,
+            "equal_source_mean": -0.029767612190208837,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 14,
+                "rows": 20,
+                "mean": -0.00467674368189102
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 15,
+                "mean": -0.0007146399580178083
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.08391145293071768
+              }
+            },
+            "pairs": 36,
+            "species": 7,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.0047134857612094495
+          },
+          "0.05": {
+            "sources": 3,
+            "equal_source_mean": -0.027941048076240687,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 15,
+                "rows": 28,
+                "mean": -0.0076443819241271
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 24,
+                "rows": 35,
+                "mean": -0.020237793684116503
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 3,
+                "mean": -0.055940968620478454
+              }
+            },
+            "pairs": 66,
+            "species": 9,
+            "genera": 6,
+            "adequate_support": true,
+            "prevalence_balance": -0.005990810917558022
+          },
+          "0.1": {
+            "sources": 3,
+            "equal_source_mean": -0.026031617170525895,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 21,
+                "rows": 55,
+                "mean": 0.01930141692058342
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 29,
+                "rows": 53,
+                "mean": -0.025274162232748972
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 4,
+                "mean": -0.07212210619941213
+              }
+            },
+            "pairs": 112,
+            "species": 9,
+            "genera": 6,
+            "adequate_support": true,
+            "prevalence_balance": -0.000050296848926030764
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 3,
+            "equal_source_mean": -0.03726454284632043,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 15,
+                "rows": 28,
+                "mean": -0.0076443819241271
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 24,
+                "rows": 35,
+                "mean": -0.020237793684116503
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.08391145293071768
+              }
+            },
+            "pairs": 64,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": true,
+            "prevalence_balance": -0.006845030002348585
+          },
+          "Enhalus": {
+            "sources": 3,
+            "equal_source_mean": -0.03014890687820591,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 11,
+                "rows": 19,
+                "mean": -0.014267958330022767
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 24,
+                "rows": 35,
+                "mean": -0.020237793684116503
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 3,
+                "mean": -0.055940968620478454
+              }
+            },
+            "pairs": 57,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": true,
+            "prevalence_balance": -0.006891118703355814
+          },
+          "Halodule": {
+            "sources": 3,
+            "equal_source_mean": -0.021935103704039633,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 9,
+                "rows": 10,
+                "mean": 0.011137905094584606
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 7,
+                "mean": -0.02100224758622505
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 3,
+                "mean": -0.055940968620478454
+              }
+            },
+            "pairs": 20,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": true,
+            "prevalence_balance": 0.004491925795534309
+          },
+          "Halophila": {
+            "sources": 3,
+            "equal_source_mean": -0.04588136547722516,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 8,
+                "mean": -0.007505866686221629
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": -0.08113361551823917
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.04900461422721469
+              }
+            },
+            "pairs": 11,
+            "species": 4,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.021033548265381712
+          },
+          "Syringodium": {
+            "sources": 3,
+            "equal_source_mean": -0.029457176422892,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 15,
+                "rows": 27,
+                "mean": -0.012151575498828025
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 23,
+                "rows": 33,
+                "mean": -0.020278985149369516
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 3,
+                "mean": -0.055940968620478454
+              }
+            },
+            "pairs": 63,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": true,
+            "prevalence_balance": -0.006927681844388887
+          },
+          "Thalassia": {
+            "sources": 3,
+            "equal_source_mean": -0.0208794431823346,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 13,
+                "rows": 20,
+                "mean": -0.00970423255294668
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 22,
+                "rows": 28,
+                "mean": -0.01802725829055413
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.03490683870350299
+              }
+            },
+            "pairs": 49,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": true,
+            "prevalence_balance": 0.0041025832793954884
+          },
+          "Zostera": {
+            "sources": 3,
+            "equal_source_mean": -0.027941048076240687,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 15,
+                "rows": 28,
+                "mean": -0.0076443819241271
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 24,
+                "rows": 35,
+                "mean": -0.020237793684116503
+              },
+              "Western Torres Strait Seagrass Survey, Torres Strait, September 2020 (TropWATER, JCU)": {
+                "strata": 1,
+                "rows": 3,
+                "mean": -0.055940968620478454
+              }
+            },
+            "pairs": 66,
+            "species": 9,
+            "genera": 6,
+            "adequate_support": true,
+            "prevalence_balance": -0.005990810917558022
+          }
+        }
+      },
+      "coarse": {
+        "audit": {
+          "some_draws_zero": 26,
+          "strata": 17,
+          "stratum_cells": 132,
+          "stratum_points": 15312
+        },
+        "species": 10,
+        "taxon_stratum_rows": 63,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.1549293061653259,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": 0.17849568879585329
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 53,
+                "mean": 0.13136292353479856
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.3645409478473829,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": 0.36435204221491224
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 53,
+                "mean": 0.3647298534798535
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.5214517329346076,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": 0.5530721430726511
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 53,
+                "mean": 0.489831322796564
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.15691078508722467,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": 0.18872010085773885
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 53,
+                "mean": 0.1251014693167105
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.41735610862661643,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": 0.46920205337197524
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 53,
+                "mean": 0.36551016388125757
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.04681426070073589,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 2,
+                "mean": -0.025968753070046174
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 6,
+                "rows": 12,
+                "mean": -0.0676597683314256
+              }
+            },
+            "pairs": 14,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.0059308680920555894
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.07764322325216677,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 28,
+                "mean": -0.06332047226465241
+              }
+            },
+            "pairs": 31,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.011953955276460704
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.06572656921371675,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.07985386360925155
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 41,
+                "mean": -0.051599274818181946
+              }
+            },
+            "pairs": 47,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.0021018385052293644
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.07886710362042446,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 20,
+                "mean": -0.06576823300116777
+              }
+            },
+            "pairs": 23,
+            "species": 7,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.012133179935574244
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.05533906369046411,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": -0.04735765511627581
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 28,
+                "mean": -0.06332047226465241
+              }
+            },
+            "pairs": 30,
+            "species": 7,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.00998389908687344
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.09924814282046937,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 14,
+                "mean": -0.10653031140125761
+              }
+            },
+            "pairs": 17,
+            "species": 7,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.01183102505255166
+          },
+          "Halophila": {
+            "sources": 1,
+            "equal_source_mean": -0.0952414942177873,
+            "positive_sources": 0,
+            "source_results": {
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.0952414942177873
+              }
+            },
+            "pairs": 6,
+            "species": 3,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.015310327166196982
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.07764322325216677,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 28,
+                "mean": -0.06332047226465241
+              }
+            },
+            "pairs": 31,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.011953955276460704
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.0802688587047342,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.11518539131685684
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 16,
+                "mean": -0.04535232609261155
+              }
+            },
+            "pairs": 17,
+            "species": 7,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.001079201416226564
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.07764322325216677,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 7,
+                "rows": 28,
+                "mean": -0.06332047226465241
+              }
+            },
+            "pairs": 31,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.011953955276460704
+          }
+        }
+      },
+      "k10": {
+        "audit": {
+          "strata": 28,
+          "stratum_cells": 243,
+          "stratum_points": 28935,
+          "some_draws_zero": 6
+        },
+        "species": 11,
+        "taxon_stratum_rows": 103,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.16632788836947104,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.20927571864599337
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.12338005809294872
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.529443865469453,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.563023939782146
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.4958637911567599
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.7588730323392366,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.8301770809871889
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.6875689836912844
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.22942916686978365,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.26715314120504285
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.19170519253452448
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.3244172123864995,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 8,
+                "rows": 32,
+                "mean": 0.3917447670059975
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.25708965776700154
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.04048299959898961,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": -0.017973285041072165
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 6,
+                "rows": 15,
+                "mean": -0.06299271415690705
+              }
+            },
+            "pairs": 20,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.00026891604734509525
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.09499430949583099,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.12890405402300717
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.0610845649686548
+              }
+            },
+            "pairs": 44,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018474404291648856
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.09430292790006978,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 22,
+                "mean": -0.12691704310470117
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 39,
+                "mean": -0.06168881269543839
+              }
+            },
+            "pairs": 61,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": 0.006320148866982601
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.10006370134916716,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.12890405402300717
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 21,
+                "mean": -0.07122334867532715
+              }
+            },
+            "pairs": 37,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.0015238047110391504
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.07754466985022529,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 11,
+                "mean": -0.09400477473179579
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.0610845649686548
+              }
+            },
+            "pairs": 39,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.005092052412503017
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.1138096298826902,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 9,
+                "mean": -0.12427965337742715
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 13,
+                "mean": -0.10333960638795325
+              }
+            },
+            "pairs": 22,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.012380962195312028
+          },
+          "Halophila": {
+            "sources": 2,
+            "equal_source_mean": -0.05608789110380879,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": -0.06956527065298233
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 5,
+                "mean": -0.042610511554635244
+              }
+            },
+            "pairs": 14,
+            "species": 5,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.01718981785035726
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.07800839031118514,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.0949322156537155
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.0610845649686548
+              }
+            },
+            "pairs": 38,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.009820615580873767
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.12908979075824367,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 5,
+                "rows": 9,
+                "mean": -0.20731906936150518
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 17,
+                "mean": -0.05086051215498217
+              }
+            },
+            "pairs": 26,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.004400336919762983
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.09499430949583099,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.12890405402300717
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.0610845649686548
+              }
+            },
+            "pairs": 44,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018474404291648856
+          }
+        }
+      },
+      "shifted": {
+        "audit": {
+          "strata": 41,
+          "stratum_cells": 359,
+          "stratum_points": 43166,
+          "some_draws_zero": 41
+        },
+        "species": 11,
+        "taxon_stratum_rows": 139,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 3,
+            "equal_source_mean": 0.1588405295216431,
+            "positive_sources": 3,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.12135416666666665
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 23,
+                "mean": 0.20629286450156986
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 33,
+                "rows": 115,
+                "mean": 0.1488745573966928
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 3,
+            "equal_source_mean": 0.44936818766183845,
+            "positive_sources": 3,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.4921875
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 23,
+                "mean": 0.44262922717163783
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 33,
+                "rows": 115,
+                "mean": 0.41328783581387746
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 3,
+            "equal_source_mean": 0.5403960259795935,
+            "positive_sources": 3,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.4833550868033627
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 23,
+                "mean": 0.6241013143601687
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 33,
+                "rows": 115,
+                "mean": 0.513731676775249
+              }
+            }
+          },
+          "deficit": {
+            "sources": 3,
+            "equal_source_mean": 0.091027838317755,
+            "positive_sources": 2,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.008832413196637304
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 23,
+                "mean": 0.18147208718853078
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 33,
+                "rows": 115,
+                "mean": 0.10044384096137149
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 3,
+            "equal_source_mean": 0.3479843135713557,
+            "positive_sources": 3,
+            "source_results": {
+              "Benthic habitats of Yanyuwa Sea Country, Barni - Wardimantha Awara Indigenous Protected Area, Gulf of Carpentaria, Northern Territory, Australia (NESP MaC Project 1.12, JCU & CDU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": 0.2453125
+              },
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 23,
+                "mean": 0.4500950314025592
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 33,
+                "rows": 115,
+                "mean": 0.34854540931150785
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.029053427490233784,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 12,
+                "mean": -0.054499918260804935
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 10,
+                "rows": 15,
+                "mean": -0.003606936719662632
+              }
+            },
+            "pairs": 27,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.0016928844294208942
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.04203240967785073,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 16,
+                "mean": -0.047711443512923384
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 15,
+                "rows": 25,
+                "mean": -0.03635337584277808
+              }
+            },
+            "pairs": 41,
+            "species": 9,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.004226996625767332
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.034296329686710175,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 24,
+                "mean": -0.04612564596354175
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 21,
+                "rows": 48,
+                "mean": -0.022467013409878597
+              }
+            },
+            "pairs": 72,
+            "species": 9,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018333521715603708
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.04294969162013948,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 16,
+                "mean": -0.047711443512923384
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 14,
+                "rows": 21,
+                "mean": -0.03818793972735557
+              }
+            },
+            "pairs": 37,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.00415439995939895
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.037047594713541035,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.03774181358430399
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 15,
+                "rows": 25,
+                "mean": -0.03635337584277808
+              }
+            },
+            "pairs": 35,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.006516193500160347
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.061007493868754245,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.05869453703809795
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 6,
+                "mean": -0.06332045069941054
+              }
+            },
+            "pairs": 16,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.006860043797138584
+          },
+          "Halophila": {
+            "sources": 2,
+            "equal_source_mean": -0.043996253116775214,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 5,
+                "mean": -0.028116910069611308
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 5,
+                "mean": -0.059875596163939115
+              }
+            },
+            "pairs": 10,
+            "species": 5,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.013425668496229524
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.04683390327356174,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 13,
+                "mean": -0.057314430704345394
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 15,
+                "rows": 25,
+                "mean": -0.03635337584277808
+              }
+            },
+            "pairs": 38,
+            "species": 8,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.0016092543653740627
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.06168758248967944,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 10,
+                "mean": -0.09355175810164151
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 14,
+                "rows": 18,
+                "mean": -0.02982340687771736
+              }
+            },
+            "pairs": 28,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.008459622614224942
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.04203240967785073,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 16,
+                "mean": -0.047711443512923384
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 15,
+                "rows": 25,
+                "mean": -0.03635337584277808
+              }
+            },
+            "pairs": 41,
+            "species": 9,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.004226996625767332
+          }
+        }
+      },
+      "no_exact_overlap": {
+        "audit": {
+          "strata": 27,
+          "stratum_cells": 237,
+          "stratum_points": 28354,
+          "some_draws_zero": 32
+        },
+        "species": 11,
+        "taxon_stratum_rows": 101,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.16498343008637867,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 30,
+                "mean": 0.2078986055107527
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.12206825466200463
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.4031652421684059,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 30,
+                "mean": 0.43937876309798113
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.3669517212388306
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.5456829987491114,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 30,
+                "mean": 0.6315253677099536
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.45984062978826923
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.1425177565807056,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 30,
+                "mean": 0.1921466046119725
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.0928889085494387
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.4084202324558879,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 7,
+                "rows": 30,
+                "mean": 0.487575605790862
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 20,
+                "rows": 71,
+                "mean": 0.3292648591209138
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.027441397477232427,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": -0.022182765422097052
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 6,
+                "rows": 15,
+                "mean": -0.0327000295323678
+              }
+            },
+            "pairs": 20,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.00026891604734509525
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.05467070198543675,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.07740899198279864
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 44,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018474404291648856
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.05055578627853402,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 22,
+                "mean": -0.07273793201492336
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 13,
+                "rows": 39,
+                "mean": -0.02837364054214468
+              }
+            },
+            "pairs": 61,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": 0.006320148866982601
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.05714902697552904,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.07740899198279864
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 21,
+                "mean": -0.03688906196825943
+              }
+            },
+            "pairs": 37,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.0015238047110391504
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.04709449343344876,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 11,
+                "mean": -0.062256574878822656
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 39,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.005092052412503017
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.060254659084544325,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 9,
+                "mean": -0.0741495482143045
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 13,
+                "mean": -0.04635976995478415
+              }
+            },
+            "pairs": 22,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.012380962195312028
+          },
+          "Halophila": {
+            "sources": 2,
+            "equal_source_mean": -0.016914187354781566,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": -0.033712929264196494
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 5,
+                "mean": -0.00011544544536664046
+              }
+            },
+            "pairs": 14,
+            "species": 5,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.01718981785035726
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.05281748431159096,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.07370255663510705
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 38,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": -0.009820615580873767
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.07235584778010262,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 5,
+                "rows": 9,
+                "mean": -0.11238823717095783
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 17,
+                "mean": -0.03232345838924741
+              }
+            },
+            "pairs": 26,
+            "species": 7,
+            "genera": 5,
+            "adequate_support": false,
+            "prevalence_balance": 0.004400336919762983
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.05467070198543675,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 6,
+                "rows": 16,
+                "mean": -0.07740899198279864
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 11,
+                "rows": 28,
+                "mean": -0.03193241198807486
+              }
+            },
+            "pairs": 44,
+            "species": 8,
+            "genera": 6,
+            "adequate_support": false,
+            "prevalence_balance": -0.0018474404291648856
+          }
+        }
+      },
+      "common_primary": {
+        "audit": {
+          "common_taxon_strata": 25
+        },
+        "species": 7,
+        "taxon_stratum_rows": 25,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.1762737368524919,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.21987683878434885
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.13267063492063494
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.40389575932859706,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.4070375504032258
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.4007539682539683
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.5673220123248495,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.6471073232057019
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.4875367014439972
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.16342625299625246,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.24006977280247602
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.08678273319002888
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.43310480495815074,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.5521295385120114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.3140800714042901
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.021135083901953018,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 2,
+                "mean": 0.026643462929268363
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": -0.0689136307331744
+              }
+            },
+            "pairs": 4,
+            "species": 4,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": 0.008929780619300273
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.05415815586194493,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.06720962406529865
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.04110668765859122
+              }
+            },
+            "pairs": 10,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.013786320941112729
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.046711202610901725,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.06720962406529865
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.026212781156504807
+              }
+            },
+            "pairs": 16,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.0008557046901867169
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.05415815586194493,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.06720962406529865
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.04110668765859122
+              }
+            },
+            "pairs": 10,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.013786320941112729
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.04600808950099869,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 4,
+                "mean": -0.05090949134340615
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.04110668765859122
+              }
+            },
+            "pairs": 8,
+            "species": 5,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.01621630680028848
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.06031694634316456,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.06602687175387717
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.054607020932451955
+              }
+            },
+            "pairs": 4,
+            "species": 3,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": 0.00495158641724993
+          },
+          "Halophila": {
+            "sources": 1,
+            "equal_source_mean": -0.0012478102780499323,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 2,
+                "mean": -0.0012478102780499323
+              }
+            },
+            "pairs": 2,
+            "species": 3,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": 0.022410276319921485
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.05415815586194493,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.06720962406529865
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.04110668765859122
+              }
+            },
+            "pairs": 10,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.013786320941112729
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.03253902595777611,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 3,
+                "mean": -0.0284714753482479
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 3,
+                "mean": -0.03660657656730431
+              }
+            },
+            "pairs": 6,
+            "species": 5,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": 0.0017140609509733486
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.05415815586194493,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.06720962406529865
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.04110668765859122
+              }
+            },
+            "pairs": 10,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.013786320941112729
+          }
+        }
+      },
+      "common_fine": {
+        "audit": {
+          "common_taxon_strata": 25
+        },
+        "species": 7,
+        "taxon_stratum_rows": 25,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.18107811147186148,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.2116193181818182
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.15053690476190473
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.3931357886904762,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.38007812500000004
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.4061934523809524
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.5624561773736149,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.5950388794906916
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.5298734752565382
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.1693203886831387,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.2149607544906916
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.1236800228755858
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.4373161704614198,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.5168927335315173
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.35773960739132227
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": 0.021493657002244117,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 4,
+                "mean": 0.01425476646903364
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.028732547535454595
+              }
+            },
+            "pairs": 6,
+            "species": 4,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": 0.0056953545136598505
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.018353120049630123,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": 0.005272225380464131
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 6,
+                "mean": -0.04197846547972438
+              }
+            },
+            "pairs": 11,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.00904920101670191
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.01563506772317225,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.004385557518455559
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 9,
+                "mean": -0.02688457792788894
+              }
+            },
+            "pairs": 15,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.0025936709110341975
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.018353120049630123,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": 0.005272225380464131
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 6,
+                "mean": -0.04197846547972438
+              }
+            },
+            "pairs": 11,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.00904920101670191
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.013861849505345369,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 4,
+                "mean": 0.01425476646903364
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 6,
+                "mean": -0.04197846547972438
+              }
+            },
+            "pairs": 10,
+            "species": 5,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.005439396016512143
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.017485536250860367,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": 0.021544363712489946
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.05651543621421068
+              }
+            },
+            "pairs": 3,
+            "species": 2,
+            "genera": 2,
+            "adequate_support": false,
+            "prevalence_balance": 0.02541655355613366
+          },
+          "Halophila": {
+            "sources": 2,
+            "equal_source_mean": -0.05751826320645093,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 2,
+                "mean": 0.02185911309189341
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.13689563950479527
+              }
+            },
+            "pairs": 3,
+            "species": 3,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.02686949788136264
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.018353120049630123,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": 0.005272225380464131
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 6,
+                "mean": -0.04197846547972438
+              }
+            },
+            "pairs": 11,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.00904920101670191
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.03321418455802676,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 2,
+                "mean": -0.042692261096255346
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 4,
+                "mean": -0.023736108019798172
+              }
+            },
+            "pairs": 6,
+            "species": 5,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.023363400632548572
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.018353120049630123,
+            "positive_sources": 1,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 5,
+                "mean": 0.005272225380464131
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 6,
+                "mean": -0.04197846547972438
+              }
+            },
+            "pairs": 11,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.00904920101670191
+          }
+        }
+      },
+      "common_coarse": {
+        "audit": {
+          "common_taxon_strata": 25
+        },
+        "species": 7,
+        "taxon_stratum_rows": 25,
+        "metrics": {
+          "rarefied_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.1796970942982456,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.22208516081871346
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.13730902777777776
+              }
+            }
+          },
+          "observed_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.4277599924289891,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.433719389619883
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.42180059523809527
+              }
+            }
+          },
+          "expected_filling": {
+            "sources": 2,
+            "equal_source_mean": 0.582402444663588,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.6644124594963777
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.5003924298307983
+              }
+            }
+          },
+          "deficit": {
+            "sources": 2,
+            "equal_source_mean": 0.15464245223459888,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.2306930698764947
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.07859183459270304
+              }
+            }
+          },
+          "conditional_local_prevalence": {
+            "sources": 2,
+            "equal_source_mean": 0.4188541652936184,
+            "positive_sources": 2,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 3,
+                "rows": 9,
+                "mean": 0.5278596822737448
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 5,
+                "rows": 16,
+                "mean": 0.30984864831349207
+              }
+            }
+          }
+        },
+        "trait": {
+          "0.025": {
+            "sources": 2,
+            "equal_source_mean": -0.04251065819892827,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 2,
+                "mean": -0.025968753070046174
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 3,
+                "mean": -0.05905256332781036
+              }
+            },
+            "pairs": 5,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": 0.004222675205701636
+          },
+          "0.05": {
+            "sources": 2,
+            "equal_source_mean": -0.06594933034259018,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.0399326864454992
+              }
+            },
+            "pairs": 7,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.01466037049401434
+          },
+          "0.1": {
+            "sources": 2,
+            "equal_source_mean": -0.0533689934592441,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 6,
+                "mean": -0.07985386360925155
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 10,
+                "mean": -0.026884123309236646
+              }
+            },
+            "pairs": 16,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": 0.0005185679144887627
+          }
+        },
+        "trait_omit_genus": {
+          "Cymodocea": {
+            "sources": 2,
+            "equal_source_mean": -0.06594933034259018,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.0399326864454992
+              }
+            },
+            "pairs": 7,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.01466037049401434
+          },
+          "Enhalus": {
+            "sources": 2,
+            "equal_source_mean": -0.043645170780887504,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 2,
+                "mean": -0.04735765511627581
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.0399326864454992
+              }
+            },
+            "pairs": 6,
+            "species": 5,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.012690314304427077
+          },
+          "Halodule": {
+            "sources": 2,
+            "equal_source_mean": -0.08121461771785048,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.07046326119601981
+              }
+            },
+            "pairs": 4,
+            "species": 3,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.0022983260251726416
+          },
+          "Halophila": {
+            "pairs": 0,
+            "sources": 0,
+            "adequate_support": false
+          },
+          "Syringodium": {
+            "sources": 2,
+            "equal_source_mean": -0.06594933034259018,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.0399326864454992
+              }
+            },
+            "pairs": 7,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.01466037049401434
+          },
+          "Thalassia": {
+            "sources": 2,
+            "equal_source_mean": -0.07247060975609125,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 1,
+                "rows": 1,
+                "mean": -0.11518539131685684
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 3,
+                "rows": 3,
+                "mean": -0.029755828195325667
+              }
+            },
+            "pairs": 4,
+            "species": 5,
+            "genera": 3,
+            "adequate_support": false,
+            "prevalence_balance": -0.010122439848272805
+          },
+          "Zostera": {
+            "sources": 2,
+            "equal_source_mean": -0.06594933034259018,
+            "positive_sources": 0,
+            "source_results": {
+              "Four Decades of Seagrass Spatial Data from Torres Strait and Gulf of Carpentaria (NESP MaC Project 1.13, TropWATER JCU)": {
+                "strata": 2,
+                "rows": 3,
+                "mean": -0.09196597423968114
+              },
+              "Seagrass mapping synthesis: A resource for coastal management in the Great Barrier Reef (NESP TWQ 3.2.1 and NESP TWQ 5.4, TropWATER, James Cook University)": {
+                "strata": 4,
+                "rows": 4,
+                "mean": -0.0399326864454992
+              }
+            },
+            "pairs": 7,
+            "species": 6,
+            "genera": 4,
+            "adequate_support": false,
+            "prevalence_balance": -0.01466037049401434
+          }
+        }
+      }
+    },
+    "raw_rows": 3286273,
+    "eligible_visits": 123266,
+    "limits": [
+      "Species with mean full-cell prevalence .05–.95; same assessed panel, source, year and month; k sampled points per cell, fixed observed detected-point count in reference. Not equal-area cells, true absence or actual range area.",
+      "Spatial concentration deficit relative to homogeneous exchangeability; habitat heterogeneity, detection, survey structure and spatial dependence remain. No causal interaction or dispersal effect. Conditional local prevalence averages zero for zero-detection draws, which are counted.",
+      "Trait contrasts match observed prevalence rather than latent abundance; overlapping strata/sources not independent, no phylogenetic causality. Across-scale common taxa/strata not identical point footprints."
+    ]
+  }
+}
