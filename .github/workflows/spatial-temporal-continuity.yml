@@ -1,0 +1,29 @@
+name: Cross-region spatial filling and temporal continuity
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/309_spatial_filling_temporal_continuity.py','.github/workflows/spatial-temporal-continuity.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - run: python -m py_compile analysis/309_spatial_filling_temporal_continuity.py
+      - run: python analysis/309_spatial_filling_temporal_continuity.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spatial-temporal-continuity
+          path: spatial_temporal_continuity/results.json
+          if-no-files-found: warn
