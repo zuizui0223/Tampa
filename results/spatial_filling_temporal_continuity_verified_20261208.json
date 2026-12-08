@@ -1,0 +1,4290 @@
+{
+  "verified_run": {
+    "run_id": 48074370345,
+    "job_id": 147505316309,
+    "artifact_id": 16174546298,
+    "artifact_digest": "sha256:b895638a795039651cd6d3b135115ad0de1e336e380579621d82bd0acc7f03c9",
+    "source_commit": "59349a12cbe156cd5fc1b055f78af73422bf6f7a",
+    "verification": "completed workflow log parsed; full artifact archive not independently downloaded"
+  },
+  "result": {
+    "source_audit": {
+      "Japan": {
+        "visits": 640,
+        "source_sha256": "670afe13728bf01e7317fc57d8276b0ebdb949309617d91c8d3c558e9457795b"
+      },
+      "Tampa": {
+        "visits": 1497,
+        "annual_units": 1480,
+        "source_commit": "6c567beff95ea04f0e397101befb49d5233ace8f",
+        "blobs": {
+          "event": "583b4d4e328290ab065346579eb4f29f03ea0f99",
+          "occurrence": "d34aeb5aedb72459d1e04059629cb09450df929e"
+        }
+      }
+    },
+    "panels": {
+      "Japan": {
+        "('primary', 5, 6, False)": {
+          "audit": {
+            "groups": 48,
+            "station_pairs": 441
+          },
+          "species": 13,
+          "taxon_groups": 123,
+          "filling": {
+            "pre": {
+              "mean": 0.37121980807992716,
+              "region": {
+                "Akinada-Ikunoshima": 0.6047023809523809,
+                "Akkeshi": 0.40762235449735457,
+                "Futtsu": 0.23646520146520147,
+                "Ibusuki": 0.4955357142857143,
+                "Ishigaki-Itona": 0.2731122448979592,
+                "Otsuchi": 0.2098809523809524
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "post": {
+              "mean": 0.34105296213927166,
+              "region": {
+                "Akinada-Ikunoshima": 0.5517261904761904,
+                "Akkeshi": 0.3860780423280424,
+                "Futtsu": 0.22853479853479852,
+                "Ibusuki": 0.36607142857142866,
+                "Ishigaki-Itona": 0.2641454081632653,
+                "Otsuchi": 0.24976190476190477
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "deficit": {
+              "mean": 0.23107422671627986,
+              "region": {
+                "Akinada-Ikunoshima": 0.13977314452506145,
+                "Akkeshi": 0.18326777954514759,
+                "Futtsu": 0.2882730552419064,
+                "Ibusuki": 0.2533206325818581,
+                "Ishigaki-Itona": 0.3185123088922993,
+                "Otsuchi": 0.20329843951140644
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "filling0": {
+              "mean": 0.5418414041311281,
+              "region": {
+                "Akinada-Ikunoshima": 0.7769697681704261,
+                "Akkeshi": 0.5883302943497087,
+                "Futtsu": 0.3872440811682298,
+                "Ibusuki": 0.6777145068553737,
+                "Ishigaki-Itona": 0.4129182265011268,
+                "Otsuchi": 0.4078715477419038
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "filling1": {
+              "mean": 0.5036962764719274,
+              "region": {
+                "Akinada-Ikunoshima": 0.7374098542925943,
+                "Akkeshi": 0.5584732187221868,
+                "Futtsu": 0.3698200771536685,
+                "Ibusuki": 0.5502854102167183,
+                "Ishigaki-Itona": 0.398514734841305,
+                "Otsuchi": 0.4076743636050912
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "overlap": {
+              "mean": 0.4455537109467748,
+              "region": {
+                "Akinada-Ikunoshima": 0.6700419782230024,
+                "Akkeshi": 0.5030700438293226,
+                "Futtsu": 0.32094463232088855,
+                "Ibusuki": 0.5116755690788618,
+                "Ishigaki-Itona": 0.3437360707814863,
+                "Otsuchi": 0.32385397144708733
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "expected_overlap": {
+              "mean": 0.3354238075807754,
+              "region": {
+                "Akinada-Ikunoshima": 0.6420825050289249,
+                "Akkeshi": 0.4193704512637671,
+                "Futtsu": 0.16862883898385336,
+                "Ibusuki": 0.4052666608026207,
+                "Ishigaki-Itona": 0.1869934958405464,
+                "Otsuchi": 0.19020089356494005
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "corr": {
+              "mean": 0.7442265555126711,
+              "region": {
+                "Akinada-Ikunoshima": 0.4087977186624561,
+                "Akkeshi": 0.8091553889748894,
+                "Futtsu": 0.8878910929687149,
+                "Ibusuki": 0.6656248384522091,
+                "Ishigaki-Itona": 0.8546946434983725,
+                "Otsuchi": 0.8391956505193846
+              },
+              "regions": 6,
+              "rows": 121
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.11012990336599943,
+              "null_mean": -0.00032034172741573857,
+              "conditional_null95": [
+                -0.01344651508011323,
+                0.012851137792192055
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.027959473194077527,
+                  "null_mean": -0.00019131031635915001
+                },
+                "Akkeshi": {
+                  "observed": 0.08369959256555541,
+                  "null_mean": 0.000006562161850997705
+                },
+                "Futtsu": {
+                  "observed": 0.1523157933370352,
+                  "null_mean": -0.0007660103212467264
+                },
+                "Ibusuki": {
+                  "observed": 0.10640890827624115,
+                  "null_mean": 0.0001431975139923859
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.15674257494093993,
+                  "null_mean": -0.0009378940780645485
+                },
+                "Otsuchi": {
+                  "observed": 0.13365307788214728,
+                  "null_mean": -0.0001765953246673908
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.1265639894003838,
+                "Akkeshi": 0.11541596552608821,
+                "Futtsu": 0.10169272537179226,
+                "Ibusuki": 0.11087410238395108,
+                "Ishigaki-Itona": 0.10080736905101133,
+                "Otsuchi": 0.10542526846276985
+              }
+            },
+            "cond": {
+              "observed": 0.28247059440271705,
+              "null_mean": -0.0006402765895469514,
+              "conditional_null95": [
+                -0.032995678439687766,
+                0.03155591235656949
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.07601921651317058,
+                  "null_mean": -0.0008029372247839693
+                },
+                "Akkeshi": {
+                  "observed": 0.25145094110856653,
+                  "null_mean": 0.0006840042708032571
+                },
+                "Futtsu": {
+                  "observed": 0.4561287246647448,
+                  "null_mean": -0.0016973046327556508
+                },
+                "Ibusuki": {
+                  "observed": 0.17344389244677996,
+                  "null_mean": 0.0004907018973716358
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.3928346871755116,
+                  "null_mean": -0.00218536537497392
+                },
+                "Otsuchi": {
+                  "observed": 0.3449461045075287,
+                  "null_mean": -0.000330758472943061
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.32376086998062636,
+                "Akkeshi": 0.2886745250615471,
+                "Futtsu": 0.2477389683503115,
+                "Ibusuki": 0.3042759347939044,
+                "Ishigaki-Itona": 0.2603977758481581,
+                "Otsuchi": 0.26997549238175467
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 13,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halodule uninervis | Cymodocea rotundata": 1,
+                "Cymodocea rotundata | Enhalus acoroides": 2,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Halophila ovalis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Enhalus acoroides": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0028571428571428498,
+                  "region": {
+                    "Ishigaki-Itona": -0.0028571428571428498
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "deficit": {
+                  "mean": 0.00953441612496395,
+                  "region": {
+                    "Ishigaki-Itona": 0.00953441612496395
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "excess": {
+                  "mean": -0.014180495377907833,
+                  "region": {
+                    "Ishigaki-Itona": -0.014180495377907833
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "cond": {
+                  "mean": -0.00020462589376997069,
+                  "region": {
+                    "Ishigaki-Itona": -0.00020462589376997069
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "corr": {
+                  "mean": -0.006486395464127164,
+                  "region": {
+                    "Ishigaki-Itona": -0.006486395464127164
+                  },
+                  "regions": 1,
+                  "rows": 13
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": -0.008584693065253697,
+                "Cymodocea rotundata | Thalassia hemprichii": -0.014076034125519592,
+                "Halodule uninervis | Cymodocea rotundata": -0.014129934880637317,
+                "Halodule uninervis | Cymodocea serrulata": -0.01128673132515898,
+                "Halophila ovalis | Cymodocea rotundata": -0.0038447626938124695,
+                "Halophila ovalis | Enhalus acoroides": 0.022876134362525724,
+                "Halophila ovalis | Thalassia hemprichii": 0.01807388253790461
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 22,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halodule uninervis | Cymodocea rotundata": 2,
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halophila ovalis | Enhalus acoroides": 3,
+                "Halodule uninervis | Cymodocea serrulata": 4,
+                "Cymodocea rotundata | Enhalus acoroides": 3,
+                "Halophila ovalis | Cymodocea rotundata": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 4
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.007214285714285716,
+                  "region": {
+                    "Ishigaki-Itona": 0.007214285714285716
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "deficit": {
+                  "mean": 0.02922879024970473,
+                  "region": {
+                    "Ishigaki-Itona": 0.02922879024970473
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "excess": {
+                  "mean": -0.007772132342489226,
+                  "region": {
+                    "Ishigaki-Itona": -0.007772132342489226
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "cond": {
+                  "mean": 0.02776901413277715,
+                  "region": {
+                    "Ishigaki-Itona": 0.02776901413277715
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "corr": {
+                  "mean": 0.009489207802586061,
+                  "region": {
+                    "Ishigaki-Itona": 0.009489207802586061
+                  },
+                  "regions": 1,
+                  "rows": 22
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": 0.02571964596036059,
+                "Cymodocea rotundata | Thalassia hemprichii": 0.020440180650034934,
+                "Halodule uninervis | Cymodocea rotundata": 0.035870788213088776,
+                "Halodule uninervis | Cymodocea serrulata": -0.010713980641054598,
+                "Halophila ovalis | Cymodocea rotundata": 0.0251369976584851,
+                "Halophila ovalis | Enhalus acoroides": 0.05820207504678709,
+                "Halophila ovalis | Thalassia hemprichii": 0.03972739204173813
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 6,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Cymodocea rotundata | Thalassia hemprichii": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.006500000000000006,
+                  "region": {
+                    "Ishigaki-Itona": 0.006500000000000006
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "deficit": {
+                  "mean": 0.00676607573533568,
+                  "region": {
+                    "Ishigaki-Itona": 0.00676607573533568
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "excess": {
+                  "mean": 0.005157501403978701,
+                  "region": {
+                    "Ishigaki-Itona": 0.005157501403978701
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "cond": {
+                  "mean": 0.015467764345517604,
+                  "region": {
+                    "Ishigaki-Itona": 0.015467764345517604
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "corr": {
+                  "mean": 0.016492642674465884,
+                  "region": {
+                    "Ishigaki-Itona": 0.016492642674465884
+                  },
+                  "regions": 1,
+                  "rows": 6
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Thalassia hemprichii": 0.01692027553491604,
+                "Halodule uninervis | Cymodocea serrulata": -0.01122303926044211,
+                "Halophila ovalis | Thalassia hemprichii": 0.06760699492595054
+              }
+            }
+          },
+          "available_pairs": 476
+        },
+        "('primary', 10, 6, False)": {
+          "audit": {
+            "groups": 48,
+            "station_pairs": 441
+          },
+          "species": 13,
+          "taxon_groups": 123,
+          "filling": {
+            "pre": {
+              "mean": 0.37121980807992716,
+              "region": {
+                "Akinada-Ikunoshima": 0.6047023809523809,
+                "Akkeshi": 0.40762235449735457,
+                "Futtsu": 0.23646520146520147,
+                "Ibusuki": 0.4955357142857143,
+                "Ishigaki-Itona": 0.2731122448979592,
+                "Otsuchi": 0.2098809523809524
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "post": {
+              "mean": 0.34105296213927166,
+              "region": {
+                "Akinada-Ikunoshima": 0.5517261904761904,
+                "Akkeshi": 0.3860780423280424,
+                "Futtsu": 0.22853479853479852,
+                "Ibusuki": 0.36607142857142866,
+                "Ishigaki-Itona": 0.2641454081632653,
+                "Otsuchi": 0.24976190476190477
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "deficit": {
+              "mean": 0.3046732966488713,
+              "region": {
+                "Akinada-Ikunoshima": 0.1382254190795805,
+                "Akkeshi": 0.24874762799661498,
+                "Futtsu": 0.41246515112014154,
+                "Ibusuki": 0.26961451934736574,
+                "Ishigaki-Itona": 0.42396753958184596,
+                "Otsuchi": 0.33501952276767866
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "filling0": {
+              "mean": 0.5893093822495238,
+              "region": {
+                "Akinada-Ikunoshima": 0.8133869999969072,
+                "Akkeshi": 0.6344736096090585,
+                "Futtsu": 0.4315191873300947,
+                "Ibusuki": 0.7178796757937624,
+                "Ishigaki-Itona": 0.4547863458964742,
+                "Otsuchi": 0.4838104748708464
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "filling1": {
+              "mean": 0.5492085258784246,
+              "region": {
+                "Akinada-Ikunoshima": 0.7908369494282808,
+                "Akkeshi": 0.6055693890446213,
+                "Futtsu": 0.41017876701372774,
+                "Ibusuki": 0.5931845502278937,
+                "Ishigaki-Itona": 0.44133860942242187,
+                "Otsuchi": 0.45414289013360226
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "overlap": {
+              "mean": 0.5023955761909752,
+              "region": {
+                "Akinada-Ikunoshima": 0.7381913597178829,
+                "Akkeshi": 0.5588978011974591,
+                "Futtsu": 0.3687306561793761,
+                "Ibusuki": 0.5759432839024503,
+                "Ishigaki-Itona": 0.39230764462957896,
+                "Otsuchi": 0.3803027115191039
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "expected_overlap": {
+              "mean": 0.38747453042297986,
+              "region": {
+                "Akinada-Ikunoshima": 0.7191642182941586,
+                "Akkeshi": 0.4740783754126109,
+                "Futtsu": 0.2080187196382274,
+                "Ibusuki": 0.4659676955666185,
+                "Ishigaki-Itona": 0.22167577512527023,
+                "Otsuchi": 0.23594239850099363
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "corr": {
+              "mean": 0.6960829833399754,
+              "region": {
+                "Akinada-Ikunoshima": 0.2574335618487131,
+                "Akkeshi": 0.7645276757104734,
+                "Futtsu": 0.8435831197266982,
+                "Ibusuki": 0.6713025571463236,
+                "Ishigaki-Itona": 0.8393686533840479,
+                "Otsuchi": 0.800282332223596
+              },
+              "regions": 6,
+              "rows": 121
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.11492104576799535,
+              "null_mean": 0.000051172865087567,
+              "conditional_null95": [
+                -0.012864327581058446,
+                0.01346812880515604
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.019027141423724407,
+                  "null_mean": 0.00013653622526507567
+                },
+                "Akkeshi": {
+                  "observed": 0.08481942578484815,
+                  "null_mean": -0.000008747810791061696
+                },
+                "Futtsu": {
+                  "observed": 0.16071193654114868,
+                  "null_mean": 0.0002216018121614639
+                },
+                "Ibusuki": {
+                  "observed": 0.10997558833583192,
+                  "null_mean": 0.00013473387713989557
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.17063186950430875,
+                  "null_mean": 0.00033839465873958854
+                },
+                "Otsuchi": {
+                  "observed": 0.14436031301811023,
+                  "null_mean": -0.0005154815719895604
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.13409982663684955,
+                "Akkeshi": 0.1209413697646248,
+                "Futtsu": 0.10576286761336469,
+                "Ibusuki": 0.11591013725442804,
+                "Ishigaki-Itona": 0.10377888102073267,
+                "Otsuchi": 0.10903319231797237
+              }
+            },
+            "cond": {
+              "observed": 0.2752195276988329,
+              "null_mean": 0.00010801229724746287,
+              "conditional_null95": [
+                -0.03236224628541866,
+                0.030459603587169936
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.06523274874467491,
+                  "null_mean": -0.0005624152684431188
+                },
+                "Akkeshi": {
+                  "observed": 0.2506843709214446,
+                  "null_mean": -0.0003300714228371685
+                },
+                "Futtsu": {
+                  "observed": 0.45439210339964536,
+                  "null_mean": 0.0008936193350920184
+                },
+                "Ibusuki": {
+                  "observed": 0.16805801184745692,
+                  "null_mean": 0.0007782230413261111
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.3981300387042455,
+                  "null_mean": 0.000932462064969136
+                },
+                "Otsuchi": {
+                  "observed": 0.31481989257553,
+                  "null_mean": -0.0010637439666222003
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.31721688348966454,
+                "Akkeshi": 0.2801265590543106,
+                "Futtsu": 0.23938501255867042,
+                "Ibusuki": 0.29665183086910807,
+                "Ishigaki-Itona": 0.25063742549775037,
+                "Otsuchi": 0.2672994547234935
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 13,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halodule uninervis | Cymodocea rotundata": 1,
+                "Cymodocea rotundata | Enhalus acoroides": 2,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Halophila ovalis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Enhalus acoroides": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0028571428571428498,
+                  "region": {
+                    "Ishigaki-Itona": -0.0028571428571428498
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "deficit": {
+                  "mean": 0.00572677897089086,
+                  "region": {
+                    "Ishigaki-Itona": 0.00572677897089086
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "excess": {
+                  "mean": -0.012637333709933115,
+                  "region": {
+                    "Ishigaki-Itona": -0.012637333709933115
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "cond": {
+                  "mean": -0.0027458816628480854,
+                  "region": {
+                    "Ishigaki-Itona": -0.0027458816628480854
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "corr": {
+                  "mean": -0.019276661266737292,
+                  "region": {
+                    "Ishigaki-Itona": -0.019276661266737292
+                  },
+                  "regions": 1,
+                  "rows": 13
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": -0.008344875320989296,
+                "Cymodocea rotundata | Thalassia hemprichii": -0.003741725795360053,
+                "Halodule uninervis | Cymodocea rotundata": -0.030176375966278618,
+                "Halodule uninervis | Cymodocea serrulata": -0.012603994745060661,
+                "Halophila ovalis | Cymodocea rotundata": -0.008786139850189788,
+                "Halophila ovalis | Enhalus acoroides": 0.00827722287507723,
+                "Halophila ovalis | Thalassia hemprichii": 0.02247350787192092
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 22,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halodule uninervis | Cymodocea rotundata": 2,
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halophila ovalis | Enhalus acoroides": 3,
+                "Halodule uninervis | Cymodocea serrulata": 4,
+                "Cymodocea rotundata | Enhalus acoroides": 3,
+                "Halophila ovalis | Cymodocea rotundata": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 4
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.007214285714285716,
+                  "region": {
+                    "Ishigaki-Itona": 0.007214285714285716
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "deficit": {
+                  "mean": 0.034550118361203024,
+                  "region": {
+                    "Ishigaki-Itona": 0.034550118361203024
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "excess": {
+                  "mean": -0.007229997432862838,
+                  "region": {
+                    "Ishigaki-Itona": -0.007229997432862838
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "cond": {
+                  "mean": 0.011153158263785965,
+                  "region": {
+                    "Ishigaki-Itona": 0.011153158263785965
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "corr": {
+                  "mean": -0.005222912877245712,
+                  "region": {
+                    "Ishigaki-Itona": -0.005222912877245712
+                  },
+                  "regions": 1,
+                  "rows": 22
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": 0.010123084095344811,
+                "Cymodocea rotundata | Thalassia hemprichii": 0.005081905031157726,
+                "Halodule uninervis | Cymodocea rotundata": 0.013023511243872481,
+                "Halodule uninervis | Cymodocea serrulata": -0.006422158560011343,
+                "Halophila ovalis | Cymodocea rotundata": 0.005745849069497379,
+                "Halophila ovalis | Enhalus acoroides": 0.026140617861307065,
+                "Halophila ovalis | Thalassia hemprichii": 0.02437929910533363
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 4,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 3,
+                "Halodule uninervis | Cymodocea serrulata": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.018750000000000003,
+                  "region": {
+                    "Ishigaki-Itona": 0.018750000000000003
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "deficit": {
+                  "mean": -0.014570833320042137,
+                  "region": {
+                    "Ishigaki-Itona": -0.014570833320042137
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "excess": {
+                  "mean": 0.0007727580031586107,
+                  "region": {
+                    "Ishigaki-Itona": 0.0007727580031586107
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "cond": {
+                  "mean": -0.019444621897306877,
+                  "region": {
+                    "Ishigaki-Itona": -0.019444621897306877
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "corr": {
+                  "mean": 0.020660479066645365,
+                  "region": {
+                    "Ishigaki-Itona": 0.020660479066645365
+                  },
+                  "regions": 1,
+                  "rows": 4
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule uninervis | Cymodocea serrulata": -0.04923076651219699,
+                "Halophila ovalis | Thalassia hemprichii": 0.06991381194736346
+              }
+            }
+          },
+          "available_pairs": 476
+        },
+        "('primary', 5, 4, False)": {
+          "audit": {
+            "groups": 51,
+            "station_pairs": 455
+          },
+          "species": 13,
+          "taxon_groups": 129,
+          "filling": {
+            "pre": {
+              "mean": 0.3711327269511793,
+              "region": {
+                "Akinada-Ikunoshima": 0.6047023809523809,
+                "Akkeshi": 0.40668320105820105,
+                "Futtsu": 0.23646520146520147,
+                "Ibusuki": 0.4955357142857143,
+                "Ishigaki-Itona": 0.2731122448979592,
+                "Otsuchi": 0.21029761904761904
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "post": {
+              "mean": 0.34108272404403356,
+              "region": {
+                "Akinada-Ikunoshima": 0.5517261904761904,
+                "Akkeshi": 0.38667328042328036,
+                "Futtsu": 0.22853479853479852,
+                "Ibusuki": 0.36607142857142866,
+                "Ishigaki-Itona": 0.2641454081632653,
+                "Otsuchi": 0.24934523809523812
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "deficit": {
+              "mean": 0.23148144958674524,
+              "region": {
+                "Akinada-Ikunoshima": 0.145340191231846,
+                "Akkeshi": 0.18146643679116164,
+                "Futtsu": 0.29218458518001666,
+                "Ibusuki": 0.256292530050065,
+                "Ishigaki-Itona": 0.3187934871299506,
+                "Otsuchi": 0.19481146713743164
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "filling0": {
+              "mean": 0.5427149611969044,
+              "region": {
+                "Akinada-Ikunoshima": 0.7769697681704261,
+                "Akkeshi": 0.5743825027574382,
+                "Futtsu": 0.3872440811682298,
+                "Ibusuki": 0.6777145068553737,
+                "Ishigaki-Itona": 0.4129182265011268,
+                "Otsuchi": 0.42706068172883194
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "filling1": {
+              "mean": 0.5015155383953452,
+              "region": {
+                "Akinada-Ikunoshima": 0.7374098542925943,
+                "Akkeshi": 0.5524993208784489,
+                "Futtsu": 0.3698200771536685,
+                "Ibusuki": 0.5502854102167183,
+                "Ishigaki-Itona": 0.398514734841305,
+                "Otsuchi": 0.4005638329893362
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "overlap": {
+              "mean": 0.44338468347125176,
+              "region": {
+                "Akinada-Ikunoshima": 0.6700419782230024,
+                "Akkeshi": 0.49806861463726326,
+                "Futtsu": 0.32094463232088855,
+                "Ibusuki": 0.5116755690788618,
+                "Ishigaki-Itona": 0.3437360707814863,
+                "Otsuchi": 0.31584123578600826
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "expected_overlap": {
+              "mean": 0.3350061863855505,
+              "region": {
+                "Akinada-Ikunoshima": 0.6420825050289249,
+                "Akkeshi": 0.417265727744715,
+                "Futtsu": 0.16862883898385336,
+                "Ibusuki": 0.4052666608026207,
+                "Ishigaki-Itona": 0.1869934958405464,
+                "Otsuchi": 0.1897998899126429
+              },
+              "regions": 6,
+              "rows": 129
+            },
+            "corr": {
+              "mean": 0.7410613710146596,
+              "region": {
+                "Akinada-Ikunoshima": 0.4087977186624561,
+                "Akkeshi": 0.8322035912248135,
+                "Futtsu": 0.8878910929687149,
+                "Ibusuki": 0.6656248384522091,
+                "Ishigaki-Itona": 0.8546946434983725,
+                "Otsuchi": 0.7971563412813916
+              },
+              "regions": 6,
+              "rows": 127
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.10837849708570124,
+              "null_mean": -0.00021917973096802071,
+              "conditional_null95": [
+                -0.011747072752638178,
+                0.012272404891857611
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.027959473194077527,
+                  "null_mean": 0.0006498129011483701
+                },
+                "Akkeshi": {
+                  "observed": 0.08080288689254829,
+                  "null_mean": -0.00021150194005238916
+                },
+                "Futtsu": {
+                  "observed": 0.1523157933370352,
+                  "null_mean": 0.00021101538659597623
+                },
+                "Ibusuki": {
+                  "observed": 0.10640890827624115,
+                  "null_mean": -0.0008500507657278842
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.15674257494093993,
+                  "null_mean": -0.0006288556023002321
+                },
+                "Otsuchi": {
+                  "observed": 0.1260413458733653,
+                  "null_mean": -0.0004854983654719644
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.12446230186402599,
+                "Akkeshi": 0.11389361912433182,
+                "Futtsu": 0.09959103783543445,
+                "Ibusuki": 0.10877241484759326,
+                "Ishigaki-Itona": 0.0987056815146535,
+                "Otsuchi": 0.10484592732816841
+              }
+            },
+            "cond": {
+              "observed": 0.2804525370663522,
+              "null_mean": -0.0004741159724852355,
+              "conditional_null95": [
+                -0.030541015906252057,
+                0.030342450076022313
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.07601921651317058,
+                  "null_mean": 0.0013082478911558748
+                },
+                "Akkeshi": {
+                  "observed": 0.2635098249426235,
+                  "null_mean": -0.0010416310054717813
+                },
+                "Futtsu": {
+                  "observed": 0.4561287246647448,
+                  "null_mean": 0.0004130503775318383
+                },
+                "Ibusuki": {
+                  "observed": 0.17344389244677996,
+                  "null_mean": -0.0016075971744432473
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.3928346871755116,
+                  "null_mean": -0.0016165131205532004
+                },
+                "Otsuchi": {
+                  "observed": 0.32077887665528293,
+                  "null_mean": -0.0003002528031308978
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.32133920117698855,
+                "Akkeshi": 0.28384107949109794,
+                "Futtsu": 0.2453172995466737,
+                "Ibusuki": 0.30185426599026666,
+                "Ishigaki-Itona": 0.25797610704452034,
+                "Otsuchi": 0.2723872691485661
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 13,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halodule uninervis | Cymodocea rotundata": 1,
+                "Cymodocea rotundata | Enhalus acoroides": 2,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Halophila ovalis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Enhalus acoroides": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0028571428571428498,
+                  "region": {
+                    "Ishigaki-Itona": -0.0028571428571428498
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "deficit": {
+                  "mean": 0.009081620116247207,
+                  "region": {
+                    "Ishigaki-Itona": 0.009081620116247207
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "excess": {
+                  "mean": -0.014180495377907833,
+                  "region": {
+                    "Ishigaki-Itona": -0.014180495377907833
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "cond": {
+                  "mean": -0.00020462589376997069,
+                  "region": {
+                    "Ishigaki-Itona": -0.00020462589376997069
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "corr": {
+                  "mean": -0.006486395464127164,
+                  "region": {
+                    "Ishigaki-Itona": -0.006486395464127164
+                  },
+                  "regions": 1,
+                  "rows": 13
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": -0.008584693065253697,
+                "Cymodocea rotundata | Thalassia hemprichii": -0.014076034125519592,
+                "Halodule uninervis | Cymodocea rotundata": -0.014129934880637317,
+                "Halodule uninervis | Cymodocea serrulata": -0.01128673132515898,
+                "Halophila ovalis | Cymodocea rotundata": -0.0038447626938124695,
+                "Halophila ovalis | Enhalus acoroides": 0.022876134362525724,
+                "Halophila ovalis | Thalassia hemprichii": 0.01807388253790461
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 22,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halodule uninervis | Cymodocea rotundata": 2,
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halophila ovalis | Enhalus acoroides": 3,
+                "Halodule uninervis | Cymodocea serrulata": 4,
+                "Cymodocea rotundata | Enhalus acoroides": 3,
+                "Halophila ovalis | Cymodocea rotundata": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 4
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.007214285714285716,
+                  "region": {
+                    "Ishigaki-Itona": 0.007214285714285716
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "deficit": {
+                  "mean": 0.0297214325375568,
+                  "region": {
+                    "Ishigaki-Itona": 0.0297214325375568
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "excess": {
+                  "mean": -0.007772132342489226,
+                  "region": {
+                    "Ishigaki-Itona": -0.007772132342489226
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "cond": {
+                  "mean": 0.02776901413277715,
+                  "region": {
+                    "Ishigaki-Itona": 0.02776901413277715
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "corr": {
+                  "mean": 0.009489207802586061,
+                  "region": {
+                    "Ishigaki-Itona": 0.009489207802586061
+                  },
+                  "regions": 1,
+                  "rows": 22
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": 0.02571964596036059,
+                "Cymodocea rotundata | Thalassia hemprichii": 0.020440180650034934,
+                "Halodule uninervis | Cymodocea rotundata": 0.035870788213088776,
+                "Halodule uninervis | Cymodocea serrulata": -0.010713980641054598,
+                "Halophila ovalis | Cymodocea rotundata": 0.0251369976584851,
+                "Halophila ovalis | Enhalus acoroides": 0.05820207504678709,
+                "Halophila ovalis | Thalassia hemprichii": 0.03972739204173813
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 5,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule uninervis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Thalassia hemprichii": 3,
+                "Cymodocea rotundata | Thalassia hemprichii": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.010625000000000002,
+                  "region": {
+                    "Ishigaki-Itona": -0.010625000000000002
+                  },
+                  "regions": 1,
+                  "rows": 5
+                },
+                "deficit": {
+                  "mean": -0.0048275177757273885,
+                  "region": {
+                    "Ishigaki-Itona": -0.0048275177757273885
+                  },
+                  "regions": 1,
+                  "rows": 5
+                },
+                "excess": {
+                  "mean": -0.02526195367243854,
+                  "region": {
+                    "Ishigaki-Itona": -0.02526195367243854
+                  },
+                  "regions": 1,
+                  "rows": 5
+                },
+                "cond": {
+                  "mean": -0.005472149903559008,
+                  "region": {
+                    "Ishigaki-Itona": -0.005472149903559008
+                  },
+                  "regions": 1,
+                  "rows": 5
+                },
+                "corr": {
+                  "mean": 0.011554519945219943,
+                  "region": {
+                    "Ishigaki-Itona": 0.011554519945219943
+                  },
+                  "regions": 1,
+                  "rows": 5
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Thalassia hemprichii": -0.003656510916810962,
+                "Halodule uninervis | Cymodocea rotundata": -0.03507860921389005,
+                "Halophila ovalis | Thalassia hemprichii": 0.048165119554989366
+              }
+            }
+          },
+          "available_pairs": 476
+        },
+        "('primary', 5, 6, True)": {
+          "audit": {
+            "groups": 48,
+            "station_pairs": 441
+          },
+          "species": 13,
+          "taxon_groups": 123,
+          "filling": {
+            "pre": {
+              "mean": 0.37121980807992716,
+              "region": {
+                "Akinada-Ikunoshima": 0.6047023809523809,
+                "Akkeshi": 0.40762235449735457,
+                "Futtsu": 0.23646520146520147,
+                "Ibusuki": 0.4955357142857143,
+                "Ishigaki-Itona": 0.2731122448979592,
+                "Otsuchi": 0.2098809523809524
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "post": {
+              "mean": 0.34105296213927166,
+              "region": {
+                "Akinada-Ikunoshima": 0.5517261904761904,
+                "Akkeshi": 0.3860780423280424,
+                "Futtsu": 0.22853479853479852,
+                "Ibusuki": 0.36607142857142866,
+                "Ishigaki-Itona": 0.2641454081632653,
+                "Otsuchi": 0.24976190476190477
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "deficit": {
+              "mean": 0.23362040625893588,
+              "region": {
+                "Akinada-Ikunoshima": 0.13640508136566423,
+                "Akkeshi": 0.18582815150480264,
+                "Futtsu": 0.28944675072819315,
+                "Ibusuki": 0.2668040100655516,
+                "Ishigaki-Itona": 0.31783436769523643,
+                "Otsuchi": 0.2054040761941672
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "filling0": {
+              "mean": 0.5418414041311281,
+              "region": {
+                "Akinada-Ikunoshima": 0.7769697681704261,
+                "Akkeshi": 0.5883302943497087,
+                "Futtsu": 0.3872440811682298,
+                "Ibusuki": 0.6777145068553737,
+                "Ishigaki-Itona": 0.4129182265011268,
+                "Otsuchi": 0.4078715477419038
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "filling1": {
+              "mean": 0.5036962764719274,
+              "region": {
+                "Akinada-Ikunoshima": 0.7374098542925943,
+                "Akkeshi": 0.5584732187221868,
+                "Futtsu": 0.3698200771536685,
+                "Ibusuki": 0.5502854102167183,
+                "Ishigaki-Itona": 0.398514734841305,
+                "Otsuchi": 0.4076743636050912
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "overlap": {
+              "mean": 0.4455537109467748,
+              "region": {
+                "Akinada-Ikunoshima": 0.6700419782230024,
+                "Akkeshi": 0.5030700438293226,
+                "Futtsu": 0.32094463232088855,
+                "Ibusuki": 0.5116755690788618,
+                "Ishigaki-Itona": 0.3437360707814863,
+                "Otsuchi": 0.32385397144708733
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "expected_overlap": {
+              "mean": 0.3354238075807754,
+              "region": {
+                "Akinada-Ikunoshima": 0.6420825050289249,
+                "Akkeshi": 0.4193704512637671,
+                "Futtsu": 0.16862883898385336,
+                "Ibusuki": 0.4052666608026207,
+                "Ishigaki-Itona": 0.1869934958405464,
+                "Otsuchi": 0.19020089356494005
+              },
+              "regions": 6,
+              "rows": 123
+            },
+            "corr": {
+              "mean": 0.7442265555126711,
+              "region": {
+                "Akinada-Ikunoshima": 0.4087977186624561,
+                "Akkeshi": 0.8091553889748894,
+                "Futtsu": 0.8878910929687149,
+                "Ibusuki": 0.6656248384522091,
+                "Ishigaki-Itona": 0.8546946434983725,
+                "Otsuchi": 0.8391956505193846
+              },
+              "regions": 6,
+              "rows": 121
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.11012990336599943,
+              "null_mean": -0.00041063913749916214,
+              "conditional_null95": [
+                -0.013432637089148861,
+                0.012135227358200494
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.027959473194077527,
+                  "null_mean": -0.00008245678488398018
+                },
+                "Akkeshi": {
+                  "observed": 0.08369959256555541,
+                  "null_mean": -0.0000321531891150861
+                },
+                "Futtsu": {
+                  "observed": 0.1523157933370352,
+                  "null_mean": -0.00042938804089488714
+                },
+                "Ibusuki": {
+                  "observed": 0.10640890827624115,
+                  "null_mean": -0.0007378247585069503
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.15674257494093993,
+                  "null_mean": 0.00006612941692156744
+                },
+                "Otsuchi": {
+                  "observed": 0.13365307788214728,
+                  "null_mean": -0.001248141468515637
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.1265639894003838,
+                "Akkeshi": 0.11541596552608821,
+                "Futtsu": 0.10169272537179226,
+                "Ibusuki": 0.11087410238395108,
+                "Ishigaki-Itona": 0.10080736905101133,
+                "Otsuchi": 0.10542526846276985
+              }
+            },
+            "cond": {
+              "observed": 0.28247059440271705,
+              "null_mean": -0.0012005358271405051,
+              "conditional_null95": [
+                -0.03274851479434211,
+                0.031586147687078917
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.07601921651317058,
+                  "null_mean": 9.412027603172879e-7
+                },
+                "Akkeshi": {
+                  "observed": 0.25145094110856653,
+                  "null_mean": -0.0004981492143495389
+                },
+                "Futtsu": {
+                  "observed": 0.4561287246647448,
+                  "null_mean": -0.0013816830570584897
+                },
+                "Ibusuki": {
+                  "observed": 0.17344389244677996,
+                  "null_mean": -0.0016935583353163911
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.3928346871755116,
+                  "null_mean": 0.0001050592153730535
+                },
+                "Otsuchi": {
+                  "observed": 0.3449461045075287,
+                  "null_mean": -0.0037358247742519807
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.32376086998062636,
+                "Akkeshi": 0.2886745250615471,
+                "Futtsu": 0.2477389683503115,
+                "Ibusuki": 0.3042759347939044,
+                "Ishigaki-Itona": 0.2603977758481581,
+                "Otsuchi": 0.26997549238175467
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 13,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halodule uninervis | Cymodocea rotundata": 1,
+                "Cymodocea rotundata | Enhalus acoroides": 2,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Halophila ovalis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Enhalus acoroides": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0028571428571428498,
+                  "region": {
+                    "Ishigaki-Itona": -0.0028571428571428498
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "deficit": {
+                  "mean": 0.01130230548427248,
+                  "region": {
+                    "Ishigaki-Itona": 0.01130230548427248
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "excess": {
+                  "mean": -0.014180495377907833,
+                  "region": {
+                    "Ishigaki-Itona": -0.014180495377907833
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "cond": {
+                  "mean": -0.00020462589376997069,
+                  "region": {
+                    "Ishigaki-Itona": -0.00020462589376997069
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "corr": {
+                  "mean": -0.006486395464127164,
+                  "region": {
+                    "Ishigaki-Itona": -0.006486395464127164
+                  },
+                  "regions": 1,
+                  "rows": 13
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": -0.008584693065253697,
+                "Cymodocea rotundata | Thalassia hemprichii": -0.014076034125519592,
+                "Halodule uninervis | Cymodocea rotundata": -0.014129934880637317,
+                "Halodule uninervis | Cymodocea serrulata": -0.01128673132515898,
+                "Halophila ovalis | Cymodocea rotundata": -0.0038447626938124695,
+                "Halophila ovalis | Enhalus acoroides": 0.022876134362525724,
+                "Halophila ovalis | Thalassia hemprichii": 0.01807388253790461
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 22,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halodule uninervis | Cymodocea rotundata": 2,
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halophila ovalis | Enhalus acoroides": 3,
+                "Halodule uninervis | Cymodocea serrulata": 4,
+                "Cymodocea rotundata | Enhalus acoroides": 3,
+                "Halophila ovalis | Cymodocea rotundata": 2,
+                "Cymodocea rotundata | Thalassia hemprichii": 4
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.007214285714285716,
+                  "region": {
+                    "Ishigaki-Itona": 0.007214285714285716
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "deficit": {
+                  "mean": 0.030779772569833115,
+                  "region": {
+                    "Ishigaki-Itona": 0.030779772569833115
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "excess": {
+                  "mean": -0.007772132342489226,
+                  "region": {
+                    "Ishigaki-Itona": -0.007772132342489226
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "cond": {
+                  "mean": 0.02776901413277715,
+                  "region": {
+                    "Ishigaki-Itona": 0.02776901413277715
+                  },
+                  "regions": 1,
+                  "rows": 22
+                },
+                "corr": {
+                  "mean": 0.009489207802586061,
+                  "region": {
+                    "Ishigaki-Itona": 0.009489207802586061
+                  },
+                  "regions": 1,
+                  "rows": 22
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": 0.02571964596036059,
+                "Cymodocea rotundata | Thalassia hemprichii": 0.020440180650034934,
+                "Halodule uninervis | Cymodocea rotundata": 0.035870788213088776,
+                "Halodule uninervis | Cymodocea serrulata": -0.010713980641054598,
+                "Halophila ovalis | Cymodocea rotundata": 0.0251369976584851,
+                "Halophila ovalis | Enhalus acoroides": 0.05820207504678709,
+                "Halophila ovalis | Thalassia hemprichii": 0.03972739204173813
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 6,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 4,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Cymodocea rotundata | Thalassia hemprichii": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.006500000000000006,
+                  "region": {
+                    "Ishigaki-Itona": 0.006500000000000006
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "deficit": {
+                  "mean": 0.008607065571371902,
+                  "region": {
+                    "Ishigaki-Itona": 0.008607065571371902
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "excess": {
+                  "mean": 0.005157501403978701,
+                  "region": {
+                    "Ishigaki-Itona": 0.005157501403978701
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "cond": {
+                  "mean": 0.015467764345517604,
+                  "region": {
+                    "Ishigaki-Itona": 0.015467764345517604
+                  },
+                  "regions": 1,
+                  "rows": 6
+                },
+                "corr": {
+                  "mean": 0.016492642674465884,
+                  "region": {
+                    "Ishigaki-Itona": 0.016492642674465884
+                  },
+                  "regions": 1,
+                  "rows": 6
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Thalassia hemprichii": 0.01692027553491604,
+                "Halodule uninervis | Cymodocea serrulata": -0.01122303926044211,
+                "Halophila ovalis | Thalassia hemprichii": 0.06760699492595054
+              }
+            }
+          },
+          "available_pairs": 476
+        },
+        "('exact', 5, 6, False)": {
+          "audit": {
+            "groups": 31,
+            "station_pairs": 290
+          },
+          "species": 13,
+          "taxon_groups": 73,
+          "filling": {
+            "pre": {
+              "mean": 0.35895897532802296,
+              "region": {
+                "Akinada-Ikunoshima": 0.6065901360544217,
+                "Akkeshi": 0.4088252314814815,
+                "Futtsu": 0.24121794871794872,
+                "Ibusuki": 0.4955357142857143,
+                "Ishigaki-Itona": 0.27122767857142854,
+                "Otsuchi": 0.13035714285714287
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "post": {
+              "mean": 0.3278860583585286,
+              "region": {
+                "Akinada-Ikunoshima": 0.5569302721088435,
+                "Akkeshi": 0.3872685185185185,
+                "Futtsu": 0.24416666666666664,
+                "Ibusuki": 0.36607142857142866,
+                "Ishigaki-Itona": 0.28787946428571426,
+                "Otsuchi": 0.125
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "deficit": {
+              "mean": 0.22618763328341582,
+              "region": {
+                "Akinada-Ikunoshima": 0.14827259077258312,
+                "Akkeshi": 0.1938028703543265,
+                "Futtsu": 0.2805942970511289,
+                "Ibusuki": 0.2533206325818581,
+                "Ishigaki-Itona": 0.33189196030106183,
+                "Otsuchi": 0.1492434486395365
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "filling0": {
+              "mean": 0.5361604649275084,
+              "region": {
+                "Akinada-Ikunoshima": 0.7788202452033445,
+                "Akkeshi": 0.5967754289215687,
+                "Futtsu": 0.3989593669789103,
+                "Ibusuki": 0.6777145068553737,
+                "Ishigaki-Itona": 0.4145785246664455,
+                "Otsuchi": 0.3501147169394074
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "filling1": {
+              "mean": 0.4894619295859932,
+              "region": {
+                "Akinada-Ikunoshima": 0.7426265462325281,
+                "Akkeshi": 0.5614330710354318,
+                "Futtsu": 0.3870295672250006,
+                "Ibusuki": 0.5502854102167183,
+                "Ishigaki-Itona": 0.4259043173190329,
+                "Otsuchi": 0.26949266548724754
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "overlap": {
+              "mean": 0.43038692645786725,
+              "region": {
+                "Akinada-Ikunoshima": 0.6732960233987624,
+                "Akkeshi": 0.5022240340364225,
+                "Futtsu": 0.33431511472745234,
+                "Ibusuki": 0.5116755690788618,
+                "Ishigaki-Itona": 0.36343910753091013,
+                "Otsuchi": 0.19737170997479436
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "expected_overlap": {
+              "mean": 0.3243937738167181,
+              "region": {
+                "Akinada-Ikunoshima": 0.6405977245487019,
+                "Akkeshi": 0.4183445239725931,
+                "Futtsu": 0.18265729520313279,
+                "Ibusuki": 0.4052666608026207,
+                "Ishigaki-Itona": 0.19560405777958545,
+                "Otsuchi": 0.10389238059367466
+              },
+              "regions": 6,
+              "rows": 73
+            },
+            "corr": {
+              "mean": 0.7327804088584285,
+              "region": {
+                "Akinada-Ikunoshima": 0.4130332185423059,
+                "Akkeshi": 0.8113531613032423,
+                "Futtsu": 0.8688548195956607,
+                "Ibusuki": 0.6656248384522091,
+                "Ishigaki-Itona": 0.8760985464071017,
+                "Otsuchi": 0.7617178688500514
+              },
+              "regions": 6,
+              "rows": 72
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.10599315264114918,
+              "null_mean": -0.0001451453868490562,
+              "conditional_null95": [
+                -0.01575623321871604,
+                0.01611409183004014
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.03269829885006056,
+                  "null_mean": -0.0002821495963794273
+                },
+                "Akkeshi": {
+                  "observed": 0.08387951006382942,
+                  "null_mean": -0.0001063559004853654
+                },
+                "Futtsu": {
+                  "observed": 0.15165781952431956,
+                  "null_mean": -0.00026037910667568893
+                },
+                "Ibusuki": {
+                  "observed": 0.10640890827624115,
+                  "null_mean": 0.0001431975139923859
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.16783504975132468,
+                  "null_mean": -0.0007316942640531773
+                },
+                "Otsuchi": {
+                  "observed": 0.09347932938111969,
+                  "null_mean": 0.00036650903250693583
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.1206521233993669,
+                "Akkeshi": 0.11041588115661312,
+                "Futtsu": 0.0968602192645151,
+                "Ibusuki": 0.10591000151413077,
+                "Ishigaki-Itona": 0.09362477321911408,
+                "Otsuchi": 0.10849591729315508
+              }
+            },
+            "cond": {
+              "observed": 0.26507026762016545,
+              "null_mean": -0.0002723878967034345,
+              "conditional_null95": [
+                -0.03773113158985153,
+                0.038839324825275766
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 6,
+              "by_region": {
+                "Akinada-Ikunoshima": {
+                  "observed": 0.07226167542608886,
+                  "null_mean": -0.0008654096353274713
+                },
+                "Akkeshi": {
+                  "observed": 0.22437973750063117,
+                  "null_mean": -0.0004977011462948403
+                },
+                "Futtsu": {
+                  "observed": 0.44328286890030477,
+                  "null_mean": -0.00014326715191140458
+                },
+                "Ibusuki": {
+                  "observed": 0.17344389244677996,
+                  "null_mean": 0.0004907018973716358
+                },
+                "Ishigaki-Itona": {
+                  "observed": 0.4244615649918034,
+                  "null_mean": -0.001372504776193193
+                },
+                "Otsuchi": {
+                  "observed": 0.2525918664553843,
+                  "null_mean": 0.0007538534321346663
+                }
+              },
+              "leave_region_out": {
+                "Akinada-Ikunoshima": 0.30363198605898073,
+                "Akkeshi": 0.27320837364407224,
+                "Futtsu": 0.22942774736413757,
+                "Ibusuki": 0.2833955426548425,
+                "Ishigaki-Itona": 0.2331920081458378,
+                "Otsuchi": 0.26756594785312166
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 8,
+              "distinct_pairs": 5,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 3,
+                "Cymodocea rotundata | Enhalus acoroides": 2,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Halophila ovalis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Enhalus acoroides": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.006249999999999988,
+                  "region": {
+                    "Ishigaki-Itona": 0.006249999999999988
+                  },
+                  "regions": 1,
+                  "rows": 8
+                },
+                "deficit": {
+                  "mean": -0.0002378547033406106,
+                  "region": {
+                    "Ishigaki-Itona": -0.0002378547033406106
+                  },
+                  "regions": 1,
+                  "rows": 8
+                },
+                "excess": {
+                  "mean": -0.007221133533418195,
+                  "region": {
+                    "Ishigaki-Itona": -0.007221133533418195
+                  },
+                  "regions": 1,
+                  "rows": 8
+                },
+                "cond": {
+                  "mean": -0.017779425441385426,
+                  "region": {
+                    "Ishigaki-Itona": -0.017779425441385426
+                  },
+                  "regions": 1,
+                  "rows": 8
+                },
+                "corr": {
+                  "mean": -0.015933268900272475,
+                  "region": {
+                    "Ishigaki-Itona": -0.015933268900272475
+                  },
+                  "regions": 1,
+                  "rows": 8
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": -0.032444542991481945,
+                "Halodule uninervis | Cymodocea serrulata": -0.037173109946316195,
+                "Halophila ovalis | Cymodocea rotundata": -0.0241496648414598,
+                "Halophila ovalis | Enhalus acoroides": -0.0034786983851778416,
+                "Halophila ovalis | Thalassia hemprichii": 0.01397332406368166
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 13,
+              "distinct_pairs": 7,
+              "pair_support": {
+                "Halodule uninervis | Cymodocea rotundata": 1,
+                "Halophila ovalis | Thalassia hemprichii": 3,
+                "Halophila ovalis | Enhalus acoroides": 2,
+                "Cymodocea rotundata | Enhalus acoroides": 3,
+                "Halodule uninervis | Cymodocea serrulata": 1,
+                "Halophila ovalis | Cymodocea rotundata": 1,
+                "Cymodocea rotundata | Thalassia hemprichii": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.00425000000000001,
+                  "region": {
+                    "Ishigaki-Itona": -0.00425000000000001
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "deficit": {
+                  "mean": -0.005082288758617418,
+                  "region": {
+                    "Ishigaki-Itona": -0.005082288758617418
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "excess": {
+                  "mean": -0.0212545140555736,
+                  "region": {
+                    "Ishigaki-Itona": -0.0212545140555736
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "cond": {
+                  "mean": -0.021893452496044557,
+                  "region": {
+                    "Ishigaki-Itona": -0.021893452496044557
+                  },
+                  "regions": 1,
+                  "rows": 13
+                },
+                "corr": {
+                  "mean": -0.03609548196796048,
+                  "region": {
+                    "Ishigaki-Itona": -0.03609548196796048
+                  },
+                  "regions": 1,
+                  "rows": 13
+                }
+              },
+              "leave_pair_out_cond": {
+                "Cymodocea rotundata | Enhalus acoroides": -0.02547984679777354,
+                "Cymodocea rotundata | Thalassia hemprichii": -0.03278637435522723,
+                "Halodule uninervis | Cymodocea rotundata": -0.04081781912152681,
+                "Halodule uninervis | Cymodocea serrulata": -0.035694091654504156,
+                "Halophila ovalis | Cymodocea rotundata": -0.025926507825861856,
+                "Halophila ovalis | Enhalus acoroides": 0.006761872347538691,
+                "Halophila ovalis | Thalassia hemprichii": 0.0006885999350429925
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 4,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Halophila ovalis | Thalassia hemprichii": 3,
+                "Halodule uninervis | Cymodocea serrulata": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.009999999999999981,
+                  "region": {
+                    "Ishigaki-Itona": 0.009999999999999981
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "deficit": {
+                  "mean": 0.01315623952807296,
+                  "region": {
+                    "Ishigaki-Itona": 0.01315623952807296
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "excess": {
+                  "mean": 0.0018884771430535859,
+                  "region": {
+                    "Ishigaki-Itona": 0.0018884771430535859
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "cond": {
+                  "mean": 0.014273313674512803,
+                  "region": {
+                    "Ishigaki-Itona": 0.014273313674512803
+                  },
+                  "regions": 1,
+                  "rows": 4
+                },
+                "corr": {
+                  "mean": 0.004168986969380312,
+                  "region": {
+                    "Ishigaki-Itona": 0.004168986969380312
+                  },
+                  "regions": 1,
+                  "rows": 4
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule uninervis | Cymodocea serrulata": -0.021712574690435082,
+                "Halophila ovalis | Thalassia hemprichii": 0.12223097876935646
+              }
+            }
+          },
+          "available_pairs": 369
+        }
+      },
+      "Tampa": {
+        "('primary', 5, 6, False)": {
+          "audit": {
+            "groups": 82,
+            "station_pairs": 812
+          },
+          "species": 4,
+          "taxon_groups": 213,
+          "filling": {
+            "pre": {
+              "mean": 0.3028430468458357,
+              "region": {
+                "Boca Ciega Bay": 0.3719006078516655,
+                "Hillsborough Bay": 0.3294454700160219,
+                "Lower Tampa Bay": 0.2680836466142712,
+                "Middle Tampa Bay": 0.25912407991539727,
+                "Old Tampa Bay": 0.28566142983182263
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "post": {
+              "mean": 0.3065248828075201,
+              "region": {
+                "Boca Ciega Bay": 0.38309162178056627,
+                "Hillsborough Bay": 0.3313544228923253,
+                "Lower Tampa Bay": 0.26632198410306773,
+                "Middle Tampa Bay": 0.2657970951561898,
+                "Old Tampa Bay": 0.2860592901054515
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "deficit": {
+              "mean": 0.13559685359926815,
+              "region": {
+                "Boca Ciega Bay": 0.1753806582377114,
+                "Hillsborough Bay": 0.138123972075815,
+                "Lower Tampa Bay": 0.086622559972815,
+                "Middle Tampa Bay": 0.14006035517719628,
+                "Old Tampa Bay": 0.13779672253280303
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "filling0": {
+              "mean": 0.6231768494275114,
+              "region": {
+                "Boca Ciega Bay": 0.62289844294271,
+                "Hillsborough Bay": 0.6803349591747213,
+                "Lower Tampa Bay": 0.6260198639062814,
+                "Middle Tampa Bay": 0.569293770452488,
+                "Old Tampa Bay": 0.617337210661356
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "filling1": {
+              "mean": 0.631481877955314,
+              "region": {
+                "Boca Ciega Bay": 0.6336822842984188,
+                "Hillsborough Bay": 0.6885951213949568,
+                "Lower Tampa Bay": 0.6295430847363738,
+                "Middle Tampa Bay": 0.5871074078654076,
+                "Old Tampa Bay": 0.6184814914814125
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "overlap": {
+              "mean": 0.5356944383341695,
+              "region": {
+                "Boca Ciega Bay": 0.5842480336621226,
+                "Hillsborough Bay": 0.5945714498214905,
+                "Lower Tampa Bay": 0.5155866112664743,
+                "Middle Tampa Bay": 0.46707294742015387,
+                "Old Tampa Bay": 0.5169931495006069
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "expected_overlap": {
+              "mean": 0.4453658399907819,
+              "region": {
+                "Boca Ciega Bay": 0.4991455728291064,
+                "Hillsborough Bay": 0.4868453276553931,
+                "Lower Tampa Bay": 0.4491406428948867,
+                "Middle Tampa Bay": 0.3733192556330509,
+                "Old Tampa Bay": 0.41837840094147216
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "corr": {
+              "mean": 0.8516727557113715,
+              "region": {
+                "Boca Ciega Bay": 0.8476149094361345,
+                "Hillsborough Bay": 0.8718541613461637,
+                "Lower Tampa Bay": 0.8303920268470032,
+                "Middle Tampa Bay": 0.8602189398716011,
+                "Old Tampa Bay": 0.8482837410559546
+              },
+              "regions": 5,
+              "rows": 212
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.09032859834338777,
+              "null_mean": 0.00004012272925781069,
+              "conditional_null95": [
+                -0.00738171966035172,
+                0.007309354826575045
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.08510246083301631,
+                  "null_mean": -0.0000465126724248572
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.10772612216609732,
+                  "null_mean": 0.00020282284930419603
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.0664459683715876,
+                  "null_mean": 0.000020376280624089625
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.09375369178710292,
+                  "null_mean": 0.000039168741952808845
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.09861474855913464,
+                  "null_mean": -0.000015241553167183875
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.09163513272098063,
+                "Hillsborough Bay": 0.08597921738771037,
+                "Lower Tampa Bay": 0.0962992558363378,
+                "Middle Tampa Bay": 0.08947232498245898,
+                "Old Tampa Bay": 0.08825706078945104
+              }
+            },
+            "cond": {
+              "observed": 0.20901915244498886,
+              "null_mean": 0.00024906590460520224,
+              "conditional_null95": [
+                -0.01725141737284833,
+                0.023115254879332445
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.3112063516635892,
+                  "null_mean": 0.0006463800747518728
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.1760200420383771,
+                  "null_mean": 0.00036333443682546164
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.1436269015142098,
+                  "null_mean": -0.000013395689407907101
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.21644507853128456,
+                  "null_mean": 0.0002116219498615324
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.1977973884774837,
+                  "null_mean": 0.00003738875099505221
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.1834723526403388,
+                "Hillsborough Bay": 0.21726893004664183,
+                "Lower Tampa Bay": 0.22536721517768366,
+                "Middle Tampa Bay": 0.20716267092341495,
+                "Old Tampa Bay": 0.21182459343686516
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 35,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 3,
+                "Syringodium filiforme | Thalassia testudinum": 29,
+                "Halodule wrightii | Syringodium filiforme": 3
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0012244896079631705,
+                  "region": {
+                    "Boca Ciega Bay": -0.02102509866485025,
+                    "Middle Tampa Bay": 0.01371448518442418,
+                    "Old Tampa Bay": 0.0036371446565365596
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "deficit": {
+                  "mean": -0.04671404493402443,
+                  "region": {
+                    "Boca Ciega Bay": -0.1623753836532768,
+                    "Middle Tampa Bay": 0.05547824386061309,
+                    "Old Tampa Bay": -0.033244995009409584
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "excess": {
+                  "mean": -0.02961442887214874,
+                  "region": {
+                    "Boca Ciega Bay": -0.0739163451299264,
+                    "Middle Tampa Bay": 0.019437772017019718,
+                    "Old Tampa Bay": -0.034364713503539535
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "cond": {
+                  "mean": -0.05582054056551725,
+                  "region": {
+                    "Boca Ciega Bay": -0.13622033393571928,
+                    "Middle Tampa Bay": 0.05413603735322667,
+                    "Old Tampa Bay": -0.08537732511405917
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "corr": {
+                  "mean": -0.0896791515386199,
+                  "region": {
+                    "Boca Ciega Bay": -0.23807825821577644,
+                    "Middle Tampa Bay": 0.004962214911665888,
+                    "Old Tampa Bay": -0.03592141131174913
+                  },
+                  "regions": 3,
+                  "rows": 35
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.04755440468470868,
+                "Halodule wrightii | Thalassia testudinum": -0.011423516004277483,
+                "Syringodium filiforme | Thalassia testudinum": -0.1355402400696231
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 57,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 12,
+                "Halodule wrightii | Syringodium filiforme": 5,
+                "Syringodium filiforme | Thalassia testudinum": 40
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.0143264277209354,
+                  "region": {
+                    "Boca Ciega Bay": 0.051113715957553076,
+                    "Lower Tampa Bay": -0.01994618491291474,
+                    "Middle Tampa Bay": 0.02287921694879701,
+                    "Old Tampa Bay": 0.003258962890306251
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "deficit": {
+                  "mean": -0.03252369243978651,
+                  "region": {
+                    "Boca Ciega Bay": -0.19370799500635527,
+                    "Lower Tampa Bay": 0.032671776597933265,
+                    "Middle Tampa Bay": 0.07945123287276339,
+                    "Old Tampa Bay": -0.04850978422348743
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "excess": {
+                  "mean": -0.041473627305626426,
+                  "region": {
+                    "Boca Ciega Bay": -0.13397142857674135,
+                    "Lower Tampa Bay": -0.019480065490852117,
+                    "Middle Tampa Bay": 0.029787049004364966,
+                    "Old Tampa Bay": -0.04223006415927719
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "cond": {
+                  "mean": -0.06252703423041353,
+                  "region": {
+                    "Boca Ciega Bay": -0.20479564303325049,
+                    "Lower Tampa Bay": -0.02775529362481995,
+                    "Middle Tampa Bay": 0.08099395954060701,
+                    "Old Tampa Bay": -0.09855115980419066
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "corr": {
+                  "mean": -0.15914942023643439,
+                  "region": {
+                    "Boca Ciega Bay": -0.334193758665303,
+                    "Lower Tampa Bay": -0.2710280674631028,
+                    "Middle Tampa Bay": 0.021386885531985082,
+                    "Old Tampa Bay": -0.052762740349316876
+                  },
+                  "regions": 4,
+                  "rows": 57
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.056800591608363996,
+                "Halodule wrightii | Thalassia testudinum": -0.010929179218112747,
+                "Syringodium filiforme | Thalassia testudinum": -0.1293190540556997
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 20,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 2,
+                "Syringodium filiforme | Thalassia testudinum": 18
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.004809062429700709,
+                  "region": {
+                    "Boca Ciega Bay": -0.030198464981073703,
+                    "Middle Tampa Bay": 0.003108344298045278,
+                    "Old Tampa Bay": 0.012662933393926296
+                  },
+                  "regions": 3,
+                  "rows": 20
+                },
+                "deficit": {
+                  "mean": 0.015108155504041536,
+                  "region": {
+                    "Boca Ciega Bay": 0.028999546510322383,
+                    "Middle Tampa Bay": 0.02157533300188472,
+                    "Old Tampa Bay": -0.0052504130000824946
+                  },
+                  "regions": 3,
+                  "rows": 20
+                },
+                "excess": {
+                  "mean": -0.0029495012442546883,
+                  "region": {
+                    "Boca Ciega Bay": 0.004618398657305511,
+                    "Middle Tampa Bay": 0.01249748434246496,
+                    "Old Tampa Bay": -0.02596438673253454
+                  },
+                  "regions": 3,
+                  "rows": 20
+                },
+                "cond": {
+                  "mean": -0.01196719818677467,
+                  "region": {
+                    "Boca Ciega Bay": 0.005347757560676795,
+                    "Middle Tampa Bay": 0.0211039031161144,
+                    "Old Tampa Bay": -0.062353255237115206
+                  },
+                  "regions": 3,
+                  "rows": 20
+                },
+                "corr": {
+                  "mean": -0.15269172782804263,
+                  "region": {
+                    "Boca Ciega Bay": -0.41791052560333886,
+                    "Middle Tampa Bay": -0.017917789659077914,
+                    "Old Tampa Bay": -0.022246868221711135
+                  },
+                  "regions": 3,
+                  "rows": 20
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Thalassia testudinum": -0.012884534223246175,
+                "Syringodium filiforme | Thalassia testudinum": -0.03321502068512978
+              }
+            }
+          },
+          "available_pairs": 916
+        },
+        "('primary', 10, 6, False)": {
+          "audit": {
+            "groups": 82,
+            "station_pairs": 812
+          },
+          "species": 4,
+          "taxon_groups": 213,
+          "filling": {
+            "pre": {
+              "mean": 0.3028430468458357,
+              "region": {
+                "Boca Ciega Bay": 0.3719006078516655,
+                "Hillsborough Bay": 0.3294454700160219,
+                "Lower Tampa Bay": 0.2680836466142712,
+                "Middle Tampa Bay": 0.25912407991539727,
+                "Old Tampa Bay": 0.28566142983182263
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "post": {
+              "mean": 0.3065248828075201,
+              "region": {
+                "Boca Ciega Bay": 0.38309162178056627,
+                "Hillsborough Bay": 0.3313544228923253,
+                "Lower Tampa Bay": 0.26632198410306773,
+                "Middle Tampa Bay": 0.2657970951561898,
+                "Old Tampa Bay": 0.2860592901054515
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "deficit": {
+              "mean": 0.18711586062208754,
+              "region": {
+                "Boca Ciega Bay": 0.2251697783941408,
+                "Hillsborough Bay": 0.19117033883840928,
+                "Lower Tampa Bay": 0.12298780305379732,
+                "Middle Tampa Bay": 0.20051723142733352,
+                "Old Tampa Bay": 0.19573415139675687
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "filling0": {
+              "mean": 0.7118687325772924,
+              "region": {
+                "Boca Ciega Bay": 0.6698185629281297,
+                "Hillsborough Bay": 0.7560183157176911,
+                "Lower Tampa Bay": 0.7409018967436806,
+                "Middle Tampa Bay": 0.6748006404824891,
+                "Old Tampa Bay": 0.7178042470144715
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "filling1": {
+              "mean": 0.7204960078364617,
+              "region": {
+                "Boca Ciega Bay": 0.6774994262380688,
+                "Hillsborough Bay": 0.7668421662530297,
+                "Lower Tampa Bay": 0.7433639001617305,
+                "Middle Tampa Bay": 0.6980222439447529,
+                "Old Tampa Bay": 0.7167523025847272
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "overlap": {
+              "mean": 0.6655381300595413,
+              "region": {
+                "Boca Ciega Bay": 0.6620730729463514,
+                "Hillsborough Bay": 0.7139457522673873,
+                "Lower Tampa Bay": 0.6773696059366304,
+                "Middle Tampa Bay": 0.6170355152284043,
+                "Old Tampa Bay": 0.6572667039189328
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "expected_overlap": {
+              "mean": 0.5674865494318883,
+              "region": {
+                "Boca Ciega Bay": 0.5748836926055715,
+                "Hillsborough Bay": 0.5973329402017052,
+                "Lower Tampa Bay": 0.6036107366115206,
+                "Middle Tampa Bay": 0.5137274904197281,
+                "Old Tampa Bay": 0.5478778873209157
+              },
+              "regions": 5,
+              "rows": 213
+            },
+            "corr": {
+              "mean": 0.8071177762414923,
+              "region": {
+                "Boca Ciega Bay": 0.7759546464444927,
+                "Hillsborough Bay": 0.8042756724331176,
+                "Lower Tampa Bay": 0.8483685981331813,
+                "Middle Tampa Bay": 0.8044750397304355,
+                "Old Tampa Bay": 0.8025149244662338
+              },
+              "regions": 5,
+              "rows": 212
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.09805158062765303,
+              "null_mean": 0.00004642873902514155,
+              "conditional_null95": [
+                -0.007771111902048345,
+                0.007690064558318287
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.08718938034078007,
+                  "null_mean": 0.0001534046361082389
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.11661281206568197,
+                  "null_mean": 0.000045252853479850277
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.07375886932510976,
+                  "null_mean": 0.0003999023836013159
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.10330802480867622,
+                  "null_mean": -0.00012319206216211356
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.10938881659801708,
+                  "null_mean": -0.00024322411590158358
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.10076713069937127,
+                "Hillsborough Bay": 0.09341127276814579,
+                "Lower Tampa Bay": 0.10412475845328883,
+                "Middle Tampa Bay": 0.09673746958239722,
+                "Old Tampa Bay": 0.09521727163506201
+              }
+            },
+            "cond": {
+              "observed": 0.2013625787990397,
+              "null_mean": -0.00006107287576006957,
+              "conditional_null95": [
+                -0.017716010296748887,
+                0.022425813940336572
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.30072149135052345,
+                  "null_mean": -0.0002513994014326393
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.17258737846499597,
+                  "null_mean": 0.00008768941888320822
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.13564120440029903,
+                  "null_mean": 0.000879957081991107
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.21069058148275036,
+                  "null_mean": -0.0005716682626720458
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.18717223829662985,
+                  "null_mean": -0.0004499432155699778
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.1765228506611688,
+                "Hillsborough Bay": 0.20855637888255069,
+                "Lower Tampa Bay": 0.21779292239872491,
+                "Middle Tampa Bay": 0.1990305781281121,
+                "Old Tampa Bay": 0.2049101639246422
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 35,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 3,
+                "Syringodium filiforme | Thalassia testudinum": 29,
+                "Halodule wrightii | Syringodium filiforme": 3
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0012244896079631705,
+                  "region": {
+                    "Boca Ciega Bay": -0.02102509866485025,
+                    "Middle Tampa Bay": 0.01371448518442418,
+                    "Old Tampa Bay": 0.0036371446565365596
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "deficit": {
+                  "mean": -0.05935078113065586,
+                  "region": {
+                    "Boca Ciega Bay": -0.16558447236842413,
+                    "Middle Tampa Bay": 0.0620405028466378,
+                    "Old Tampa Bay": -0.07450837387018125
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "excess": {
+                  "mean": -0.03419082044671729,
+                  "region": {
+                    "Boca Ciega Bay": -0.0876730834458771,
+                    "Middle Tampa Bay": 0.031320783909164145,
+                    "Old Tampa Bay": -0.046220161803438936
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "cond": {
+                  "mean": -0.052694222231846576,
+                  "region": {
+                    "Boca Ciega Bay": -0.13924525634127974,
+                    "Middle Tampa Bay": 0.08464573240907242,
+                    "Old Tampa Bay": -0.10348314276333241
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "corr": {
+                  "mean": -0.2161662493053359,
+                  "region": {
+                    "Boca Ciega Bay": -0.6024086391075647,
+                    "Middle Tampa Bay": 0.016568561607629463,
+                    "Old Tampa Bay": -0.06265867041607244
+                  },
+                  "regions": 3,
+                  "rows": 35
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.041735352048629305,
+                "Halodule wrightii | Thalassia testudinum": -0.002199366960596201,
+                "Syringodium filiforme | Thalassia testudinum": -0.14731419619175104
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 57,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 12,
+                "Halodule wrightii | Syringodium filiforme": 5,
+                "Syringodium filiforme | Thalassia testudinum": 40
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.0143264277209354,
+                  "region": {
+                    "Boca Ciega Bay": 0.051113715957553076,
+                    "Lower Tampa Bay": -0.01994618491291474,
+                    "Middle Tampa Bay": 0.02287921694879701,
+                    "Old Tampa Bay": 0.003258962890306251
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "deficit": {
+                  "mean": -0.03539988131496585,
+                  "region": {
+                    "Boca Ciega Bay": -0.2199167778620215,
+                    "Lower Tampa Bay": 0.07994451836434986,
+                    "Middle Tampa Bay": 0.08812434713838056,
+                    "Old Tampa Bay": -0.08975161290057236
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "excess": {
+                  "mean": -0.04925847468694149,
+                  "region": {
+                    "Boca Ciega Bay": -0.15279575322078306,
+                    "Lower Tampa Bay": -0.02881027319292534,
+                    "Middle Tampa Bay": 0.04255745206459255,
+                    "Old Tampa Bay": -0.05798532439865012
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "cond": {
+                  "mean": -0.06315140932754036,
+                  "region": {
+                    "Boca Ciega Bay": -0.21250538839828417,
+                    "Lower Tampa Bay": -0.03216533564423847,
+                    "Middle Tampa Bay": 0.11279593565424752,
+                    "Old Tampa Bay": -0.1207308489218863
+                  },
+                  "regions": 4,
+                  "rows": 57
+                },
+                "corr": {
+                  "mean": -0.19342701554947253,
+                  "region": {
+                    "Boca Ciega Bay": -0.5662141545618284,
+                    "Lower Tampa Bay": -0.1805102240870751,
+                    "Middle Tampa Bay": 0.046617961606943335,
+                    "Old Tampa Bay": -0.07360164515592992
+                  },
+                  "regions": 4,
+                  "rows": 57
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.05394356207023208,
+                "Halodule wrightii | Thalassia testudinum": -0.011393013788618941,
+                "Syringodium filiforme | Thalassia testudinum": -0.1508249748008396
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 12,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 2,
+                "Syringodium filiforme | Thalassia testudinum": 10
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.00433557921860873,
+                  "region": {
+                    "Boca Ciega Bay": -0.030198464981073703,
+                    "Middle Tampa Bay": 0.008552483283633668,
+                    "Old Tampa Bay": 0.008639244041613845
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "deficit": {
+                  "mean": -0.008041885523895434,
+                  "region": {
+                    "Boca Ciega Bay": 0.01552327368691228,
+                    "Middle Tampa Bay": -0.025507579521236348,
+                    "Old Tampa Bay": -0.014141350737362232
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "excess": {
+                  "mean": -0.004335189973271474,
+                  "region": {
+                    "Boca Ciega Bay": -0.00005652265924360744,
+                    "Middle Tampa Bay": 0.013078199837959152,
+                    "Old Tampa Bay": -0.02602724709852997
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "cond": {
+                  "mean": -0.02650450876280781,
+                  "region": {
+                    "Boca Ciega Bay": -0.000057203180470941455,
+                    "Middle Tampa Bay": -0.028916211482232064,
+                    "Old Tampa Bay": -0.05054011162572042
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "corr": {
+                  "mean": -0.37456646910052,
+                  "region": {
+                    "Boca Ciega Bay": -0.9932481858148424,
+                    "Middle Tampa Bay": -0.07283497253439694,
+                    "Old Tampa Bay": -0.05761624895232068
+                  },
+                  "regions": 3,
+                  "rows": 12
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Thalassia testudinum": -0.022558461119858136,
+                "Syringodium filiforme | Thalassia testudinum": -0.06599580863370583
+              }
+            }
+          },
+          "available_pairs": 916
+        },
+        "('primary', 5, 4, False)": {
+          "audit": {
+            "groups": 99,
+            "station_pairs": 891
+          },
+          "species": 4,
+          "taxon_groups": 244,
+          "filling": {
+            "pre": {
+              "mean": 0.3322069283796186,
+              "region": {
+                "Boca Ciega Bay": 0.4246082289979928,
+                "Hillsborough Bay": 0.4093492821201963,
+                "Lower Tampa Bay": 0.27933981807456465,
+                "Middle Tampa Bay": 0.2616519421888058,
+                "Old Tampa Bay": 0.2860853705165338
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "post": {
+              "mean": 0.33358161435132405,
+              "region": {
+                "Boca Ciega Bay": 0.41826636030938447,
+                "Hillsborough Bay": 0.42180365753308513,
+                "Lower Tampa Bay": 0.27369780089046103,
+                "Middle Tampa Bay": 0.2671619598650662,
+                "Old Tampa Bay": 0.28697829315862333
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "deficit": {
+              "mean": 0.12644132489036508,
+              "region": {
+                "Boca Ciega Bay": 0.15161586016268352,
+                "Hillsborough Bay": 0.11684945498914888,
+                "Lower Tampa Bay": 0.08594125319075295,
+                "Middle Tampa Bay": 0.14316146110053196,
+                "Old Tampa Bay": 0.13463859500870803
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "filling0": {
+              "mean": 0.655067617534397,
+              "region": {
+                "Boca Ciega Bay": 0.694335199606403,
+                "Hillsborough Bay": 0.7470799090584246,
+                "Lower Tampa Bay": 0.6393466737263485,
+                "Middle Tampa Bay": 0.5740529582895211,
+                "Old Tampa Bay": 0.6205233469912882
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "filling1": {
+              "mean": 0.6610780972272147,
+              "region": {
+                "Boca Ciega Bay": 0.6967146891906041,
+                "Hillsborough Bay": 0.7593343181414066,
+                "Lower Tampa Bay": 0.6392635368696188,
+                "Middle Tampa Bay": 0.5912558015587156,
+                "Old Tampa Bay": 0.6188221403757281
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "overlap": {
+              "mean": 0.5671624931503783,
+              "region": {
+                "Boca Ciega Bay": 0.6438884512155901,
+                "Hillsborough Bay": 0.6763611052426243,
+                "Lower Tampa Bay": 0.5289778364493478,
+                "Middle Tampa Bay": 0.4687706715575557,
+                "Old Tampa Bay": 0.5178144012867734
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "expected_overlap": {
+              "mean": 0.4857014044837083,
+              "region": {
+                "Boca Ciega Bay": 0.5759207659886438,
+                "Hillsborough Bay": 0.5917969695426945,
+                "Lower Tampa Bay": 0.46427894403657327,
+                "Middle Tampa Bay": 0.3759865119891901,
+                "Old Tampa Bay": 0.4205238308614399
+              },
+              "regions": 5,
+              "rows": 244
+            },
+            "corr": {
+              "mean": 0.8371971517925635,
+              "region": {
+                "Boca Ciega Bay": 0.8569598711050241,
+                "Hillsborough Bay": 0.8740077009726448,
+                "Lower Tampa Bay": 0.7674032473602416,
+                "Middle Tampa Bay": 0.8643224440540187,
+                "Old Tampa Bay": 0.8232924954708889
+              },
+              "regions": 5,
+              "rows": 243
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.08146108866666997,
+              "null_mean": -0.000055169030429228845,
+              "conditional_null95": [
+                -0.005571678450014818,
+                0.006361707795580964
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.06796768522694628,
+                  "null_mean": 0.0001281542435308085
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.08456413569992981,
+                  "null_mean": -0.00008069969716199624
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.06469889241277452,
+                  "null_mean": 0.0000027940632759316985
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.09278415956836572,
+                  "null_mean": -0.00020615738419577795
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.09729057042533348,
+                  "null_mean": -0.00011993637759511022
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.08483443952660089,
+                "Hillsborough Bay": 0.080685326908355,
+                "Lower Tampa Bay": 0.08565163773014382,
+                "Middle Tampa Bay": 0.07863032094124603,
+                "Old Tampa Bay": 0.07750371822700408
+              }
+            },
+            "cond": {
+              "observed": 0.18312877176578218,
+              "null_mean": -0.00009346733609507982,
+              "conditional_null95": [
+                -0.014201231303434828,
+                0.019348789897939075
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.238065080542783,
+                  "null_mean": 0.00011279683693100896
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.13423079063870885,
+                  "null_mean": -0.00015960057576701832
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.1380092334948492,
+                  "null_mean": 0.00004756447079609035
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.21016610896340215,
+                  "null_mean": -0.00023054688937254519
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.1951726451891676,
+                  "null_mean": -0.00023755052306293409
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.16939469457153195,
+                "Hillsborough Bay": 0.19535326704755046,
+                "Lower Tampa Bay": 0.1944086563335154,
+                "Middle Tampa Bay": 0.17636943746637718,
+                "Old Tampa Bay": 0.1801178034099358
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 35,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 3,
+                "Syringodium filiforme | Thalassia testudinum": 29,
+                "Halodule wrightii | Syringodium filiforme": 3
+              },
+              "metrics": {
+                "balance": {
+                  "mean": -0.0012244896079631705,
+                  "region": {
+                    "Boca Ciega Bay": -0.02102509866485025,
+                    "Middle Tampa Bay": 0.01371448518442418,
+                    "Old Tampa Bay": 0.0036371446565365596
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "deficit": {
+                  "mean": -0.04041697487236465,
+                  "region": {
+                    "Boca Ciega Bay": -0.1297475120092061,
+                    "Middle Tampa Bay": 0.043460141295235996,
+                    "Old Tampa Bay": -0.034963553903123855
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "excess": {
+                  "mean": -0.02961442887214874,
+                  "region": {
+                    "Boca Ciega Bay": -0.0739163451299264,
+                    "Middle Tampa Bay": 0.019437772017019718,
+                    "Old Tampa Bay": -0.034364713503539535
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "cond": {
+                  "mean": -0.05582054056551725,
+                  "region": {
+                    "Boca Ciega Bay": -0.13622033393571928,
+                    "Middle Tampa Bay": 0.05413603735322667,
+                    "Old Tampa Bay": -0.08537732511405917
+                  },
+                  "regions": 3,
+                  "rows": 35
+                },
+                "corr": {
+                  "mean": -0.0896791515386199,
+                  "region": {
+                    "Boca Ciega Bay": -0.23807825821577644,
+                    "Middle Tampa Bay": 0.004962214911665888,
+                    "Old Tampa Bay": -0.03592141131174913
+                  },
+                  "regions": 3,
+                  "rows": 35
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.04755440468470868,
+                "Halodule wrightii | Thalassia testudinum": -0.011423516004277483,
+                "Syringodium filiforme | Thalassia testudinum": -0.1355402400696231
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 59,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 13,
+                "Halodule wrightii | Syringodium filiforme": 6,
+                "Syringodium filiforme | Thalassia testudinum": 40
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.015513692050947596,
+                  "region": {
+                    "Boca Ciega Bay": 0.051113715957553076,
+                    "Lower Tampa Bay": -0.01994618491291474,
+                    "Middle Tampa Bay": 0.0276282742688458,
+                    "Old Tampa Bay": 0.003258962890306251
+                  },
+                  "regions": 4,
+                  "rows": 59
+                },
+                "deficit": {
+                  "mean": -0.03821476917142826,
+                  "region": {
+                    "Boca Ciega Bay": -0.18914186878282824,
+                    "Lower Tampa Bay": 0.0319313852426889,
+                    "Middle Tampa Bay": 0.05452382089867112,
+                    "Old Tampa Bay": -0.05017241404424483
+                  },
+                  "regions": 4,
+                  "rows": 59
+                },
+                "excess": {
+                  "mean": -0.043629823877160155,
+                  "region": {
+                    "Boca Ciega Bay": -0.13397142857674135,
+                    "Lower Tampa Bay": -0.019480065490852117,
+                    "Middle Tampa Bay": 0.021162262718230032,
+                    "Old Tampa Bay": -0.04223006415927719
+                  },
+                  "regions": 4,
+                  "rows": 59
+                },
+                "cond": {
+                  "mean": -0.06786839633634373,
+                  "region": {
+                    "Boca Ciega Bay": -0.20479564303325049,
+                    "Lower Tampa Bay": -0.02775529362481995,
+                    "Middle Tampa Bay": 0.0596285111168862,
+                    "Old Tampa Bay": -0.09855115980419066
+                  },
+                  "regions": 4,
+                  "rows": 59
+                },
+                "corr": {
+                  "mean": -0.16033311299609185,
+                  "region": {
+                    "Boca Ciega Bay": -0.334193758665303,
+                    "Lower Tampa Bay": -0.2710280674631028,
+                    "Middle Tampa Bay": 0.016652114493355193,
+                    "Old Tampa Bay": -0.052762740349316876
+                  },
+                  "regions": 4,
+                  "rows": 59
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.05832272367123051,
+                "Halodule wrightii | Thalassia testudinum": -0.01733673753064545,
+                "Syringodium filiforme | Thalassia testudinum": -0.13665157881928752
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 20,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Syringodium filiforme | Thalassia testudinum": 19,
+                "Halodule wrightii | Thalassia testudinum": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.006993900536684291,
+                  "region": {
+                    "Middle Tampa Bay": 0.0054231595035474905,
+                    "Old Tampa Bay": 0.008564641569821091
+                  },
+                  "regions": 2,
+                  "rows": 20
+                },
+                "deficit": {
+                  "mean": -0.003667025966838971,
+                  "region": {
+                    "Middle Tampa Bay": 0.011971568036984872,
+                    "Old Tampa Bay": -0.019305619970662814
+                  },
+                  "regions": 2,
+                  "rows": 20
+                },
+                "excess": {
+                  "mean": -0.006093093815293368,
+                  "region": {
+                    "Middle Tampa Bay": 0.016114387348403814,
+                    "Old Tampa Bay": -0.02830057497899055
+                  },
+                  "regions": 2,
+                  "rows": 20
+                },
+                "cond": {
+                  "mean": -0.018607616540844325,
+                  "region": {
+                    "Middle Tampa Bay": 0.030905796319610386,
+                    "Old Tampa Bay": -0.06812102940129904
+                  },
+                  "regions": 2,
+                  "rows": 20
+                },
+                "corr": {
+                  "mean": -0.017931259003833327,
+                  "region": {
+                    "Middle Tampa Bay": -0.01385710814416223,
+                    "Old Tampa Bay": -0.02200540986350442
+                  },
+                  "regions": 2,
+                  "rows": 20
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Thalassia testudinum": -0.01127307402294813,
+                "Syringodium filiforme | Thalassia testudinum": -0.07177779893093635
+              }
+            }
+          },
+          "available_pairs": 916
+        },
+        "('primary', 5, 6, True)": {
+          "audit": {
+            "groups": 35,
+            "station_pairs": 283
+          },
+          "species": 4,
+          "taxon_groups": 98,
+          "filling": {
+            "pre": {
+              "mean": 0.2849413478552594,
+              "region": {
+                "Boca Ciega Bay": 0.4343003956590913,
+                "Hillsborough Bay": 0.19452785618170418,
+                "Lower Tampa Bay": 0.26594762454985876,
+                "Middle Tampa Bay": 0.2622264324646492,
+                "Old Tampa Bay": 0.2677044304209934
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "post": {
+              "mean": 0.3079592224540748,
+              "region": {
+                "Boca Ciega Bay": 0.4642030423280424,
+                "Hillsborough Bay": 0.2604279545979918,
+                "Lower Tampa Bay": 0.2686362838622884,
+                "Middle Tampa Bay": 0.26888961460305705,
+                "Old Tampa Bay": 0.27763921687899457
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "deficit": {
+              "mean": 0.13402826907772636,
+              "region": {
+                "Boca Ciega Bay": 0.20922948529360172,
+                "Hillsborough Bay": 0.13380391364073138,
+                "Lower Tampa Bay": 0.08806632085594272,
+                "Middle Tampa Bay": 0.10794606105271641,
+                "Old Tampa Bay": 0.13109556454563956
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "filling0": {
+              "mean": 0.6165178447604813,
+              "region": {
+                "Boca Ciega Bay": 0.7308143984519225,
+                "Hillsborough Bay": 0.5232510801324814,
+                "Lower Tampa Bay": 0.6135827319242659,
+                "Middle Tampa Bay": 0.6351945012203344,
+                "Old Tampa Bay": 0.5797465120734029
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "filling1": {
+              "mean": 0.6447963882226809,
+              "region": {
+                "Boca Ciega Bay": 0.7677743677878286,
+                "Hillsborough Bay": 0.6132554677041355,
+                "Lower Tampa Bay": 0.6180787802496591,
+                "Middle Tampa Bay": 0.6340645732382664,
+                "Old Tampa Bay": 0.590808752133515
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "overlap": {
+              "mean": 0.5296713778931047,
+              "region": {
+                "Boca Ciega Bay": 0.6850316751707958,
+                "Hillsborough Bay": 0.45333932806790744,
+                "Lower Tampa Bay": 0.5073570103668841,
+                "Middle Tampa Bay": 0.5158874958883991,
+                "Old Tampa Bay": 0.4867413799715371
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "expected_overlap": {
+              "mean": 0.4346748949786254,
+              "region": {
+                "Boca Ciega Bay": 0.5910798508243634,
+                "Hillsborough Bay": 0.3230237081814143,
+                "Lower Tampa Bay": 0.4381601317601949,
+                "Middle Tampa Bay": 0.4277342459960564,
+                "Old Tampa Bay": 0.39337653813109785
+              },
+              "regions": 5,
+              "rows": 98
+            },
+            "corr": {
+              "mean": 0.8611850726369699,
+              "region": {
+                "Boca Ciega Bay": 0.9058392965112883,
+                "Hillsborough Bay": 0.8482671894801078,
+                "Lower Tampa Bay": 0.8263725122386131,
+                "Middle Tampa Bay": 0.8830342229485582,
+                "Old Tampa Bay": 0.8424121420062821
+              },
+              "regions": 5,
+              "rows": 97
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.09499648291447933,
+              "null_mean": 0.0003817165305845257,
+              "conditional_null95": [
+                -0.01861156950763808,
+                0.020275598201690052
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.09395182434643236,
+                  "null_mean": 0.0017193364389899925
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.13031561988649312,
+                  "null_mean": 0.00043205624838705246
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.06919687860668913,
+                  "null_mean": 0.00006940191246586198
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.08815324989234279,
+                  "null_mean": 0.00000912341269302155
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.09336484184043921,
+                  "null_mean": -0.0003213353596133003
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.09525764755649106,
+                "Hillsborough Bay": 0.08616669867147587,
+                "Lower Tampa Bay": 0.10144638399142687,
+                "Middle Tampa Bay": 0.09670729117001346,
+                "Old Tampa Bay": 0.09540439318298936
+              }
+            },
+            "cond": {
+              "observed": 0.19132511132597665,
+              "null_mean": 0.0008236414476278619,
+              "conditional_null95": [
+                -0.037044803922556525,
+                0.039450816672696586
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.16504539263627854,
+                  "null_mean": 0.002942905615922167
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.25276356491328617,
+                  "null_mean": 0.001253818696033571
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.14881166070776367,
+                  "null_mean": 0.0001194981710563926
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.16772285190029496,
+                  "null_mean": 0.00018347161862239928
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.22228208647226,
+                  "null_mean": -0.0003814868634952199
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.1978950409984012,
+                "Hillsborough Bay": 0.17596549792914928,
+                "Lower Tampa Bay": 0.2019534739805299,
+                "Middle Tampa Bay": 0.19722567618239709,
+                "Old Tampa Bay": 0.1835858675394058
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 12,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 1,
+                "Syringodium filiforme | Thalassia testudinum": 9,
+                "Halodule wrightii | Syringodium filiforme": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.024935996318586853,
+                  "region": {
+                    "Boca Ciega Bay": 0.04172853448215763,
+                    "Middle Tampa Bay": 0.009063232379612691,
+                    "Old Tampa Bay": 0.02401622209399024
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "deficit": {
+                  "mean": -0.09703036477009473,
+                  "region": {
+                    "Boca Ciega Bay": -0.33189402990049544,
+                    "Middle Tampa Bay": 0.0650730890352475,
+                    "Old Tampa Bay": -0.024270153445036226
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "excess": {
+                  "mean": -0.044972930584860966,
+                  "region": {
+                    "Boca Ciega Bay": -0.14750387208316124,
+                    "Middle Tampa Bay": 0.029455781009962188,
+                    "Old Tampa Bay": -0.016870700681383854
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "cond": {
+                  "mean": -0.09955261986675944,
+                  "region": {
+                    "Boca Ciega Bay": -0.31116386106450045,
+                    "Middle Tampa Bay": 0.07518359610249413,
+                    "Old Tampa Bay": -0.06267759463827201
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "corr": {
+                  "mean": 0.009957396674769317,
+                  "region": {
+                    "Boca Ciega Bay": -0.05343358136796028,
+                    "Middle Tampa Bay": 0.04554078858542386,
+                    "Old Tampa Bay": 0.03776498280684437
+                  },
+                  "regions": 3,
+                  "rows": 12
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.09149300969451962,
+                "Halodule wrightii | Thalassia testudinum": 0.006253000732111061,
+                "Syringodium filiforme | Thalassia testudinum": -0.15057329318827625
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 25,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 3,
+                "Syringodium filiforme | Thalassia testudinum": 18,
+                "Halodule wrightii | Syringodium filiforme": 4
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.0029675342132482584,
+                  "region": {
+                    "Boca Ciega Bay": 0.058751566468957794,
+                    "Lower Tampa Bay": -0.05795000789098759,
+                    "Middle Tampa Bay": 0.0045881588765448395,
+                    "Old Tampa Bay": 0.006480419398477988
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "deficit": {
+                  "mean": -0.08565254839673302,
+                  "region": {
+                    "Boca Ciega Bay": -0.30770475234376105,
+                    "Lower Tampa Bay": -0.014137048528987325,
+                    "Middle Tampa Bay": 0.029729938419209522,
+                    "Old Tampa Bay": -0.05049833113339319
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "excess": {
+                  "mean": -0.0544908815005629,
+                  "region": {
+                    "Boca Ciega Bay": -0.17153035474892045,
+                    "Lower Tampa Bay": -0.024487357033886603,
+                    "Middle Tampa Bay": 0.012768118706205062,
+                    "Old Tampa Bay": -0.03471393292564961
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "cond": {
+                  "mean": -0.09924548357476681,
+                  "region": {
+                    "Boca Ciega Bay": -0.3119189918728886,
+                    "Lower Tampa Bay": -0.02898642535432504,
+                    "Middle Tampa Bay": 0.052141924106001596,
+                    "Old Tampa Bay": -0.10821844117785523
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "corr": {
+                  "mean": -0.09170708391325001,
+                  "region": {
+                    "Boca Ciega Bay": -0.03750134579685044,
+                    "Lower Tampa Bay": -0.3410877790279056,
+                    "Middle Tampa Bay": 0.03544907199307674,
+                    "Old Tampa Bay": -0.023688282821320725
+                  },
+                  "regions": 4,
+                  "rows": 25
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.08970908267478159,
+                "Halodule wrightii | Thalassia testudinum": -0.028038258535926817,
+                "Syringodium filiforme | Thalassia testudinum": -0.13439069705466583
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 4,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Halodule wrightii | Syringodium filiforme": 2,
+                "Syringodium filiforme | Thalassia testudinum": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.0020372561891827123,
+                  "region": {
+                    "Middle Tampa Bay": -0.03939410538208182,
+                    "Old Tampa Bay": 0.04346861776044725
+                  },
+                  "regions": 2,
+                  "rows": 4
+                },
+                "deficit": {
+                  "mean": 0.020382169929497998,
+                  "region": {
+                    "Middle Tampa Bay": 0.042313349964212044,
+                    "Old Tampa Bay": -0.0015490101052160477
+                  },
+                  "regions": 2,
+                  "rows": 4
+                },
+                "excess": {
+                  "mean": -0.04155813932966244,
+                  "region": {
+                    "Middle Tampa Bay": -0.06902362005568685,
+                    "Old Tampa Bay": -0.014092658603638028
+                  },
+                  "regions": 2,
+                  "rows": 4
+                },
+                "cond": {
+                  "mean": -0.07465101643440505,
+                  "region": {
+                    "Middle Tampa Bay": -0.08586746072628987,
+                    "Old Tampa Bay": -0.06343457214252023
+                  },
+                  "regions": 2,
+                  "rows": 4
+                },
+                "corr": {
+                  "mean": -0.07724172379333666,
+                  "region": {
+                    "Middle Tampa Bay": -0.1917706746783342,
+                    "Old Tampa Bay": 0.03728722709166088
+                  },
+                  "regions": 2,
+                  "rows": 4
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.0678075793267611,
+                "Syringodium filiforme | Thalassia testudinum": -0.07027800925016417
+              }
+            }
+          },
+          "available_pairs": 916
+        },
+        "('same_month', 5, 6, False)": {
+          "audit": {
+            "groups": 38,
+            "station_pairs": 319
+          },
+          "species": 4,
+          "taxon_groups": 107,
+          "filling": {
+            "pre": {
+              "mean": 0.29392340680976775,
+              "region": {
+                "Boca Ciega Bay": 0.4343003956590913,
+                "Hillsborough Bay": 0.2181321222182529,
+                "Lower Tampa Bay": 0.2653899152024834,
+                "Middle Tampa Bay": 0.251118453220593,
+                "Old Tampa Bay": 0.3006761477484182
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "post": {
+              "mean": 0.3143048789356208,
+              "region": {
+                "Boca Ciega Bay": 0.4642030423280424,
+                "Hillsborough Bay": 0.28689519403330205,
+                "Lower Tampa Bay": 0.2628305062855059,
+                "Middle Tampa Bay": 0.25751070678079235,
+                "Old Tampa Bay": 0.3000849452504615
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "deficit": {
+              "mean": 0.14585068576460286,
+              "region": {
+                "Boca Ciega Bay": 0.21162266851922035,
+                "Hillsborough Bay": 0.15270910220035855,
+                "Lower Tampa Bay": 0.08510721665049813,
+                "Middle Tampa Bay": 0.14107509835236648,
+                "Old Tampa Bay": 0.13873934310057073
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "filling0": {
+              "mean": 0.6183182746779678,
+              "region": {
+                "Boca Ciega Bay": 0.7308143984519225,
+                "Hillsborough Bay": 0.5524540421444764,
+                "Lower Tampa Bay": 0.6213327762914657,
+                "Middle Tampa Bay": 0.5747719853892619,
+                "Old Tampa Bay": 0.612218171112713
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "filling1": {
+              "mean": 0.6496477307516607,
+              "region": {
+                "Boca Ciega Bay": 0.7677743677878286,
+                "Hillsborough Bay": 0.6500543022443446,
+                "Lower Tampa Bay": 0.6207546560043916,
+                "Middle Tampa Bay": 0.595272365756355,
+                "Old Tampa Bay": 0.6143829619653839
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "overlap": {
+              "mean": 0.5360629962901754,
+              "region": {
+                "Boca Ciega Bay": 0.6850316751707958,
+                "Hillsborough Bay": 0.4947226769683817,
+                "Lower Tampa Bay": 0.5108543331256895,
+                "Middle Tampa Bay": 0.4696217309499404,
+                "Old Tampa Bay": 0.5200845652360703
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "expected_overlap": {
+              "mean": 0.43866517224094626,
+              "region": {
+                "Boca Ciega Bay": 0.5910798508243634,
+                "Hillsborough Bay": 0.363951873520842,
+                "Lower Tampa Bay": 0.44275610970601936,
+                "Middle Tampa Bay": 0.3715005298040027,
+                "Old Tampa Bay": 0.4240374973495037
+              },
+              "regions": 5,
+              "rows": 107
+            },
+            "corr": {
+              "mean": 0.8642312821950965,
+              "region": {
+                "Boca Ciega Bay": 0.9058392965112883,
+                "Hillsborough Bay": 0.862735961908426,
+                "Lower Tampa Bay": 0.8114309273205114,
+                "Middle Tampa Bay": 0.8765638543494836,
+                "Old Tampa Bay": 0.8645863708857726
+              },
+              "regions": 5,
+              "rows": 106
+            }
+          },
+          "continuity": {
+            "excess": {
+              "observed": 0.09739782404922931,
+              "null_mean": 0.00015341363830105977,
+              "conditional_null95": [
+                -0.017001376694182474,
+                0.016953823062314157
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.09395182434643236,
+                  "null_mean": 0.0008735153615846795
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.13077080344753966,
+                  "null_mean": -0.0006739554814882332
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.06809822341967023,
+                  "null_mean": 0.00012852600225763715
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.0981212011459378,
+                  "null_mean": 0.00015907269731816657
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.09604706788656654,
+                  "null_mean": 0.00027990961183304924
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.09825932397492855,
+                "Hillsborough Bay": 0.08905457919965173,
+                "Lower Tampa Bay": 0.10472272420661909,
+                "Middle Tampa Bay": 0.09721697977505218,
+                "Old Tampa Bay": 0.097735513089895
+              }
+            },
+            "cond": {
+              "observed": 0.19378061693993384,
+              "null_mean": 0.0002626719824179752,
+              "conditional_null95": [
+                -0.031558082175604976,
+                0.03176333523320153
+              ],
+              "conditional_upper_tail": 0.001,
+              "regions": 5,
+              "by_region": {
+                "Boca Ciega Bay": {
+                  "observed": 0.16504539263627854,
+                  "null_mean": 0.0016585297847714962
+                },
+                "Hillsborough Bay": {
+                  "observed": 0.2411833623817424,
+                  "null_mean": -0.0012966449829311434
+                },
+                "Lower Tampa Bay": {
+                  "observed": 0.1456349469991463,
+                  "null_mean": 0.00029065105499771635
+                },
+                "Middle Tampa Bay": {
+                  "observed": 0.20845982942419589,
+                  "null_mean": 0.00012302147111701965
+                },
+                "Old Tampa Bay": {
+                  "observed": 0.208579553258306,
+                  "null_mean": 0.0005378025841347891
+                }
+              },
+              "leave_region_out": {
+                "Boca Ciega Bay": 0.20096442301584763,
+                "Hillsborough Bay": 0.18192993057948167,
+                "Lower Tampa Bay": 0.2058170344251307,
+                "Middle Tampa Bay": 0.19011081381886832,
+                "Old Tampa Bay": 0.1900808828603408
+              }
+            }
+          },
+          "traits": {
+            "(0, None)": {
+              "pairs": 0,
+              "distinct_pairs": 0,
+              "pair_support": {},
+              "metrics": {
+                "balance": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "deficit": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "excess": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "cond": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                },
+                "corr": {
+                  "mean": null,
+                  "region": {},
+                  "regions": 0,
+                  "rows": 0
+                }
+              },
+              "leave_pair_out_cond": {}
+            },
+            "(0.05, None)": {
+              "pairs": 12,
+              "distinct_pairs": 2,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 1,
+                "Syringodium filiforme | Thalassia testudinum": 11
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.024280849640701836,
+                  "region": {
+                    "Boca Ciega Bay": 0.04172853448215763,
+                    "Middle Tampa Bay": 0.027003414930303143,
+                    "Old Tampa Bay": 0.004110599509644743
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "deficit": {
+                  "mean": -0.09331963094433916,
+                  "region": {
+                    "Boca Ciega Bay": -0.3461093304843307,
+                    "Middle Tampa Bay": 0.10684193230721495,
+                    "Old Tampa Bay": -0.04069149465590176
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "excess": {
+                  "mean": -0.04949078202465922,
+                  "region": {
+                    "Boca Ciega Bay": -0.14750387208316124,
+                    "Middle Tampa Bay": 0.04188886251234564,
+                    "Old Tampa Bay": -0.04285733650316206
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "cond": {
+                  "mean": -0.10676963842611341,
+                  "region": {
+                    "Boca Ciega Bay": -0.31116386106450045,
+                    "Middle Tampa Bay": 0.11074836692344996,
+                    "Old Tampa Bay": -0.11989342113728972
+                  },
+                  "regions": 3,
+                  "rows": 12
+                },
+                "corr": {
+                  "mean": -0.021178168156443262,
+                  "region": {
+                    "Boca Ciega Bay": -0.05343358136796028,
+                    "Middle Tampa Bay": 0.021055907353622262,
+                    "Old Tampa Bay": -0.031156830454991773
+                  },
+                  "regions": 3,
+                  "rows": 12
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Thalassia testudinum": -0.0045725271069198825,
+                "Syringodium filiforme | Thalassia testudinum": -0.31116386106450045
+              }
+            },
+            "(0.1, None)": {
+              "pairs": 25,
+              "distinct_pairs": 3,
+              "pair_support": {
+                "Halodule wrightii | Thalassia testudinum": 4,
+                "Syringodium filiforme | Thalassia testudinum": 20,
+                "Halodule wrightii | Syringodium filiforme": 1
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.00951145257888564,
+                  "region": {
+                    "Boca Ciega Bay": 0.058751566468957794,
+                    "Lower Tampa Bay": -0.05795000789098759,
+                    "Middle Tampa Bay": 0.02545494389049369,
+                    "Old Tampa Bay": 0.011789307847078661
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "deficit": {
+                  "mean": -0.08521329709718019,
+                  "region": {
+                    "Boca Ciega Bay": -0.32279879882250595,
+                    "Lower Tampa Bay": -0.04005679125128573,
+                    "Middle Tampa Bay": 0.07499624753953027,
+                    "Old Tampa Bay": -0.052993845854459314
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "excess": {
+                  "mean": -0.053631368920478074,
+                  "region": {
+                    "Boca Ciega Bay": -0.17153035474892045,
+                    "Lower Tampa Bay": -0.024487357033886603,
+                    "Middle Tampa Bay": 0.03445341373644462,
+                    "Old Tampa Bay": -0.052961177635549854
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "cond": {
+                  "mean": -0.09789489502497936,
+                  "region": {
+                    "Boca Ciega Bay": -0.3119189918728886,
+                    "Lower Tampa Bay": -0.02898642535432504,
+                    "Middle Tampa Bay": 0.10753836046479678,
+                    "Old Tampa Bay": -0.15821252333750058
+                  },
+                  "regions": 4,
+                  "rows": 25
+                },
+                "corr": {
+                  "mean": -0.09985743979169778,
+                  "region": {
+                    "Boca Ciega Bay": -0.03750134579685044,
+                    "Lower Tampa Bay": -0.3410877790279056,
+                    "Middle Tampa Bay": 0.03767232045985411,
+                    "Old Tampa Bay": -0.05851295480188925
+                  },
+                  "regions": 4,
+                  "rows": 25
+                }
+              },
+              "leave_pair_out_cond": {
+                "Halodule wrightii | Syringodium filiforme": -0.09222553342573211,
+                "Halodule wrightii | Thalassia testudinum": -0.021838623155836207,
+                "Syringodium filiforme | Thalassia testudinum": -0.17555664136448923
+              }
+            },
+            "(0.05, 0.05)": {
+              "pairs": 2,
+              "distinct_pairs": 1,
+              "pair_support": {
+                "Syringodium filiforme | Thalassia testudinum": 2
+              },
+              "metrics": {
+                "balance": {
+                  "mean": 0.04084871711405573,
+                  "region": {
+                    "Old Tampa Bay": 0.04084871711405573
+                  },
+                  "regions": 1,
+                  "rows": 2
+                },
+                "deficit": {
+                  "mean": 0.009402406276865477,
+                  "region": {
+                    "Old Tampa Bay": 0.009402406276865477
+                  },
+                  "regions": 1,
+                  "rows": 2
+                },
+                "excess": {
+                  "mean": -0.034196197853416044,
+                  "region": {
+                    "Old Tampa Bay": -0.034196197853416044
+                  },
+                  "regions": 1,
+                  "rows": 2
+                },
+                "cond": {
+                  "mean": -0.07760032034674483,
+                  "region": {
+                    "Old Tampa Bay": -0.07760032034674483
+                  },
+                  "regions": 1,
+                  "rows": 2
+                },
+                "corr": {
+                  "mean": 0.0020652421682370026,
+                  "region": {
+                    "Old Tampa Bay": 0.0020652421682370026
+                  },
+                  "regions": 1,
+                  "rows": 2
+                }
+              },
+              "leave_pair_out_cond": {
+                "Syringodium filiforme | Thalassia testudinum": null
+              }
+            }
+          },
+          "available_pairs": 526
+        }
+      }
+    },
+    "limits": [
+      "Matched annual station profiles, not individual survival or verified recruitment. Japan random quadrats and Tampa sampled transect points with target occurrence convention. Conditional overlap excess preserves observed year-specific regional frequency. Shared stable habitat and detection can produce spatial continuity.",
+      "Random target-station permutation preserves annual marginal detection and cooccurrence but not spatial autocorrelation or station properties. No independent regional p-values. Trait comparisons are response-open, ordinal, observed-prevalence matched; concentration difference and outcome support not causal."
+    ]
+  }
+}
