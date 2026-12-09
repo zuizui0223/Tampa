@@ -1,0 +1,2187 @@
+{
+  "verified_run": {
+    "run_id": 48309317280,
+    "job_id": 148321952371,
+    "source_commit": "de79e69040f1a73be32f9c5add550f639d33ccdc",
+    "artifacts": [
+      {
+        "id": 16288181356,
+        "name": "indopacific-public-ccby-source-inputs",
+        "digest": "sha256:afb08ea49d194910429743f21acb0923d6b4d5a4e4a402ed44ff51c84b38bbcf",
+        "size_in_bytes": 50021,
+        "expires_at": "2027-01-08T13:11:12Z"
+      },
+      {
+        "id": 16287697401,
+        "name": "indopacific-colocated-results",
+        "digest": "sha256:df4d2f385287ec755f61234853affd5f04b702bb22605a0111ad52b56f1a7c1a",
+        "size_in_bytes": 5447,
+        "expires_at": "2027-03-09T13:10:13Z"
+      }
+    ],
+    "verification": "successful job log parsed, exact original source hashes verified in runner; artifact bytes not independently retrieved"
+  },
+  "result": {
+    "status": "EXECUTED",
+    "sources": {
+      "plant": {
+        "doi": "10.1594/PANGAEA.965568",
+        "sha256": "c6c8e1a8f7e94883789bf8df75cd19496e25d2ae889262b29aaa5c8b477cf40b",
+        "url": "https://doi.org/10.1594/PANGAEA.965568",
+        "rows": 880,
+        "columns": 28,
+        "bytes": 190173
+      },
+      "fish": {
+        "doi": "10.1594/PANGAEA.965593",
+        "sha256": "555735c41e1f997754f691ce515c25b193b1c3d881af7e7ac36bd23a7be9fe8d",
+        "url": "https://doi.org/10.1594/PANGAEA.965593",
+        "rows": 300,
+        "columns": 379,
+        "bytes": 425183
+      }
+    },
+    "panels": {
+      "primary": {
+        "radius_m": 2,
+        "days": 7,
+        "match_audit": {
+          "counts": {
+            "candidate_fish": 129,
+            "ambiguous_fish": 79,
+            "unique_matched_fish": 50,
+            "matched_plant_events": 49,
+            "matching_event_label": 1,
+            "retained_plant_events": 49,
+            "retained_fish_events": 50
+          },
+          "date_difference_days_quantiles": [
+            0,
+            0,
+            1,
+            2.75,
+            3
+          ],
+          "max_quadrat_distance_m_quantiles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_fish_per_plant": {
+            "1": 48,
+            "2": 1
+          },
+          "matched_plant_countries": {
+            "philippines": 36,
+            "timor-leste": 13
+          }
+        },
+        "full_occupancy": {
+          "support": {
+            "events": 47,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 34,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 47,
+            "unique_coordinates": 36,
+            "all_positive_events": 47,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 48,
+          "within": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.006307341743900085,
+                "visibility": -0.13937054394590967,
+                "cover": 0.23386792241782298,
+                "height": 0.12287947281394057
+              },
+              "richness": {
+                "depth": 0.04013453112474532,
+                "visibility": -0.01592591817888396,
+                "cover": 0.12452540827703898,
+                "height": -0.044353806896839446
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242,
+              "algae": 7.267647042823057,
+              "epiphytes": 10.276766492436554
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.0394602082559677,
+                "visibility": -0.35204259948997596,
+                "cover": 0.22442504743912217,
+                "height": 0.09817097731303784,
+                "algae": -0.2685336463816642,
+                "epiphytes": 0.18675681152609364,
+                "fishing:medium": -0.46781233682654366,
+                "protection:yes": 0.3650959635132773
+              },
+              "richness": {
+                "depth": 0.08905338322687263,
+                "visibility": -0.055725146397215986,
+                "cover": 0.11118435684230582,
+                "height": -0.05730609275860573,
+                "algae": -0.1023845686824111,
+                "epiphytes": -0.07268950816222024,
+                "fishing:medium": 0.12613691614156192,
+                "protection:yes": -0.36301475744725975
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 27,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 27
+              },
+              "unique_coordinate_dates": 27,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 28,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.2789936978048826,
+              0.7611070433496085
+            ],
+            "structure_mse": [
+              3.0083422980048242,
+              0.6493611846451569
+            ],
+            "skill": [
+              -0.3200309860016055,
+              0.14682016108097173
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 2,
+                "base": [
+                  0.9723786709561368,
+                  0.0208140791811792
+                ],
+                "structure": [
+                  1.8662634966179543,
+                  0.2488362029905904
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.19878372643198,
+                  2.7810846118668637
+                ],
+                "structure": [
+                  9.480810797338581,
+                  2.3114461240078588
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1703268895376095,
+                  0.06455809232978917
+                ],
+                "structure": [
+                  2.4611566944527845,
+                  0.033029722842261654
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.6889245989962012,
+                  1.4337838325652137
+                ],
+                "structure": [
+                  3.272830071801494,
+                  1.1371287621305548
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.0606933555252687,
+                  0.6345268116131728
+                ],
+                "structure": [
+                  0.9614386698467474,
+                  0.613081656839341
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4398897284992358,
+                  0.329365204615366
+                ],
+                "structure": [
+                  2.28669633525028,
+                  0.15505512175465777
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.42195891468774654,
+                  0.06361667127567532
+                ],
+                "structure": [
+                  0.7292000207259313,
+                  0.046950701950834554
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        },
+        "any_positive": {
+          "support": {
+            "events": 49,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 36,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 49,
+            "unique_coordinates": 36,
+            "all_positive_events": 47,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 50,
+          "within": {
+            "events": 42,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 29,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 42,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12277201260274616,
+              "visibility": 0.12273609945984064,
+              "occupancy": 0.028284271247461894,
+              "cover": 16.134659073955046,
+              "height": 0.32775741955373905
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.008986581171190309,
+                "visibility": -0.13332634210519256,
+                "occupancy": 0.20199181637282218,
+                "cover": 0.224722505733329,
+                "height": 0.1290178737292308
+              },
+              "richness": {
+                "depth": 0.027268731159889564,
+                "visibility": -0.0059776401645020155,
+                "occupancy": 0.008326198821291656,
+                "cover": 0.12383686373997309,
+                "height": -0.023208455023121237
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 42,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 29,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 42,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12277201260274616,
+              "visibility": 0.12273609945984064,
+              "occupancy": 0.028284271247461894,
+              "cover": 16.134659073955046,
+              "height": 0.32775741955373905,
+              "algae": 7.366440357394794,
+              "epiphytes": 10.302695862737417
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.03905703633496276,
+                "visibility": -0.3515818582610188,
+                "occupancy": 0.18300723883492914,
+                "cover": 0.21419108923667246,
+                "height": 0.11519399336323838,
+                "algae": -0.2824479505387687,
+                "epiphytes": 0.16489745071505013,
+                "fishing:medium": -0.5811926637902359,
+                "protection:yes": 0.36156788327638395
+              },
+              "richness": {
+                "depth": 0.08615793671658285,
+                "visibility": -0.0445539744245225,
+                "occupancy": -0.0006138234774208537,
+                "cover": 0.1147913098078883,
+                "height": -0.057189925777956056,
+                "algae": -0.10119096847481153,
+                "epiphytes": -0.10237718771102666,
+                "fishing:medium": -0.007276560348999018,
+                "protection:yes": -0.3515592549159126
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 29,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 29
+              },
+              "unique_coordinate_dates": 29,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 28,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.2795265712354924,
+              0.7604929298539582
+            ],
+            "structure_mse": [
+              2.994422170496841,
+              0.6463291205359171
+            ],
+            "skill": [
+              -0.31361582193528825,
+              0.15011817314325948
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 2,
+                "base": [
+                  1.0586547656549723,
+                  0.024837190821775133
+                ],
+                "structure": [
+                  1.9343336432603244,
+                  0.2605825202537291
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.085715165787892,
+                  2.751790401089634
+                ],
+                "structure": [
+                  9.377259855045377,
+                  2.293137982849273
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1173040640157224,
+                  0.07511501561379144
+                ],
+                "structure": [
+                  2.334747628950054,
+                  0.026082257995267043
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.7083665526701326,
+                  1.4167322585531323
+                ],
+                "structure": [
+                  3.2409461665916095,
+                  1.1122781362538525
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.1362880528813228,
+                  0.6633455325751033
+                ],
+                "structure": [
+                  1.0026996033336524,
+                  0.6299611992995974
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4300358324045614,
+                  0.3277636414876167
+                ],
+                "structure": [
+                  2.337724783259034,
+                  0.1552938905190809
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.4203215652338454,
+                  0.06386646883665435
+                ],
+                "structure": [
+                  0.7332435130378343,
+                  0.0469678565806196
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        },
+        "one_fish_per_plant": {
+          "support": {
+            "events": 46,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 33,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 46,
+            "unique_coordinates": 35,
+            "all_positive_events": 46,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 46,
+          "within": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.006307341743900085,
+                "visibility": -0.13937054394590967,
+                "cover": 0.23386792241782298,
+                "height": 0.12287947281394057
+              },
+              "richness": {
+                "depth": 0.04013453112474532,
+                "visibility": -0.01592591817888396,
+                "cover": 0.12452540827703898,
+                "height": -0.044353806896839446
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242,
+              "algae": 7.267647042823057,
+              "epiphytes": 10.276766492436554
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.0394602082559677,
+                "visibility": -0.35204259948997596,
+                "cover": 0.22442504743912217,
+                "height": 0.09817097731303784,
+                "algae": -0.2685336463816642,
+                "epiphytes": 0.18675681152609364,
+                "fishing:medium": -0.46781233682654366,
+                "protection:yes": 0.3650959635132773
+              },
+              "richness": {
+                "depth": 0.08905338322687263,
+                "visibility": -0.055725146397215986,
+                "cover": 0.11118435684230582,
+                "height": -0.05730609275860573,
+                "algae": -0.1023845686824111,
+                "epiphytes": -0.07268950816222024,
+                "fishing:medium": 0.12613691614156192,
+                "protection:yes": -0.36301475744725975
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 27,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 27
+              },
+              "unique_coordinate_dates": 27,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 27,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.422406857879588,
+              0.7399005344406187
+            ],
+            "structure_mse": [
+              3.2457814678412786,
+              0.6734456488853281
+            ],
+            "skill": [
+              -0.3398993886115471,
+              0.08981597182590484
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 1,
+                "base": [
+                  1.3869129909452276,
+                  0.0004042886193352976
+                ],
+                "structure": [
+                  2.976087202181979,
+                  0.3487044508309132
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.859387687707352,
+                  2.6080208950953194
+                ],
+                "structure": [
+                  10.541867171628876,
+                  2.4016881987340293
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1245327756710088,
+                  0.05937797440242976
+                ],
+                "structure": [
+                  2.0598213321452485,
+                  0.022274774494184857
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.7022479311203589,
+                  1.4455079686422054
+                ],
+                "structure": [
+                  2.950109217166986,
+                  1.1476958728148159
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.032695540308698,
+                  0.6695887646542793
+                ],
+                "structure": [
+                  0.9568290280300089,
+                  0.5874686417747674
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4299328069344024,
+                  0.33296473995663234
+                ],
+                "structure": [
+                  2.5224921508504714,
+                  0.15950748338857207
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.4211382724700696,
+                  0.06343910971412943
+                ],
+                "structure": [
+                  0.7132641728853825,
+                  0.04678012016001446
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        }
+      },
+      "same_day": {
+        "radius_m": 2,
+        "days": 0,
+        "match_audit": {
+          "counts": {
+            "candidate_fish": 67,
+            "ambiguous_fish": 44,
+            "unique_matched_fish": 23,
+            "matched_plant_events": 23,
+            "matching_event_label": 0,
+            "retained_plant_events": 23,
+            "retained_fish_events": 23
+          },
+          "date_difference_days_quantiles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max_quadrat_distance_m_quantiles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_fish_per_plant": {
+            "1": 23
+          },
+          "matched_plant_countries": {
+            "philippines": 17,
+            "timor-leste": 6
+          }
+        },
+        "full_occupancy": {
+          "support": {
+            "events": 23,
+            "countries": 2,
+            "sites": 5,
+            "site_seasons": 5,
+            "country_counts": {
+              "philippines": 17,
+              "timor-leste": 6
+            },
+            "unique_coordinate_dates": 23,
+            "unique_coordinates": 23,
+            "all_positive_events": 23,
+            "zero_fish_index": 0
+          },
+          "fish_replicates": 23,
+          "within": {
+            "events": 20,
+            "countries": 2,
+            "sites": 3,
+            "site_seasons": 3,
+            "country_counts": {
+              "philippines": 14,
+              "timor-leste": 6
+            },
+            "unique_coordinate_dates": 20,
+            "unique_coordinates": 20,
+            "all_positive_events": 20,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.1158731016490875,
+              "visibility": 0.12485765738824946,
+              "occupancy": 0,
+              "cover": 12.754308709870035,
+              "height": 0.21074305611838834
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.4244025137413179,
+                "visibility": -0.33746447679553665,
+                "cover": -0.350842588964214,
+                "height": 0.10209578119967408
+              },
+              "richness": {
+                "depth": 0.13818452890662028,
+                "visibility": -0.12418850160405781,
+                "cover": 0.0666130784461005,
+                "height": 0.029044111105390333
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 20,
+            "countries": 2,
+            "sites": 3,
+            "site_seasons": 3,
+            "country_counts": {
+              "philippines": 14,
+              "timor-leste": 6
+            },
+            "unique_coordinate_dates": 20,
+            "unique_coordinates": 20,
+            "all_positive_events": 20,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.1158731016490875,
+              "visibility": 0.12485765738824946,
+              "occupancy": 0,
+              "cover": 12.754308709870035,
+              "height": 0.21074305611838834,
+              "algae": 4.931626957145527,
+              "epiphytes": 12.709970277087372
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.05434029963908461,
+                "visibility": -1.1568434098092042,
+                "cover": -0.004034574729066657,
+                "height": 0.5224835551608534,
+                "algae": -0.2851983337738767,
+                "epiphytes": 1.262208958747966,
+                "fishing:medium": 1.8365375290333068
+              },
+              "richness": {
+                "depth": 0.10930392097435286,
+                "visibility": -0.17217154581339905,
+                "cover": 0.19727935568521557,
+                "height": 0.06857153374301708,
+                "algae": -0.1788226956384833,
+                "epiphytes": 0.046757631024773656,
+                "fishing:medium": -0.19885033221016038
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 6,
+              "countries": 1,
+              "sites": 1,
+              "site_seasons": 1,
+              "country_counts": {
+                "timor-leste": 6
+              },
+              "unique_coordinate_dates": 6,
+              "unique_coordinates": 6,
+              "all_positive_events": 6,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 14,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "philippines": 14
+              },
+              "unique_coordinate_dates": 14,
+              "unique_coordinates": 14,
+              "all_positive_events": 14,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "STOP_no_folds"
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        },
+        "any_positive": {
+          "support": {
+            "events": 23,
+            "countries": 2,
+            "sites": 5,
+            "site_seasons": 5,
+            "country_counts": {
+              "philippines": 17,
+              "timor-leste": 6
+            },
+            "unique_coordinate_dates": 23,
+            "unique_coordinates": 23,
+            "all_positive_events": 23,
+            "zero_fish_index": 0
+          },
+          "fish_replicates": 23,
+          "within": {
+            "events": 20,
+            "countries": 2,
+            "sites": 3,
+            "site_seasons": 3,
+            "country_counts": {
+              "philippines": 14,
+              "timor-leste": 6
+            },
+            "unique_coordinate_dates": 20,
+            "unique_coordinates": 20,
+            "all_positive_events": 20,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.1158731016490875,
+              "visibility": 0.12485765738824946,
+              "occupancy": 0,
+              "cover": 12.754308709870035,
+              "height": 0.21074305611838834
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.4244025137413179,
+                "visibility": -0.33746447679553665,
+                "cover": -0.350842588964214,
+                "height": 0.10209578119967408
+              },
+              "richness": {
+                "depth": 0.13818452890662028,
+                "visibility": -0.12418850160405781,
+                "cover": 0.0666130784461005,
+                "height": 0.029044111105390333
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 20,
+            "countries": 2,
+            "sites": 3,
+            "site_seasons": 3,
+            "country_counts": {
+              "philippines": 14,
+              "timor-leste": 6
+            },
+            "unique_coordinate_dates": 20,
+            "unique_coordinates": 20,
+            "all_positive_events": 20,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.1158731016490875,
+              "visibility": 0.12485765738824946,
+              "occupancy": 0,
+              "cover": 12.754308709870035,
+              "height": 0.21074305611838834,
+              "algae": 4.931626957145527,
+              "epiphytes": 12.709970277087372
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.05434029963908461,
+                "visibility": -1.1568434098092042,
+                "cover": -0.004034574729066657,
+                "height": 0.5224835551608534,
+                "algae": -0.2851983337738767,
+                "epiphytes": 1.262208958747966,
+                "fishing:medium": 1.8365375290333068
+              },
+              "richness": {
+                "depth": 0.10930392097435286,
+                "visibility": -0.17217154581339905,
+                "cover": 0.19727935568521557,
+                "height": 0.06857153374301708,
+                "algae": -0.1788226956384833,
+                "epiphytes": 0.046757631024773656,
+                "fishing:medium": -0.19885033221016038
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 6,
+              "countries": 1,
+              "sites": 1,
+              "site_seasons": 1,
+              "country_counts": {
+                "timor-leste": 6
+              },
+              "unique_coordinate_dates": 6,
+              "unique_coordinates": 6,
+              "all_positive_events": 6,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 14,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "philippines": 14
+              },
+              "unique_coordinate_dates": 14,
+              "unique_coordinates": 14,
+              "all_positive_events": 14,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "STOP_no_folds"
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        }
+      },
+      "longer_window": {
+        "radius_m": 2,
+        "days": 14,
+        "match_audit": {
+          "counts": {
+            "candidate_fish": 133,
+            "ambiguous_fish": 83,
+            "unique_matched_fish": 50,
+            "matched_plant_events": 49,
+            "matching_event_label": 1,
+            "retained_plant_events": 49,
+            "retained_fish_events": 50
+          },
+          "date_difference_days_quantiles": [
+            0,
+            0,
+            1,
+            2.75,
+            3
+          ],
+          "max_quadrat_distance_m_quantiles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_fish_per_plant": {
+            "1": 48,
+            "2": 1
+          },
+          "matched_plant_countries": {
+            "philippines": 36,
+            "timor-leste": 13
+          }
+        },
+        "full_occupancy": {
+          "support": {
+            "events": 47,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 34,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 47,
+            "unique_coordinates": 36,
+            "all_positive_events": 47,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 48,
+          "within": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.006307341743900085,
+                "visibility": -0.13937054394590967,
+                "cover": 0.23386792241782298,
+                "height": 0.12287947281394057
+              },
+              "richness": {
+                "depth": 0.04013453112474532,
+                "visibility": -0.01592591817888396,
+                "cover": 0.12452540827703898,
+                "height": -0.044353806896839446
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242,
+              "algae": 7.267647042823057,
+              "epiphytes": 10.276766492436554
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.0394602082559677,
+                "visibility": -0.35204259948997596,
+                "cover": 0.22442504743912217,
+                "height": 0.09817097731303784,
+                "algae": -0.2685336463816642,
+                "epiphytes": 0.18675681152609364,
+                "fishing:medium": -0.46781233682654366,
+                "protection:yes": 0.3650959635132773
+              },
+              "richness": {
+                "depth": 0.08905338322687263,
+                "visibility": -0.055725146397215986,
+                "cover": 0.11118435684230582,
+                "height": -0.05730609275860573,
+                "algae": -0.1023845686824111,
+                "epiphytes": -0.07268950816222024,
+                "fishing:medium": 0.12613691614156192,
+                "protection:yes": -0.36301475744725975
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 27,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 27
+              },
+              "unique_coordinate_dates": 27,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 28,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.2789936978048826,
+              0.7611070433496085
+            ],
+            "structure_mse": [
+              3.0083422980048242,
+              0.6493611846451569
+            ],
+            "skill": [
+              -0.3200309860016055,
+              0.14682016108097173
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 2,
+                "base": [
+                  0.9723786709561368,
+                  0.0208140791811792
+                ],
+                "structure": [
+                  1.8662634966179543,
+                  0.2488362029905904
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.19878372643198,
+                  2.7810846118668637
+                ],
+                "structure": [
+                  9.480810797338581,
+                  2.3114461240078588
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1703268895376095,
+                  0.06455809232978917
+                ],
+                "structure": [
+                  2.4611566944527845,
+                  0.033029722842261654
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.6889245989962012,
+                  1.4337838325652137
+                ],
+                "structure": [
+                  3.272830071801494,
+                  1.1371287621305548
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.0606933555252687,
+                  0.6345268116131728
+                ],
+                "structure": [
+                  0.9614386698467474,
+                  0.613081656839341
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4398897284992358,
+                  0.329365204615366
+                ],
+                "structure": [
+                  2.28669633525028,
+                  0.15505512175465777
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.42195891468774654,
+                  0.06361667127567532
+                ],
+                "structure": [
+                  0.7292000207259313,
+                  0.046950701950834554
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        },
+        "any_positive": {
+          "support": {
+            "events": 49,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 36,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 49,
+            "unique_coordinates": 36,
+            "all_positive_events": 47,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 50,
+          "within": {
+            "events": 42,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 29,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 42,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12277201260274616,
+              "visibility": 0.12273609945984064,
+              "occupancy": 0.028284271247461894,
+              "cover": 16.134659073955046,
+              "height": 0.32775741955373905
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.008986581171190309,
+                "visibility": -0.13332634210519256,
+                "occupancy": 0.20199181637282218,
+                "cover": 0.224722505733329,
+                "height": 0.1290178737292308
+              },
+              "richness": {
+                "depth": 0.027268731159889564,
+                "visibility": -0.0059776401645020155,
+                "occupancy": 0.008326198821291656,
+                "cover": 0.12383686373997309,
+                "height": -0.023208455023121237
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 42,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 29,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 42,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12277201260274616,
+              "visibility": 0.12273609945984064,
+              "occupancy": 0.028284271247461894,
+              "cover": 16.134659073955046,
+              "height": 0.32775741955373905,
+              "algae": 7.366440357394794,
+              "epiphytes": 10.302695862737417
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.03905703633496276,
+                "visibility": -0.3515818582610188,
+                "occupancy": 0.18300723883492914,
+                "cover": 0.21419108923667246,
+                "height": 0.11519399336323838,
+                "algae": -0.2824479505387687,
+                "epiphytes": 0.16489745071505013,
+                "fishing:medium": -0.5811926637902359,
+                "protection:yes": 0.36156788327638395
+              },
+              "richness": {
+                "depth": 0.08615793671658285,
+                "visibility": -0.0445539744245225,
+                "occupancy": -0.0006138234774208537,
+                "cover": 0.1147913098078883,
+                "height": -0.057189925777956056,
+                "algae": -0.10119096847481153,
+                "epiphytes": -0.10237718771102666,
+                "fishing:medium": -0.007276560348999018,
+                "protection:yes": -0.3515592549159126
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 29,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 29
+              },
+              "unique_coordinate_dates": 29,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 28,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.2795265712354924,
+              0.7604929298539582
+            ],
+            "structure_mse": [
+              2.994422170496841,
+              0.6463291205359171
+            ],
+            "skill": [
+              -0.31361582193528825,
+              0.15011817314325948
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 2,
+                "base": [
+                  1.0586547656549723,
+                  0.024837190821775133
+                ],
+                "structure": [
+                  1.9343336432603244,
+                  0.2605825202537291
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.085715165787892,
+                  2.751790401089634
+                ],
+                "structure": [
+                  9.377259855045377,
+                  2.293137982849273
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1173040640157224,
+                  0.07511501561379144
+                ],
+                "structure": [
+                  2.334747628950054,
+                  0.026082257995267043
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.7083665526701326,
+                  1.4167322585531323
+                ],
+                "structure": [
+                  3.2409461665916095,
+                  1.1122781362538525
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.1362880528813228,
+                  0.6633455325751033
+                ],
+                "structure": [
+                  1.0026996033336524,
+                  0.6299611992995974
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4300358324045614,
+                  0.3277636414876167
+                ],
+                "structure": [
+                  2.337724783259034,
+                  0.1552938905190809
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.4203215652338454,
+                  0.06386646883665435
+                ],
+                "structure": [
+                  0.7332435130378343,
+                  0.0469678565806196
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        }
+      },
+      "wider_radius": {
+        "radius_m": 10,
+        "days": 7,
+        "match_audit": {
+          "counts": {
+            "candidate_fish": 129,
+            "ambiguous_fish": 79,
+            "unique_matched_fish": 50,
+            "matched_plant_events": 49,
+            "matching_event_label": 1,
+            "retained_plant_events": 49,
+            "retained_fish_events": 50
+          },
+          "date_difference_days_quantiles": [
+            0,
+            0,
+            1,
+            2.75,
+            3
+          ],
+          "max_quadrat_distance_m_quantiles": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "matched_fish_per_plant": {
+            "1": 48,
+            "2": 1
+          },
+          "matched_plant_countries": {
+            "philippines": 36,
+            "timor-leste": 13
+          }
+        },
+        "full_occupancy": {
+          "support": {
+            "events": 47,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 34,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 47,
+            "unique_coordinates": 36,
+            "all_positive_events": 47,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 48,
+          "within": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.006307341743900085,
+                "visibility": -0.13937054394590967,
+                "cover": 0.23386792241782298,
+                "height": 0.12287947281394057
+              },
+              "richness": {
+                "depth": 0.04013453112474532,
+                "visibility": -0.01592591817888396,
+                "cover": 0.12452540827703898,
+                "height": -0.044353806896839446
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 40,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 27,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 40,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12225398741070465,
+              "visibility": 0.12249881142363181,
+              "occupancy": 0,
+              "cover": 15.923214336551519,
+              "height": 0.3214811584087242,
+              "algae": 7.267647042823057,
+              "epiphytes": 10.276766492436554
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.0394602082559677,
+                "visibility": -0.35204259948997596,
+                "cover": 0.22442504743912217,
+                "height": 0.09817097731303784,
+                "algae": -0.2685336463816642,
+                "epiphytes": 0.18675681152609364,
+                "fishing:medium": -0.46781233682654366,
+                "protection:yes": 0.3650959635132773
+              },
+              "richness": {
+                "depth": 0.08905338322687263,
+                "visibility": -0.055725146397215986,
+                "cover": 0.11118435684230582,
+                "height": -0.05730609275860573,
+                "algae": -0.1023845686824111,
+                "epiphytes": -0.07268950816222024,
+                "fishing:medium": 0.12613691614156192,
+                "protection:yes": -0.36301475744725975
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 27,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 27
+              },
+              "unique_coordinate_dates": 27,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 28,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.2789936978048826,
+              0.7611070433496085
+            ],
+            "structure_mse": [
+              3.0083422980048242,
+              0.6493611846451569
+            ],
+            "skill": [
+              -0.3200309860016055,
+              0.14682016108097173
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 2,
+                "base": [
+                  0.9723786709561368,
+                  0.0208140791811792
+                ],
+                "structure": [
+                  1.8662634966179543,
+                  0.2488362029905904
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.19878372643198,
+                  2.7810846118668637
+                ],
+                "structure": [
+                  9.480810797338581,
+                  2.3114461240078588
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1703268895376095,
+                  0.06455809232978917
+                ],
+                "structure": [
+                  2.4611566944527845,
+                  0.033029722842261654
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.6889245989962012,
+                  1.4337838325652137
+                ],
+                "structure": [
+                  3.272830071801494,
+                  1.1371287621305548
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.0606933555252687,
+                  0.6345268116131728
+                ],
+                "structure": [
+                  0.9614386698467474,
+                  0.613081656839341
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4398897284992358,
+                  0.329365204615366
+                ],
+                "structure": [
+                  2.28669633525028,
+                  0.15505512175465777
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.42195891468774654,
+                  0.06361667127567532
+                ],
+                "structure": [
+                  0.7292000207259313,
+                  0.046950701950834554
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        },
+        "any_positive": {
+          "support": {
+            "events": 49,
+            "countries": 2,
+            "sites": 8,
+            "site_seasons": 10,
+            "country_counts": {
+              "philippines": 36,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 49,
+            "unique_coordinates": 36,
+            "all_positive_events": 47,
+            "zero_fish_index": 1
+          },
+          "fish_replicates": 50,
+          "within": {
+            "events": 42,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 29,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 42,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12277201260274616,
+              "visibility": 0.12273609945984064,
+              "occupancy": 0.028284271247461894,
+              "cover": 16.134659073955046,
+              "height": 0.32775741955373905
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.008986581171190309,
+                "visibility": -0.13332634210519256,
+                "occupancy": 0.20199181637282218,
+                "cover": 0.224722505733329,
+                "height": 0.1290178737292308
+              },
+              "richness": {
+                "depth": 0.027268731159889564,
+                "visibility": -0.0059776401645020155,
+                "occupancy": 0.008326198821291656,
+                "cover": 0.12383686373997309,
+                "height": -0.023208455023121237
+              }
+            }
+          },
+          "context_sensitivity": {
+            "events": 42,
+            "countries": 2,
+            "sites": 4,
+            "site_seasons": 6,
+            "country_counts": {
+              "philippines": 29,
+              "timor-leste": 13
+            },
+            "unique_coordinate_dates": 42,
+            "unique_coordinates": 29,
+            "all_positive_events": 40,
+            "zero_fish_index": 0,
+            "status": "estimated",
+            "adequate_support": false,
+            "within_sd": {
+              "depth": 0.12277201260274616,
+              "visibility": 0.12273609945984064,
+              "occupancy": 0.028284271247461894,
+              "cover": 16.134659073955046,
+              "height": 0.32775741955373905,
+              "algae": 7.366440357394794,
+              "epiphytes": 10.302695862737417
+            },
+            "coefficients": {
+              "maxn_sum": {
+                "depth": 0.03905703633496276,
+                "visibility": -0.3515818582610188,
+                "occupancy": 0.18300723883492914,
+                "cover": 0.21419108923667246,
+                "height": 0.11519399336323838,
+                "algae": -0.2824479505387687,
+                "epiphytes": 0.16489745071505013,
+                "fishing:medium": -0.5811926637902359,
+                "protection:yes": 0.36156788327638395
+              },
+              "richness": {
+                "depth": 0.08615793671658285,
+                "visibility": -0.0445539744245225,
+                "occupancy": -0.0006138234774208537,
+                "cover": 0.1147913098078883,
+                "height": -0.057189925777956056,
+                "algae": -0.10119096847481153,
+                "epiphytes": -0.10237718771102666,
+                "fishing:medium": -0.007276560348999018,
+                "protection:yes": -0.3515592549159126
+              }
+            }
+          },
+          "leave_country_out": {
+            "philippines": {
+              "events": 13,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 2,
+              "country_counts": {
+                "timor-leste": 13
+              },
+              "unique_coordinate_dates": 13,
+              "unique_coordinates": 13,
+              "all_positive_events": 13,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            },
+            "timor-leste": {
+              "events": 29,
+              "countries": 1,
+              "sites": 2,
+              "site_seasons": 4,
+              "country_counts": {
+                "philippines": 29
+              },
+              "unique_coordinate_dates": 29,
+              "unique_coordinates": 16,
+              "all_positive_events": 27,
+              "zero_fish_index": 0,
+              "status": "STOP_support"
+            }
+          },
+          "held_site": {
+            "status": "estimated",
+            "groups": 7,
+            "events": 28,
+            "endpoints": [
+              "maxn_sum",
+              "richness"
+            ],
+            "base_mse": [
+              2.2795265712354924,
+              0.7604929298539582
+            ],
+            "structure_mse": [
+              2.994422170496841,
+              0.6463291205359171
+            ],
+            "skill": [
+              -0.31361582193528825,
+              0.15011817314325948
+            ],
+            "folds": [
+              {
+                "group": "('philippines', 'palawan', 'cheey cheey')",
+                "events": 2,
+                "base": [
+                  1.0586547656549723,
+                  0.024837190821775133
+                ],
+                "structure": [
+                  1.9343336432603244,
+                  0.2605825202537291
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'diapnay')",
+                "events": 2,
+                "base": [
+                  9.085715165787892,
+                  2.751790401089634
+                ],
+                "structure": [
+                  9.377259855045377,
+                  2.293137982849273
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island east')",
+                "events": 1,
+                "base": [
+                  1.1173040640157224,
+                  0.07511501561379144
+                ],
+                "structure": [
+                  2.334747628950054,
+                  0.026082257995267043
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'green island west')",
+                "events": 2,
+                "base": [
+                  1.7083665526701326,
+                  1.4167322585531323
+                ],
+                "structure": [
+                  3.2409461665916095,
+                  1.1122781362538525
+                ]
+              },
+              {
+                "group": "('philippines', 'palawan', 'ocam ocam')",
+                "events": 8,
+                "base": [
+                  1.1362880528813228,
+                  0.6633455325751033
+                ],
+                "structure": [
+                  1.0026996033336524,
+                  0.6299611992995974
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'beloi')",
+                "events": 7,
+                "base": [
+                  1.4300358324045614,
+                  0.3277636414876167
+                ],
+                "structure": [
+                  2.337724783259034,
+                  0.1552938905190809
+                ]
+              },
+              {
+                "group": "('timor-leste', 'atauro island', 'biqueli')",
+                "events": 6,
+                "base": [
+                  0.4203215652338454,
+                  0.06386646883665435
+                ],
+                "structure": [
+                  0.7332435130378343,
+                  0.0469678565806196
+                ]
+              }
+            ]
+          },
+          "held_country": {
+            "status": "STOP_hold_groups",
+            "groups": 2
+          }
+        }
+      }
+    },
+    "metadata_audit": {
+      "plant_events": 176,
+      "fish_events": 300,
+      "valid_plant_events": 176,
+      "valid_fish_events": 300
+    },
+    "label_diagnostic": {
+      "shared_labels": 152,
+      "shared_labels_same_day_2m_same_site_season": 7
+    },
+    "limits": [
+      "Spatially colocated short-window surveys, not a verified paired original event. No event-label or nearest-neighbor matching; ambiguous vegetation events rejected. Reported coordinates may be imperfect; different survey dates and deployment effort may matter.",
+      "Fish summed MaxN is a relative observation index, recorded-category count is not true species richness. Fish replicate means aggregated to vegetation event before modeling.",
+      "Cross-sectional descriptive association, not cause or temporal recovery. Country and local site transfer tests hold whole groups out but spatial sampling is nonrandom."
+    ]
+  }
+}
