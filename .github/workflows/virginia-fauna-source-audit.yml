@@ -1,0 +1,25 @@
+name: Virginia fauna source audit
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/313_virginia_fauna_source_audit.py','.github/workflows/virginia-fauna-source-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile analysis/313_virginia_fauna_source_audit.py
+      - run: python analysis/313_virginia_fauna_source_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: virginia-fauna-source-audit
+          path: virginia_fauna_source_audit/results.json
+          if-no-files-found: warn
