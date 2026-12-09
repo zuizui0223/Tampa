@@ -1,0 +1,34 @@
+{
+  "verified_run": {
+    "run_id": 48298465036,
+    "job_id": 148284042842,
+    "source_commit": "d9a5b77e5c0153400755fc7e25bc331a9b6177e8",
+    "artifact_id": 16280829415,
+    "artifact_digest": "sha256:400c7df367caeaa010d3ad24d765253dc2116d33507108a0d7e0342c771a3c3f",
+    "verification": "parsed audit log; three source requests stopped at HTTP403, not a successful data acquisition"
+  },
+  "result": {
+    "sources": {
+      "fish_2019_26": {
+        "doi": "10.6073/pasta/188e00e97f00b923d0f8996f2c2afb93",
+        "status": "STOP_source_audit",
+        "error": "<HTTPError 403: 'Forbidden'>"
+      },
+      "invertebrates_2019_23": {
+        "doi": "10.6073/pasta/4cb2d4270bff010028724cb8eb8280a2",
+        "status": "STOP_source_audit",
+        "error": "<HTTPError 403: 'Forbidden'>"
+      },
+      "fish_2012_18": {
+        "doi": "10.6073/pasta/b952f894474a3cde15a9ae8a76ef87f4",
+        "status": "STOP_source_audit",
+        "error": "<HTTPError 403: 'Forbidden'>"
+      }
+    },
+    "limits": [
+      "Candidate field names and counts do not establish a compatible co-sampled quantitative habitat metric; definitions, units and site/date/effort join must be verified before ecological analysis.",
+      "No raw rows, observer values or participant identifiers exported. Missing records do not imply absence or zero.",
+      "Metadata/source audit only, no effect estimate, causal or novelty claim."
+    ]
+  }
+}
