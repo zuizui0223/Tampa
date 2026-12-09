@@ -1,0 +1,1758 @@
+{
+  "verified_run": {
+    "run_id": 48296677786,
+    "job_id": 148277827993,
+    "artifact_id": 16280681136,
+    "artifact_digest": "sha256:3020ee525d9a163ecb378a8e4c5ff7701a4650d822d5eddaf77a4c9a1b248a38",
+    "source_commit": "5f7f69894ee9b5c56b69b5f01bf98daa0ca1c7f1",
+    "verification": "completed successful job log parsed; full artifact archive bytes not independently downloaded"
+  },
+  "result": {
+    "audit": {
+      "counts": {
+        "invalid_or_duplicate_mark_visits": 17,
+        "missing_geometry_visits": 0,
+        "original_311_eligible_pairs": 916,
+        "fewer_than_10_common_marks": 47,
+        "common_marks": 24722,
+        "pairs_ge20_common": 553,
+        "invalid_mark_pairs": 2,
+        "matched_pairs": 867,
+        "matched_nodes": 60
+      },
+      "median_retained_fraction": 0.90625,
+      "source_commit": "6c567beff95ea04f0e397101befb49d5233ace8f",
+      "source_blobs": {
+        "event": "583b4d4e328290ab065346579eb4f29f03ea0f99",
+        "occurrence": "d34aeb5aedb72459d1e04059629cb09450df929e",
+        "emof": "e463046726080334637824555309fd89c7c447da"
+      }
+    },
+    "panels": {
+      "('primary', 10, True, 31101)": {
+        "pooled": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 59,
+          "observed_composition_groups": 58,
+          "observed_cover_groups": 58,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7919047619047619,
+          "weighted_composition_share": 0.7807936507936508,
+          "weighted_cover_share": 0.7807936507936508,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.11001644203482736,
+              "null_mean": 0.18407277674711878,
+              "excess": -0.07405633471229142,
+              "conditional_null95": [
+                0.1612713552934717,
+                0.20864441376087114
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.05338359248478176,
+              "null_mean": 0.08305131382573543,
+              "excess": -0.02966772134095367,
+              "conditional_null95": [
+                0.06531012356007604,
+                0.10351467470646683
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.056632849550045626,
+              "null_mean": 0.10102146292138338,
+              "excess": -0.04438861337133775,
+              "conditional_null95": [
+                0.08059689722898782,
+                0.12249495958357232
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.18711607901483893,
+              "null_mean": 0.32527632827767883,
+              "excess": -0.1381602492628399,
+              "conditional_null95": [
+                0.2667744393326954,
+                0.3898906776976004
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.656434234600528,
+              "null_mean": 8.067800464036457,
+              "excess": 0.588633770564071,
+              "conditional_null95": [
+                7.632793198289481,
+                8.493080134223256
+              ],
+              "conditional_upper_tail": 0.006,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.4690562063808658,
+              "null_mean": 0.5610239761371275,
+              "excess": -0.0919677697562617,
+              "conditional_null95": [
+                0.4873736113450116,
+                0.6374652482793487
+              ],
+              "conditional_upper_tail": 0.99,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.20586829989147531,
+              "null_mean": 0.28129308567153205,
+              "excess": -0.07542478578005674,
+              "conditional_null95": [
+                0.21670702070410602,
+                0.35641256002555854
+              ],
+              "conditional_upper_tail": 0.991,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.26318790648939056,
+              "null_mean": 0.27973089046559557,
+              "excess": -0.016542983976205017,
+              "conditional_null95": [
+                0.214224258693297,
+                0.34464091626503474
+              ],
+              "conditional_upper_tail": 0.676,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.469099410449278,
+              "null_mean": 7.1187908547906495,
+              "excess": 0.3503085556586285,
+              "conditional_null95": [
+                6.649032202692631,
+                7.577697435436635
+              ],
+              "conditional_upper_tail": 0.072,
+              "valid_draws": 999
+            }
+          }
+        },
+        "paired": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 59,
+          "observed_composition_groups": 58,
+          "observed_cover_groups": 58,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7919047619047619,
+          "weighted_composition_share": 0.7807936507936508,
+          "weighted_cover_share": 0.7807936507936508,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.11001644203482736,
+              "null_mean": 0.1015536588214313,
+              "excess": 0.008462783213396052,
+              "conditional_null95": [
+                0.09536251977341269,
+                0.10796803730803947
+              ],
+              "conditional_upper_tail": 0.007,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.05338359248478176,
+              "null_mean": 0.05069775123935012,
+              "excess": 0.0026858412454316347,
+              "conditional_null95": [
+                0.04375518519031376,
+                0.0579100202050751
+              ],
+              "conditional_upper_tail": 0.228,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.056632849550045626,
+              "null_mean": 0.05085590758208119,
+              "excess": 0.0057769419679644385,
+              "conditional_null95": [
+                0.04348032624227179,
+                0.05855291635580141
+              ],
+              "conditional_upper_tail": 0.076,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.18711607901483893,
+              "null_mean": 0.15968435415415935,
+              "excess": 0.027431724860679574,
+              "conditional_null95": [
+                0.1409554133390188,
+                0.1792234201308236
+              ],
+              "conditional_upper_tail": 0.006,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.656434234600528,
+              "null_mean": 8.681289923762705,
+              "excess": -0.02485568916217673,
+              "conditional_null95": [
+                8.540219333409755,
+                8.841449546651068
+              ],
+              "conditional_upper_tail": 0.628,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.4690562063808658,
+              "null_mean": 0.3559650250428877,
+              "excess": 0.11309118133797813,
+              "conditional_null95": [
+                0.31341974152531227,
+                0.3957386514013335
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.20586829989147531,
+              "null_mean": 0.17703946940760046,
+              "excess": 0.028828830483874857,
+              "conditional_null95": [
+                0.1387641760002156,
+                0.21928423355234256
+              ],
+              "conditional_upper_tail": 0.09,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.26318790648939056,
+              "null_mean": 0.17892555563528725,
+              "excess": 0.0842623508541033,
+              "conditional_null95": [
+                0.14057136953110377,
+                0.21877142885818215
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.469099410449278,
+              "null_mean": 7.593965510645148,
+              "excess": -0.12486610019587019,
+              "conditional_null95": [
+                7.478773300609476,
+                7.724277592553716
+              ],
+              "conditional_upper_tail": 0.982,
+              "valid_draws": 999
+            }
+          }
+        },
+        "transect": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 59,
+          "observed_composition_groups": 58,
+          "observed_cover_groups": 58,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7919047619047619,
+          "weighted_composition_share": 0.7807936507936508,
+          "weighted_cover_share": 0.7807936507936508,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.11001644203482736,
+              "null_mean": 0.10940156221137297,
+              "excess": 0.0006148798234543867,
+              "conditional_null95": [
+                0.10506385785391263,
+                0.11349752904131802
+              ],
+              "conditional_upper_tail": 0.408,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.05338359248478176,
+              "null_mean": 0.05513025632497968,
+              "excess": -0.0017466638401979206,
+              "conditional_null95": [
+                0.0480324275150487,
+                0.06217138908282413
+              ],
+              "conditional_upper_tail": 0.692,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.056632849550045626,
+              "null_mean": 0.0542713058863933,
+              "excess": 0.002361543663652328,
+              "conditional_null95": [
+                0.04709201439263889,
+                0.06112413119594503
+              ],
+              "conditional_upper_tail": 0.252,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.18711607901483893,
+              "null_mean": 0.1845414993272187,
+              "excess": 0.002574579687620232,
+              "conditional_null95": [
+                0.17588831819808123,
+                0.191768024559933
+              ],
+              "conditional_upper_tail": 0.25,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.656434234600528,
+              "null_mean": 8.699309864107583,
+              "excess": -0.042875629507054924,
+              "conditional_null95": [
+                8.575046193967886,
+                8.847683717326616
+              ],
+              "conditional_upper_tail": 0.719,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.4690562063808658,
+              "null_mean": 0.46496815694742083,
+              "excess": 0.004088049433444985,
+              "conditional_null95": [
+                0.4545790185845511,
+                0.4764610319767999
+              ],
+              "conditional_upper_tail": 0.198,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.20586829989147531,
+              "null_mean": 0.23270818760264497,
+              "excess": -0.026839887711169658,
+              "conditional_null95": [
+                0.19227104569331718,
+                0.2765695791541316
+              ],
+              "conditional_upper_tail": 0.884,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.26318790648939056,
+              "null_mean": 0.23225996934477589,
+              "excess": 0.03092793714461467,
+              "conditional_null95": [
+                0.1892385715312945,
+                0.27201019221388434
+              ],
+              "conditional_upper_tail": 0.075,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.469099410449278,
+              "null_mean": 7.547674655888545,
+              "excess": -0.07857524543926697,
+              "conditional_null95": [
+                7.437299649312385,
+                7.6742915812685775
+              ],
+              "conditional_upper_tail": 0.922,
+              "valid_draws": 999
+            }
+          }
+        }
+      },
+      "('primary', 10, True, 31102)": {
+        "pooled": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 58,
+          "observed_composition_groups": 58,
+          "observed_cover_groups": 58,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7586507936507936,
+          "weighted_composition_share": 0.7586507936507936,
+          "weighted_cover_share": 0.7586507936507936,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.10703140765030832,
+              "null_mean": 0.18432827422787298,
+              "excess": -0.07729686657756467,
+              "conditional_null95": [
+                0.16120380615722835,
+                0.20850246675620415
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.0587644255921534,
+              "null_mean": 0.08184295073235552,
+              "excess": -0.023078525140202123,
+              "conditional_null95": [
+                0.06600892313733946,
+                0.10098655749963861
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04826698205815493,
+              "null_mean": 0.10248532349551745,
+              "excess": -0.05421834143736252,
+              "conditional_null95": [
+                0.081489824084388,
+                0.12354704400932466
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.16288285850217019,
+              "null_mean": 0.3276392097656175,
+              "excess": -0.16475635126344731,
+              "conditional_null95": [
+                0.26739081392391245,
+                0.38775865579976937
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.630296056072812,
+              "null_mean": 8.188170542552035,
+              "excess": 0.4421255135207769,
+              "conditional_null95": [
+                7.727330863901308,
+                8.687075605407243
+              ],
+              "conditional_upper_tail": 0.044,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.45280390007871957,
+              "null_mean": 0.5888476838556066,
+              "excess": -0.13604378377688703,
+              "conditional_null95": [
+                0.5130356847204016,
+                0.6626643566101694
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.21449860858533315,
+              "null_mean": 0.29356922400383056,
+              "excess": -0.07907061541849741,
+              "conditional_null95": [
+                0.22807635017576983,
+                0.36752925400362424
+              ],
+              "conditional_upper_tail": 0.991,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.2383052914933865,
+              "null_mean": 0.2952784598517761,
+              "excess": -0.056973168358389586,
+              "conditional_null95": [
+                0.23061052695611425,
+                0.3626493193012064
+              ],
+              "conditional_upper_tail": 0.95,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.704780834815358,
+              "null_mean": 7.373197766922807,
+              "excess": 0.33158306789255043,
+              "conditional_null95": [
+                6.9321167056483635,
+                7.850348913100439
+              ],
+              "conditional_upper_tail": 0.099,
+              "valid_draws": 999
+            }
+          }
+        },
+        "paired": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 58,
+          "observed_composition_groups": 58,
+          "observed_cover_groups": 58,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7586507936507936,
+          "weighted_composition_share": 0.7586507936507936,
+          "weighted_cover_share": 0.7586507936507936,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.10703140765030832,
+              "null_mean": 0.10562311419307993,
+              "excess": 0.001408293457228385,
+              "conditional_null95": [
+                0.09729822815566287,
+                0.11345466456446801
+              ],
+              "conditional_upper_tail": 0.363,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.0587644255921534,
+              "null_mean": 0.05438353844286345,
+              "excess": 0.0043808871492899484,
+              "conditional_null95": [
+                0.04612418767804319,
+                0.06285653493908189
+              ],
+              "conditional_upper_tail": 0.16,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04826698205815493,
+              "null_mean": 0.05123957575021649,
+              "excess": -0.0029725936920615564,
+              "conditional_null95": [
+                0.04337759467488339,
+                0.05959509067948759
+              ],
+              "conditional_upper_tail": 0.75,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.16288285850217019,
+              "null_mean": 0.16126137657004105,
+              "excess": 0.0016214819321291318,
+              "conditional_null95": [
+                0.13934430137598336,
+                0.1831133536369358
+              ],
+              "conditional_upper_tail": 0.445,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.630296056072812,
+              "null_mean": 8.663105611589565,
+              "excess": -0.03280955551675291,
+              "conditional_null95": [
+                8.551673840267815,
+                8.797792492891011
+              ],
+              "conditional_upper_tail": 0.688,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.45280390007871957,
+              "null_mean": 0.3668415873291814,
+              "excess": 0.0859623127495382,
+              "conditional_null95": [
+                0.3216269959099608,
+                0.40597515741209306
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.21449860858533315,
+              "null_mean": 0.18275703586946515,
+              "excess": 0.031741572715868,
+              "conditional_null95": [
+                0.1416220024814075,
+                0.22577777061976873
+              ],
+              "conditional_upper_tail": 0.079,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.2383052914933865,
+              "null_mean": 0.18408455145971625,
+              "excess": 0.05422074003367025,
+              "conditional_null95": [
+                0.14064333405740612,
+                0.23176629171912008
+              ],
+              "conditional_upper_tail": 0.015,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.704780834815358,
+              "null_mean": 7.6661127008395695,
+              "excess": 0.038668133975788166,
+              "conditional_null95": [
+                7.541885915192301,
+                7.847029445289783
+              ],
+              "conditional_upper_tail": 0.287,
+              "valid_draws": 999
+            }
+          }
+        },
+        "transect": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 58,
+          "observed_composition_groups": 58,
+          "observed_cover_groups": 58,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7586507936507936,
+          "weighted_composition_share": 0.7586507936507936,
+          "weighted_cover_share": 0.7586507936507936,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.10703140765030832,
+              "null_mean": 0.1071703370246662,
+              "excess": -0.00013892937435788788,
+              "conditional_null95": [
+                0.10347011172972785,
+                0.1114725942209886
+              ],
+              "conditional_upper_tail": 0.476,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.0587644255921534,
+              "null_mean": 0.05492372654659045,
+              "excess": 0.0038406990455629453,
+              "conditional_null95": [
+                0.0476684771259786,
+                0.06238889482076845
+              ],
+              "conditional_upper_tail": 0.144,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04826698205815493,
+              "null_mean": 0.052246610478075765,
+              "excess": -0.003979628419920833,
+              "conditional_null95": [
+                0.04526676932160832,
+                0.059244154941220324
+              ],
+              "conditional_upper_tail": 0.849,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.16288285850217019,
+              "null_mean": 0.15833563738413478,
+              "excess": 0.004547221118035405,
+              "conditional_null95": [
+                0.15142089324670038,
+                0.16405783104780416
+              ],
+              "conditional_upper_tail": 0.072,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.630296056072812,
+              "null_mean": 8.682397304983308,
+              "excess": -0.05210124891049617,
+              "conditional_null95": [
+                8.558534405719394,
+                8.81010140232944
+              ],
+              "conditional_upper_tail": 0.82,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.45280390007871957,
+              "null_mean": 0.44984932117611287,
+              "excess": 0.002954578902606697,
+              "conditional_null95": [
+                0.4424107057786602,
+                0.45940278635044884
+              ],
+              "conditional_upper_tail": 0.241,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.21449860858533315,
+              "null_mean": 0.22597480626587402,
+              "excess": -0.011476197680540867,
+              "conditional_null95": [
+                0.18725863724823585,
+                0.2680305547626446
+              ],
+              "conditional_upper_tail": 0.716,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.2383052914933865,
+              "null_mean": 0.22387451491023885,
+              "excess": 0.014430776583147648,
+              "conditional_null95": [
+                0.18169996035648683,
+                0.26513266747043207
+              ],
+              "conditional_upper_tail": 0.249,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.704780834815358,
+              "null_mean": 7.634466858037279,
+              "excess": 0.07031397677807849,
+              "conditional_null95": [
+                7.499298420271106,
+                7.747458486545287
+              ],
+              "conditional_upper_tail": 0.114,
+              "valid_draws": 999
+            }
+          }
+        }
+      },
+      "('primary', 20, True, 31101)": {
+        "pooled": {
+          "groups": 48,
+          "station_pairs": 383,
+          "regions": 4,
+          "observed_stable_groups": 40,
+          "observed_composition_groups": 40,
+          "observed_cover_groups": 39,
+          "observed_composition_regions": 4,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7979166666666666,
+          "weighted_composition_share": 0.7979166666666666,
+          "weighted_cover_share": 0.7479166666666668,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.09169508216632002,
+              "null_mean": 0.16672601466208536,
+              "excess": -0.07503093249576534,
+              "conditional_null95": [
+                0.14605671396891345,
+                0.18999535033479542
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.0459732123741606,
+              "null_mean": 0.07449527727086408,
+              "excess": -0.028522064896703482,
+              "conditional_null95": [
+                0.05841883180420849,
+                0.09152304781565247
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.045721869792159434,
+              "null_mean": 0.09223073739122128,
+              "excess": -0.04650886759906185,
+              "conditional_null95": [
+                0.07481001341528497,
+                0.1126107062381187
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.09888723113266196,
+              "null_mean": 0.26824418398837885,
+              "excess": -0.1693569528557169,
+              "conditional_null95": [
+                0.21212794228022042,
+                0.32974492498964975
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 7.806788511749347,
+              "null_mean": 7.783788790440353,
+              "excess": 0.022999721308994303,
+              "conditional_null95": [
+                7.437959866220735,
+                8.070072173215717
+              ],
+              "conditional_upper_tail": 0.463,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.3063204669054251,
+              "null_mean": 0.48181536921736967,
+              "excess": -0.1754949023119446,
+              "conditional_null95": [
+                0.40766492439023727,
+                0.5618282894916634
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.1452778883141,
+              "null_mean": 0.2409642821300493,
+              "excess": -0.09568639381594932,
+              "conditional_null95": [
+                0.1752273581208382,
+                0.31751738599564683
+              ],
+              "conditional_upper_tail": 0.997,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.16104257859132506,
+              "null_mean": 0.24085108708732036,
+              "excess": -0.0798085084959953,
+              "conditional_null95": [
+                0.17837147604287587,
+                0.31403399372332036
+              ],
+              "conditional_upper_tail": 0.993,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 6.679665738161559,
+              "null_mean": 6.615721244144483,
+              "excess": 0.06394449401707636,
+              "conditional_null95": [
+                6.13738366621353,
+                7.109538002980625
+              ],
+              "conditional_upper_tail": 0.395,
+              "valid_draws": 999
+            }
+          }
+        },
+        "paired": {
+          "groups": 48,
+          "station_pairs": 383,
+          "regions": 4,
+          "observed_stable_groups": 40,
+          "observed_composition_groups": 40,
+          "observed_cover_groups": 39,
+          "observed_composition_regions": 4,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7979166666666666,
+          "weighted_composition_share": 0.7979166666666666,
+          "weighted_cover_share": 0.7479166666666668,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.09169508216632002,
+              "null_mean": 0.09032364064928243,
+              "excess": 0.0013714415170375943,
+              "conditional_null95": [
+                0.08181989435196828,
+                0.09928603694790274
+              ],
+              "conditional_upper_tail": 0.363,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.0459732123741606,
+              "null_mean": 0.046653879164129726,
+              "excess": -0.0006806667899691282,
+              "conditional_null95": [
+                0.03804240498584463,
+                0.056192618000809276
+              ],
+              "conditional_upper_tail": 0.533,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.045721869792159434,
+              "null_mean": 0.04366976148515272,
+              "excess": 0.0020521083070067156,
+              "conditional_null95": [
+                0.03457254507341975,
+                0.05287151002694019
+              ],
+              "conditional_upper_tail": 0.335,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.09888723113266196,
+              "null_mean": 0.10327981214863453,
+              "excess": -0.004392581015972577,
+              "conditional_null95": [
+                0.07824955552472972,
+                0.12979151173483663
+              ],
+              "conditional_upper_tail": 0.612,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 7.806788511749347,
+              "null_mean": 7.871112555871425,
+              "excess": -0.06432404412207848,
+              "conditional_null95": [
+                7.718928571428571,
+                8.045333333333334
+              ],
+              "conditional_upper_tail": 0.731,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.3063204669054251,
+              "null_mean": 0.23761660390894182,
+              "excess": 0.06870386299648326,
+              "conditional_null95": [
+                0.18466635537849996,
+                0.2941303255032763
+              ],
+              "conditional_upper_tail": 0.008,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.1452778883141,
+              "null_mean": 0.11889161062511241,
+              "excess": 0.026386277688987575,
+              "conditional_null95": [
+                0.07871826774630801,
+                0.16301036907437705
+              ],
+              "conditional_upper_tail": 0.127,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.16104257859132506,
+              "null_mean": 0.11872499328382939,
+              "excess": 0.04231758530749567,
+              "conditional_null95": [
+                0.08123739818606564,
+                0.16307832422586518
+              ],
+              "conditional_upper_tail": 0.033,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 6.679665738161559,
+              "null_mean": 6.602146979120978,
+              "excess": 0.07751875904058103,
+              "conditional_null95": [
+                6.436868686868688,
+                6.776598386095592
+              ],
+              "conditional_upper_tail": 0.217,
+              "valid_draws": 999
+            }
+          }
+        },
+        "transect": {
+          "groups": 48,
+          "station_pairs": 383,
+          "regions": 4,
+          "observed_stable_groups": 40,
+          "observed_composition_groups": 40,
+          "observed_cover_groups": 39,
+          "observed_composition_regions": 4,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7979166666666666,
+          "weighted_composition_share": 0.7979166666666666,
+          "weighted_cover_share": 0.7479166666666668,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.09169508216632002,
+              "null_mean": 0.0950658888090717,
+              "excess": -0.0033708066427516753,
+              "conditional_null95": [
+                0.08891243899961933,
+                0.10119543021582285
+              ],
+              "conditional_upper_tail": 0.836,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.0459732123741606,
+              "null_mean": 0.04883366704076861,
+              "excess": -0.0028604546666080102,
+              "conditional_null95": [
+                0.04084464193522012,
+                0.05689094984423683
+              ],
+              "conditional_upper_tail": 0.728,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.045721869792159434,
+              "null_mean": 0.0462322217683031,
+              "excess": -0.0005103519761436651,
+              "conditional_null95": [
+                0.03826619987603117,
+                0.05435775946528611
+              ],
+              "conditional_upper_tail": 0.54,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.09888723113266196,
+              "null_mean": 0.10604708908237771,
+              "excess": -0.007159857949715756,
+              "conditional_null95": [
+                0.0929825152533486,
+                0.11622239475500344
+              ],
+              "conditional_upper_tail": 0.887,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 7.806788511749347,
+              "null_mean": 7.849841493644377,
+              "excess": -0.043052981895030484,
+              "conditional_null95": [
+                7.696078431372548,
+                8.028328611898019
+              ],
+              "conditional_upper_tail": 0.651,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.3063204669054251,
+              "null_mean": 0.3179528189747093,
+              "excess": -0.011632352069284202,
+              "conditional_null95": [
+                0.29495569213539796,
+                0.3387562189054726
+              ],
+              "conditional_upper_tail": 0.829,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.1452778883141,
+              "null_mean": 0.15921021882248257,
+              "excess": -0.013932330508382579,
+              "conditional_null95": [
+                0.11774447766886458,
+                0.2010515742348949
+              ],
+              "conditional_upper_tail": 0.723,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.16104257859132506,
+              "null_mean": 0.1587426001522267,
+              "excess": 0.002299978439098377,
+              "conditional_null95": [
+                0.11859080841638982,
+                0.2023762616504732
+              ],
+              "conditional_upper_tail": 0.453,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 6.679665738161559,
+              "null_mean": 6.572715987137598,
+              "excess": 0.10694975102396143,
+              "conditional_null95": [
+                6.41475601604278,
+                6.728358208955222
+              ],
+              "conditional_upper_tail": 0.096,
+              "valid_draws": 999
+            }
+          }
+        }
+      },
+      "('primary', 10, False, 31101)": {
+        "pooled": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 62,
+          "observed_composition_groups": 62,
+          "observed_cover_groups": 61,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.8281746031746031,
+          "weighted_composition_share": 0.8281746031746031,
+          "weighted_cover_share": 0.8186507936507936,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.09422203165553782,
+              "null_mean": 0.13643437149987253,
+              "excess": -0.042212339844334715,
+              "conditional_null95": [
+                0.1249321976653272,
+                0.14836924701774648
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.04718659568033003,
+              "null_mean": 0.0589804740405004,
+              "excess": -0.011793878360170366,
+              "conditional_null95": [
+                0.04914035276883074,
+                0.06959884092996133
+              ],
+              "conditional_upper_tail": 0.992,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04703543597520778,
+              "null_mean": 0.07745389745937216,
+              "excess": -0.030418461484164376,
+              "conditional_null95": [
+                0.06656252272825602,
+                0.08840352938477714
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.08791671433501812,
+              "null_mean": 0.1990996713710765,
+              "excess": -0.11118295703605839,
+              "conditional_null95": [
+                0.16822786133226758,
+                0.23204181751102576
+              ],
+              "conditional_upper_tail": 1,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.921897460469573,
+              "null_mean": 8.862358681019048,
+              "excess": 0.059538779450525325,
+              "conditional_null95": [
+                8.625565535064013,
+                9.110146940982846
+              ],
+              "conditional_upper_tail": 0.288,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.3919523641651611,
+              "null_mean": 0.4330663705731223,
+              "excess": -0.0411140064079612,
+              "conditional_null95": [
+                0.373471384771435,
+                0.4925830830260802
+              ],
+              "conditional_upper_tail": 0.922,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.16290134409135862,
+              "null_mean": 0.21701560819869561,
+              "excess": -0.054114264107336996,
+              "conditional_null95": [
+                0.16940766814426303,
+                0.26893038085185184
+              ],
+              "conditional_upper_tail": 0.985,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.22905102007380243,
+              "null_mean": 0.2160507623744267,
+              "excess": 0.013000257699375739,
+              "conditional_null95": [
+                0.1664083739820995,
+                0.26805512731938
+              ],
+              "conditional_upper_tail": 0.304,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.373727581192438,
+              "null_mean": 7.373459338715931,
+              "excess": 0.00026824247650658606,
+              "conditional_null95": [
+                7.13770919277562,
+                7.580241624742879
+              ],
+              "conditional_upper_tail": 0.49,
+              "valid_draws": 999
+            }
+          }
+        },
+        "paired": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 62,
+          "observed_composition_groups": 62,
+          "observed_cover_groups": 61,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.8281746031746031,
+          "weighted_composition_share": 0.8281746031746031,
+          "weighted_cover_share": 0.8186507936507936,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.09422203165553782,
+              "null_mean": 0.08493842918428829,
+              "excess": 0.009283602471249527,
+              "conditional_null95": [
+                0.07979525482792788,
+                0.09037780922711905
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.04718659568033003,
+              "null_mean": 0.03974785198267027,
+              "excess": 0.007438743697659761,
+              "conditional_null95": [
+                0.03430878198758523,
+                0.04511159436001324
+              ],
+              "conditional_upper_tail": 0.011,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04703543597520778,
+              "null_mean": 0.045190577201618023,
+              "excess": 0.0018448587735897595,
+              "conditional_null95": [
+                0.0399088773136178,
+                0.05105194502978242
+              ],
+              "conditional_upper_tail": 0.268,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.08791671433501812,
+              "null_mean": 0.08054420666122308,
+              "excess": 0.007372507673795034,
+              "conditional_null95": [
+                0.06713256308215021,
+                0.09652798115526753
+              ],
+              "conditional_upper_tail": 0.17,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.921897460469573,
+              "null_mean": 8.997541325431953,
+              "excess": -0.07564386496238029,
+              "conditional_null95": [
+                8.93598943060662,
+                9.079286142685783
+              ],
+              "conditional_upper_tail": 0.99,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.3919523641651611,
+              "null_mean": 0.25478976006417764,
+              "excess": 0.13716260410098347,
+              "conditional_null95": [
+                0.206368022936464,
+                0.30270379094470407
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.16290134409135862,
+              "null_mean": 0.12637268105436097,
+              "excess": 0.036528663036997644,
+              "conditional_null95": [
+                0.09158515751245926,
+                0.17005996600206974
+              ],
+              "conditional_upper_tail": 0.054,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.22905102007380243,
+              "null_mean": 0.12841707900981666,
+              "excess": 0.10063394106398577,
+              "conditional_null95": [
+                0.08863447212345704,
+                0.16997853602448473
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.373727581192438,
+              "null_mean": 7.4450707544195645,
+              "excess": -0.07134317322712658,
+              "conditional_null95": [
+                7.397292780438504,
+                7.5004752851711025
+              ],
+              "conditional_upper_tail": 0.994,
+              "valid_draws": 999
+            }
+          }
+        },
+        "transect": {
+          "groups": 78,
+          "station_pairs": 750,
+          "regions": 5,
+          "observed_stable_groups": 62,
+          "observed_composition_groups": 62,
+          "observed_cover_groups": 61,
+          "observed_composition_regions": 5,
+          "adequate_support": true,
+          "weighted_stable_share": 0.8281746031746031,
+          "weighted_composition_share": 0.8281746031746031,
+          "weighted_cover_share": 0.8186507936507936,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.09422203165553782,
+              "null_mean": 0.095117976835031,
+              "excess": -0.0008959451794931794,
+              "conditional_null95": [
+                0.09272865268349627,
+                0.09744283123861222
+              ],
+              "conditional_upper_tail": 0.787,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.04718659568033003,
+              "null_mean": 0.045498393479301076,
+              "excess": 0.0016882022010289571,
+              "conditional_null95": [
+                0.03995344334156169,
+                0.051035885605119444
+              ],
+              "conditional_upper_tail": 0.27,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04703543597520778,
+              "null_mean": 0.04961958335572992,
+              "excess": -0.0025841473805221366,
+              "conditional_null95": [
+                0.04433312793689567,
+                0.05504502976685817
+              ],
+              "conditional_upper_tail": 0.819,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.08791671433501812,
+              "null_mean": 0.08648359567420778,
+              "excess": 0.0014331186608103341,
+              "conditional_null95": [
+                0.0815429856002232,
+                0.09048449864201309
+              ],
+              "conditional_upper_tail": 0.304,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 8.921897460469573,
+              "null_mean": 8.995750041357885,
+              "excess": -0.07385258088831215,
+              "conditional_null95": [
+                8.921846276766482,
+                9.07655027627332
+              ],
+              "conditional_upper_tail": 0.975,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.3919523641651611,
+              "null_mean": 0.4030971474412014,
+              "excess": -0.011144783276040293,
+              "conditional_null95": [
+                0.3941857186959468,
+                0.4078874791939654
+              ],
+              "conditional_upper_tail": 0.992,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.16290134409135862,
+              "null_mean": 0.20069262018177816,
+              "excess": -0.037791276090419545,
+              "conditional_null95": [
+                0.16102529472981697,
+                0.23912962919232547
+              ],
+              "conditional_upper_tail": 0.965,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.22905102007380243,
+              "null_mean": 0.20240452725942323,
+              "excess": 0.026646492814379197,
+              "conditional_null95": [
+                0.16236189125115866,
+                0.2428757769484196
+              ],
+              "conditional_upper_tail": 0.102,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 7.373727581192438,
+              "null_mean": 7.390987273334609,
+              "excess": -0.017259692142171268,
+              "conditional_null95": [
+                7.305361973675127,
+                7.457684824902725
+              ],
+              "conditional_upper_tail": 0.725,
+              "valid_draws": 999
+            }
+          }
+        }
+      },
+      "('same_month', 10, True, 31101)": {
+        "pooled": {
+          "groups": 35,
+          "station_pairs": 290,
+          "regions": 5,
+          "observed_stable_groups": 28,
+          "observed_composition_groups": 28,
+          "observed_cover_groups": 27,
+          "observed_composition_regions": 4,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7444444444444445,
+          "weighted_composition_share": 0.7444444444444445,
+          "weighted_cover_share": 0.7277777777777777,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.11095202843959064,
+              "null_mean": 0.17560037108976811,
+              "excess": -0.06464834265017748,
+              "conditional_null95": [
+                0.13171888899398093,
+                0.23207533774376848
+              ],
+              "conditional_upper_tail": 0.999,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.06708529619910217,
+              "null_mean": 0.08586209512250474,
+              "excess": -0.018776798923402574,
+              "conditional_null95": [
+                0.055050692283906584,
+                0.1199515955663326
+              ],
+              "conditional_upper_tail": 0.868,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04386673224048847,
+              "null_mean": 0.08973827596726339,
+              "excess": -0.04587154372677492,
+              "conditional_null95": [
+                0.055122718110457394,
+                0.1307428007769859
+              ],
+              "conditional_upper_tail": 0.996,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.2293983793983794,
+              "null_mean": 0.3176328565194007,
+              "excess": -0.08823447712102131,
+              "conditional_null95": [
+                0.19442507052341504,
+                0.44933735246235246
+              ],
+              "conditional_upper_tail": 0.917,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 7.440298507462687,
+              "null_mean": 7.057240415392602,
+              "excess": 0.383058092070085,
+              "conditional_null95": [
+                6.471231195988477,
+                8
+              ],
+              "conditional_upper_tail": 0.129,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.4181691506118987,
+              "null_mean": 0.5879961949258871,
+              "excess": -0.16982704431398837,
+              "conditional_null95": [
+                0.4263851593421798,
+                0.7486051041981272
+              ],
+              "conditional_upper_tail": 0.979,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.1699503210953593,
+              "null_mean": 0.2923622118722882,
+              "excess": -0.12241189077692893,
+              "conditional_null95": [
+                0.15834610970479618,
+                0.4577600264319015
+              ],
+              "conditional_upper_tail": 0.951,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.24821882951653948,
+              "null_mean": 0.29563398305359895,
+              "excess": -0.04741515353705947,
+              "conditional_null95": [
+                0.15683917644855144,
+                0.4536975653820988
+              ],
+              "conditional_upper_tail": 0.736,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 6.282442748091603,
+              "null_mean": 6.288629367017041,
+              "excess": -0.0061866189254375925,
+              "conditional_null95": [
+                5.432386363636364,
+                7.550036231884058
+              ],
+              "conditional_upper_tail": 0.443,
+              "valid_draws": 999
+            }
+          }
+        },
+        "paired": {
+          "groups": 35,
+          "station_pairs": 290,
+          "regions": 5,
+          "observed_stable_groups": 28,
+          "observed_composition_groups": 28,
+          "observed_cover_groups": 27,
+          "observed_composition_regions": 4,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7444444444444445,
+          "weighted_composition_share": 0.7444444444444445,
+          "weighted_cover_share": 0.7277777777777777,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.11095202843959064,
+              "null_mean": 0.10100967925407736,
+              "excess": 0.009942349185513275,
+              "conditional_null95": [
+                0.09092860142680897,
+                0.11212215715821049
+              ],
+              "conditional_upper_tail": 0.044,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.06708529619910217,
+              "null_mean": 0.05472852591359453,
+              "excess": 0.012356770285507634,
+              "conditional_null95": [
+                0.04176996522989146,
+                0.06868439742347299
+              ],
+              "conditional_upper_tail": 0.05,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04386673224048847,
+              "null_mean": 0.04628115334048283,
+              "excess": -0.00241442109999436,
+              "conditional_null95": [
+                0.03363277298095083,
+                0.0602549809397661
+              ],
+              "conditional_upper_tail": 0.608,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.2293983793983794,
+              "null_mean": 0.1616765985547609,
+              "excess": 0.06772178084361849,
+              "conditional_null95": [
+                0.1268533348347812,
+                0.2073222485771966
+              ],
+              "conditional_upper_tail": 0.001,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 7.440298507462687,
+              "null_mean": 7.418626816428807,
+              "excess": 0.021671691033880336,
+              "conditional_null95": [
+                7.241610738255033,
+                7.6230769230769235
+              ],
+              "conditional_upper_tail": 0.394,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.4181691506118987,
+              "null_mean": 0.40268097819398563,
+              "excess": 0.01548817241791306,
+              "conditional_null95": [
+                0.28101705198875887,
+                0.5126516060237593
+              ],
+              "conditional_upper_tail": 0.425,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.1699503210953593,
+              "null_mean": 0.19909048859077932,
+              "excess": -0.029140167495420033,
+              "conditional_null95": [
+                0.11374854374650292,
+                0.3098213514811783
+              ],
+              "conditional_upper_tail": 0.669,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.24821882951653948,
+              "null_mean": 0.20359048960320633,
+              "excess": 0.04462833991333315,
+              "conditional_null95": [
+                0.11360281597072204,
+                0.3181077295720151
+              ],
+              "conditional_upper_tail": 0.233,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 6.282442748091603,
+              "null_mean": 6.281858951497463,
+              "excess": 0.0005837965941406509,
+              "conditional_null95": [
+                6.10703046953047,
+                6.473684210526316
+              ],
+              "conditional_upper_tail": 0.442,
+              "valid_draws": 999
+            }
+          }
+        },
+        "transect": {
+          "groups": 35,
+          "station_pairs": 290,
+          "regions": 5,
+          "observed_stable_groups": 28,
+          "observed_composition_groups": 28,
+          "observed_cover_groups": 27,
+          "observed_composition_regions": 4,
+          "adequate_support": true,
+          "weighted_stable_share": 0.7444444444444445,
+          "weighted_composition_share": 0.7444444444444445,
+          "weighted_cover_share": 0.7277777777777777,
+          "metrics": {
+            "local_TV": {
+              "observed": 0.11095202843959064,
+              "null_mean": 0.11326104286094843,
+              "excess": -0.002309014421357794,
+              "conditional_null95": [
+                0.10203445181144712,
+                0.12543232967202908
+              ],
+              "conditional_upper_tail": 0.648,
+              "valid_draws": 999
+            },
+            "regional_TV": {
+              "observed": 0.06708529619910217,
+              "null_mean": 0.05826069318394601,
+              "excess": 0.008824603015156161,
+              "conditional_null95": [
+                0.04630265865337716,
+                0.07104180250647753
+              ],
+              "conditional_upper_tail": 0.098,
+              "valid_draws": 999
+            },
+            "hidden_TV": {
+              "observed": 0.04386673224048847,
+              "null_mean": 0.05500034967700242,
+              "excess": -0.011133617436513955,
+              "conditional_null95": [
+                0.0388122912551451,
+                0.07085026253642497
+              ],
+              "conditional_upper_tail": 0.883,
+              "valid_draws": 999
+            },
+            "large_local_TV": {
+              "observed": 0.2293983793983794,
+              "null_mean": 0.2241985866531045,
+              "excess": 0.005199792745274906,
+              "conditional_null95": [
+                0.204219176754388,
+                0.2440413998924637
+              ],
+              "conditional_upper_tail": 0.324,
+              "valid_draws": 999
+            },
+            "common_positive_stations": {
+              "observed": 7.440298507462687,
+              "null_mean": 7.3573917491026,
+              "excess": 0.0829067583600871,
+              "conditional_null95": [
+                7.160871373897609,
+                7.546153846153847
+              ],
+              "conditional_upper_tail": 0.219,
+              "valid_draws": 999
+            },
+            "large_cover_change": {
+              "observed": 0.4181691506118987,
+              "null_mean": 0.42861221336627814,
+              "excess": -0.01044306275437945,
+              "conditional_null95": [
+                0.4114277630049689,
+                0.4408838636111363
+              ],
+              "conditional_upper_tail": 0.921,
+              "valid_draws": 999
+            },
+            "cover_decline": {
+              "observed": 0.1699503210953593,
+              "null_mean": 0.21412945347461285,
+              "excess": -0.044179132379253555,
+              "conditional_null95": [
+                0.14847272658131244,
+                0.2793615311026165
+              ],
+              "conditional_upper_tail": 0.864,
+              "valid_draws": 999
+            },
+            "cover_increase": {
+              "observed": 0.24821882951653948,
+              "null_mean": 0.2144827598916653,
+              "excess": 0.03373606962487419,
+              "conditional_null95": [
+                0.14729858241279106,
+                0.28081083654000316
+              ],
+              "conditional_upper_tail": 0.236,
+              "valid_draws": 999
+            },
+            "cover_stations": {
+              "observed": 6.282442748091603,
+              "null_mean": 6.212615532085931,
+              "excess": 0.0698272160056721,
+              "conditional_null95": [
+                6.006834532374101,
+                6.410447761194029
+              ],
+              "conditional_upper_tail": 0.285,
+              "valid_draws": 999
+            }
+          }
+        }
+      }
+    },
+    "limits": [
+      "Same exact reported meter mark and stable parent geometry; not same shoots or exact physical point at centimetre resolution. Common-mark support differs from 311. All nulls use the same selected paired observations and sample split. Paired exchanges assume year labels exchangeable within each mark; whole transect swap preserves spatial dependence but neither is a causal mechanism test.",
+      "No new independent dataset or demographic inference. Local minus regional TV is compositional accounting, not causal compensation. BB endpoint is ordinal, not percent cover."
+    ]
+  }
+}
