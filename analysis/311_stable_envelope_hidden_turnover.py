@@ -117,10 +117,10 @@ def summarize(rows):
     for r in rows:g[r['key'][0]][r['key'][2]].append(r['draws'])
     reg={k:np.mean([np.mean(v,axis=0) for v in y.values()],axis=0) for k,y in g.items()}
     a=np.mean(list(reg.values()),axis=0)
-    observed_groups=sum(r['draws'][0,0]>0 for r in rows);rr={r['key'][0] for r in rows if r['draws'][0,0]>0}
+    observed_groups=int(sum(r['draws'][0,0]>0 for r in rows));rr={r['key'][0] for r in rows if r['draws'][0,0]>0}
     return {'groups':len(rows),'station_pairs':sum(r['n_stations'] for r in rows),'regions':len(g),
-        'observed_stable_groups':sum(r['draws'][0,6]>0 for r in rows),'observed_composition_groups':observed_groups,
-        'observed_cover_groups':sum(r['draws'][0,7]>0 for r in rows),'observed_composition_regions':len(rr),
+        'observed_stable_groups':int(sum(r['draws'][0,6]>0 for r in rows)),'observed_composition_groups':observed_groups,
+        'observed_cover_groups':int(sum(r['draws'][0,7]>0 for r in rows)),'observed_composition_regions':len(rr),
         'adequate_support':len(rr)>=3 and observed_groups>=10,
         'weighted_stable_share':float(a[0,6]),'weighted_composition_share':float(a[0,0]),'weighted_cover_share':float(a[0,7]),
         'metrics':describe(a),'by_region':{k:describe(v) for k,v in reg.items()}}
