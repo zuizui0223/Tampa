@@ -1,0 +1,29 @@
+name: Tampa paired meter-mark envelope
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/312_tampa_paired_mark_envelope.py','.github/workflows/tampa-paired-mark-envelope.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - run: python -m py_compile analysis/312_tampa_paired_mark_envelope.py
+      - run: python analysis/312_tampa_paired_mark_envelope.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tampa-paired-mark-envelope
+          path: tampa_paired_mark_envelope/results.json
+          if-no-files-found: warn
