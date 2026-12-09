@@ -1,0 +1,29 @@
+name: Indo-Pacific fish habitat
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/314_indopacific_fish_habitat.py','.github/workflows/indopacific-fish-habitat.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python -m py_compile analysis/314_indopacific_fish_habitat.py
+      - run: python analysis/314_indopacific_fish_habitat.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: indopacific-fish-habitat
+          path: indopacific_fish_habitat/results.json
+          if-no-files-found: warn
