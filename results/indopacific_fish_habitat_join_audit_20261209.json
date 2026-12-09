@@ -1,0 +1,224 @@
+{
+  "verified_run": {
+    "run_id": 48306801606,
+    "job_id": 148313191633,
+    "artifact_id": 16286565744,
+    "artifact_digest": "sha256:117cfbcc0bdc904b5c453509b7d8199f64b2d1ba6b68889b9a3c6eaec873b7e2",
+    "source_commit": "58f8f41b7e0473e3f9f3693dfee6f48ef92e38c3",
+    "verification": "successful source acquisition and schema/strict key audit, zero joined rows, no ecological estimate; parsed log, artifact archive not independently downloaded"
+  },
+  "result": {
+    "sources": {
+      "plant": {
+        "doi": "10.1594/PANGAEA.965568",
+        "url": "https://doi.org/10.1594/PANGAEA.965568",
+        "bytes": 190173,
+        "sha256": "c6c8e1a8f7e94883789bf8df75cd19496e25d2ae889262b29aaa5c8b477cf40b",
+        "rows": 880,
+        "header": [
+          "Event",
+          "Latitude (GPS, Garmin, GPSMAP 79s)",
+          "Longitude (GPS, Garmin, GPSMAP 79s)",
+          "Date/Time",
+          "Season (Wet or dry)",
+          "ID (Site code: unique string used...)",
+          "Quadrat [#] (The number quadrat (1 - 5) ar...)",
+          "Country (Country of study)",
+          "Area (Region within country)",
+          "Site (Local site name)",
+          "Seagr cov [%] (According to McKenzie et al. ...)",
+          "Algae cov [%] (According to McKenzie et al. ...)",
+          "Epiphytes cov [%] (According to McKenzie et al. ...)",
+          "C. rotundata cov [%] (According to McKenzie et al. ...)",
+          "H. ovalis cov [%] (According to McKenzie et al. ...)",
+          "T. hemprichii cov [%] (According to McKenzie et al. ...)",
+          "H. uninervis cov [%] (According to McKenzie et al. ...)",
+          "S. isoetifolium cov [%] (According to McKenzie et al. ...)",
+          "E. acoroides cov [%] (According to McKenzie et al. ...)",
+          "O. serrulata cov [%] (According to McKenzie et al. ...)",
+          "H. pinifolia cov [%] (According to McKenzie et al. ...)",
+          "T. ciliatum cov [%] (According to McKenzie et al. ...)",
+          "Canopy h [cm] (measurement 1, According to M...)",
+          "Canopy h [cm] (measurement 2, According to M...)",
+          "Canopy h [cm] (measurement 3, According to M...)",
+          "Canopy h [cm] (mean, According to McKenzie e...)",
+          "S level [#] (According to McKenzie et al. ...)",
+          "Sediment (According to McKenzie et al. ...)"
+        ],
+        "previous_errors": []
+      },
+      "fish": {
+        "doi": "10.1594/PANGAEA.965593",
+        "url": "https://doi.org/10.1594/PANGAEA.965593",
+        "bytes": 425183,
+        "sha256": "555735c41e1f997754f691ce515c25b193b1c3d881af7e7ac36bd23a7be9fe8d",
+        "rows": 300,
+        "header": [
+          "Event",
+          "Latitude (Lat of BRUV sample, GPS, Garm...)",
+          "Longitude (Lon of BRUV sample, GPS, Garm...)",
+          "Plot of land (50 square metre plot where BR...)",
+          "Site (Country_site: Unique string u...)",
+          "Date/Time (Date survey was undertaken)",
+          "Country (Country of study)",
+          "ID (Country code used to identify...)",
+          "Area (Region within country)",
+          "Site (Local site name)",
+          "ID (Site_code: Unique string used...)",
+          "Data source (Organisation (Owner of the da...)",
+          "Season (Wet or dry)",
+          "Comment (Whether fishing is permitted ...)",
+          "Fishing inten (Fishing pressure: level of fi...)",
+          "Comment (Management: Protection status...)",
+          "Type (Management type: Type of prot...)",
+          "Depth water [m] (Depth of BRUV sample)",
+          "Visib [m] (Horizontal visibility underwa...)",
+          "Wind force descr (Wind strength (low/medium/hig...)",
+          "Wind dir descr (Directional based on nautical...)",
+          "State sea descr (A visual observation of the c...)",
+          "Cloud cov [okta] (Okta scale for cloud cover ba...)",
+          "C. inermis [#] (Underwater Camera, GoPro, Her...)",
+          "S. monogramma [#] (Underwater Camera, GoPro, Her...)",
+          "L. harak [#] (Underwater Camera, GoPro, Her...)",
+          "P. bifasciatus [#] (Underwater Camera, GoPro, Her...)",
+          "P. margaritifer [#] (Underwater Camera, GoPro, Her...)",
+          "P. barberinus [#] (Underwater Camera, GoPro, Her...)",
+          "S. bandanensis [#] (Underwater Camera, GoPro, Her...)",
+          "L. carponotatus [#] (Underwater Camera, GoPro, Her...)",
+          "H. barnesi [#] (Shoaling species were removed...)",
+          "S. indicus [#] (Shoaling species were removed...)",
+          "M. cyprinoides [#] (Shoaling species were removed...)",
+          "A. lacunosus [#] (Shoaling species were removed...)",
+          "P. lineatus [#] (Shoaling species were removed...)",
+          "R. nasus [#] (Underwater Camera, GoPro, Her...)",
+          "G. erythrourus [#] (Underwater Camera, GoPro, Her...)",
+          "L. ornatus [#] (Underwater Camera, GoPro, Her...)",
+          "A. hispidus [#] (Underwater Camera, GoPro, Her...)"
+        ],
+        "previous_errors": []
+      }
+    },
+    "status": "STOP_no_joined_rows",
+    "panels": {
+      "full_occupancy": {
+        "support": {
+          "events": 0,
+          "countries": 0,
+          "sites": 0,
+          "site_seasons": 0,
+          "country_counts": {},
+          "unique_coordinate_dates": 0,
+          "unique_coordinates": 0,
+          "all_positive_events": 0,
+          "zero_fish_index": 0
+        },
+        "within": {
+          "events": 0,
+          "countries": 0,
+          "sites": 0,
+          "site_seasons": 0,
+          "country_counts": {},
+          "unique_coordinate_dates": 0,
+          "unique_coordinates": 0,
+          "all_positive_events": 0,
+          "zero_fish_index": 0,
+          "status": "STOP_support"
+        },
+        "context_sensitivity": {
+          "events": 0,
+          "countries": 0,
+          "sites": 0,
+          "site_seasons": 0,
+          "country_counts": {},
+          "unique_coordinate_dates": 0,
+          "unique_coordinates": 0,
+          "all_positive_events": 0,
+          "zero_fish_index": 0,
+          "status": "STOP_support"
+        },
+        "leave_country_out": {},
+        "held_site": {
+          "status": "STOP_hold_groups",
+          "groups": 0
+        },
+        "held_country": {
+          "status": "STOP_hold_groups",
+          "groups": 0
+        }
+      },
+      "any_positive": {
+        "support": {
+          "events": 0,
+          "countries": 0,
+          "sites": 0,
+          "site_seasons": 0,
+          "country_counts": {},
+          "unique_coordinate_dates": 0,
+          "unique_coordinates": 0,
+          "all_positive_events": 0,
+          "zero_fish_index": 0
+        },
+        "within": {
+          "events": 0,
+          "countries": 0,
+          "sites": 0,
+          "site_seasons": 0,
+          "country_counts": {},
+          "unique_coordinate_dates": 0,
+          "unique_coordinates": 0,
+          "all_positive_events": 0,
+          "zero_fish_index": 0,
+          "status": "STOP_support"
+        },
+        "context_sensitivity": {
+          "events": 0,
+          "countries": 0,
+          "sites": 0,
+          "site_seasons": 0,
+          "country_counts": {},
+          "unique_coordinate_dates": 0,
+          "unique_coordinates": 0,
+          "all_positive_events": 0,
+          "zero_fish_index": 0,
+          "status": "STOP_support"
+        },
+        "leave_country_out": {},
+        "held_site": {
+          "status": "STOP_hold_groups",
+          "groups": 0
+        },
+        "held_country": {
+          "status": "STOP_hold_groups",
+          "groups": 0
+        }
+      }
+    },
+    "join_audit": {
+      "plant_keys": 880,
+      "fish_keys": 300,
+      "exact_key_intersection": 0,
+      "event_label_overlap": 152,
+      "site_code_date_overlap": 0,
+      "fish_rows_with_missing_counts": 3,
+      "fish_missing_category_values": 3,
+      "fish_explicit_zero_values": 104686,
+      "fish_noninteger_or_negative_values": 0,
+      "retained_events": 0
+    },
+    "joined_support": {
+      "events": 0,
+      "countries": 0,
+      "sites": 0,
+      "site_seasons": 0,
+      "country_counts": {},
+      "unique_coordinate_dates": 0,
+      "unique_coordinates": 0,
+      "all_positive_events": 0,
+      "zero_fish_index": 0
+    },
+    "limits": [
+      "Cross-sectional, not temporal recovery; exact event/site/date/coordinates, no missing count imputation. Sum MaxN is a relative observation index, not simultaneous or absolute abundance. Categories may include unidentified or mixed ranks. No per-deployment duration verified.",
+      "Within site-season comparisons and held-group forecasts are descriptive associations, with potential camera detectability, fishing, habitat, and protocol confounding. No causal inference or independent significance."
+    ]
+  }
+}
