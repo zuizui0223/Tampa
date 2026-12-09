@@ -1,0 +1,25 @@
+name: Indo-Pacific key audit
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/315_indopacific_key_audit.py','.github/workflows/indopacific-key-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6
+      - run: python analysis/315_indopacific_key_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: indopacific-key-audit
+          path: indopacific_key_audit/results.json
+          if-no-files-found: warn
