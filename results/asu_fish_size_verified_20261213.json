@@ -1,0 +1,823 @@
+{
+  "verified_run": {
+    "run_id": 49066940734,
+    "job_id": 150931367912,
+    "source_commit": "9de527ef3ab20767bf37b31fb9c902595b1c566f",
+    "artifact": {
+      "id": 16656605353,
+      "name": "asu-fish-size",
+      "size_in_bytes": 3673,
+      "url": "https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/16656605353",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/16656605353/zip",
+      "expired": false,
+      "created_at": "2026-12-13T04:30:53Z",
+      "expires_at": "2027-03-13T04:30:33Z",
+      "updated_at": "2026-12-13T04:30:53Z",
+      "digest": "sha256:3db99de01a7c013b1df91dca3def45819b307a683ada90ec0deb63532acaf2d4",
+      "workflow_run": {
+        "id": 49066940734,
+        "repository_id": 1389175208,
+        "head_repository_id": 1389175208,
+        "head_branch": "analysis/global-range-spread-strategies-20261206",
+        "head_sha": "9de527ef3ab20767bf37b31fb9c902595b1c566f"
+      }
+    },
+    "verification": "Successful workflow log parsed; standardized length contrast fails prespecified support; exact length-source MD5 verified by runner, artifact bytes not independently downloaded"
+  },
+  "result": {
+    "sources": {
+      "length": {
+        "doi": "10.26008/1912/bco-dmo.891686.1",
+        "rows": 3313,
+        "columns": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Per_cov",
+          "Frag",
+          "Sample_ID",
+          "Frame_ID",
+          "L_z",
+          "Month",
+          "Class",
+          "Class_ID",
+          "Frame",
+          "Reader"
+        ],
+        "sha256": "1770470a7e73492665b4dc861d54b327b3e6fbc087ae179a580b3b72996d2ae4",
+        "md5": "60e8b653897024e63b5d8c2805718654"
+      },
+      "count": {
+        "doi": "10.26008/1912/bco-dmo.891779.1",
+        "rows": 5210,
+        "columns": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Per_cov",
+          "Frag",
+          "MaxN",
+          "Frames_sampled",
+          "Frame",
+          "FrameSample",
+          "L_cm",
+          "Time",
+          "Date",
+          "Month",
+          "Class",
+          "Reader"
+        ],
+        "sha256": "d406eac0a2782e48eaf3907a9bbe6aeb92b89e89e2b6e82fec0508d8b3695e64",
+        "md5": "ebc3c70e6cdc0e89299abd899c973ecd"
+      },
+      "canopy": {
+        "doi": "10.26008/1912/bco-dmo.891652.1",
+        "rows": 1310,
+        "columns": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Per_cov",
+          "Frag",
+          "Cell_coord",
+          "Date_collected",
+          "Height",
+          "Date_scraping",
+          "Tin_wt",
+          "Date_dried",
+          "Dry_wt",
+          "Date_burned",
+          "Ash_wt",
+          "notes"
+        ],
+        "sha256": "4ed1e4cc2909e514500fccd8a9a82f10a2d10b6d481dace2abaf70c733939bab",
+        "md5": "ef2d397bbc9525a2a7e66bbcdecab147"
+      }
+    },
+    "status": "EXECUTED",
+    "panels": {
+      "(3, True)": {
+        "July_NP": {
+          "size_contrast": {
+            "n": 0,
+            "status": "STOP_no_support"
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 0
+          },
+          "landscape_rows": []
+        },
+        "July_IP": {
+          "size_contrast": {
+            "n": 3,
+            "adequate": false,
+            "mean_difference": 0.22182610409999995,
+            "median_difference": 0.3850267378,
+            "positive": 2,
+            "negative": 1,
+            "zero": 0,
+            "bootstrap95_conditional_landscape": [
+              -0.4278074865000001,
+              0.708259061
+            ],
+            "leave_one_range": [
+              -0.02139037435000002,
+              0.5466428994
+            ],
+            "mean_LP": -0.35571400280000004,
+            "mean_matrix": -0.5775401068999999
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 3
+          },
+          "landscape_rows": [
+            {
+              "site": "35-0.475",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 35,
+              "percolation": 0.475,
+              "LP": -0.136660725,
+              "matrix": -0.844919786,
+              "difference": 0.7082590609999999,
+              "common_readers": 1
+            },
+            {
+              "site": "60-0.10",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 60,
+              "percolation": 0.1,
+              "LP": 0.014260249599999992,
+              "matrix": -0.3707664882,
+              "difference": 0.3850267378,
+              "common_readers": 1
+            },
+            {
+              "site": "60-0.475",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 60,
+              "percolation": 0.475,
+              "LP": -0.9447415330000001,
+              "matrix": -0.5169340465,
+              "difference": -0.4278074865000001,
+              "common_readers": 1
+            }
+          ]
+        },
+        "September_NP": {
+          "size_contrast": {
+            "n": 0,
+            "status": "STOP_no_support"
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 0
+          },
+          "landscape_rows": []
+        },
+        "September_IP": {
+          "size_contrast": {
+            "n": 0,
+            "status": "STOP_no_support"
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 0
+          },
+          "landscape_rows": []
+        }
+      },
+      "(5, True)": {
+        "July_NP": {
+          "size_contrast": {
+            "n": 0,
+            "status": "STOP_no_support"
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 0
+          },
+          "landscape_rows": []
+        },
+        "July_IP": {
+          "size_contrast": {
+            "n": 1,
+            "adequate": false,
+            "mean_difference": 0.3850267378,
+            "median_difference": 0.3850267378,
+            "positive": 1,
+            "negative": 0,
+            "zero": 0,
+            "bootstrap95_conditional_landscape": [
+              0.3850267378,
+              0.3850267378
+            ],
+            "leave_one_range": null,
+            "mean_LP": 0.014260249599999992,
+            "mean_matrix": -0.3707664882
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 1
+          },
+          "landscape_rows": [
+            {
+              "site": "60-0.10",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 60,
+              "percolation": 0.1,
+              "LP": 0.014260249599999992,
+              "matrix": -0.3707664882,
+              "difference": 0.3850267378,
+              "common_readers": 1
+            }
+          ]
+        },
+        "September_NP": {
+          "size_contrast": {
+            "n": 0,
+            "status": "STOP_no_support"
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 0
+          },
+          "landscape_rows": []
+        },
+        "September_IP": {
+          "size_contrast": {
+            "n": 0,
+            "status": "STOP_no_support"
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 0
+          },
+          "landscape_rows": []
+        }
+      },
+      "(3, False)": {
+        "July_NP": {
+          "size_contrast": {
+            "n": 1,
+            "adequate": false,
+            "mean_difference": -1.7142604295,
+            "median_difference": -1.7142604295,
+            "positive": 0,
+            "negative": 1,
+            "zero": 0,
+            "bootstrap95_conditional_landscape": [
+              -1.7142604295,
+              -1.7142604295
+            ],
+            "leave_one_range": null,
+            "mean_LP": -0.6215184939999999,
+            "mean_matrix": 1.0927419355
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 1
+          },
+          "landscape_rows": [
+            {
+              "site": "22.5-0.225",
+              "month": "July",
+              "matrix_class": "NP",
+              "cover": 22.5,
+              "percolation": 0.225,
+              "LP": -0.6215184939999999,
+              "matrix": 1.0927419355,
+              "difference": -1.7142604295,
+              "common_readers": 0
+            }
+          ]
+        },
+        "July_IP": {
+          "size_contrast": {
+            "n": 5,
+            "adequate": false,
+            "mean_difference": 0.13258663481999994,
+            "median_difference": 0.18764662754999997,
+            "positive": 3,
+            "negative": 2,
+            "zero": 0,
+            "bootstrap95_conditional_landscape": [
+              -0.21771749749000008,
+              0.47484364503
+            ],
+            "leave_one_range": [
+              -0.011331471725000042,
+              0.27268516514999996
+            ],
+            "mean_LP": -0.07958259063000003,
+            "mean_matrix": -0.21216922544999997
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 5
+          },
+          "landscape_rows": [
+            {
+              "site": "10-0.35",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 10,
+              "percolation": 0.35,
+              "LP": 0.4590017825,
+              "matrix": 0.6491935482500001,
+              "difference": -0.19019176575000007,
+              "common_readers": 0
+            },
+            {
+              "site": "35-0.35",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 35,
+              "percolation": 0.35,
+              "LP": 0.21022727275,
+              "matrix": 0.022580645200000016,
+              "difference": 0.18764662754999997,
+              "common_readers": 0
+            },
+            {
+              "site": "35-0.475",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 35,
+              "percolation": 0.475,
+              "LP": -0.136660725,
+              "matrix": -0.844919786,
+              "difference": 0.7082590609999999,
+              "common_readers": 1
+            },
+            {
+              "site": "60-0.10",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 60,
+              "percolation": 0.1,
+              "LP": 0.014260249599999992,
+              "matrix": -0.3707664882,
+              "difference": 0.3850267378,
+              "common_readers": 1
+            },
+            {
+              "site": "60-0.475",
+              "month": "July",
+              "matrix_class": "IP",
+              "cover": 60,
+              "percolation": 0.475,
+              "LP": -0.9447415330000001,
+              "matrix": -0.5169340465,
+              "difference": -0.4278074865000001,
+              "common_readers": 1
+            }
+          ]
+        },
+        "September_NP": {
+          "size_contrast": {
+            "n": 5,
+            "adequate": false,
+            "mean_difference": -0.017839327849999975,
+            "median_difference": 0.22991777366666666,
+            "positive": 3,
+            "negative": 2,
+            "zero": 0,
+            "bootstrap95_conditional_landscape": [
+              -0.6826755459166668,
+              0.6145561402333334
+            ],
+            "leave_one_range": [
+              -0.22456374114583333,
+              0.2633514641041667
+            ],
+            "mean_LP": 0.8896875538833335,
+            "mean_matrix": 0.9075268817333333
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 5
+          },
+          "landscape_rows": [
+            {
+              "site": "10-0.59",
+              "month": "September",
+              "matrix_class": "NP",
+              "cover": 10,
+              "percolation": 0.59,
+              "LP": 1.568627451,
+              "matrix": 1.3387096773333333,
+              "difference": 0.22991777366666666,
+              "common_readers": 0
+            },
+            {
+              "site": "35-0.225",
+              "month": "September",
+              "matrix_class": "NP",
+              "cover": 35,
+              "percolation": 0.225,
+              "LP": 2.12312582675,
+              "matrix": 1.5107526883333333,
+              "difference": 0.6123731384166666,
+              "common_readers": 0
+            },
+            {
+              "site": "35-0.475",
+              "month": "September",
+              "matrix_class": "NP",
+              "cover": 35,
+              "percolation": 0.475,
+              "LP": 0.4396910276666666,
+              "matrix": 1.0376344086666665,
+              "difference": -0.5979433809999999,
+              "common_readers": 0
+            },
+            {
+              "site": "47.5-0.10",
+              "month": "September",
+              "matrix_class": "NP",
+              "cover": 47.5,
+              "percolation": 0.1,
+              "LP": -0.1426024956666667,
+              "matrix": 1,
+              "difference": -1.1426024956666667,
+              "common_readers": 0
+            },
+            {
+              "site": "47.5-0.59",
+              "month": "September",
+              "matrix_class": "NP",
+              "cover": 47.5,
+              "percolation": 0.59,
+              "LP": 0.4595959596666667,
+              "matrix": -0.34946236566666666,
+              "difference": 0.8090583253333334,
+              "common_readers": 0
+            }
+          ]
+        },
+        "September_IP": {
+          "size_contrast": {
+            "n": 4,
+            "adequate": false,
+            "mean_difference": 0.37284416142916665,
+            "median_difference": 0.09789546306666663,
+            "positive": 2,
+            "negative": 2,
+            "zero": 0,
+            "bootstrap95_conditional_landscape": [
+              -0.14629453974999998,
+              1.0784291266458332
+            ],
+            "leave_one_range": [
+              0.005301273100000022,
+              0.5570879175166666
+            ],
+            "mean_LP": 0.7790360615125,
+            "mean_matrix": 0.40619190008333333
+          },
+          "canopy_association": {
+            "status": "STOP_support",
+            "n": 4
+          },
+          "landscape_rows": [
+            {
+              "site": "22.5-0.10",
+              "month": "September",
+              "matrix_class": "IP",
+              "cover": 22.5,
+              "percolation": 0.1,
+              "LP": 0.1944444441666667,
+              "matrix": 0.374331551,
+              "difference": -0.17988710683333328,
+              "common_readers": 0
+            },
+            {
+              "site": "22.5-0.35",
+              "month": "September",
+              "matrix_class": "IP",
+              "cover": 22.5,
+              "percolation": 0.35,
+              "LP": 0.9411764708,
+              "matrix": 0.632683572,
+              "difference": 0.30849289879999997,
+              "common_readers": 0
+            },
+            {
+              "site": "35-0.225",
+              "month": "September",
+              "matrix_class": "IP",
+              "cover": 35,
+              "percolation": 0.225,
+              "LP": 2.12312582675,
+              "matrix": 0.6476530003333333,
+              "difference": 1.4754728264166665,
+              "common_readers": 0
+            },
+            {
+              "site": "47.5-0.10",
+              "month": "September",
+              "matrix_class": "IP",
+              "cover": 47.5,
+              "percolation": 0.1,
+              "LP": -0.1426024956666667,
+              "matrix": -0.029900523,
+              "difference": -0.11270197266666669,
+              "common_readers": 0
+            }
+          ]
+        }
+      }
+    },
+    "zanzibar_workbook_audit": {
+      "blob": "1130c59ad8e05924e5de53a0b061a76697786af7",
+      "sheets": [
+        {
+          "sheet": "Species",
+          "rows": 80,
+          "columns": 61,
+          "candidate_headers": [
+            {
+              "row": 1,
+              "labels": [
+                "Site",
+                "Maruhubi",
+                "Maruhubi",
+                "Maruhubi",
+                "Kibandiko",
+                "Kibandiko",
+                "Kibandiko",
+                "Chapwani",
+                "Chapwani",
+                "Chapwani",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Stone Town Bay",
+                "Stone Town Bay",
+                "Stone Town Harbour",
+                "Mwbeni",
+                "Mwbeni",
+                "Mwbeni",
+                "Mwbeni",
+                "Kilimani",
+                "Sume",
+                "Sume",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Unguja Ukuu",
+                "Unguja Ukuu"
+              ]
+            },
+            {
+              "row": 2,
+              "labels": [
+                "Family",
+                "Genus",
+                "Species",
+                "Common Name"
+              ]
+            }
+          ]
+        },
+        {
+          "sheet": "Species (2)",
+          "rows": 71,
+          "columns": 62,
+          "candidate_headers": [
+            {
+              "row": 1,
+              "labels": [
+                "Site",
+                "Maruhubi",
+                "Maruhubi",
+                "Maruhubi",
+                "Kibandiko",
+                "Kibandiko",
+                "Kibandiko",
+                "Chapwani",
+                "Chapwani",
+                "Chapwani",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Stone Town Bay",
+                "Stone Town Bay",
+                "Stone Town Harbour",
+                "Mwbeni",
+                "Mwbeni",
+                "Mwbeni",
+                "Mwbeni",
+                "Kilimani",
+                "Sume",
+                "Sume",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Unguja Ukuu",
+                "Unguja Ukuu"
+              ]
+            },
+            {
+              "row": 2,
+              "labels": [
+                "Family",
+                "Genus",
+                "Species",
+                "Common Name"
+              ]
+            }
+          ]
+        },
+        {
+          "sheet": "Sheet2",
+          "rows": 56,
+          "columns": 65,
+          "candidate_headers": [
+            {
+              "row": 1,
+              "labels": [
+                "Taeniamia.fucata",
+                "Pristiapogon.kallopterus",
+                "Aulostomus.chinensis",
+                "Platybelone.argalus platura",
+                "Scomberoides.lysan ",
+                "Caranx.papuensis",
+                "Chaetodon.kleinii",
+                "Platax.orbicularis",
+                "Fistularia.commersonii",
+                "Gerres.oyena",
+                "Amblygobius.sp",
+                "Plectorhinchus.schotaf",
+                "Cheilio.inermis",
+                "Novaculoides.macrolepidotus",
+                "Pteragogus.flagellifer",
+                "Hologymnosus.doliatus",
+                "Coris.caudimacula",
+                "Thalassoma.hebraicum",
+                "Halichoeres.nebulosus",
+                "Thalassoma.lunare",
+                "Labroides.dimidiatus",
+                "Cheilinus.fasciatus",
+                "Halichoeres.scapularis",
+                "Oxycheilinus.bimaculatus",
+                "Halichoeres.bicolor",
+                "Leptojulis.cyanopleura",
+                "Stethojulis.strigiventer",
+                "Cheilinus.oxycephalus",
+                "Lethrinus.variegatus",
+                "Lethrinus.lentjan",
+                "Lethrinus.harak",
+                "Gnathodentex.aureolineatus",
+                "Lethrinus.genivittatus",
+                "Lethrinus.nebulosus",
+                "Lutjanus.fulviflamma"
+              ]
+            }
+          ]
+        },
+        {
+          "sheet": "Sheet1",
+          "rows": 66,
+          "columns": 14,
+          "candidate_headers": [
+            {
+              "row": 1,
+              "labels": [
+                "NV",
+                "LH",
+                "SST",
+                "TM"
+              ]
+            }
+          ]
+        },
+        {
+          "sheet": "Value Groups",
+          "rows": 41,
+          "columns": 66,
+          "candidate_headers": [
+            {
+              "row": 1,
+              "labels": [
+                "Limited Value",
+                "Local Household",
+                "Small-Scale Trader",
+                "Town Market",
+                "Site",
+                "Maruhubi",
+                "Maruhubi",
+                "Maruhubi",
+                "Kibandiko",
+                "Kibandiko",
+                "Kibandiko",
+                "Chapwani",
+                "Chapwani",
+                "Chapwani",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Changuu",
+                "Stone Town Bay",
+                "Stone Town Bay",
+                "Stone Town Harbour",
+                "Mwbeni",
+                "Mwbeni",
+                "Mwbeni",
+                "Mwbeni",
+                "Kilimani",
+                "Sume",
+                "Sume",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo",
+                "Bweleo"
+              ]
+            },
+            {
+              "row": 2,
+              "labels": [
+                "Family",
+                "NV",
+                "LH",
+                "SST",
+                "TM",
+                "Common Name",
+                "Frequency",
+                "Abundance",
+                "Percentage of total",
+                "Frequency of total"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "size_audit": {
+      "missing_size": 942,
+      "conflicting_reader_frames": 314,
+      "identical_duplicate_rows": 5,
+      "valid_reader_sample": 109,
+      "valid_reader_frames": 309,
+      "valid_sample_ids": 109
+    },
+    "height_audit": {
+      "site_months": 51,
+      "eligible_site_months": 51,
+      "cells": 269,
+      "months": {
+        "July": 25,
+        "September": 26
+      }
+    },
+    "count_audit": {
+      "count_sample_ids": 0,
+      "length_sample_ids": 140,
+      "shared_sample_ids": 0,
+      "count_fields": [
+        "Site_ID",
+        "Latitude",
+        "Longitude",
+        "Per_cov",
+        "Frag",
+        "MaxN",
+        "Frames_sampled",
+        "Frame",
+        "FrameSample",
+        "L_cm",
+        "Time",
+        "Date",
+        "Month",
+        "Class",
+        "Reader"
+      ]
+    },
+    "limits": [
+      "Frame-level standardized mean lengths, not absolute lengths or unique individuals. Same reader/site/month comparison not necessarily same day or tide. Conditional on valid fish size observations. July pre-Florence, September uncertain storm effects.",
+      "Canopy measurement is landscape-month, not exact sonar position. No direct shoot gap or predator measurements. Contrasts and regressions are descriptive, small landscape panel, no causal body-size selection proof."
+    ]
+  }
+}
