@@ -1,0 +1,520 @@
+{
+  "verified_run": {
+    "run_id": 49067129813,
+    "job_id": 150931964632,
+    "source_commit": "20f3f1cb97024ae20d1fd04a6c02c68efc182f27",
+    "artifact": {
+      "id": 16656193863,
+      "name": "asu-raw-length",
+      "size_in_bytes": 2265,
+      "url": "https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/16656193863",
+      "archive_download_url": "https://api.github.com/repos/zuizui0223/Tampa/actions/artifacts/16656193863/zip",
+      "expired": false,
+      "created_at": "2026-12-13T04:33:04Z",
+      "expires_at": "2027-03-13T04:32:43Z",
+      "updated_at": "2026-12-13T04:33:04Z",
+      "digest": "sha256:7ce2553f5e11f936470cf8a513027f749e2b5307654a78eae23a79b49ce22303",
+      "workflow_run": {
+        "id": 49067129813,
+        "repository_id": 1389175208,
+        "head_repository_id": 1389175208,
+        "head_branch": "analysis/global-range-spread-strategies-20261206",
+        "head_sha": "20f3f1cb97024ae20d1fd04a6c02c68efc182f27"
+      }
+    },
+    "verification": "Parsed successful log; raw source hashes verified; all ecological panels stopped because MaxN is a y/n flag, not count. Audit only."
+  },
+  "result": {
+    "sources": {
+      "count": {
+        "doi": "10.26008/1912/bco-dmo.891779.1",
+        "rows": 5210,
+        "columns": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Per_cov",
+          "Frag",
+          "MaxN",
+          "Frames_sampled",
+          "Frame",
+          "FrameSample",
+          "L_cm",
+          "Time",
+          "Date",
+          "Month",
+          "Class",
+          "Reader"
+        ],
+        "sha256": "d406eac0a2782e48eaf3907a9bbe6aeb92b89e89e2b6e82fec0508d8b3695e64",
+        "md5": "ebc3c70e6cdc0e89299abd899c973ecd"
+      },
+      "canopy": {
+        "doi": "10.26008/1912/bco-dmo.891652.1",
+        "rows": 1310,
+        "columns": [
+          "Site_ID",
+          "Latitude",
+          "Longitude",
+          "Per_cov",
+          "Frag",
+          "Cell_coord",
+          "Date_collected",
+          "Height",
+          "Date_scraping",
+          "Tin_wt",
+          "Date_dried",
+          "Dry_wt",
+          "Date_burned",
+          "Ash_wt",
+          "notes"
+        ],
+        "sha256": "4ed1e4cc2909e514500fccd8a9a82f10a2d10b6d481dace2abaf70c733939bab",
+        "md5": "ef2d397bbc9525a2a7e66bbcdecab147"
+      }
+    },
+    "provider_metadata": {
+      "url": "https://www.bco-dmo.org/dataset/891779/description",
+      "snippets": {
+        "L_cm": [
+          "ing the fish length) unitless L_cm Total length of fish (L_cm = 0 indicates no fish were observed) centimeters (cm) Time Time of fish observation by DIDSON unitless Date Date of fish observation DIDSON unitless Month Month of sample round c",
+          "ss L_cm Total length of fish (L_cm = 0 indicates no fish were observed) centimeters (cm) Time Time of fish observation by DIDSON unitless Date Date of fish observation DIDSON unitless Month Month of sample round completion unitless Class Fo"
+        ],
+        "FrameSample": [
+          "s Frame Frame number unitless FrameSample Frame number assigned to fish length (within +/- 5 frames of \"Frame\" to find best view for measuring the fish length) unitless L_cm Total length of fish (L_cm = 0 indicates no fish were observed) ce"
+        ],
+        "MaxN": [
+          "ximum number of fish present (MaxN). All observe total fish lengths (in centimeters) were measured. If no fish were observed on a given frame, this is denoted by a length measurement of zero. To account for potential reader bias in fish cou",
+          ", 0.35, 0.475, 0.59) unitless MaxN Indicates whether this frame has the max number of fish observed in the sample (y/n) unitless Frames_sampled Sample size of frames per recording (10 for MaxN = n; 1 for Maxfish = y) unitless Frame Frame nu",
+          " frames per recording (10 for MaxN = n; 1 for Maxfish = y) unitless Frame Frame number unitless FrameSample Frame number assigned to fish length (within +/- 5 frames of \"Frame\" to find best view for measuring the fish length) unitless L_cm "
+        ],
+        "Frames_sampled": [
+          " in the sample (y/n) unitless Frames_sampled Sample size of frames per recording (10 for MaxN = n; 1 for Maxfish = y) unitless Frame Frame number unitless FrameSample Frame number assigned to fish length (within +/- 5 frames of \"Frame\" to f"
+        ],
+        "fish length": [
+          "ent (MaxN). All observe total fish lengths (in centimeters) were measured. If no fish were observed on a given frame, this is denoted by a length measurement of zero. To account for potential reader bias in fish counts and length measuremen",
+          "mple Frame number assigned to fish length (within +/- 5 frames of \"Frame\" to find best view for measuring the fish length) unitless L_cm Total length of fish (L_cm = 0 indicates no fish were observed) centimeters (cm) Time Time of fish obse",
+          "d best view for measuring the fish length) unitless L_cm Total length of fish (L_cm = 0 indicates no fish were observed) centimeters (cm) Time Time of fish observation by DIDSON unitless Date Date of fish observation DIDSON unitless Month M"
+        ],
+        "fish lengths": [
+          "ent (MaxN). All observe total fish lengths (in centimeters) were measured. If no fish were observed on a given frame, this is denoted by a length measurement of zero. To account for potential reader bias in fish counts and length measuremen"
+        ],
+        "10 randomly selected frames": [
+          " were counted and measured on 10 randomly selected frames from each 1-minute sample. Random frame selection was constrained such that all frames were spaced a minimum of 25 frames apart to improve sub-sample independence. Fish counts for al"
+        ]
+      }
+    },
+    "audit": {
+      "date_month_disagreement": 1687,
+      "invalid_or_outside_metadata": 512,
+      "raw_length_missing": 0,
+      "raw_length_nonpositive": 780,
+      "eligible_metadata_frames": 2023,
+      "candidate_recordings": 1691
+    },
+    "frame_row_hist": {
+      "1": 1693,
+      "2": 182,
+      "3": 59,
+      "4": 33,
+      "5": 13,
+      "6": 12,
+      "7": 7,
+      "8": 4,
+      "9": 4,
+      "10": 3,
+      "11": 2,
+      "14": 1,
+      "16": 1,
+      "18": 1,
+      "20": 1,
+      "25": 1,
+      "28": 1,
+      "35": 1,
+      "39": 1,
+      "42": 1,
+      "49": 1,
+      "53": 1
+    },
+    "positive_lengths_per_frame_hist": {
+      "0": 775,
+      "1": 920,
+      "2": 180,
+      "3": 59,
+      "4": 33,
+      "5": 13,
+      "6": 12,
+      "7": 7,
+      "8": 5,
+      "9": 3,
+      "10": 3,
+      "11": 2,
+      "14": 1,
+      "16": 1,
+      "18": 1,
+      "20": 1,
+      "25": 1,
+      "28": 1,
+      "35": 1,
+      "39": 1,
+      "42": 1,
+      "47": 1,
+      "53": 1
+    },
+    "MaxN_relation": {
+      "MaxN_not_constant_or_missing": 2023
+    },
+    "frame_examples_without_outcomes": [
+      {
+        "class": "LP",
+        "frame": "18",
+        "frame_sample": "17",
+        "rows": 1,
+        "positive_length_rows": 1,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "17",
+        "frame_sample": "17",
+        "rows": 1,
+        "positive_length_rows": 1,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "49",
+        "frame_sample": "46",
+        "rows": 1,
+        "positive_length_rows": 1,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "117",
+        "frame_sample": "117",
+        "rows": 1,
+        "positive_length_rows": 1,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "175",
+        "frame_sample": "175",
+        "rows": 1,
+        "positive_length_rows": 0,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "311",
+        "frame_sample": "311",
+        "rows": 1,
+        "positive_length_rows": 0,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "381",
+        "frame_sample": "381",
+        "rows": 1,
+        "positive_length_rows": 0,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "410",
+        "frame_sample": "410",
+        "rows": 1,
+        "positive_length_rows": 0,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "440",
+        "frame_sample": "440",
+        "rows": 1,
+        "positive_length_rows": 0,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      },
+      {
+        "class": "LP",
+        "frame": "508",
+        "frame_sample": "508",
+        "rows": 1,
+        "positive_length_rows": 0,
+        "MaxN_values": [
+          "None"
+        ],
+        "Frames_sampled_values": [
+          "10"
+        ]
+      }
+    ],
+    "recording_time_counts": {
+      "1": 1,
+      "9": 1,
+      "10": 25,
+      "11": 49,
+      "12": 31,
+      "13": 15,
+      "14": 12,
+      "15": 5,
+      "16": 4,
+      "18": 1
+    },
+    "height_audit": {
+      "site_months": 51,
+      "eligible_site_months": 51,
+      "cells": 269,
+      "months": {
+        "July": 25,
+        "September": 26
+      }
+    },
+    "panels": {
+      "(3, True, 'July', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, True, 'July', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, True, 'September', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, True, 'September', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, False, 'July', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, False, 'July', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, False, 'September', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(3, False, 'September', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, True, 'July', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, True, 'July', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, True, 'September', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, True, 'September', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, False, 'July', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, False, 'July', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, False, 'September', 'NP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      },
+      "(5, False, 'September', 'IP')": {
+        "size_contrast_cm": {
+          "n": 0,
+          "status": "STOP_no_support"
+        },
+        "canopy_association": {
+          "status": "STOP_support",
+          "n": 0
+        },
+        "support_audit": {},
+        "landscape_rows": []
+      }
+    },
+    "status": "EXECUTED_CONDITIONAL_AUDIT",
+    "limits": [
+      "All recorded positive lengths averaged within exact frame when constant MaxN equals number of raw measured length rows, no deduplication or inferred fish identities. This is a conservative reconciliation diagnostic; the provider field definitions must support it before ecological interpretation.",
+      "Same site/date/reader or month sensitivity, both observed fish-positive; not unique fish, causal habitat preference, or direct pore-space constraint. No count effect estimated."
+    ]
+  }
+}
