@@ -10,18 +10,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/326_bitemap_context.py
       - run: |
           python - <<'PY'
-          import json,urllib.request as u,base64,gzip
-          sha='2c1a72275ff781613067b3a27457b0ca5156ea60'
-          import subprocess
-          subprocess.run(['git','clone','--filter=blob:none','--no-checkout','https://github.com/mawhal/Bitemap_Whalen.git','/tmp/bitemap'],check=True)
-          for p in subprocess.check_output(['git','-C','/tmp/bitemap','ls-tree','-r','--name-only',sha],text=True).splitlines():
-              if p.endswith('.csv') and 'archive' not in p.lower() and any(i in p.lower() for i in ['trait','environment','seagrass','compilation_for_modeling']):print('PATH',p)
-              for key,token in enumerate(['seagrass_bed_character.csv','environmentaldata_compilation_20190228.csv','traits_clean_final.csv','compilation_for_modeling.csv']):
-                  if p.lower().endswith(token):
-                      url='https://raw.githubusercontent.com/mawhal/Bitemap_Whalen/'+sha+'/'+p.replace(' ','%20')
-                      print('URL',key,url)
-                      b=base64.b64encode(gzip.compress(u.urlopen(url).read())).decode()
-                      for i in range(0,len(b),4000):print('B326',key,b[i:i+4000])
+          import json,math
+          a,b=[json.load(open(p)) for p in ['results/context326.json','context326.json']]
+          for panel in ['500main','250main','1000main','500full','500country','500early','with_temp']:
+              for name,ref in a[panel].items():
+                  assert ref['regions']==b[panel][name]['regions']
+                  assert math.isclose(ref['gain'],b[panel][name]['gain'],abs_tol=1e-7)
+          for k,v in a['components'].items():
+              assert all(math.isclose(i,j,abs_tol=1e-7) for i,j in zip(v['slope_G_U_gap'],b['components'][k]['slope_G_U_gap']))
           PY
