@@ -11,23 +11,21 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: git grep -il bitemap -- analysis docs | head -60 || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: python analysis/323_bitemap.py
       - run: |
           python - <<'PY'
-          import urllib.request as u,json,base64,gzip,hashlib
-          def get(url):
-              return u.urlopen(url,timeout=45).read()
-          tree=json.loads(get('https://api.github.com/repos/mawhal/Bitemap_Whalen/git/trees/master?recursive=1'))
-          paths=[x['path'] for x in tree['tree'] if 'seine' in x['path'].lower()]
-          print('PATHS',paths[:40])
-          for url in ['https://raw.githubusercontent.com/mawhal/Bitemap_Whalen/'+tree['sha']+'/'+p.replace(' ','%20') for p in paths if 'seine_data' in p.lower() and p.endswith('.csv')]+['https://datadryad.org/downloads/file_stream/475611']:
-              try:
-                  b=get(url)
-                  print('SOURCE',url,len(b),hashlib.sha256(b).hexdigest(),b[:350])
-                  if b'Length' not in b[:1000]:continue
-                  open('seine.csv','wb').write(b)
-                  z=base64.b64encode(gzip.compress(b)).decode()
-                  for i in range(0,len(z),4000):print('CSV323',z[i:i+4000])
-                  break
-              except Exception as e:print(e)
+          import json,math
+          ref,got=[json.load(open(p)) for p in ['results/bitemap323.json','bitemap323.json']]
+          for k,v in ref['panels'].items():
+              assert math.isclose(v['ratio'],got['panels'][k]['ratio'],rel_tol=1e-9)
+          assert ref['structure']==got['structure']
+          print(got['panels']['clean_species_3'])
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bitemap-seine
+          path: bitemap323.json
