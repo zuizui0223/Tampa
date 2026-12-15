@@ -10,17 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/325_bitemap_video.py
       - run: |
           python - <<'PY'
-          import json,urllib.request as u,base64,gzip
-          sha='2c1a72275ff781613067b3a27457b0ca5156ea60'
-          a=json.load(u.urlopen('https://api.github.com/repos/mawhal/Bitemap_Whalen/git/trees/'+sha+'?recursive=1'))
-          for x in a['tree']:
-              p=x['path']
-              if 'video' in p.lower() and p.lower().endswith(('.csv','.r')) and 'archive' not in p.lower():print('PATH',p)
-              if p.lower().endswith('bitemap_video_data_all.csv'):
-                  url='https://raw.githubusercontent.com/mawhal/Bitemap_Whalen/'+sha+'/'+p.replace(' ','%20')
-                  print('URL',url)
-                  b=base64.b64encode(gzip.compress(u.urlopen(url).read())).decode()
-                  for i in range(0,len(b),4000):print('VID325',b[i:i+4000])
+          import json,math
+          a,b=[json.load(open(p)) for p in ['results/video325.json','video325.json']]
+          for k in ['paired_scored','paired_strikes','overlap','removals','attackers']:
+              assert a[k]==b[k]
+          for key in ['early','late']:
+              for panel in ['1000','250','other_regions','recovered']:
+                  assert math.isclose(a[panel][key]['mean'],b[panel][key]['mean'],abs_tol=1e-9)
+              for panel in ['repeat_all','repeat_recovered','repeat_outside324']:
+                  assert math.isclose(a[panel][key]['mse_gain'],b[panel][key]['mse_gain'],abs_tol=1e-8)
           PY
