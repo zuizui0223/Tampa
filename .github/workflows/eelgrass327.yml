@@ -13,22 +13,17 @@ jobs:
       - run: |
           python - <<'PY'
           import urllib.request as u, json,base64,gzip
-          def get(url):return u.urlopen(u.Request(url,headers={'Accept':'application/vnd.mendeley-public-dataset.1+json'}),timeout=30).read()
-          for url in ['https://data.mendeley.com/public-api/datasets/vmvjm6sz69/files?folder_id=root&version=2','https://data.mendeley.com/public-api/datasets/vmvjm6sz69/versions/2','https://api.data.mendeley.com/datasets/vmvjm6sz69/versions/2']:
+          import zipfile,io
+          for url in ['https://data.mendeley.com/public-api/zip/vmvjm6sz69/download/2','https://api.datacite.org/dois/10.17632/vmvjm6sz69.2','https://data.mendeley.com/datasets/vmvjm6sz69/2','https://data.mendeley.com/public-api/datasets/vmvjm6sz69/files?folder_id=root&version=2','https://api.mendeley.com/datasets/vmvjm6sz69/versions/2']:
               try:
-                  a=json.loads(get(url))
-                  files=a if isinstance(a,list) else a['files']
-                  print('META',str(files[0])[:850])
-                  for i,x in enumerate(files):
-                      print('FILE',i,x.get('filename'),x.get('id'),x.get('size'))
-                      try:
-                          z=x.get('content_details',{}).get('download_url') or 'https://data.mendeley.com/public-files/datasets/vmvjm6sz69/files/'+x['id']+'/file_downloaded'
-                          b=u.urlopen(z,timeout=30).read(3000000)
-                          print('GOT',i,len(b),b[:20])
-                          if len(b)<600000:
-                              d=base64.b64encode(gzip.compress(b)).decode()
-                              for j in range(0,len(d),4000):print('R327',i,d[j:j+4000])
-                      except Exception as e:print('FAIL',str(e))
-                  break
-              except Exception as e:print('FAIL',str(e))
+                  b=u.urlopen(url,timeout=30).read()
+                  print('GOT',url,len(b),b[:120])
+                  if b[:2]==b'PK':
+                      print('FILE',zipfile.ZipFile(io.BytesIO(b)).namelist())
+                  elif b.startswith(b'{') and 'datacite' in url:
+                      print('META',json.loads(b)['data']['attributes'].get('contentUrl'))
+                  if len(b)<700000:
+                      d=base64.b64encode(gzip.compress(b)).decode()
+                      for j in range(0,len(d),4000):print('R327',url,d[j:j+4000])
+              except Exception as e:print('FAIL',url,str(e))
           PY
