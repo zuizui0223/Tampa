@@ -1,0 +1,33 @@
+name: BiteMap paired length audit
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/bitemap-size.yml','analysis/323_bitemap.py']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: git grep -il bitemap -- analysis docs | head -60 || true
+      - run: |
+          python - <<'PY'
+          import urllib.request as u,json,base64,gzip,hashlib
+          def get(url):
+              return u.urlopen(url,timeout=45).read()
+          tree=json.loads(get('https://api.github.com/repos/mawhal/Bitemap_Whalen/git/trees/master?recursive=1'))
+          paths=[x['path'] for x in tree['tree'] if 'seine' in x['path'].lower()]
+          print('PATHS',paths[:40])
+          for url in ['https://raw.githubusercontent.com/mawhal/Bitemap_Whalen/'+tree['sha']+'/'+p.replace(' ','%20') for p in paths if 'seine_data' in p.lower() and p.endswith('.csv')]+['https://datadryad.org/downloads/file_stream/475611']:
+              try:
+                  b=get(url)
+                  print('SOURCE',url,len(b),hashlib.sha256(b).hexdigest(),b[:350])
+                  if b'Length' not in b[:1000]:continue
+                  open('seine.csv','wb').write(b)
+                  z=base64.b64encode(gzip.compress(b)).decode()
+                  for i in range(0,len(z),4000):print('CSV323',z[i:i+4000])
+                  break
+              except Exception as e:print(e)
+          PY
