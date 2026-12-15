@@ -1,0 +1,33 @@
+name: BiteMap canopy lookup
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/bitemap-canopy.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: git grep -il bitemap -- analysis docs | head -60 || true
+      - run: |
+          python - <<'PY'
+          import urllib.request as u,json,base64,gzip,hashlib
+          def get(url):
+              return u.urlopen(url,timeout=45).read()
+          tree=json.loads(get('https://api.github.com/repos/mawhal/Bitemap_Whalen/git/trees/master?recursive=1'))
+          paths=[x['path'] for x in tree['tree'] if 'seagrass' in x['path'].lower() and x['path'].endswith('.csv')]
+          print('PATHS',paths[:40])
+          for url in ['https://raw.githubusercontent.com/mawhal/Bitemap_Whalen/'+tree['sha']+'/'+p.replace(' ','%20') for p in paths if 'bed_character' in p.lower()]:
+              try:
+                  b=get(url)
+                  print('SOURCE',url,len(b),hashlib.sha256(b).hexdigest(),b[:350])
+                  if len(b)>30000:continue
+                  open('seine.csv','wb').write(b)
+                  z=base64.b64encode(gzip.compress(b)).decode()
+                  for i in range(0,len(z),4000):print('CSV323',z[i:i+4000])
+                  break
+              except Exception as e:print(e)
+          PY
