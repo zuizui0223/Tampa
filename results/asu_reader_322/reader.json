@@ -1,0 +1,638 @@
+{
+  "reference": 0,
+  "upper_bounds": {
+    "July LP reference": 5,
+    "July NP reference": 26,
+    "September NP reference": 25,
+    "September LP reference": 5,
+    "October LP reference": 5,
+    "July same k0": 5,
+    "July same k3": 0,
+    "July same k5": 0,
+    "July any k0": 25,
+    "July any k3": 10,
+    "July any k5": 4,
+    "September same k0": 5,
+    "September same k3": 4,
+    "September same k5": 2,
+    "September any k0": 25,
+    "September any k3": 18,
+    "September any k5": 8,
+    "nonmatching sets": 1,
+    "time span excluded": 1,
+    "mixed excluded": 1
+  },
+  "summary": {
+    "('IP', 2)": {
+      "larger": 8,
+      "exact_frames": 6,
+      "exact_positive": 5,
+      "exact_median": 2.9499999999999993,
+      "pairs": 11,
+      "sites": 11,
+      "cells": {
+        "10": 4,
+        "11": 50,
+        "01": 10,
+        "00": 46
+      },
+      "agreement": 0.8727272727272727,
+      "positive_agreement": 0.8771929824561403,
+      "eligible_size_pairs": 8,
+      "median_diff_cm": 3.624479166666667,
+      "median_abs_diff_cm": 3.624479166666667
+    },
+    "('LP', 1)": {
+      "larger": 8,
+      "exact_frames": 1,
+      "exact_positive": 1,
+      "exact_median": 9.600000000000001,
+      "pairs": 15,
+      "sites": 12,
+      "cells": {
+        "10": 3,
+        "11": 45,
+        "00": 91,
+        "01": 11
+      },
+      "agreement": 0.9066666666666666,
+      "positive_agreement": 0.8653846153846154,
+      "eligible_size_pairs": 8,
+      "median_diff_cm": 10.195555555555556,
+      "median_abs_diff_cm": 10.195555555555556
+    },
+    "('LP', 2)": {
+      "larger": 5,
+      "exact_frames": 2,
+      "exact_positive": 1,
+      "exact_median": 1.2500000000000009,
+      "pairs": 14,
+      "sites": 12,
+      "cells": {
+        "10": 7,
+        "11": 35,
+        "00": 86,
+        "01": 12
+      },
+      "agreement": 0.8642857142857143,
+      "positive_agreement": 0.7865168539325843,
+      "eligible_size_pairs": 5,
+      "median_diff_cm": 7.280416666666666,
+      "median_abs_diff_cm": 7.280416666666666
+    }
+  },
+  "pairs": [
+    {
+      "site": "47.5-0.35",
+      "date": "2018-06-29",
+      "month": "July",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 2,
+        "00": 7,
+        "01": 1
+      },
+      "shared_size_difference": 9.1
+    },
+    {
+      "site": "47.5-0.35",
+      "date": "2018-06-29",
+      "month": "July",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 2,
+        "00": 8
+      },
+      "shared_size_difference": 4.8500000000000005
+    },
+    {
+      "site": "60-0.225",
+      "date": "2018-06-29",
+      "month": "July",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "10": 1,
+        "11": 3,
+        "00": 5,
+        "01": 1
+      },
+      "shared_size_difference": 5.7
+    },
+    {
+      "site": "60-0.225",
+      "date": "2018-06-29",
+      "month": "July",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [
+        -3.099999999999998
+      ],
+      "cells": {
+        "11": 4,
+        "00": 5,
+        "01": 1
+      },
+      "shared_size_difference": 0.6375000000000006
+    },
+    {
+      "site": "47.5-0.35",
+      "date": "2018-06-29",
+      "month": "July",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 2,
+        "01": 2,
+        "00": 6
+      },
+      "shared_size_difference": 3.224999999999999
+    },
+    {
+      "site": "22.5-0.225",
+      "date": "2018-07-03",
+      "month": "July",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "01": 4,
+        "00": 6
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "22.5-0.225",
+      "date": "2018-07-03",
+      "month": "July",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "01": 4,
+        "00": 6
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "35-0.225",
+      "date": "2018-07-03",
+      "month": "July",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "00": 10
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "35-0.225",
+      "date": "2018-07-03",
+      "month": "July",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "00": 10
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "22.5-0.10",
+      "date": "2018-07-06",
+      "month": "July",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 1,
+        "01": 1,
+        "00": 8
+      },
+      "shared_size_difference": 10.2
+    },
+    {
+      "site": "22.5-0.10",
+      "date": "2018-07-06",
+      "month": "July",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 1,
+        "00": 8,
+        "01": 1
+      },
+      "shared_size_difference": -1.1000000000000014
+    },
+    {
+      "site": "22.5-0.10",
+      "date": "2018-07-06",
+      "month": "July",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 4,
+        "00": 6
+      },
+      "shared_size_difference": 7.274999999999999
+    },
+    {
+      "site": "47.5-0.475",
+      "date": "2018-07-06",
+      "month": "July",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [
+        1.8000000000000007
+      ],
+      "cells": {
+        "11": 2,
+        "00": 8
+      },
+      "shared_size_difference": 1.4500000000000002
+    },
+    {
+      "site": "22.5-0.225",
+      "date": "2018-09-04",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [
+        10.8
+      ],
+      "cells": {
+        "11": 4,
+        "00": 6
+      },
+      "shared_size_difference": 4.270833333333334
+    },
+    {
+      "site": "22.5-0.35",
+      "date": "2018-09-04",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 9,
+        "01": 1
+      },
+      "shared_size_difference": 2.5203703703703706
+    },
+    {
+      "site": "35-0.35",
+      "date": "2018-09-04",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 1,
+        "11": 1,
+        "00": 7,
+        "01": 1
+      },
+      "shared_size_difference": 1.450000000000001
+    },
+    {
+      "site": "47.5-0.10",
+      "date": "2018-09-04",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [
+        7.199999999999999
+      ],
+      "cells": {
+        "10": 1,
+        "11": 8,
+        "01": 1
+      },
+      "shared_size_difference": 2.9781250000000004
+    },
+    {
+      "site": "10-0.1",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 3,
+        "00": 7
+      },
+      "shared_size_difference": 12.44111111111111
+    },
+    {
+      "site": "10-0.1",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 3,
+        "00": 7
+      },
+      "shared_size_difference": 10.796666666666667
+    },
+    {
+      "site": "35-0.1",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 4,
+        "00": 6
+      },
+      "shared_size_difference": 6.949999999999998
+    },
+    {
+      "site": "35-0.1",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 2,
+        "11": 2,
+        "01": 2,
+        "00": 4
+      },
+      "shared_size_difference": 7.949999999999999
+    },
+    {
+      "site": "35-0.225",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "10": 2,
+        "11": 7,
+        "01": 1
+      },
+      "shared_size_difference": 16.083333333333332
+    },
+    {
+      "site": "35-0.225",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 1,
+        "11": 8,
+        "00": 1
+      },
+      "shared_size_difference": 7.229166666666666
+    },
+    {
+      "site": "60-0.59A",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 9,
+        "01": 1
+      },
+      "shared_size_difference": 16.671481481481482
+    },
+    {
+      "site": "60-0.59A",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 1,
+        "11": 8,
+        "01": 1
+      },
+      "shared_size_difference": 7.280416666666666
+    },
+    {
+      "site": "60-0.475",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 6,
+        "00": 4
+      },
+      "shared_size_difference": 7.243055555555555
+    },
+    {
+      "site": "22.5-0.475",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "11": 6,
+        "01": 2,
+        "00": 2
+      },
+      "shared_size_difference": 12.122222222222222
+    },
+    {
+      "site": "35-0.1",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [
+        2.299999999999999,
+        3.5999999999999996
+      ],
+      "cells": {
+        "11": 4,
+        "00": 4,
+        "01": 2
+      },
+      "shared_size_difference": 2.1999999999999997
+    },
+    {
+      "site": "47.5-0.225",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 2,
+        "11": 7,
+        "01": 1
+      },
+      "shared_size_difference": 4.398469387755102
+    },
+    {
+      "site": "60-0.475",
+      "date": "2018-09-07",
+      "month": "September",
+      "habitat": "IP",
+      "other": 2,
+      "exact": [
+        -1.3000000000000007
+      ],
+      "cells": {
+        "11": 3,
+        "00": 7
+      },
+      "shared_size_difference": 0.5333333333333327
+    },
+    {
+      "site": "10-0.59",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "00": 10
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "10-0.59",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "00": 10
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "35-0.59",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "00": 10
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "35-0.59",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "00": 10
+      },
+      "shared_size_difference": null
+    },
+    {
+      "site": "47.5-0.475",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [
+        9.600000000000001
+      ],
+      "cells": {
+        "11": 3,
+        "00": 5,
+        "01": 2
+      },
+      "shared_size_difference": 7.95
+    },
+    {
+      "site": "47.5-0.475",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 1,
+        "11": 2,
+        "00": 4,
+        "01": 3
+      },
+      "shared_size_difference": 0.1999999999999993
+    },
+    {
+      "site": "60-0.59A",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 5,
+        "00": 5
+      },
+      "shared_size_difference": 12.460333333333335
+    },
+    {
+      "site": "60-0.59A",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [
+        5.6
+      ],
+      "cells": {
+        "11": 5,
+        "00": 5
+      },
+      "shared_size_difference": 9.237
+    },
+    {
+      "site": "60-0.475",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 1,
+      "exact": [],
+      "cells": {
+        "11": 2,
+        "00": 8
+      },
+      "shared_size_difference": 4.225
+    },
+    {
+      "site": "60-0.475",
+      "date": "2018-10-22",
+      "month": "October",
+      "habitat": "LP",
+      "other": 2,
+      "exact": [],
+      "cells": {
+        "10": 2,
+        "00": 8
+      },
+      "shared_size_difference": null
+    }
+  ]
+}
