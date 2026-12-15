@@ -14,9 +14,9 @@ jobs:
           python - <<'PY'
           import json,urllib.request as u,base64,gzip
           sha='2c1a72275ff781613067b3a27457b0ca5156ea60'
-          a=json.load(u.urlopen('https://api.github.com/repos/mawhal/Bitemap_Whalen/git/trees/'+sha+'?recursive=1'))
-          for x in a['tree']:
-              p=x['path']
+          import subprocess
+          subprocess.run(['git','clone','--filter=blob:none','--no-checkout','https://github.com/mawhal/Bitemap_Whalen.git','/tmp/bitemap'],check=True)
+          for p in subprocess.check_output(['git','-C','/tmp/bitemap','ls-tree','-r','--name-only',sha],text=True).splitlines():
               if p.endswith('.csv') and 'archive' not in p.lower() and any(i in p.lower() for i in ['trait','environment','seagrass','compilation_for_modeling']):print('PATH',p)
               for key,token in enumerate(['seagrass_bed_character.csv','environmentaldata_compilation_20190228.csv','traits_clean_final.csv','compilation_for_modeling.csv']):
                   if p.lower().endswith(token):
