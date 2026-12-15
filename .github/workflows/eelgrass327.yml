@@ -10,12 +10,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: python analysis/327_eelgrass.py
       - run: |
           python - <<'PY'
-          import urllib.request as u, json,base64,gzip
-          url='https://datadocs.bco-dmo.org/dataset/724015/file/l880lRkF2gvLEO/crustacean_survival.csv'
-          b=u.urlopen(url,timeout=60).read()
-          print('GOT',len(b),b[:300])
-          d=base64.b64encode(gzip.compress(b)).decode()
-          for j in range(0,len(d),4000):print('ZEN327',d[j:j+4000])
+          import json,math
+          a,b=[json.load(open(p)) for p in ['results/eelgrass327.json','eelgrass327.json']]
+          assert a['bitemap']==b['bitemap']
+          for panel in ['main','equal_tether','nonsaturated','amphipod']:
+              for level in ['Fifty','Eighty']:
+                  for key in ['overall','edge','interior','interaction']:
+                      assert math.isclose(a[panel][level][key]['mean'],b[panel][level][key]['mean'],abs_tol=1e-7)
           PY
