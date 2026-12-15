@@ -13,17 +13,9 @@ jobs:
       - run: |
           python - <<'PY'
           import urllib.request as u, json,base64,gzip
-          import zipfile,io
-          for url in ['https://data.mendeley.com/public-api/zip/vmvjm6sz69/download/2','https://api.datacite.org/dois/10.17632/vmvjm6sz69.2','https://data.mendeley.com/datasets/vmvjm6sz69/2','https://data.mendeley.com/public-api/datasets/vmvjm6sz69/files?folder_id=root&version=2','https://api.mendeley.com/datasets/vmvjm6sz69/versions/2']:
-              try:
-                  b=u.urlopen(url,timeout=30).read()
-                  print('GOT',url,len(b),b[:120])
-                  if b[:2]==b'PK':
-                      print('FILE',zipfile.ZipFile(io.BytesIO(b)).namelist())
-                  elif b.startswith(b'{') and 'datacite' in url:
-                      print('META',json.loads(b)['data']['attributes'].get('contentUrl'))
-                  if len(b)<700000:
-                      d=base64.b64encode(gzip.compress(b)).decode()
-                      for j in range(0,len(d),4000):print('R327',url,d[j:j+4000])
-              except Exception as e:print('FAIL',url,str(e))
+          url='https://datadocs.bco-dmo.org/dataset/724015/file/l880lRkF2gvLEO/crustacean_survival.csv'
+          b=u.urlopen(url,timeout=60).read()
+          print('GOT',len(b),b[:300])
+          d=base64.b64encode(gzip.compress(b)).decode()
+          for j in range(0,len(d),4000):print('ZEN327',d[j:j+4000])
           PY
