@@ -10,17 +10,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: python analysis/324_bitemap_joint.py
       - run: |
           python - <<'PY'
-          import json,urllib.request as u,base64,gzip
-          sha='2c1a72275ff781613067b3a27457b0ca5156ea60'
-          a=json.load(u.urlopen('https://api.github.com/repos/mawhal/Bitemap_Whalen/git/trees/'+sha+'?recursive=1'))
-          for x in a['tree']:
-              p=x['path']
-              if 'squidpop' in p.lower() and p.endswith('.csv') and 'archive' not in p.lower():print('PATH',p)
-              if p.lower().endswith('bitemap_squidpop_data_20190322.csv'):
-                  url='https://raw.githubusercontent.com/mawhal/Bitemap_Whalen/'+sha+'/'+p.replace(' ','%20')
-                  print('URL',url)
-                  b=base64.b64encode(gzip.compress(u.urlopen(url).read())).decode()
-                  for i in range(0,len(b),4000):print('SQ324',b[i:i+4000])
+          import json,math
+          ref,res=[json.load(open(p)) for p in ['results/joint324.json','joint324.json']]
+          for panel in ['main','near','wide','full','national']:
+              for key in ['log','loss','hour']:
+                  assert math.isclose(ref[panel][key]['mean'],res[panel][key]['mean'],abs_tol=1e-9)
+          assert math.isclose(ref['positive']['ratio'],res['positive']['ratio'])
+          assert ref['main']['joint']==res['main']['joint']
           PY
