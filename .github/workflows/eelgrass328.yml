@@ -10,10 +10,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/328_height_density.py
       - run: |
           python - <<'PY'
-          import urllib.request as u,base64,gzip
-          b=u.urlopen('https://datadocs.bco-dmo.org/dataset/712069/file/1VVMOrXtMO4KM1/ZEN2_survey_sorted.csv',timeout=45).read()
-          d=base64.b64encode(gzip.compress(b)).decode()
-          for i in range(0,len(d),3000):print('ZEN328',d[i:i+3000])
+          import json,numpy as np
+          a,b=[json.load(open(p)) for p in ['results/height328.json','height328.json']]
+          for key,v in a['zen'].items():
+              for metric in ['slopes','ci','opposite']:
+                  np.testing.assert_allclose(v[metric],b['zen'][key][metric],atol=1e-7)
+          for key,v in a['bitemap'].items():
+              for metric in ['regional','national']:
+                  np.testing.assert_allclose(v[metric]['rmse'],b['bitemap'][key][metric]['rmse'],atol=1e-7)
           PY
