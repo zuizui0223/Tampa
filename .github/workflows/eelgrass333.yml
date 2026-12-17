@@ -1,0 +1,32 @@
+name: Eelgrass 333
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/eelgrass333.yml','analysis/333_geometry.py']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/333_geometry.py
+      - run: |
+          python - <<'PY'
+          import json,numpy as np
+          a,b=[json.load(open(p)) for p in ['results/geometry333.json','geometry333.json']]
+          def check(x,y):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x: check(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for i,j in zip(x,y):check(i,j)
+              elif isinstance(x,float):np.testing.assert_allclose(x,y,atol=1e-7)
+              else:assert x==y
+          check(a,b)
+          PY
