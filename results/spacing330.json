@@ -1,0 +1,1451 @@
+{
+  "source": "https://datadocs.bco-dmo.org/dataset/712069/file/1VVMOrXtMO4KM1/ZEN2_survey_sorted.csv",
+  "summary": {
+    "gap": [
+      20.093804185274607,
+      37.05399863186528,
+      49.29765947966509,
+      65.57002448218569,
+      160.80510022951148
+    ],
+    "free1": [
+      0.9690289741179885,
+      0.9861196658829479,
+      0.9896984397794215,
+      0.9934200476389432,
+      0.9975486566939009
+    ],
+    "free8": [
+      0.8353673401515153,
+      0.9368946106157493,
+      0.9549713721009404,
+      0.9708372492557448,
+      0.9919928435704094
+    ],
+    "relative": [
+      0.8561227486819565,
+      0.9489348492537479,
+      0.9660462463885336,
+      0.977936464583274,
+      0.9948014374165033
+    ]
+  },
+  "panels": {
+    "epifauna_med_size": {
+      "n": 24,
+      "larger": 13,
+      "smaller": 5,
+      "ties": 6,
+      "sign_p": 0.09625244140625,
+      "all": {
+        "grid": {
+          "beta": 0.1397493446783997,
+          "ci": [
+            -0.23618448186162366,
+            0.4855315962129917
+          ],
+          "rmse": [
+            0.5968235990472168,
+            0.6102247005344986
+          ],
+          "gain": -2.245404087351033,
+          "improved": 12
+        },
+        "pitch": {
+          "beta": 0.13832000317602036,
+          "ci": [
+            -0.25058810282285,
+            0.5024183596464026
+          ],
+          "rmse": [
+            0.5968235990472168,
+            0.6115866296293063
+          ],
+          "gain": -2.4736003411489627,
+          "improved": 13
+        },
+        "poisson": {
+          "beta": 0.17538606546908322,
+          "ci": [
+            -2.9460069850991433,
+            5.042152249808046
+          ],
+          "rmse": [
+            0.5968235990472168,
+            0.6229773735627558
+          ],
+          "gain": -4.382161589670974,
+          "improved": 9
+        },
+        "n": 24
+      },
+      "near": {
+        "grid": {
+          "beta": 0.17217003526198357,
+          "ci": [
+            -0.4714229542977354,
+            1.042001247455209
+          ],
+          "rmse": [
+            0.6115543118750004,
+            0.643707785272308
+          ],
+          "gain": -5.257664409024665,
+          "improved": 7
+        },
+        "pitch": {
+          "beta": 0.17388309645952313,
+          "ci": [
+            -0.5064116622795933,
+            1.0755227210688405
+          ],
+          "rmse": [
+            0.6115543118750004,
+            0.6423087834685401
+          ],
+          "gain": -5.02890274769674,
+          "improved": 8
+        },
+        "poisson": {
+          "beta": -0.2946506515206091,
+          "ci": [
+            -5.779412096836825,
+            9.26804527008758
+          ],
+          "rmse": [
+            0.6115543118750004,
+            0.642152059439418
+          ],
+          "gain": -5.003275583260325,
+          "improved": 2
+        },
+        "n": 16
+      },
+      "ocean": {
+        "grid": {
+          "beta": 0.1397493446783997,
+          "ci": [
+            -0.23618448186162366,
+            0.4855315962129917
+          ],
+          "rmse": [
+            0.6034313158910539,
+            0.6545289886172787
+          ],
+          "gain": -8.46785232728131,
+          "improved": 11
+        },
+        "pitch": {
+          "beta": 0.13832000317602036,
+          "ci": [
+            -0.25058810282285,
+            0.5024183596464026
+          ],
+          "rmse": [
+            0.6034313158910539,
+            0.6510498028043887
+          ],
+          "gain": -7.891285330960862,
+          "improved": 11
+        },
+        "poisson": {
+          "beta": 0.17538606546908322,
+          "ci": [
+            -2.9460069850991433,
+            5.042152249808046
+          ],
+          "rmse": [
+            0.6034313158910539,
+            0.629846693207139
+          ],
+          "gain": -4.377528414659593,
+          "improved": 15
+        },
+        "n": 24
+      },
+      "beyond_density": {
+        "beta": 4.320196087537987,
+        "ci": [
+          -3.9286845229077083,
+          14.483766344864335
+        ],
+        "rmse": [
+          0.6115866296293063,
+          0.6380767166438798
+        ],
+        "gain": -4.331371179685473,
+        "improved": 14
+      },
+      "beyond_count": {
+        "beta": 0.04713321861561119,
+        "ci": [
+          -0.23713797299973027,
+          0.4840785378696381
+        ],
+        "rmse": [
+          0.5484028350461908,
+          0.5714597904300818
+        ],
+        "gain": -4.204382966391651,
+        "improved": 10
+      },
+      "checks": {
+        "smaller_half": {
+          "n": 12,
+          "larger": 7,
+          "smaller": 1,
+          "ties": 4
+        },
+        "larger_half": {
+          "n": 12,
+          "larger": 6,
+          "smaller": 4,
+          "ties": 2
+        },
+        "near": {
+          "n": 16,
+          "larger": 8,
+          "smaller": 3,
+          "ties": 5
+        },
+        "mass_within_factor_1.25": {
+          "n": 4,
+          "larger": 3,
+          "smaller": 0,
+          "ties": 1
+        },
+        "Atlantic": {
+          "n": 14,
+          "larger": 7,
+          "smaller": 4,
+          "ties": 3
+        },
+        "Pacific": {
+          "n": 10,
+          "larger": 6,
+          "smaller": 1,
+          "ties": 3
+        },
+        "density_only": {
+          "n": 24,
+          "larger": 13,
+          "smaller": 5,
+          "ties": 6
+        }
+      }
+    },
+    "epifauna_max_size": {
+      "n": 24,
+      "larger": 2,
+      "smaller": 3,
+      "ties": 19,
+      "sign_p": 1,
+      "all": {
+        "grid": {
+          "beta": -0.14121073758559075,
+          "ci": [
+            -0.39620112992117784,
+            0.24580666121574726
+          ],
+          "rmse": [
+            0.4044993481466315,
+            0.41860075575069816
+          ],
+          "gain": -3.4861385237523024,
+          "improved": 8
+        },
+        "pitch": {
+          "beta": -0.15015535147960749,
+          "ci": [
+            -0.4123506452560073,
+            0.2570309348146273
+          ],
+          "rmse": [
+            0.4044993481466315,
+            0.4176442089180563
+          ],
+          "gain": -3.249661793437486,
+          "improved": 8
+        },
+        "poisson": {
+          "beta": -1.6675387087611608,
+          "ci": [
+            -4.944315644633685,
+            3.421912256118012
+          ],
+          "rmse": [
+            0.4044993481466315,
+            0.4194675782093033
+          ],
+          "gain": -3.7004336672616267,
+          "improved": 14
+        },
+        "n": 24
+      },
+      "near": {
+        "grid": {
+          "beta": 0.16447488804343816,
+          "ci": [
+            -0.571444148562118,
+            0.6373775915974083
+          ],
+          "rmse": [
+            0.35856324279082574,
+            0.44570782020291116
+          ],
+          "gain": -24.303823429810613,
+          "improved": 8
+        },
+        "pitch": {
+          "beta": 0.1692890340919568,
+          "ci": [
+            -0.6163721618724807,
+            0.6800106319333081
+          ],
+          "rmse": [
+            0.35856324279082574,
+            0.4458119486153968
+          ],
+          "gain": -24.332863889082223,
+          "improved": 7
+        },
+        "poisson": {
+          "beta": 2.5266349889874236,
+          "ci": [
+            -7.619350599484381,
+            7.696650992051377
+          ],
+          "rmse": [
+            0.35856324279082574,
+            0.42454375416347107
+          ],
+          "gain": -18.40135950888202,
+          "improved": 6
+        },
+        "n": 16
+      },
+      "ocean": {
+        "grid": {
+          "beta": -0.14121073758559075,
+          "ci": [
+            -0.39620112992117784,
+            0.24580666121574726
+          ],
+          "rmse": [
+            0.488531299584415,
+            0.4792605339801084
+          ],
+          "gain": 1.897680990387518,
+          "improved": 13
+        },
+        "pitch": {
+          "beta": -0.15015535147960749,
+          "ci": [
+            -0.4123506452560073,
+            0.2570309348146273
+          ],
+          "rmse": [
+            0.488531299584415,
+            0.4778349330364798
+          ],
+          "gain": 2.189494625428179,
+          "improved": 13
+        },
+        "poisson": {
+          "beta": -1.6675387087611608,
+          "ci": [
+            -4.944315644633685,
+            3.421912256118012
+          ],
+          "rmse": [
+            0.488531299584415,
+            0.48169983891639917
+          ],
+          "gain": 1.3983670388831193,
+          "improved": 6
+        },
+        "n": 24
+      },
+      "beyond_density": {
+        "beta": 1.4237653417937002,
+        "ci": [
+          -2.1499314034863723,
+          5.648012058847782
+        ],
+        "rmse": [
+          0.4176442089180563,
+          0.4219675708929021
+        ],
+        "gain": -1.0351782408394516,
+        "improved": 9
+      },
+      "beyond_count": {
+        "beta": -0.12459975968367437,
+        "ci": [
+          -0.39628854263664115,
+          0.27747939151409845
+        ],
+        "rmse": [
+          0.40636525694893705,
+          0.4222968262901681
+        ],
+        "gain": -3.920504784500567,
+        "improved": 13
+      },
+      "checks": {
+        "smaller_half": {
+          "n": 12,
+          "larger": 1,
+          "smaller": 0,
+          "ties": 11
+        },
+        "larger_half": {
+          "n": 12,
+          "larger": 1,
+          "smaller": 3,
+          "ties": 8
+        },
+        "near": {
+          "n": 16,
+          "larger": 1,
+          "smaller": 1,
+          "ties": 14
+        },
+        "mass_within_factor_1.25": {
+          "n": 4,
+          "larger": 0,
+          "smaller": 0,
+          "ties": 4
+        },
+        "Atlantic": {
+          "n": 14,
+          "larger": 0,
+          "smaller": 1,
+          "ties": 13
+        },
+        "Pacific": {
+          "n": 10,
+          "larger": 2,
+          "smaller": 2,
+          "ties": 6
+        },
+        "density_only": {
+          "n": 24,
+          "larger": 2,
+          "smaller": 3,
+          "ties": 19
+        }
+      }
+    },
+    "mesograzers_med_size": {
+      "n": 24,
+      "larger": 14,
+      "smaller": 5,
+      "ties": 5,
+      "sign_p": 0.063568115234375,
+      "all": {
+        "grid": {
+          "beta": 0.13656748092847643,
+          "ci": [
+            -0.29250869386846773,
+            0.5229046439970072
+          ],
+          "rmse": [
+            0.6618763924487661,
+            0.6803007221261153
+          ],
+          "gain": -2.7836511299616173,
+          "improved": 15
+        },
+        "pitch": {
+          "beta": 0.13569044009306847,
+          "ci": [
+            -0.30655851442033755,
+            0.5448523326144832
+          ],
+          "rmse": [
+            0.6618763924487661,
+            0.6816351558678418
+          ],
+          "gain": -2.985264868863746,
+          "improved": 15
+        },
+        "poisson": {
+          "beta": 0.10110041969598815,
+          "ci": [
+            -3.2803215895105704,
+            5.11237992161442
+          ],
+          "rmse": [
+            0.6618763924487661,
+            0.6864915096499447
+          ],
+          "gain": -3.718990053431148,
+          "improved": 8
+        },
+        "n": 24
+      },
+      "near": {
+        "grid": {
+          "beta": 0.2599790361653864,
+          "ci": [
+            -0.3809282630724116,
+            1.1655415601618693
+          ],
+          "rmse": [
+            0.6238442031916542,
+            0.6521470141518804
+          ],
+          "gain": -4.5368396172355,
+          "improved": 9
+        },
+        "pitch": {
+          "beta": 0.27241670891050385,
+          "ci": [
+            -0.42160885747249355,
+            1.205423811919627
+          ],
+          "rmse": [
+            0.6238442031916542,
+            0.6503152736321235
+          ],
+          "gain": -4.243218147261829,
+          "improved": 10
+        },
+        "poisson": {
+          "beta": -0.33480035902226407,
+          "ci": [
+            -6.1102312104174885,
+            9.210423692899191
+          ],
+          "rmse": [
+            0.6238442031916542,
+            0.6566197640060292
+          ],
+          "gain": -5.253805460833272,
+          "improved": 3
+        },
+        "n": 16
+      },
+      "ocean": {
+        "grid": {
+          "beta": 0.13656748092847643,
+          "ci": [
+            -0.29250869386846773,
+            0.5229046439970072
+          ],
+          "rmse": [
+            0.7317133503764112,
+            0.8500881186253285
+          ],
+          "gain": -16.17775160013446,
+          "improved": 8
+        },
+        "pitch": {
+          "beta": 0.13569044009306847,
+          "ci": [
+            -0.30655851442033755,
+            0.5448523326144832
+          ],
+          "rmse": [
+            0.7317133503764112,
+            0.8466714582901989
+          ],
+          "gain": -15.710811871158349,
+          "improved": 8
+        },
+        "poisson": {
+          "beta": 0.10110041969598815,
+          "ci": [
+            -3.2803215895105704,
+            5.11237992161442
+          ],
+          "rmse": [
+            0.7317133503764112,
+            0.8077875769040831
+          ],
+          "gain": -10.396725232433912,
+          "improved": 9
+        },
+        "n": 24
+      },
+      "beyond_density": {
+        "beta": 3.9322016192899136,
+        "ci": [
+          -5.2533527123207255,
+          14.511757183954986
+        ],
+        "rmse": [
+          0.6816351558678418,
+          0.710253967063165
+        ],
+        "gain": -4.1985526933226325,
+        "improved": 13
+      },
+      "beyond_count": {
+        "beta": 0.038467471674951896,
+        "ci": [
+          -0.30299959363295326,
+          0.516873382896823
+        ],
+        "rmse": [
+          0.6125328465842164,
+          0.6385429471651665
+        ],
+        "gain": -4.246319315934688,
+        "improved": 10
+      },
+      "checks": {
+        "smaller_half": {
+          "n": 12,
+          "larger": 7,
+          "smaller": 1,
+          "ties": 4
+        },
+        "larger_half": {
+          "n": 12,
+          "larger": 7,
+          "smaller": 4,
+          "ties": 1
+        },
+        "near": {
+          "n": 16,
+          "larger": 9,
+          "smaller": 3,
+          "ties": 4
+        },
+        "mass_within_factor_1.25": {
+          "n": 4,
+          "larger": 3,
+          "smaller": 0,
+          "ties": 1
+        },
+        "Atlantic": {
+          "n": 14,
+          "larger": 7,
+          "smaller": 4,
+          "ties": 3
+        },
+        "Pacific": {
+          "n": 10,
+          "larger": 7,
+          "smaller": 1,
+          "ties": 2
+        },
+        "density_only": {
+          "n": 24,
+          "larger": 14,
+          "smaller": 5,
+          "ties": 5
+        }
+      }
+    },
+    "mesograzers_max_size": {
+      "n": 24,
+      "larger": 3,
+      "smaller": 3,
+      "ties": 18,
+      "sign_p": 1,
+      "all": {
+        "grid": {
+          "beta": -0.1083371095210758,
+          "ci": [
+            -0.37665870222855075,
+            0.3102202670037465
+          ],
+          "rmse": [
+            0.42752573119786275,
+            0.45186757895939283
+          ],
+          "gain": -5.693656775541411,
+          "improved": 4
+        },
+        "pitch": {
+          "beta": -0.11612287048273141,
+          "ci": [
+            -0.3912835764257151,
+            0.3247347769978739
+          ],
+          "rmse": [
+            0.42752573119786275,
+            0.45102608112008696
+          ],
+          "gain": -5.496827022874107,
+          "improved": 4
+        },
+        "poisson": {
+          "beta": -1.4311615751184945,
+          "ci": [
+            -4.60564922013865,
+            3.9831462954993575
+          ],
+          "rmse": [
+            0.42752573119786275,
+            0.44892678188562773
+          ],
+          "gain": -5.005792429803568,
+          "improved": 5
+        },
+        "n": 24
+      },
+      "near": {
+        "grid": {
+          "beta": 0.16447488804343816,
+          "ci": [
+            -0.571444148562118,
+            0.6373775915974083
+          ],
+          "rmse": [
+            0.35856324279082574,
+            0.44570782020291116
+          ],
+          "gain": -24.303823429810613,
+          "improved": 8
+        },
+        "pitch": {
+          "beta": 0.1692890340919568,
+          "ci": [
+            -0.6163721618724807,
+            0.6800106319333081
+          ],
+          "rmse": [
+            0.35856324279082574,
+            0.4458119486153968
+          ],
+          "gain": -24.332863889082223,
+          "improved": 7
+        },
+        "poisson": {
+          "beta": 2.5266349889874236,
+          "ci": [
+            -7.619350599484381,
+            7.696650992051377
+          ],
+          "rmse": [
+            0.35856324279082574,
+            0.42454375416347107
+          ],
+          "gain": -18.40135950888202,
+          "improved": 6
+        },
+        "n": 16
+      },
+      "ocean": {
+        "grid": {
+          "beta": -0.1083371095210758,
+          "ci": [
+            -0.37665870222855075,
+            0.3102202670037465
+          ],
+          "rmse": [
+            0.5375722255090417,
+            0.5299452581881514
+          ],
+          "gain": 1.4187800185673893,
+          "improved": 14
+        },
+        "pitch": {
+          "beta": -0.11612287048273141,
+          "ci": [
+            -0.3912835764257151,
+            0.3247347769978739
+          ],
+          "rmse": [
+            0.5375722255090417,
+            0.5288240396819361
+          ],
+          "gain": 1.6273507841335522,
+          "improved": 14
+        },
+        "poisson": {
+          "beta": -1.4311615751184945,
+          "ci": [
+            -4.60564922013865,
+            3.9831462954993575
+          ],
+          "rmse": [
+            0.5375722255090417,
+            0.536807136903539
+          ],
+          "gain": 0.1423229417736871,
+          "improved": 6
+        },
+        "n": 24
+      },
+      "beyond_density": {
+        "beta": 1.6068943642217608,
+        "ci": [
+          -2.346477232408,
+          5.927217298044677
+        ],
+        "rmse": [
+          0.45102608112008696,
+          0.4561036266485851
+        ],
+        "gain": -1.125776477468543,
+        "improved": 8
+      },
+      "beyond_count": {
+        "beta": -0.10768191013979303,
+        "ci": [
+          -0.3884066379060153,
+          0.31524715057822306
+        ],
+        "rmse": [
+          0.4459846817642062,
+          0.46926360803574185
+        ],
+        "gain": -5.219669469240507,
+        "improved": 8
+      },
+      "checks": {
+        "smaller_half": {
+          "n": 12,
+          "larger": 1,
+          "smaller": 0,
+          "ties": 11
+        },
+        "larger_half": {
+          "n": 12,
+          "larger": 2,
+          "smaller": 3,
+          "ties": 7
+        },
+        "near": {
+          "n": 16,
+          "larger": 1,
+          "smaller": 1,
+          "ties": 14
+        },
+        "mass_within_factor_1.25": {
+          "n": 4,
+          "larger": 0,
+          "smaller": 0,
+          "ties": 4
+        },
+        "Atlantic": {
+          "n": 14,
+          "larger": 1,
+          "smaller": 1,
+          "ties": 12
+        },
+        "Pacific": {
+          "n": 10,
+          "larger": 2,
+          "smaller": 2,
+          "ties": 6
+        },
+        "density_only": {
+          "n": 24,
+          "larger": 3,
+          "smaller": 3,
+          "ties": 18
+        }
+      }
+    }
+  },
+  "site_data": [
+    {
+      "Site": "BB.A",
+      "Site_Code": "BB",
+      "gap": 47.891672623,
+      "free1": 0.9820361803,
+      "free8": 0.9408916488,
+      "relative": 0.9581028354,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "BB.B",
+      "Site_Code": "BB",
+      "gap": 42.4434615219,
+      "free1": 0.9744139832,
+      "free8": 0.9227784123,
+      "relative": 0.94700859,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "BC.A",
+      "Site_Code": "BC",
+      "gap": 107.9700538379,
+      "free1": 0.9957531671,
+      "free8": 0.9859477742,
+      "relative": 0.9901527876,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "BC.B",
+      "Site_Code": "BC",
+      "gap": 63.4901316674,
+      "free1": 0.9930524829,
+      "free8": 0.9703742423,
+      "relative": 0.9771630997,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "CR.A",
+      "Site_Code": "CR",
+      "gap": 49.5326048261,
+      "free1": 0.9896856041,
+      "free8": 0.9548435133,
+      "relative": 0.9647947887,
+      "epifauna_med_size": null,
+      "epifauna_max_size": null,
+      "mesograzers_med_size": null,
+      "mesograzers_max_size": null
+    },
+    {
+      "Site": "CR.B",
+      "Site_Code": "CR",
+      "gap": 42.5877992411,
+      "free1": 0.9886533992,
+      "free8": 0.9449248333,
+      "relative": 0.955769569,
+      "epifauna_med_size": 4.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 4.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "ES.A",
+      "Site_Code": "ES",
+      "gap": 33.1211514031,
+      "free1": 0.9858519516,
+      "free8": 0.9212031087,
+      "relative": 0.9344233759,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "ES.B",
+      "Site_Code": "ES",
+      "gap": 41.5946373379,
+      "free1": 0.989232514,
+      "free8": 0.9445141735,
+      "relative": 0.9547949144,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "FI.A",
+      "Site_Code": "FI",
+      "gap": 66.1215993711,
+      "free1": 0.9968589651,
+      "free8": 0.9791030765,
+      "relative": 0.9821881638,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 4.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 4.0
+    },
+    {
+      "Site": "FI.B",
+      "Site_Code": "FI",
+      "gap": 43.1092014642,
+      "free1": 0.9935605053,
+      "free8": 0.9550992309,
+      "relative": 0.9612894493,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 4.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 4.0
+    },
+    {
+      "Site": "FR.A",
+      "Site_Code": "FR",
+      "gap": 98.017537999,
+      "free1": 0.9969966327,
+      "free8": 0.9869006138,
+      "relative": 0.9898735678,
+      "epifauna_med_size": 2.8,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 2.8,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "FR.B",
+      "Site_Code": "FR",
+      "gap": 51.6104361257,
+      "free1": 0.9929672654,
+      "free8": 0.9627019257,
+      "relative": 0.9695203047,
+      "epifauna_med_size": 4.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 5.6,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "IR.A",
+      "Site_Code": "IR",
+      "gap": 38.3944189849,
+      "free1": 0.9959401219,
+      "free8": 0.9536962479,
+      "relative": 0.9575839219,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "IR.B",
+      "Site_Code": "IR",
+      "gap": 51.6011903656,
+      "free1": 0.9955974299,
+      "free8": 0.9681771822,
+      "relative": 0.9724584989,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "JN.A",
+      "Site_Code": "JN",
+      "gap": 78.4837069233,
+      "free1": 0.991530444,
+      "free8": 0.9734761244,
+      "relative": 0.9817914621,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "JN.B",
+      "Site_Code": "JN",
+      "gap": 62.4562835279,
+      "free1": 0.9831471874,
+      "free8": 0.9542241486,
+      "relative": 0.9705811713,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "JS.A",
+      "Site_Code": "JS",
+      "gap": 81.3090909091,
+      "free1": 0.9893788788,
+      "free8": 0.9709915849,
+      "relative": 0.9814153159,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 4.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 4.0
+    },
+    {
+      "Site": "JS.B",
+      "Site_Code": "JS",
+      "gap": 93.5289020193,
+      "free1": 0.9928223527,
+      "free8": 0.979052943,
+      "relative": 0.9861310439,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "KO.A",
+      "Site_Code": "KO",
+      "gap": 101.9514772648,
+      "free1": 0.99156375,
+      "free8": 0.9785904142,
+      "relative": 0.9869162867,
+      "epifauna_med_size": 2.8,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 2.8,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "KO.B",
+      "Site_Code": "KO",
+      "gap": 69.5600372346,
+      "free1": 0.9866910371,
+      "free8": 0.9629074863,
+      "relative": 0.9758956452,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "LI.1",
+      "Site_Code": "LI",
+      "gap": 53.6090153403,
+      "free1": 0.9934427542,
+      "free8": 0.9651874139,
+      "relative": 0.9715581596,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "LI.2",
+      "Site_Code": "LI",
+      "gap": 51.1328771734,
+      "free1": 0.9923530827,
+      "free8": 0.9611254519,
+      "relative": 0.9685317341,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "MA.A",
+      "Site_Code": "MA",
+      "gap": 63.9152998153,
+      "free1": 0.995270133,
+      "free8": 0.9747882231,
+      "relative": 0.979420753,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 4.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 4.0
+    },
+    {
+      "Site": "MA.B",
+      "Site_Code": "MA",
+      "gap": 51.0507825935,
+      "free1": 0.9910406558,
+      "free8": 0.958631351,
+      "relative": 0.9672977041,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 4.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 4.0
+    },
+    {
+      "Site": "MX.A",
+      "Site_Code": "MX",
+      "gap": 45.2442622899,
+      "free1": 0.9794135253,
+      "free8": 0.9338445742,
+      "relative": 0.9534732267,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "MX.B",
+      "Site_Code": "MX",
+      "gap": 20.4180217096,
+      "free1": 0.9764124418,
+      "free8": 0.8394921233,
+      "relative": 0.8597720464,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "NC.A",
+      "Site_Code": "NC",
+      "gap": 36.7484308654,
+      "free1": 0.9865650204,
+      "free8": 0.9311615232,
+      "relative": 0.9438420215,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "NC.B",
+      "Site_Code": "NC",
+      "gap": 45.3298946091,
+      "free1": 0.9933519281,
+      "free8": 0.9573726019,
+      "relative": 0.9637798799,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "NN.A",
+      "Site_Code": "NN",
+      "gap": 70.2432760958,
+      "free1": 0.9975486567,
+      "free8": 0.9821715023,
+      "relative": 0.9845850583,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "NN.B",
+      "Site_Code": "NN",
+      "gap": 36.4660261442,
+      "free1": 0.9930152133,
+      "free8": 0.9430660073,
+      "relative": 0.9496994555,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "OR.A",
+      "Site_Code": "OR",
+      "gap": 67.9289149396,
+      "free1": 0.9874940094,
+      "free8": 0.9633847061,
+      "relative": 0.9755853675,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "OR.B",
+      "Site_Code": "OR",
+      "gap": 59.7627666031,
+      "free1": 0.9857109951,
+      "free8": 0.9563560892,
+      "relative": 0.9702195613,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "PO.A",
+      "Site_Code": "PO",
+      "gap": 55.5566661119,
+      "free1": 0.9858299815,
+      "free8": 0.9536524186,
+      "relative": 0.9673599267,
+      "epifauna_med_size": 2.8,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.8,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "PO.B",
+      "Site_Code": "PO",
+      "gap": 47.4828127095,
+      "free1": 0.9859712144,
+      "free8": 0.9465290783,
+      "relative": 0.9599966657,
+      "epifauna_med_size": 4.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 4.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "QU.A",
+      "Site_Code": "QU",
+      "gap": 38.7106341256,
+      "free1": 0.9907595702,
+      "free8": 0.9426741308,
+      "relative": 0.9514660864,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "QU.B",
+      "Site_Code": "QU",
+      "gap": 36.4866809476,
+      "free1": 0.9897112755,
+      "free8": 0.9363493444,
+      "relative": 0.9460833352,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "RU.A",
+      "Site_Code": "RU",
+      "gap": 29.9851306174,
+      "free1": 0.9890144079,
+      "free8": 0.9173312174,
+      "relative": 0.9275205802,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 1.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 1.0
+    },
+    {
+      "Site": "RU.B",
+      "Site_Code": "RU",
+      "gap": 35.9622160286,
+      "free1": 0.9951071193,
+      "free8": 0.9469596655,
+      "relative": 0.9516158082,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 1.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 1.0
+    },
+    {
+      "Site": "SD.A",
+      "Site_Code": "SD",
+      "gap": 49.0627141332,
+      "free1": 0.9932998799,
+      "free8": 0.9611257614,
+      "relative": 0.967608857,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "SD.B",
+      "Site_Code": "SD",
+      "gap": 27.7147558417,
+      "free1": 0.9867679704,
+      "free8": 0.9041724546,
+      "relative": 0.9162969225,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 4.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 4.0
+    },
+    {
+      "Site": "SF.A",
+      "Site_Code": "SF",
+      "gap": 134.139893644,
+      "free1": 0.9957379373,
+      "free8": 0.988294063,
+      "relative": 0.9925242637,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "SF.B",
+      "Site_Code": "SF",
+      "gap": 160.8051002295,
+      "free1": 0.9971767292,
+      "free8": 0.9919928436,
+      "relative": 0.9948014374,
+      "epifauna_med_size": 5.6,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 5.6,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "SW.A",
+      "Site_Code": "SW",
+      "gap": 22.580752052,
+      "free1": 0.9690289741,
+      "free8": 0.847137815,
+      "relative": 0.8742130912,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "SW.B",
+      "Site_Code": "SW",
+      "gap": 37.9707019314,
+      "free1": 0.9893013752,
+      "free8": 0.9385304093,
+      "relative": 0.9486799805,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 8.0
+    },
+    {
+      "Site": "UK.A",
+      "Site_Code": "UK",
+      "gap": 33.232974674,
+      "free1": 0.987824841,
+      "free8": 0.9250577882,
+      "relative": 0.9364593295,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "UK.B",
+      "Site_Code": "UK",
+      "gap": 60.8252580379,
+      "free1": 0.9955088518,
+      "free8": 0.9738010375,
+      "relative": 0.9781942529,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 2.8,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 2.8
+    },
+    {
+      "Site": "VA.A",
+      "Site_Code": "VA",
+      "gap": 20.0938041853,
+      "free1": 0.9757565039,
+      "free8": 0.8353673402,
+      "relative": 0.8561227487,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "VA.B",
+      "Site_Code": "VA",
+      "gap": 23.8483000662,
+      "free1": 0.9781830761,
+      "free8": 0.8691206891,
+      "relative": 0.888505138,
+      "epifauna_med_size": 2.0,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 2.0,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "WA.A",
+      "Site_Code": "WA",
+      "gap": 87.8946374366,
+      "free1": 0.9894913253,
+      "free8": 0.9728541496,
+      "relative": 0.9831861329,
+      "epifauna_med_size": 1.4,
+      "epifauna_max_size": 5.6,
+      "mesograzers_med_size": 1.4,
+      "mesograzers_max_size": 5.6
+    },
+    {
+      "Site": "WA.B",
+      "Site_Code": "WA",
+      "gap": 26.3019000308,
+      "free1": 0.9745371619,
+      "free8": 0.8775905206,
+      "relative": 0.9005203239,
+      "epifauna_med_size": 1.0,
+      "epifauna_max_size": 8.0,
+      "mesograzers_med_size": 1.0,
+      "mesograzers_max_size": 8.0
+    }
+  ],
+  "pitch_gap_r": 0.9986692196644974,
+  "pitch_sign_changes": 0
+}
