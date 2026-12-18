@@ -1,20 +1,32 @@
-name: Eelgrass 334 source
+name: Eelgrass 334
 on:
   push:
     branches: ['analysis/global-range-spread-strategies-20261206']
-    paths: ['.github/workflows/eelgrass334source.yml']
+    paths: ['.github/workflows/eelgrass334source.yml','analysis/334_size.py']
 permissions:
   contents: read
 jobs:
-  fetch:
+  verify:
     runs-on: ubuntu-latest
     steps:
-      - name: Retrieve the public Dryad archive and verify the published digest
-        run: |
-          curl -fsSL --max-time 90 https://datadryad.org/downloads/file_stream/3506165 -o Code_and_data.zip
-          echo "1ec1ef491c1c980a13973d336dc9d7f72daf28a41ad171513fedd811a97f4d82  Code_and_data.zip" | sha256sum -c -
-      - uses: actions/upload-artifact@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          name: Dryad-np5hqc00p
-          path: Code_and_data.zip
-          retention-days: 3
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/334_size.py
+      - run: |
+          python - <<'PY'
+          import json,numpy as np
+          a,b=[json.load(open(p)) for p in ['results/size334.json','size334.json']]
+          def check(x,y):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x: check(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for i,j in zip(x,y):check(i,j)
+              elif isinstance(x,float):np.testing.assert_allclose(x,y,atol=1e-7)
+              else:assert x==y
+          check(a,b)
+          PY
