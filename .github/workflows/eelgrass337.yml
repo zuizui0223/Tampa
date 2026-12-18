@@ -1,0 +1,32 @@
+name: Eelgrass 337
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/eelgrass337.yml','analysis/337_pathways.py']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/337_pathways.py
+      - run: |
+          python - <<'PY'
+          import json,numpy as np
+          a,b=[json.load(open(p)) for p in ['results/pathways337.json','pathways337.json']]
+          def check(x,y):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x: check(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for i,j in zip(x,y):check(i,j)
+              elif isinstance(x,float):np.testing.assert_allclose(x,y,atol=1e-7)
+              else:assert x==y
+          check(a,b)
+          PY
