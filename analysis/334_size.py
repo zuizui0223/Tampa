@@ -44,7 +44,7 @@ def fit(b,key,terms='MSG',boot=True):
         return np.array([x[i]@lm(np.delete(x,i,0),np.delete(y,i)) for i in range(n)])
     pred=loo(X)
     rmse=lambda p:np.mean((y-p)**2)**.5
-    o=dict(n=n,beta=lm(X,y).tolist(),rmse=rmse(pred),gain={k:100*(1-rmse(pred)/rmse(loo(np.delete(X,i,1)))) for i,k in enumerate(terms)})
+    o=dict(n=n,beta=lm(X,y).tolist(),rmse=rmse(pred),gain={k:(100*(1-rmse(pred)/den) if (den:=rmse(loo(np.delete(X,i,1))))>0 else None) for i,k in enumerate(terms)})
     if boot:
         ix=np.random.default_rng(334).integers(n,size=(9999,n))
         betas=(np.einsum('ijk,ik->ij',np.linalg.pinv(X[ix]),y[ix]))
