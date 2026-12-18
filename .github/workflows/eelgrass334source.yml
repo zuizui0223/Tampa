@@ -1,0 +1,20 @@
+name: Eelgrass 334 source
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/eelgrass334source.yml']
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Retrieve the public Dryad archive and verify the published digest
+        run: |
+          curl -fsSL --max-time 90 https://datadryad.org/downloads/file_stream/3506165 -o Code_and_data.zip
+          echo "1ec1ef491c1c980a13973d336dc9d7f72daf28a41ad171513fedd811a97f4d82  Code_and_data.zip" | sha256sum -c -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dryad-np5hqc00p
+          path: Code_and_data.zip
+          retention-days: 3
