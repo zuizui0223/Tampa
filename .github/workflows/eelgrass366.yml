@@ -2,7 +2,7 @@ name: Eelgrass 366 flume
 on:
   push:
     branches: ['analysis/global-range-spread-strategies-20261206']
-    paths: ['analysis/366_extract.py','analysis/366_rod.cpp','.github/workflows/eelgrass366.yml','analysis/366_modes.py','data/365/paired.csv','data/366/**','results/modes366.json']
+    paths: ['analysis/366_switch.py','results/switch366.json','analysis/366_extract.py','analysis/366_rod.cpp','.github/workflows/eelgrass366.yml','analysis/366_modes.py','data/365/paired.csv','data/366/**','results/modes366.json']
 permissions:
   contents: read
 jobs:
@@ -18,9 +18,11 @@ jobs:
       - run: python analysis/366_extract.py
       - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
       - run: python analysis/366_modes.py
+      - run: python analysis/366_switch.py
       - run: |
           python - <<'PY'
           import json, numpy as np
+          assert json.load(open('results/switch366.json'))==json.load(open('switch366.json'))
           a=json.load(open('modes366.json'))
           print('RESULT366',a['rod'],a['rotation'],a['step_max_delta'])
           print('LAB366',a['lab'])
@@ -33,3 +35,4 @@ jobs:
           path: |
             *366.csv
             modes366.json
+            switch366.json
