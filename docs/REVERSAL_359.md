@@ -1,0 +1,33 @@
+# 359 · Does the shoot density × epiphyte interaction reverse across scales?
+
+The paired results do not establish a reversal. The large interval on the contrast also precludes an equivalence claim. This analysis concerns relative abundance given co-detection. It cannot identify avoidance of predators, colonization, or preference for a particular construction material.
+
+## Matched comparison
+
+[Workflow](https://github.com/zuizui0223/Tampa/actions/runs/52469760444) reproduces [estimates](../results/reversal359.json) and [matched observations](../results/matched359.csv). Run analysis/359_reversal.py from the repository root. Data and classifications follow [356](DENSITY_356.md), [357](DUAL_357.md) and [358](SWITCH_358.md). Use documented builders regardless of nutrition, with free-living amphipods as reference. The alternative dweller group includes tube/burrow occupants. No genus-level extrapolation.
+
+Of 488 NE Pacific paired transects, 473 had positive shoot density and measurements of epiphytic mass per leaf area and macroalgal wet mass. Both guilds occurred on 224. For paired inference require a site × year × tide stratum with varying density and epiphytes and at least two eligible sites in each region. For species and pair fits impose these conditions separately per taxon or pair. Five regions remained (AK, BB, OR, SD, WA). The 158 guild transects span 61 strata. In matched359.csv, d is shoots per square metre, x log2(d), e standardized epiphyte load, m log1p mean macroalgal wet mass and y log2 builder to free-living ratio of mean counts per detected species.
+
+Each survey and contrast has one epiphyte scale fixed across the two levels, based on unique eligible units before matching. Within strata regress y on x, e, m and x × e with stratum intercepts. Between sites use the same records, averaging transformed variables by site and forming the product of site means, with regional intercepts. Species or pair fits have separate intercepts per taxon or pair within each block and a common slope. They give repeated taxa more weight. Uncertainty for within minus between comes from deleting each site from both models jointly with original scaling held fixed, jackknife SE and t reference (sites minus one df). Rows are not counted as independent replicates. Sensitivity local_product separates the product of local deviations from interactions involving stratum means. compressed_epi uses log1p(load / median positive load). Coefficients differ from 358 due to matching, shared scaling, aggregation and inference.
+
+|Contrast|Sites / transects|Between|Within|Difference [95% CI]|p|
+|---|---|---|---|---|---|
+|Guild|21 / 158|0.519|0.507|−0.012 [−6.16, 6.14]|.997|
+|8 builder species, 272 rows|20 / 150|0.670|0.460|−0.210 [−3.68, 3.26]|.900|
+|17 fixed pairs, 345 rows|20 / 144|0.888|0.376|−0.511 [−3.77, 2.75]|.746|
+|A. lacertosa|15 / 89|−2.440|0.930|3.370 [−6.90, 13.64]|.493|
+
+The 8-species result kept both point estimates positive after dropping each region in turn. All nine single-species omissions gave p ≥ .44 for the multispecies difference. The guild between estimate changes from −0.476 across 29 sites before matching to +0.519 on matched support. Its sign also depends on epiphyte transformation. Individual-species analyses are exploratory. A within-only product, e.g. M. insidiosum in Bodega Bay, cannot establish a cross-scale difference when the between coefficient is unestimable.
+
+ZEN, a separate survey across four coasts, has 40 complete sites and 26 with both guilds. Its between-site interaction was −0.813 [−1.98, 0.35], p=.162. Site-level biomass per eelgrass mass and NE Pacific epiphyte mass per area were standardized separately. ZEN lacks plot-level joint measurements for the within component. Comparing its estimate directly with the NE Pacific within estimate would conflate survey and scale.
+
+## New data audit
+
+[Search](../analysis/359_search.py) used 18 paired-term queries in DataCite and Dryad. [130 IDs](../data/359/catalog.csv) include 71 IDs absent from 357. They include versions and irrelevant hits. They are not independent studies. [Preparation](../analysis/359_sources.py) checks Canadian source hashes and extracts separate, incomplete tables.
+
+* British Columbia. [Borealis 10.5683/SP2/NHVAHL](https://doi.org/10.5683/SP2/NHVAHL) CC0 X and Y, [HMS-Seagrass](https://github.com/keilastark/HMS-Seagrass/tree/423e891e81390104c53d19a83295e0a0661ec321/Data) design and epiphyte file. 102 quadrats across 17 meadows. Four Calvert Island meadow names overlap the filter table, 24 faunal quadrats versus 36 filter records, 34 valid differences. GF/C loaded mass minus tare is only a proxy. Triquet Bay has one extreme value of 3.003 g. Within the overlapping sites only one quadrat had a documented builder and free-living species together. Quadrats were not assumed to match by number. No substitution of a meadow mean for local exposure.
+* Cimon, Deslauriers & Cusson (2021), PANGAEA [931116](https://doi.org/10.1594/PANGAEA.931116), [931119](https://doi.org/10.1594/PANGAEA.931119), [931118](https://doi.org/10.1594/PANGAEA.931118), [931114](https://doi.org/10.1594/PANGAEA.931114), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). St Lawrence T1–T2 plot periods. Counts summed across mesh fractions, absent records left blank. Epiphyte dry mass and shoot density were collected at different periods. T2 chlorophyll is a separate endpoint. No matched macroalgae.
+* [Tropical Australia](https://doi.org/10.25903/5f45d97cc5081) had 44 habitat samples, biomass and morphotype codes. [Cymodocea data](https://github.com/zuizui0223/Tampa/actions/runs/52469301005) included environmental data and abundance totals but no usable four-way species join in inspected files.
+* [British Isles data](https://doi.org/10.6084/m9.figshare.31331848.v2), [cover workflow](https://github.com/zuizui0223/Tampa/actions/runs/52470242920). 160 samples from 16 sites. Seagrass, epiphyte and algal cover are percentages. No shoot density field. Five shoots collected per quadrat is standardized effort. The British supplementary lookup adds Leptocheirus pilosus as a builder, Corophium multisetosum and Microprotopus maculatus only to broad tube/burrow use. See cover359.yml for source notes. No co-detection under the strict lookup, three samples across two sites in the broad sensitivity. This supports no estimate of reversal.
+
+No additional independent survey yet supports the complete paired test. The eight-species result is a regional comparison in the NE Pacific. A common direction of interaction across ocean basins remains unresolved.
