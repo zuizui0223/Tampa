@@ -1,0 +1,19 @@
+name: Eelgrass 364 collection
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/364_collect.py','.github/workflows/eelgrass364collect.yml']
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/364_collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sources364
+          path: |
+            biomech.zip
+            zenmarine.json
