@@ -1,0 +1,372 @@
+{
+  "ref_years": {
+    "BB.A": 2019,
+    "BB.C": 2019,
+    "BB.E": 2019,
+    "BB.F": 2019,
+    "OR.C": 2019,
+    "WA.A": 2020,
+    "WA.B": 2020,
+    "WA.D": 2020,
+    "WA.E": 2020
+  },
+  "lines": 48,
+  "bb_species": [
+    "Ampithoe lacertosa",
+    "Ampithoe valida",
+    "Aoroides columbiae",
+    "Caprella californica",
+    "Ericthonius brasiliensis",
+    "Grandidierella japonica",
+    "Ischyrocerus anguipes",
+    "Monocorophium insidiosum",
+    "Pontogeneia rostrata"
+  ],
+  "coupling": {
+    "0.5": {
+      "rho": -0.6333333333333333,
+      "order_null_median": -0.48333333333333334,
+      "order_null_interval": [
+        -0.85,
+        0.16666666666666666
+      ],
+      "p_lower": 0.29625,
+      "split": [
+        -0.25,
+        0.7,
+        0.43333333333333335,
+        -0.8535639569308375,
+        -0.6,
+        0.06780635036208105
+      ],
+      "split_median": -0.09109682481895948
+    },
+    "0.1": {
+      "rho": -0.6,
+      "order_null_median": -0.48333333333333334,
+      "order_null_interval": [
+        -0.8333333333333334,
+        0.1
+      ],
+      "p_lower": 0.32725,
+      "split": [
+        -0.38333333333333336,
+        0.48333333333333334,
+        0.36666666666666664,
+        -0.7983193277310925,
+        -0.5333333333333333,
+        0.05085476277156078
+      ],
+      "split_median": -0.1662392852808863
+    },
+    "1.0": {
+      "rho": -0.6166666666666667,
+      "order_null_median": -0.48333333333333334,
+      "order_null_interval": [
+        -0.8666666666666667,
+        0.21666666666666667
+      ],
+      "p_lower": 0.3295,
+      "split": [
+        -0.4,
+        0.7,
+        0.3333333333333333,
+        -0.8786687791935092,
+        -0.6333333333333333,
+        0.10170952554312156
+      ],
+      "split_median": -0.14914523722843923
+    }
+  },
+  "traits": {
+    "annual_to_event": {
+      "n": 8,
+      "clingers": 1,
+      "taxa": [
+        "Ampithoe lacertosa",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Caprella californica",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium insidiosum",
+        "Pontogeneia rostrata"
+      ],
+      "estimable_drops": 6,
+      "beta": {
+        "documented_clinger": 0.9649517140699664,
+        "swimmer": -0.6756351908676446,
+        "builder": -0.8625800758352898,
+        "brood": 0.4049796715778133
+      },
+      "omit_range": {
+        "documented_clinger": [
+          -0.573167670164215,
+          3.8987897481788636
+        ],
+        "swimmer": [
+          -2.2137545751018255,
+          2.258202843241254
+        ],
+        "builder": [
+          -3.796418109944187,
+          0.60433894121916
+        ],
+        "brood": [
+          -0.3284798369494106,
+          1.177682435305566
+        ]
+      }
+    },
+    "following_year": {
+      "n": 8,
+      "clingers": 1,
+      "taxa": [
+        "Ampithoe lacertosa",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Caprella californica",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium insidiosum",
+        "Pontogeneia rostrata"
+      ],
+      "estimable_drops": 6,
+      "beta": {
+        "documented_clinger": -1.6307367871051934,
+        "swimmer": -0.0362930415772472,
+        "builder": 0.5819071037923721,
+        "brood": 0.10334814692634649
+      },
+      "omit_range": {
+        "documented_clinger": [
+          -2.8712719136817535,
+          -0.8164289532696128
+        ],
+        "swimmer": [
+          -1.2768281681538078,
+          0.7780147922583335
+        ],
+        "builder": [
+          -0.0383604594959089,
+          1.8224422303689298
+        ],
+        "brood": [
+          -0.2223749866078862,
+          0.41348192857048616
+        ]
+      }
+    },
+    "multi": {
+      "n": 9,
+      "clingers": 2,
+      "taxa": [
+        "Ampithoe lacertosa",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium insidiosum",
+        "Pontogeneia rostrata"
+      ],
+      "estimable_drops": 8,
+      "beta": {
+        "documented_clinger": -1.583317696832417,
+        "swimmer": -1.717767469893012,
+        "builder": -1.5450502653204816,
+        "brood": 0.46782741077626633
+      },
+      "omit_range": {
+        "documented_clinger": [
+          -2.6554606650027623,
+          0.5609682395082676
+        ],
+        "swimmer": [
+          -2.789910438063358,
+          0.4265184664476732
+        ],
+        "builder": [
+          -3.689336201661169,
+          -0.47290729715013674
+        ],
+        "brood": [
+          -0.0682440733089042,
+          1.073555963602503
+        ]
+      }
+    },
+    "prior_present": {
+      "n": 9,
+      "clingers": 2,
+      "taxa": [
+        "Ampithoe lacertosa",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium insidiosum",
+        "Pontogeneia rostrata"
+      ],
+      "estimable_drops": 8,
+      "beta": {
+        "documented_clinger": -0.9396568145416847,
+        "swimmer": -1.9907780027385718,
+        "builder": -1.1245482719745221,
+        "brood": 0.2344304706506348
+      },
+      "omit_range": {
+        "documented_clinger": [
+          -1.9831036404368017,
+          1.147236837248543
+        ],
+        "swimmer": [
+          -3.0342248286336884,
+          0.09611564905165679
+        ],
+        "builder": [
+          -3.211441923764754,
+          -0.08110144607940656
+        ],
+        "brood": [
+          -0.28729294229692315,
+          0.9684490773113662
+        ]
+      }
+    },
+    "multi_no_BB": {
+      "n": 5,
+      "clingers": 2,
+      "taxa": [
+        "Ampithoe lacertosa",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Ischyrocerus anguipes",
+        "Pontogeneia rostrata"
+      ]
+    }
+  },
+  "nj": {
+    "n": 6,
+    "up_first": 4,
+    "up_second": 6,
+    "correlation": 0.14285714285714285
+  },
+  "corte": {
+    "1.sep": 0,
+    "2.feb": 1,
+    "3.may": 0,
+    "4.jul": 0
+  },
+  "filosa": {
+    "records": 94,
+    "overlap": 5,
+    "treatments": [
+      {
+        "test": "Algal patch size_field",
+        "treatment": "large",
+        "size": 5,
+        "mean": 2.2
+      },
+      {
+        "test": "Algal patch size_field",
+        "treatment": "small",
+        "size": 5,
+        "mean": 1.2
+      },
+      {
+        "test": "Habitat Quality_field",
+        "treatment": "artificial",
+        "size": 5,
+        "mean": 1.2
+      },
+      {
+        "test": "Habitat Quality_field",
+        "treatment": "natural",
+        "size": 5,
+        "mean": 2.2
+      },
+      {
+        "test": "Habitat Quality_lab",
+        "treatment": "artificial.artificial",
+        "size": 6,
+        "mean": 0.24125038904450666
+      },
+      {
+        "test": "Habitat Quality_lab",
+        "treatment": "artificial.natural",
+        "size": 6,
+        "mean": 0.8446136788048553
+      },
+      {
+        "test": "Habitat Quality_lab",
+        "treatment": "natural.artificial",
+        "size": 6,
+        "mean": 0.008333333333333333
+      },
+      {
+        "test": "Habitat Quality_lab",
+        "treatment": "natural.natural",
+        "size": 6,
+        "mean": 0.2489632008409771
+      },
+      {
+        "test": "Presence of adults_field",
+        "treatment": "0",
+        "size": 5,
+        "mean": 4.8
+      },
+      {
+        "test": "Presence of adults_field",
+        "treatment": "4",
+        "size": 5,
+        "mean": 6.4
+      },
+      {
+        "test": "Presence of adults_field",
+        "treatment": "8",
+        "size": 4,
+        "mean": 13.0
+      },
+      {
+        "test": "Presence of adults_lab",
+        "treatment": "artificial/0",
+        "size": 6,
+        "mean": 0.8446136788048553
+      },
+      {
+        "test": "Presence of adults_lab",
+        "treatment": "artificial/4",
+        "size": 6,
+        "mean": 0.6781343180084599
+      },
+      {
+        "test": "Presence of adults_lab",
+        "treatment": "natural/0",
+        "size": 6,
+        "mean": 0.1222358387799564
+      },
+      {
+        "test": "Presence of adults_lab",
+        "treatment": "natural/4",
+        "size": 6,
+        "mean": 0.2334922022422022
+      },
+      {
+        "test": "Presence of adults_lab",
+        "treatment": "none/0",
+        "size": 6,
+        "mean": 0.9358974358974358
+      },
+      {
+        "test": "Presence of adults_lab",
+        "treatment": "none/4",
+        "size": 6,
+        "mean": 0.6338935574229692
+      }
+    ]
+  }
+}
