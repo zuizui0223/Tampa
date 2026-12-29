@@ -1,0 +1,1969 @@
+{
+  "ZEN": {
+    "matched": 41,
+    "sites": 41,
+    "species": {
+      "confirmed": [
+        "Ampithoe lacertosa"
+      ],
+      "plant_proxy": [
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe valida"
+      ],
+      "feeding_builder": [
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Cymadusa compta",
+        "Microdeutopus gryllotalpa"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Dexamine spinosa",
+        "Dexamine thea",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Eogammarus possjeticus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Phtisica marina",
+        "Pleustes panoplus",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens",
+        "Stenothoe minuta"
+      ],
+      "feeding_free": [
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Caprella mutica",
+        "Dexamine spinosa",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Protohyale frequens"
+      ],
+      "nonfeeding_builder": [
+        "Aoroides columbiae",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "other_feeding_builder": [
+        "Ampithoe longimana",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Cymadusa compta",
+        "Microdeutopus gryllotalpa"
+      ]
+    },
+    "confirmed_vs_free": {
+      "eligible": 13,
+      "between": {
+        "n": 13,
+        "blocks": 2,
+        "clusters": 2,
+        "additive_density": {
+          "beta": -2.0973461141894107,
+          "p": 0.0172
+        },
+        "mean_density": {
+          "beta": -1.9704062816162449,
+          "p": 0.0191,
+          "holm6": 0.1146
+        },
+        "interaction": {
+          "beta": -0.3072698041292882,
+          "p": 0.6439,
+          "holm6": 1
+        }
+      },
+      "omit_region": {
+        "East.Pacific": {
+          "n": 6,
+          "blocks": 1,
+          "clusters": 1,
+          "additive_density": {
+            "beta": 0.9613409002001287,
+            "p": 0.3412
+          }
+        },
+        "West.Pacific": {
+          "n": 7,
+          "blocks": 1,
+          "clusters": 1,
+          "additive_density": {
+            "beta": -2.4594709324002615,
+            "p": 0.0041
+          },
+          "mean_density": {
+            "beta": -2.3171978432098546,
+            "p": 0.0032
+          },
+          "interaction": {
+            "beta": -0.7646247971161667,
+            "p": 0.2203
+          }
+        }
+      },
+      "regional": {
+        "East.Pacific": {
+          "n": 7,
+          "blocks": 1,
+          "clusters": 1,
+          "additive_density": {
+            "beta": -2.4594709324002615,
+            "p": 0.0041
+          },
+          "mean_density": {
+            "beta": -2.3171978432098546,
+            "p": 0.0032
+          },
+          "interaction": {
+            "beta": -0.7646247971161667,
+            "p": 0.2203
+          }
+        },
+        "West.Pacific": {
+          "n": 6,
+          "blocks": 1,
+          "clusters": 1,
+          "additive_density": {
+            "beta": 0.9613409002001287,
+            "p": 0.3412
+          }
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "response": -4.1091217224,
+          "log2_density": 8.3534231612,
+          "log1p_algae": 3.9665111907,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "response": -5.6605902055,
+          "log2_density": 8.6070665354,
+          "log1p_algae": 0.0,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "response": 3.7142455177,
+          "log2_density": 6.2293958454,
+          "log1p_algae": 4.4520190065,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "response": null,
+          "log2_density": 7.7148226863,
+          "log1p_algae": 0.134530893,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "response": null,
+          "log2_density": 9.5033185992,
+          "log1p_algae": 0.0,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "response": null,
+          "log2_density": 8.8847477259,
+          "log1p_algae": 0.0,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "response": null,
+          "log2_density": 7.6927963895,
+          "log1p_algae": 8.3359110942,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "response": null,
+          "log2_density": 8.8651854376,
+          "log1p_algae": 2.5572273114,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "response": null,
+          "log2_density": 6.5469455319,
+          "log1p_algae": 5.7104270174,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "response": null,
+          "log2_density": 8.321480294,
+          "log1p_algae": 0.0,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "response": null,
+          "log2_density": 9.2666183492,
+          "log1p_algae": 1.5912739418,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "response": null,
+          "log2_density": 8.3846741141,
+          "log1p_algae": 3.4688560301,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "response": 0.9887435447,
+          "log2_density": 7.0627460192,
+          "log1p_algae": 0.7884573604,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "response": 3.3074285252,
+          "log2_density": 7.589291823,
+          "log1p_algae": 1.4747630091,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "response": 0.8300749986,
+          "log2_density": 6.9183560587,
+          "log1p_algae": 0.0937635298,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "response": 1.5849625007,
+          "log2_density": 6.5773191488,
+          "log1p_algae": 4.6443908991,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "response": 1.3219280949,
+          "log2_density": 6.3005202281,
+          "log1p_algae": 0.0,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "response": 0.7004397181,
+          "log2_density": 7.3293750591,
+          "log1p_algae": 0.0,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "response": null,
+          "log2_density": 8.3357645136,
+          "log1p_algae": 1.4469189829,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "response": null,
+          "log2_density": 8.3142847732,
+          "log1p_algae": 0.0,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "response": null,
+          "log2_density": 8.4842097646,
+          "log1p_algae": 4.9052747784,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "response": null,
+          "log2_density": 10.8201757148,
+          "log1p_algae": 1.1755733298,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "response": null,
+          "log2_density": 9.2061359862,
+          "log1p_algae": 0.9360933592,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "response": null,
+          "log2_density": 8.7120877284,
+          "log1p_algae": 0.1922718876,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "response": -3.9068905956,
+          "log2_density": 7.4118955707,
+          "log1p_algae": 1.4327007339,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "response": 1.3625700794,
+          "log2_density": 7.7578914567,
+          "log1p_algae": 4.1604443639,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "response": null,
+          "log2_density": 7.9742093282,
+          "log1p_algae": 3.9550824949,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "response": null,
+          "log2_density": 9.1257558019,
+          "log1p_algae": 0.0,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "response": null,
+          "log2_density": 9.2814533838,
+          "log1p_algae": 0.0,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "response": null,
+          "log2_density": 8.4777835184,
+          "log1p_algae": 0.0,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "response": null,
+          "log2_density": 10.0498069557,
+          "log1p_algae": 0.0,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "response": null,
+          "log2_density": 5.5954439846,
+          "log1p_algae": 0.0,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "response": null,
+          "log2_density": 5.1106138055,
+          "log1p_algae": 0.0,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "response": null,
+          "log2_density": 10.423805738,
+          "log1p_algae": 0.1939206926,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "response": null,
+          "log2_density": 9.1558429949,
+          "log1p_algae": 4.1009891049,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "response": null,
+          "log2_density": 9.5257888866,
+          "log1p_algae": 1.5644405465,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "response": null,
+          "log2_density": 7.8992473041,
+          "log1p_algae": 3.5835189385,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "response": null,
+          "log2_density": 10.8602531519,
+          "log1p_algae": 1.0473189943,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "response": null,
+          "log2_density": 10.3743321636,
+          "log1p_algae": 2.277267285,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "response": -2.5443205162,
+          "log2_density": 6.6927963895,
+          "log1p_algae": 0.4213384573,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "response": -7.8286654283,
+          "log2_density": 10.0323723701,
+          "log1p_algae": 2.9806186357,
+          "region": "East.Pacific"
+        }
+      },
+      "matched_environment": {
+        "n": 13,
+        "blocks": 2,
+        "clusters": 2,
+        "additive_density": {
+          "beta": -2.0973461141894107,
+          "p": 0.0172
+        },
+        "mean_density": {
+          "beta": -1.9704062816162449,
+          "p": 0.0191
+        },
+        "interaction": {
+          "beta": -0.3072698041292882,
+          "p": 0.6439
+        }
+      },
+      "by_region_n": {
+        "East.Pacific": 7,
+        "West.Pacific": 6
+      }
+    },
+    "confirmed_vs_feeding_free": {
+      "eligible": 5,
+      "between": {
+        "n": 4,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "by_region_n": {
+        "East.Pacific": 4,
+        "West.Pacific": 1
+      }
+    },
+    "confirmed_vs_other_feeding_builder": {
+      "eligible": 2,
+      "between": {
+        "n": 2,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "by_region_n": {
+        "East.Pacific": 2
+      }
+    },
+    "confirmed_vs_nonfeeding_builder": {
+      "eligible": 9,
+      "between": {
+        "n": 9,
+        "blocks": 2,
+        "clusters": 2,
+        "additive_density": {
+          "beta": -1.791209815943364,
+          "p": 0.0043
+        },
+        "mean_density": {
+          "beta": -1.5142042974213625,
+          "p": 0.0004
+        },
+        "interaction": {
+          "beta": -0.4303930450106114,
+          "p": 0.378
+        }
+      },
+      "by_region_n": {
+        "East.Pacific": 6,
+        "West.Pacific": 3
+      }
+    },
+    "plant_proxy_vs_free": {
+      "eligible": 21,
+      "between": {
+        "n": 21,
+        "blocks": 3,
+        "clusters": 3,
+        "additive_density": {
+          "beta": -2.0312807943497195,
+          "p": 0.0002
+        },
+        "mean_density": {
+          "beta": -2.0370306523027653,
+          "p": 0.0001
+        },
+        "interaction": {
+          "beta": -0.4475586446859622,
+          "p": 0.2434
+        }
+      },
+      "by_region_n": {
+        "East.Pacific": 10,
+        "West.Pacific": 6,
+        "West.Atlantic": 5
+      }
+    },
+    "feeding_builder_vs_free": {
+      "eligible": 25,
+      "between": {
+        "n": 25,
+        "blocks": 4,
+        "clusters": 4,
+        "additive_density": {
+          "beta": -1.4621877427245198,
+          "p": 0.0074
+        },
+        "mean_density": {
+          "beta": -1.4765038535072126,
+          "p": 0.0062
+        },
+        "interaction": {
+          "beta": 0.22371836908260162,
+          "p": 0.6609
+        }
+      },
+      "by_region_n": {
+        "East.Pacific": 10,
+        "West.Atlantic": 6,
+        "West.Pacific": 6,
+        "East.Atlantic": 3
+      }
+    },
+    "feeding_builder_vs_nonfeeding_builder": {
+      "eligible": 15,
+      "between": {
+        "n": 15,
+        "blocks": 4,
+        "clusters": 4,
+        "additive_density": {
+          "beta": -1.3280984673515017,
+          "p": 0.3518
+        },
+        "mean_density": {
+          "beta": -1.3039504109660598,
+          "p": 0.3414
+        },
+        "interaction": {
+          "beta": -0.07482654355863384,
+          "p": 0.9295
+        }
+      },
+      "by_region_n": {
+        "East.Pacific": 7,
+        "West.Pacific": 3,
+        "West.Atlantic": 3,
+        "East.Atlantic": 2
+      }
+    }
+  },
+  "NEP": {
+    "matched": 481,
+    "sites": 32,
+    "species": {
+      "confirmed": [
+        "Ampithoe lacertosa"
+      ],
+      "plant_proxy": [
+        "Ampithoe lacertosa",
+        "Ampithoe valida"
+      ],
+      "feeding_builder": [
+        "Ampithoe lacertosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida"
+      ],
+      "free": [
+        "Allorchestes angusta",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens"
+      ],
+      "feeding_free": [
+        "Allorchestes angusta",
+        "Caprella mutica",
+        "Protohyale frequens"
+      ],
+      "nonfeeding_builder": [
+        "Aoroides columbiae",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "other_feeding_builder": [
+        "Ampithoe sectimana",
+        "Ampithoe valida"
+      ]
+    },
+    "confirmed_vs_free": {
+      "eligible": 138,
+      "between": {
+        "n": 24,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": 0.186354352753279,
+          "p": 0.7906
+        },
+        "mean_density": {
+          "beta": 0.5603601076007323,
+          "p": 0.4331
+        },
+        "interaction": {
+          "beta": 0.752098744495224,
+          "p": 0.0278
+        }
+      },
+      "omit_region": {
+        "AK": {
+          "n": 22,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.4506431190687882,
+            "p": 0.614
+          },
+          "mean_density": {
+            "beta": 0.6666924571528452,
+            "p": 0.4686
+          },
+          "interaction": {
+            "beta": 0.6935155171333934,
+            "p": 0.1001
+          }
+        },
+        "BB": {
+          "n": 19,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": -0.007813309380106574,
+            "p": 0.9924
+          },
+          "mean_density": {
+            "beta": 0.6105410220342804,
+            "p": 0.4836
+          },
+          "interaction": {
+            "beta": 0.7345020679252827,
+            "p": 0.0472
+          }
+        },
+        "BC": {
+          "n": 20,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": -0.6351480259750598,
+            "p": 0.2258
+          },
+          "mean_density": {
+            "beta": -0.11209747355586437,
+            "p": 0.8388
+          },
+          "interaction": {
+            "beta": 0.8240753009617148,
+            "p": 0.0109
+          }
+        },
+        "OR": {
+          "n": 19,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.2680441888649909,
+            "p": 0.7174
+          },
+          "mean_density": {
+            "beta": 0.4359136268429505,
+            "p": 0.5562
+          },
+          "interaction": {
+            "beta": 0.6139932538059143,
+            "p": 0.1057
+          }
+        },
+        "SD": {
+          "n": 21,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.32012136957153037,
+            "p": 0.6511
+          },
+          "mean_density": {
+            "beta": 0.6561580504648665,
+            "p": 0.3466
+          },
+          "interaction": {
+            "beta": 0.5932145882009585,
+            "p": 0.1272
+          }
+        },
+        "WA": {
+          "n": 19,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.38065764854171713,
+            "p": 0.6508
+          },
+          "mean_density": {
+            "beta": 0.8040258043769302,
+            "p": 0.3929
+          },
+          "interaction": {
+            "beta": 1.1549527916974582,
+            "p": 0.1114
+          }
+        }
+      },
+      "regional": {
+        "AK": {
+          "n": 2,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "BB": {
+          "n": 5,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "BC": {
+          "n": 4,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "OR": {
+          "n": 5,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "SD": {
+          "n": 3,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "WA": {
+          "n": 5,
+          "blocks": 1,
+          "clusters": 1
+        }
+      },
+      "site_values": {
+        "AK.A": {
+          "response": -5.1231476268,
+          "log2_density": 9.5952574814,
+          "log1p_algae": 0.3614441366,
+          "region": "AK"
+        },
+        "AK.B": {
+          "response": null,
+          "log2_density": 8.0736952914,
+          "log1p_algae": 0.238009175,
+          "region": "AK"
+        },
+        "AK.C": {
+          "response": null,
+          "log2_density": 8.6150165069,
+          "log1p_algae": 0.6211587555,
+          "region": "AK"
+        },
+        "AK.D": {
+          "response": -2.6590933078,
+          "log2_density": 6.8073549221,
+          "log1p_algae": 2.2317190396,
+          "region": "AK"
+        },
+        "AK.E": {
+          "response": null,
+          "log2_density": 8.5120819986,
+          "log1p_algae": 0.3335751871,
+          "region": "AK"
+        },
+        "AK.F": {
+          "response": null,
+          "log2_density": 8.5178483049,
+          "log1p_algae": 2.780792761,
+          "region": "AK"
+        },
+        "BB.A": {
+          "response": -1.7357895502,
+          "log2_density": 8.1346669632,
+          "log1p_algae": 2.8479824188,
+          "region": "BB"
+        },
+        "BB.B": {
+          "response": -5.5485747792,
+          "log2_density": 7.3899101286,
+          "log1p_algae": 0.0,
+          "region": "BB"
+        },
+        "BB.C": {
+          "response": 0.3502912339,
+          "log2_density": 7.0315863431,
+          "log1p_algae": 2.7563128893,
+          "region": "BB"
+        },
+        "BB.D": {
+          "response": -3.2072300676,
+          "log2_density": 6.812837945,
+          "log1p_algae": 1.8041480986,
+          "region": "BB"
+        },
+        "BB.E": {
+          "response": null,
+          "log2_density": 6.6868895511,
+          "log1p_algae": 2.217320674,
+          "region": "BB"
+        },
+        "BB.F": {
+          "response": -1.862802778,
+          "log2_density": 7.4863618323,
+          "log1p_algae": 0.1654895129,
+          "region": "BB"
+        },
+        "BC.A": {
+          "response": null,
+          "log2_density": 9.3027061149,
+          "log1p_algae": 1.0549267209,
+          "region": "BC"
+        },
+        "BC.B": {
+          "response": -3.6504245822,
+          "log2_density": 6.5884941917,
+          "log1p_algae": 2.00354464,
+          "region": "BC"
+        },
+        "BC.C": {
+          "response": -0.2581935603,
+          "log2_density": 8.7118187803,
+          "log1p_algae": 1.195881333,
+          "region": "BC"
+        },
+        "BC.D": {
+          "response": 2.0,
+          "log2_density": 9.8328900142,
+          "log1p_algae": 1.3363159913,
+          "region": "BC"
+        },
+        "BC.E": {
+          "response": -2.8812229597,
+          "log2_density": 9.6686880428,
+          "log1p_algae": 1.5482124157,
+          "region": "BC"
+        },
+        "OR.A": {
+          "response": 3.7732644916,
+          "log2_density": 6.2249969795,
+          "log1p_algae": 2.2097920996,
+          "region": "OR"
+        },
+        "OR.B": {
+          "response": 0.2642477745,
+          "log2_density": 6.1979577268,
+          "log1p_algae": 3.442213643,
+          "region": "OR"
+        },
+        "OR.C": {
+          "response": 0.7233083338,
+          "log2_density": 5.7336221511,
+          "log1p_algae": 2.919621271,
+          "region": "OR"
+        },
+        "OR.D": {
+          "response": 0.7739760316,
+          "log2_density": 6.4125306437,
+          "log1p_algae": 3.5391581861,
+          "region": "OR"
+        },
+        "OR.E": {
+          "response": 1.5849625007,
+          "log2_density": 5.805445332,
+          "log1p_algae": 2.4037176836,
+          "region": "OR"
+        },
+        "SD.A": {
+          "response": 2.6814647065,
+          "log2_density": 7.9779953686,
+          "log1p_algae": 1.6012104092,
+          "region": "SD"
+        },
+        "SD.B": {
+          "response": 0.0317140699,
+          "log2_density": 8.6494557894,
+          "log1p_algae": 1.1481957889,
+          "region": "SD"
+        },
+        "SD.C": {
+          "response": null,
+          "log2_density": 7.2126990251,
+          "log1p_algae": 0.0,
+          "region": "SD"
+        },
+        "SD.D": {
+          "response": -1.7863865086,
+          "log2_density": 9.1646276323,
+          "log1p_algae": 0.0666196873,
+          "region": "SD"
+        },
+        "SD.E": {
+          "response": null,
+          "log2_density": 8.627641168,
+          "log1p_algae": 0.1890391393,
+          "region": "SD"
+        },
+        "WA.A": {
+          "response": -4.3560556788,
+          "log2_density": 5.4878400338,
+          "log1p_algae": 3.286745666,
+          "region": "WA"
+        },
+        "WA.B": {
+          "response": -2.3826394212,
+          "log2_density": 5.9040590048,
+          "log1p_algae": 3.2726094921,
+          "region": "WA"
+        },
+        "WA.C": {
+          "response": -1.4719034467,
+          "log2_density": 5.2755037578,
+          "log1p_algae": 1.17456974,
+          "region": "WA"
+        },
+        "WA.D": {
+          "response": -2.9950068791,
+          "log2_density": 6.586839788,
+          "log1p_algae": 2.6751072416,
+          "region": "WA"
+        },
+        "WA.E": {
+          "response": -2.7883556016,
+          "log2_density": 4.7156188591,
+          "log1p_algae": 3.136473356,
+          "region": "WA"
+        }
+      },
+      "matched_environment": {
+        "n": 24,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": 0.16958340796061108,
+          "p": 0.7687
+        },
+        "mean_density": {
+          "beta": 0.19975920081326484,
+          "p": 0.7422
+        },
+        "interaction": {
+          "beta": 0.6638336600944765,
+          "p": 0.0789
+        }
+      },
+      "within": {
+        "n": 100,
+        "blocks": 41,
+        "clusters": 20,
+        "additive_density": {
+          "beta": -0.5646441543620557,
+          "p": 0.2525
+        },
+        "mean_density": {
+          "beta": -0.5694678113450891,
+          "p": 0.2557
+        },
+        "interaction": {
+          "beta": -0.0483246897269545,
+          "p": 0.7063
+        }
+      },
+      "by_region_n": {
+        "BB": 46,
+        "WA": 38,
+        "BC": 20,
+        "OR": 17,
+        "SD": 12,
+        "AK": 5
+      }
+    },
+    "confirmed_vs_feeding_free": {
+      "eligible": 10,
+      "between": {
+        "n": 3,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "within": {
+        "n": 5,
+        "blocks": 2,
+        "clusters": 2
+      },
+      "by_region_n": {
+        "BB": 9,
+        "WA": 1
+      }
+    },
+    "confirmed_vs_other_feeding_builder": {
+      "eligible": 8,
+      "between": {
+        "n": 2,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "within": {
+        "n": 4,
+        "blocks": 2,
+        "clusters": 1
+      },
+      "by_region_n": {
+        "BB": 6,
+        "BC": 1,
+        "SD": 1
+      }
+    },
+    "confirmed_vs_nonfeeding_builder": {
+      "eligible": 58,
+      "between": {
+        "n": 10,
+        "blocks": 3,
+        "clusters": 3,
+        "additive_density": {
+          "beta": 3.099897966087919,
+          "p": 0.0117
+        },
+        "mean_density": {
+          "beta": 2.5308240972388347,
+          "p": 0.0202
+        },
+        "interaction": {
+          "beta": 1.148872985600659,
+          "p": 0.666
+        }
+      },
+      "within": {
+        "n": 45,
+        "blocks": 17,
+        "clusters": 7,
+        "additive_density": {
+          "beta": -0.2303920679404482,
+          "p": 0.2458
+        },
+        "mean_density": {
+          "beta": -0.2554558622527399,
+          "p": 0.2026
+        },
+        "interaction": {
+          "beta": 0.15204628470718454,
+          "p": 0.2496
+        }
+      },
+      "by_region_n": {
+        "BB": 47,
+        "OR": 4,
+        "WA": 4,
+        "BC": 2,
+        "SD": 1
+      }
+    },
+    "plant_proxy_vs_free": {
+      "eligible": 151,
+      "between": {
+        "n": 25,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": -0.06676140554594834,
+          "p": 0.922
+        },
+        "mean_density": {
+          "beta": 0.19501577631643308,
+          "p": 0.818
+        },
+        "interaction": {
+          "beta": 0.5198191314653942,
+          "p": 0.2005
+        }
+      },
+      "within": {
+        "n": 112,
+        "blocks": 46,
+        "clusters": 21,
+        "additive_density": {
+          "beta": -0.522460129961487,
+          "p": 0.2629
+        },
+        "mean_density": {
+          "beta": -0.5315580997453317,
+          "p": 0.2698
+        },
+        "interaction": {
+          "beta": -0.09972819559793751,
+          "p": 0.4613
+        }
+      },
+      "by_region_n": {
+        "BB": 58,
+        "WA": 38,
+        "BC": 20,
+        "OR": 17,
+        "SD": 13,
+        "AK": 5
+      }
+    },
+    "feeding_builder_vs_free": {
+      "eligible": 151,
+      "between": {
+        "n": 25,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": -0.06482641590698689,
+          "p": 0.9238
+        },
+        "mean_density": {
+          "beta": 0.1971453462911258,
+          "p": 0.8158
+        },
+        "interaction": {
+          "beta": 0.5202055157193631,
+          "p": 0.2009
+        }
+      },
+      "within": {
+        "n": 112,
+        "blocks": 46,
+        "clusters": 21,
+        "additive_density": {
+          "beta": -0.5007648666105519,
+          "p": 0.2686
+        },
+        "mean_density": {
+          "beta": -0.5087458371621015,
+          "p": 0.2745
+        },
+        "interaction": {
+          "beta": -0.08748411031653029,
+          "p": 0.4929
+        }
+      },
+      "by_region_n": {
+        "BB": 58,
+        "WA": 38,
+        "BC": 20,
+        "OR": 17,
+        "SD": 13,
+        "AK": 5
+      }
+    },
+    "feeding_builder_vs_nonfeeding_builder": {
+      "eligible": 82,
+      "between": {
+        "n": 13,
+        "blocks": 4,
+        "clusters": 4,
+        "additive_density": {
+          "beta": 0.9328229608000252,
+          "p": 0.5467
+        },
+        "mean_density": {
+          "beta": 0.12144424570480004,
+          "p": 0.9549
+        },
+        "interaction": {
+          "beta": 1.328735792879229,
+          "p": 0.5999
+        }
+      },
+      "within": {
+        "n": 66,
+        "blocks": 25,
+        "clusters": 8,
+        "additive_density": {
+          "beta": -0.0435462942227445,
+          "p": 0.8508
+        },
+        "mean_density": {
+          "beta": -0.027414747208222942,
+          "p": 0.947
+        },
+        "interaction": {
+          "beta": -0.08274387723382387,
+          "p": 0.7835
+        }
+      },
+      "by_region_n": {
+        "BB": 70,
+        "OR": 4,
+        "WA": 4,
+        "BC": 3,
+        "SD": 1
+      }
+    }
+  },
+  "expanded_NEP": {
+    "matched": 488,
+    "sites": 32,
+    "species": {
+      "confirmed": [
+        "Ampithoe lacertosa"
+      ],
+      "plant_proxy": [
+        "Ampithoe lacertosa",
+        "Ampithoe valida"
+      ],
+      "feeding_builder": [
+        "Ampithoe lacertosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida"
+      ],
+      "free": [
+        "Allorchestes angusta",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens"
+      ],
+      "feeding_free": [
+        "Allorchestes angusta",
+        "Caprella mutica",
+        "Protohyale frequens"
+      ],
+      "nonfeeding_builder": [
+        "Aoroides columbiae",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "other_feeding_builder": [
+        "Ampithoe sectimana",
+        "Ampithoe valida"
+      ]
+    },
+    "confirmed_vs_free": {
+      "eligible": 144,
+      "between": {
+        "n": 24,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": 0.18942625473135746,
+          "p": 0.7808
+        },
+        "mean_density": {
+          "beta": 0.5682440189825688,
+          "p": 0.4142,
+          "holm6": 1
+        },
+        "interaction": {
+          "beta": 0.6799861589680603,
+          "p": 0.0388,
+          "holm6": 0.194
+        }
+      },
+      "omit_region": {
+        "AK": {
+          "n": 22,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.49635869700548935,
+            "p": 0.5512
+          },
+          "mean_density": {
+            "beta": 0.7079372150129724,
+            "p": 0.3982
+          },
+          "interaction": {
+            "beta": 0.5832643849322503,
+            "p": 0.1669
+          }
+        },
+        "BB": {
+          "n": 19,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": -0.007813309380106574,
+            "p": 0.9924
+          },
+          "mean_density": {
+            "beta": 0.6105410220342804,
+            "p": 0.4836
+          },
+          "interaction": {
+            "beta": 0.7345020679252827,
+            "p": 0.0472
+          }
+        },
+        "BC": {
+          "n": 20,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": -0.5831417601611538,
+            "p": 0.268
+          },
+          "mean_density": {
+            "beta": -0.056969570118013825,
+            "p": 0.918
+          },
+          "interaction": {
+            "beta": 0.7455164120600549,
+            "p": 0.0122
+          }
+        },
+        "OR": {
+          "n": 19,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.2643747941710025,
+            "p": 0.7115
+          },
+          "mean_density": {
+            "beta": 0.45016061132246066,
+            "p": 0.5301
+          },
+          "interaction": {
+            "beta": 0.5547999780354674,
+            "p": 0.1197
+          }
+        },
+        "SD": {
+          "n": 21,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.3292094764331839,
+            "p": 0.6263
+          },
+          "mean_density": {
+            "beta": 0.6390674344488056,
+            "p": 0.3405
+          },
+          "interaction": {
+            "beta": 0.481031205185015,
+            "p": 0.2032
+          }
+        },
+        "WA": {
+          "n": 19,
+          "blocks": 5,
+          "clusters": 5,
+          "additive_density": {
+            "beta": 0.37016263161815993,
+            "p": 0.6462
+          },
+          "mean_density": {
+            "beta": 0.8502144109450366,
+            "p": 0.3549
+          },
+          "interaction": {
+            "beta": 1.1315584996438197,
+            "p": 0.101
+          }
+        }
+      },
+      "regional": {
+        "AK": {
+          "n": 2,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "BB": {
+          "n": 5,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "BC": {
+          "n": 4,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "OR": {
+          "n": 5,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "SD": {
+          "n": 3,
+          "blocks": 1,
+          "clusters": 1
+        },
+        "WA": {
+          "n": 5,
+          "blocks": 1,
+          "clusters": 1
+        }
+      },
+      "site_values": {
+        "AK.A": {
+          "response": -5.1231476268,
+          "log2_density": 9.5952574814,
+          "log1p_algae": 0.3614441366,
+          "region": "AK"
+        },
+        "AK.B": {
+          "response": null,
+          "log2_density": 8.0736952914,
+          "log1p_algae": 0.238009175,
+          "region": "AK"
+        },
+        "AK.C": {
+          "response": null,
+          "log2_density": 8.6150165069,
+          "log1p_algae": 0.6211587555,
+          "region": "AK"
+        },
+        "AK.D": {
+          "response": -2.6590933078,
+          "log2_density": 6.8073549221,
+          "log1p_algae": 2.2317190396,
+          "region": "AK"
+        },
+        "AK.E": {
+          "response": null,
+          "log2_density": 8.5120819986,
+          "log1p_algae": 0.3335751871,
+          "region": "AK"
+        },
+        "AK.F": {
+          "response": null,
+          "log2_density": 8.5178483049,
+          "log1p_algae": 2.780792761,
+          "region": "AK"
+        },
+        "BB.A": {
+          "response": -1.7357895502,
+          "log2_density": 8.1346669632,
+          "log1p_algae": 2.8479824188,
+          "region": "BB"
+        },
+        "BB.B": {
+          "response": -4.4992996868,
+          "log2_density": 7.0499325614,
+          "log1p_algae": 0.7739203906,
+          "region": "BB"
+        },
+        "BB.C": {
+          "response": 0.3502912339,
+          "log2_density": 7.0315863431,
+          "log1p_algae": 2.7563128893,
+          "region": "BB"
+        },
+        "BB.D": {
+          "response": -3.3303377298,
+          "log2_density": 6.7859065028,
+          "log1p_algae": 1.7566263165,
+          "region": "BB"
+        },
+        "BB.E": {
+          "response": null,
+          "log2_density": 6.6868895511,
+          "log1p_algae": 2.217320674,
+          "region": "BB"
+        },
+        "BB.F": {
+          "response": -1.862802778,
+          "log2_density": 7.4863618323,
+          "log1p_algae": 0.1654895129,
+          "region": "BB"
+        },
+        "BC.A": {
+          "response": null,
+          "log2_density": 9.3027061149,
+          "log1p_algae": 1.0549267209,
+          "region": "BC"
+        },
+        "BC.B": {
+          "response": -3.6504245822,
+          "log2_density": 6.5884941917,
+          "log1p_algae": 2.00354464,
+          "region": "BC"
+        },
+        "BC.C": {
+          "response": -0.2581935603,
+          "log2_density": 8.7118187803,
+          "log1p_algae": 1.195881333,
+          "region": "BC"
+        },
+        "BC.D": {
+          "response": 2.0,
+          "log2_density": 9.8328900142,
+          "log1p_algae": 1.3363159913,
+          "region": "BC"
+        },
+        "BC.E": {
+          "response": -2.8812229597,
+          "log2_density": 9.6686880428,
+          "log1p_algae": 1.5482124157,
+          "region": "BC"
+        },
+        "OR.A": {
+          "response": 3.7732644916,
+          "log2_density": 6.2249969795,
+          "log1p_algae": 2.2097920996,
+          "region": "OR"
+        },
+        "OR.B": {
+          "response": 0.2642477745,
+          "log2_density": 6.1979577268,
+          "log1p_algae": 3.442213643,
+          "region": "OR"
+        },
+        "OR.C": {
+          "response": 0.7233083338,
+          "log2_density": 5.7336221511,
+          "log1p_algae": 2.919621271,
+          "region": "OR"
+        },
+        "OR.D": {
+          "response": 0.7739760316,
+          "log2_density": 6.4125306437,
+          "log1p_algae": 3.5391581861,
+          "region": "OR"
+        },
+        "OR.E": {
+          "response": 1.5849625007,
+          "log2_density": 5.805445332,
+          "log1p_algae": 2.4037176836,
+          "region": "OR"
+        },
+        "SD.A": {
+          "response": 2.6814647065,
+          "log2_density": 7.9779953686,
+          "log1p_algae": 1.6012104092,
+          "region": "SD"
+        },
+        "SD.B": {
+          "response": 0.0317140699,
+          "log2_density": 8.6494557894,
+          "log1p_algae": 1.1481957889,
+          "region": "SD"
+        },
+        "SD.C": {
+          "response": null,
+          "log2_density": 7.2126990251,
+          "log1p_algae": 0.0,
+          "region": "SD"
+        },
+        "SD.D": {
+          "response": -1.7863865086,
+          "log2_density": 9.1646276323,
+          "log1p_algae": 0.0666196873,
+          "region": "SD"
+        },
+        "SD.E": {
+          "response": null,
+          "log2_density": 8.627641168,
+          "log1p_algae": 0.1890391393,
+          "region": "SD"
+        },
+        "WA.A": {
+          "response": -4.3560556788,
+          "log2_density": 5.4878400338,
+          "log1p_algae": 3.286745666,
+          "region": "WA"
+        },
+        "WA.B": {
+          "response": -2.3826394212,
+          "log2_density": 5.9040590048,
+          "log1p_algae": 3.2726094921,
+          "region": "WA"
+        },
+        "WA.C": {
+          "response": -1.4719034467,
+          "log2_density": 5.2755037578,
+          "log1p_algae": 1.17456974,
+          "region": "WA"
+        },
+        "WA.D": {
+          "response": -2.9950068791,
+          "log2_density": 6.586839788,
+          "log1p_algae": 2.6751072416,
+          "region": "WA"
+        },
+        "WA.E": {
+          "response": -2.7883556016,
+          "log2_density": 4.7156188591,
+          "log1p_algae": 3.136473356,
+          "region": "WA"
+        }
+      },
+      "matched_environment": {
+        "n": 24,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": 0.2464312149452383,
+          "p": 0.6616
+        },
+        "mean_density": {
+          "beta": 0.26918384386594923,
+          "p": 0.6526
+        },
+        "interaction": {
+          "beta": 0.5032716237783301,
+          "p": 0.2259
+        }
+      },
+      "within": {
+        "n": 106,
+        "blocks": 43,
+        "clusters": 20,
+        "additive_density": {
+          "beta": -0.587299420922507,
+          "p": 0.2564
+        },
+        "mean_density": {
+          "beta": -0.5903318280332299,
+          "p": 0.2617,
+          "holm6": 1
+        },
+        "interaction": {
+          "beta": -0.04734151532623642,
+          "p": 0.7158,
+          "holm6": 1
+        }
+      },
+      "by_region_n": {
+        "BB": 52,
+        "WA": 38,
+        "BC": 20,
+        "OR": 17,
+        "SD": 12,
+        "AK": 5
+      }
+    },
+    "confirmed_vs_feeding_free": {
+      "eligible": 11,
+      "between": {
+        "n": 3,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "within": {
+        "n": 5,
+        "blocks": 2,
+        "clusters": 2
+      },
+      "by_region_n": {
+        "BB": 10,
+        "WA": 1
+      }
+    },
+    "confirmed_vs_other_feeding_builder": {
+      "eligible": 10,
+      "between": {
+        "n": 3,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "within": {
+        "n": 4,
+        "blocks": 2,
+        "clusters": 1
+      },
+      "by_region_n": {
+        "BB": 8,
+        "BC": 1,
+        "SD": 1
+      }
+    },
+    "confirmed_vs_nonfeeding_builder": {
+      "eligible": 64,
+      "between": {
+        "n": 10,
+        "blocks": 3,
+        "clusters": 3,
+        "additive_density": {
+          "beta": 2.828819264842425,
+          "p": 0.0219
+        },
+        "mean_density": {
+          "beta": 2.2648498316125925,
+          "p": 0.0123
+        },
+        "interaction": {
+          "beta": 1.3603074532394668,
+          "p": 0.4479
+        }
+      },
+      "within": {
+        "n": 51,
+        "blocks": 19,
+        "clusters": 8,
+        "additive_density": {
+          "beta": -0.243289943378645,
+          "p": 0.2054
+        },
+        "mean_density": {
+          "beta": -0.27902910790070296,
+          "p": 0.1873
+        },
+        "interaction": {
+          "beta": 0.14266003088253984,
+          "p": 0.2705
+        }
+      },
+      "by_region_n": {
+        "BB": 53,
+        "OR": 4,
+        "WA": 4,
+        "BC": 2,
+        "SD": 1
+      }
+    },
+    "plant_proxy_vs_free": {
+      "eligible": 157,
+      "between": {
+        "n": 25,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": -0.03298432973613908,
+          "p": 0.9626
+        },
+        "mean_density": {
+          "beta": 0.210058017122315,
+          "p": 0.8021
+        },
+        "interaction": {
+          "beta": 0.4316110000242896,
+          "p": 0.2649
+        }
+      },
+      "within": {
+        "n": 118,
+        "blocks": 48,
+        "clusters": 21,
+        "additive_density": {
+          "beta": -0.5417895709661217,
+          "p": 0.2676
+        },
+        "mean_density": {
+          "beta": -0.5480153999544507,
+          "p": 0.2789
+        },
+        "interaction": {
+          "beta": -0.10130196950165002,
+          "p": 0.4546
+        }
+      },
+      "by_region_n": {
+        "BB": 64,
+        "WA": 38,
+        "BC": 20,
+        "OR": 17,
+        "SD": 13,
+        "AK": 5
+      }
+    },
+    "feeding_builder_vs_free": {
+      "eligible": 157,
+      "between": {
+        "n": 25,
+        "blocks": 6,
+        "clusters": 6,
+        "additive_density": {
+          "beta": -0.031150148741795752,
+          "p": 0.9653
+        },
+        "mean_density": {
+          "beta": 0.2121735272136564,
+          "p": 0.8007
+        },
+        "interaction": {
+          "beta": 0.4321106032187976,
+          "p": 0.2654
+        }
+      },
+      "within": {
+        "n": 118,
+        "blocks": 48,
+        "clusters": 21,
+        "additive_density": {
+          "beta": -0.5201244762915191,
+          "p": 0.2701
+        },
+        "mean_density": {
+          "beta": -0.5256012475893471,
+          "p": 0.2799
+        },
+        "interaction": {
+          "beta": -0.0891138706219121,
+          "p": 0.4894
+        }
+      },
+      "by_region_n": {
+        "BB": 64,
+        "WA": 38,
+        "BC": 20,
+        "OR": 17,
+        "SD": 13,
+        "AK": 5
+      }
+    },
+    "feeding_builder_vs_nonfeeding_builder": {
+      "eligible": 88,
+      "between": {
+        "n": 13,
+        "blocks": 4,
+        "clusters": 4,
+        "additive_density": {
+          "beta": 1.0024247660403707,
+          "p": 0.5307
+        },
+        "mean_density": {
+          "beta": 0.3867806119574499,
+          "p": 0.8193
+        },
+        "interaction": {
+          "beta": 1.048882706521268,
+          "p": 0.6287
+        }
+      },
+      "within": {
+        "n": 72,
+        "blocks": 27,
+        "clusters": 9,
+        "additive_density": {
+          "beta": -0.03917976173612244,
+          "p": 0.8703
+        },
+        "mean_density": {
+          "beta": -0.017710607094000956,
+          "p": 0.9724
+        },
+        "interaction": {
+          "beta": -0.08930678511718804,
+          "p": 0.7707
+        }
+      },
+      "by_region_n": {
+        "BB": 76,
+        "OR": 4,
+        "WA": 4,
+        "BC": 3,
+        "SD": 1
+      }
+    }
+  },
+  "MarineGEO": {
+    "matched": 3,
+    "sites": 1,
+    "species": {
+      "confirmed": [],
+      "plant_proxy": [
+        "Ampithoe longimana"
+      ],
+      "feeding_builder": [
+        "Ampithoe longimana",
+        "Cymadusa compta"
+      ],
+      "free": [
+        "Dulichiella appendiculata",
+        "Paracaprella tenuis"
+      ],
+      "feeding_free": [
+        "Dulichiella appendiculata"
+      ],
+      "nonfeeding_builder": [],
+      "other_feeding_builder": [
+        "Ampithoe longimana",
+        "Cymadusa compta"
+      ]
+    },
+    "confirmed_vs_free": {
+      "eligible": 0
+    },
+    "confirmed_vs_feeding_free": {
+      "eligible": 0
+    },
+    "confirmed_vs_other_feeding_builder": {
+      "eligible": 0
+    },
+    "confirmed_vs_nonfeeding_builder": {
+      "eligible": 0
+    },
+    "plant_proxy_vs_free": {
+      "eligible": 2,
+      "between": {
+        "n": 0,
+        "blocks": 0,
+        "clusters": 0
+      },
+      "within": {
+        "n": 2,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "by_region_n": {
+        "USA-IRL": 2
+      }
+    },
+    "feeding_builder_vs_free": {
+      "eligible": 3,
+      "between": {
+        "n": 0,
+        "blocks": 0,
+        "clusters": 0
+      },
+      "within": {
+        "n": 3,
+        "blocks": 1,
+        "clusters": 1
+      },
+      "by_region_n": {
+        "USA-IRL": 3
+      }
+    },
+    "feeding_builder_vs_nonfeeding_builder": {
+      "eligible": 0
+    }
+  },
+  "Changuu_total_only": {
+    "n": 24,
+    "blocks": 6,
+    "clusters": 6,
+    "additive_density": {
+      "beta": -0.11388125744159172,
+      "p": 0.9209
+    },
+    "mean_density": {
+      "beta": -0.1597161874507474,
+      "p": 0.8825
+    },
+    "interaction": {
+      "beta": 0.26557127650881673,
+      "p": 0.8548
+    }
+  },
+  "Chwaka_environment_only": {
+    "rows": 189,
+    "group_cells": 63
+  }
+}
