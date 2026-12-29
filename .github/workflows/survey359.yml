@@ -9,7 +9,7 @@ jobs:
   inspect:
     runs-on: ubuntu-latest
     steps:
-      - run: pip install requests openpyxl
+      - run: pip install requests openpyxl xlrd
       - run: |
           python - <<'PY'
           import requests,io,zipfile,openpyxl,hashlib
@@ -18,9 +18,13 @@ jobs:
               if n.lower().endswith('.xlsx'):
                   for s in openpyxl.load_workbook(io.BytesIO(b),read_only=True):
                       print('META',s.title,s.max_row,str(list(s.iter_rows(max_row=2,values_only=True)))[:1300])
+              elif n.lower().endswith('.xls'):
+                  import xlrd
+                  for s in xlrd.open_workbook(file_contents=b).sheets():
+                      print('XLS',s.name,s.nrows,s.ncols,str(s.row_values(0))[:1700] if s.nrows else '')
               elif n.lower().endswith('.zip'):
                   z=zipfile.ZipFile(io.BytesIO(b))
-                  for f in z.infolist()[:20]:
+                  for f in z.infolist()[:150]:
                       if f.file_size<10000000:inspect(f.filename,z.read(f))
               elif n.lower().endswith(('csv','txt')):print('META',b[:1000])
           for f in requests.get('https://api.figshare.com/v2/articles/26303875',timeout=45).json()['files']:
