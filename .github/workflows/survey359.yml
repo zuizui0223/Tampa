@@ -24,8 +24,8 @@ jobs:
                       if f.file_size<10000000:inspect(f.filename,z.read(f))
               elif n.lower().endswith(('csv','txt')):print('META',b[:1000])
           for f in requests.get('https://api.figshare.com/v2/articles/26303875',timeout=45).json()['files']:
-              print('META',f['name'],f['downloadUrl'])
+              print('META',f['name'],f['download_url'])
               if f['size']<20000000:
-                  r=requests.get(f['downloadUrl'],timeout=40)
+                  r=requests.get(f['download_url'],timeout=40)
                   if r.ok:inspect(f['name'],r.content)
           PY
