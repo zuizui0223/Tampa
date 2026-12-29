@@ -1,0 +1,46 @@
+name: British cover 359
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/cover359.yml']
+permissions:
+  contents: read
+jobs:
+  assess:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          import urllib.request,io,hashlib,pandas as pd,numpy as np,json
+          from scipy.stats import t as student
+          r=urllib.request.urlopen('https://ndownloader.figshare.com/files/61871020',timeout=60).read()
+          assert hashlib.sha256(r).hexdigest()=='6422e0b4a19b1ba1d420e0d27ee2af7a0a425005b2b452325a44703f347e5942'
+          y=pd.read_csv(io.BytesIO(r),encoding='utf-8-sig')
+          print('SOURCE',len(y),y.site.nunique(),y.columns.tolist())
+          print('SUPPORT',y[['sg_cover','epiphyte_cover','algae_cover']].describe().to_dict())
+          D=pd.read_csv('results/amphipods356.csv',index_col=0)
+          code=Path('analysis/359_reversal.py').read_text()
+          exec('def pairs('+code.split('def pairs(')[1].split('def panel(')[0])
+          env=pd.DataFrame(dict(site=y.site,region='British Isles',block=y.site,d=y.sg_cover,epiphytes=y.epiphyte_cover,m=y.algae_cover))
+          audit={}
+          for key in ['builder','dweller']:
+              group=D[key].reindex(y.columns).dropna()
+              f=pairs(y,env,key)
+              print('GROUP',key,group.to_dict(),len(f),f.site.nunique())
+              audit[key]=dict(groups=group.to_dict(),eligible=len(f),sites=f.site.nunique())
+              if not f.empty:
+                  audit[key]['paired']=summarize(f)
+                  audit[key]['between']=summarize(f,False)
+          print('AUDIT',json.dumps(audit))
+          Path('cover359.json').write_text(json.dumps(audit,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UK-cover-only
+          path: cover359.json
