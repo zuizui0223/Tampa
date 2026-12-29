@@ -1,0 +1,23 @@
+name: Eelgrass 365 archive
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/365_collect.py','.github/workflows/eelgrass365collect.yml']
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5
+      - run: python analysis/365_collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linked365
+          path: |
+            paired365.csv
+            *.xlsx*.json
