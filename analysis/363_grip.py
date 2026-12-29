@@ -8,6 +8,7 @@ T['builder_basis']=np.select([T.index.isin(new),T.builder.eq(1),T.builder.eq(0)]
 T['contact']=T.contact.fillna('unknown')
 T['documented']=T.contact.eq('cling')&T.evidence.isin(['behavior','morphology'])
 for lab,Y in [('NEP',V),('ZEN',mat)]:T[lab+'_in_matrix']=T.index.isin(Y.columns)
+T.index.name='taxon'
 T.to_csv('traits363.csv',float_format='%.0f')
 free=T[T.builder.eq(0)]
 high=free.index[free.documented]
