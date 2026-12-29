@@ -2,7 +2,7 @@ name: Eelgrass 366 flume
 on:
   push:
     branches: ['analysis/global-range-spread-strategies-20261206']
-    paths: ['analysis/366_extract.py','.github/workflows/eelgrass366.yml','analysis/366_modes.py','data/365/paired.csv','data/366/**','results/modes366.json']
+    paths: ['analysis/366_extract.py','analysis/366_rod.cpp','.github/workflows/eelgrass366.yml','analysis/366_modes.py','data/365/paired.csv','data/366/**','results/modes366.json']
 permissions:
   contents: read
 jobs:
@@ -16,7 +16,20 @@ jobs:
           python-version: '3.12'
       - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
       - run: python analysis/366_extract.py
+      - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
+      - run: python analysis/366_modes.py
+      - run: |
+          python - <<'PY'
+          import json, numpy as np
+          a=json.load(open('modes366.json'))
+          print('RESULT366',a['rod'],a['rotation'],a['step_max_delta'])
+          print('LAB366',a['lab'])
+          assert a['rod']['n']==71*86 and len(a['lab'])==8
+          assert a['step_max_delta']<.005
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: Villanueva-CC-BY-NC-SA-4.0
-          path: waves366.csv
+          path: |
+            *366.csv
+            modes366.json
