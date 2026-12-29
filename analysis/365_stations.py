@@ -15,6 +15,9 @@ m.columns=['site','date','lat','lon']
 m['coord_source']=np.where(m.lat.notna()&m.lon.notna(),'event','site_median')
 siteXY=pd.read_csv('results/marine341.csv',index_col=0)
 for col in ['lat','lon']:m[col]=m[col].fillna(m.site.map(siteXY[col]))
+bad=m.lon.gt(0)
+m.loc[bad,'lon']=m.site[bad].map(m[~bad].groupby('site').lon.median())
+m.loc[bad,'coord_source']='site_median_sign_conflict'
 m=m[~(m.site.str.startswith('AK.')&m.date.str.startswith('2019'))]
 z=pd.read_csv('data/355/site_data.csv',encoding='latin1')
 z['date']=pd.to_datetime(z['Date.Collected'],format='%m/%d/%y').dt.strftime('%Y-%m-%d')
