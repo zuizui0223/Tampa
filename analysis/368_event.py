@@ -78,7 +78,7 @@ def validation(f,ys,axis='site',freq='ratio',pct=98,tau=3,lead='',pen=5):
   for ix,key in enumerate(ys):
    if not key.endswith('_count'):pred[:,ix]=np.minimum(pred[:,ix],1)
   losses[name]=pd.DataFrame((pred-y)**2,index=f.site,columns=ys).groupby(level=0).mean()
- return {key:dict(n=len(f),sites=f.site.nunique(),mse={k:float(v[key].mean()) for k,v in losses.items()},wins={j:int(sum(losses[j][key]<losses[i][key])) for i,j in [('wave','duration'),('exposure','pulse'),('pulse','time')]+([] if lead else [('exposure','period')])}) for key in ys}
+ return {key:dict(n=len(f),sites=f.site.nunique(),mse={k:float(v[key].mean()) for k,v in losses.items()},wins={j:int(sum(losses[j][key]+1e-10<losses[i][key])) for i,j in [('wave','duration'),('exposure','pulse'),('pulse','time')]+([] if lead else [('exposure','period')])}) for key in ys}
 for axis in ['site','season']:
  R['models'][axis]={}
  for metric in ['count','seen','share']:
