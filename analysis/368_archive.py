@@ -11,7 +11,11 @@ for (s,y),rows in list(groups.items()):
 def collect(key):
  s,y=key
  url=f'https://www.ndbc.noaa.gov/data/historical/stdmet/{s}h{y}.txt.gz'
- raw=urllib.request.urlopen(url,timeout=60).read()
+ try:raw=urllib.request.urlopen(url,timeout=60).read()
+ except urllib.error.HTTPError as error:
+  if error.code==404 and s in ("46026","46050","46087"):
+   print("UNAVAILABLE",s,y);return []
+  raise
  lines=(gzip.decompress(raw) if raw.startswith(b'\x1f\x8b') else raw).decode().splitlines()
  k=[lines[0].split().index(v) for v in ['WVHT','DPD']]
  hours=collections.defaultdict(list)
