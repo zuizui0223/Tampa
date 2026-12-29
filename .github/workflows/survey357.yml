@@ -1,0 +1,42 @@
+name: Survey 357
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/survey357.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install requests openpyxl
+      - run: |
+          python - <<'PY'
+          import requests,io,zipfile,openpyxl,concurrent.futures
+          def inspect(name,b):
+              print('AUDIT',name,len(b))
+              if name.lower().endswith('.xlsx') and b.startswith(b'PK'):
+                  for p in openpyxl.load_workbook(io.BytesIO(b),read_only=True):
+                      print('AUDIT',p.title,str(list(p.iter_rows(max_row=3,values_only=True)))[:550])
+              elif name.lower().endswith('.zip') and b.startswith(b'PK'):
+                  z=zipfile.ZipFile(io.BytesIO(b))
+                  for a in z.infolist()[:55]:
+                      if a.file_size<5000000 and a.filename.lower().endswith(('.csv','.xlsx','.txt')):inspect(a.filename,z.read(a))
+              elif name.lower().endswith(('.csv','.txt')):print('AUDIT',name,b[:350])
+          def get(k):
+              try:
+                  if k.startswith('38'):
+                      r=requests.get('https://datadryad.org/api/v2/files/'+k+'/download',timeout=30)
+                      print('AUDIT',k,r.status_code)
+                      if r.ok:inspect(k+'.xlsx',r.content)
+                  else:
+                      r=requests.get('https://zenodo.org/api/records/'+k,timeout=30)
+                      print('AUDIT',k,r.status_code)
+                      for f in r.json()['files'][:30]:
+                          print('AUDIT',k,f['key'],f['size'])
+                          if f['size']<25000000 and f['key'].lower().endswith(('.zip','.csv','.xlsx','.txt')):
+                              res=requests.get(f['links']['self'],timeout=45)
+                              if res.ok:inspect(f['key'],res.content)
+              except Exception as err:print('AUDIT',k,type(err).__name__)
+          with concurrent.futures.ThreadPoolExecutor(3) as ex:list(ex.map(get,['4012714','5304675','24764751','38441','38444']))
+          PY
