@@ -20,6 +20,14 @@ def batch(key):
             print('WAVE365',r['site'],r['date'],s,r['km'],len(x),round(statistics.mean(x),4) if x else 'NA')
     except Exception as e:print('FAILED365',key,str(e))
 with ThreadPoolExecutor(3) as ex:list(ex.map(batch,batches))
+batches.clear()
+for r in csv.DictReader(open('data/365/dates365.csv')):
+    region=r['site'][:2]
+    stations={'BC':'46204','WA':'46088','OR':'46015','BB':'46013'}
+    if r['panel']=='NEP' and region in stations:
+        r['km']='NA'
+        batches[stations[region],r['date'][:4]].append(r)
+with ThreadPoolExecutor(3) as ex:list(ex.map(batch,batches))
 # Independent archived plant records. Match leaf ID and storage day. Do not pair unkeyed summer samples.
 exec(Path('analysis/364_mechanics.py').read_text())
 import numpy as np
