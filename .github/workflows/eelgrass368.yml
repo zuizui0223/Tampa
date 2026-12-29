@@ -2,7 +2,7 @@ name: Eelgrass 368 field
 on:
   push:
     branches: ['analysis/global-range-spread-strategies-20261206']
-    paths: ['analysis/368_event.py','data/368/**','.github/workflows/eelgrass368.yml','analysis/367_field.py','results/amphipods356.csv','data/352/**','data/353/**','analysis/349_scales.py','data/354/structure.csv','data/355/**','data/361/**','analysis/362_release.py','data/365/**','data/367/**','analysis/366_modes.py','analysis/366_rod.cpp','results/amphipods354.csv','analysis/364_fit.py','data/364/**','data/363/**','analysis/363_grip.py','results/marine341.csv','results/audit368.csv','analysis/361_turnover.py','results/event368.json','analysis/356_density.py','analysis/357_dual.py','analysis/358_switch.py','analysis/359_reversal.py','analysis/360_conditions.py','data/360/**','data/358/**']
+    paths: ['analysis/368_recovery.py','results/recovery368.json','analysis/368_event.py','data/368/**','.github/workflows/eelgrass368.yml','analysis/367_field.py','results/amphipods356.csv','data/352/**','data/353/**','analysis/349_scales.py','data/354/structure.csv','data/355/**','data/361/**','analysis/362_release.py','data/365/**','data/367/**','analysis/366_modes.py','analysis/366_rod.cpp','results/amphipods354.csv','analysis/364_fit.py','data/364/**','data/363/**','analysis/363_grip.py','results/marine341.csv','results/audit368.csv','analysis/361_turnover.py','results/event368.json','analysis/356_density.py','analysis/357_dual.py','analysis/358_switch.py','analysis/359_reversal.py','analysis/360_conditions.py','data/360/**','data/358/**']
 permissions:
   contents: read
 jobs:
@@ -19,6 +19,7 @@ jobs:
 
 
 
+      - run: python analysis/368_recovery.py
       - run: |
           python - <<'PY'
           import json,numpy as np
@@ -33,6 +34,7 @@ jobs:
               elif isinstance(x,float):np.testing.assert_allclose(x,y,atol=2e-7)
               else:assert x==y
           check(a,b)
+          check(json.load(open('results/recovery368.json')),json.load(open('recovery368.json')))
           PY
       - uses: actions/upload-artifact@v4
         with:
@@ -40,5 +42,6 @@ jobs:
           path: |
             event368.json
             audit368.csv
+            recovery368.json
 
 
