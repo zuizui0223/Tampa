@@ -1,0 +1,31 @@
+name: Survey 359
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/survey359.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install requests openpyxl
+      - run: |
+          python - <<'PY'
+          import requests,io,zipfile,openpyxl,hashlib
+          def inspect(n,b):
+              print('META',n,len(b),hashlib.sha256(b).hexdigest())
+              if n.lower().endswith('.xlsx'):
+                  for s in openpyxl.load_workbook(io.BytesIO(b),read_only=True):
+                      print('META',s.title,s.max_row,str(list(s.iter_rows(max_row=2,values_only=True)))[:1300])
+              elif n.lower().endswith('.zip'):
+                  z=zipfile.ZipFile(io.BytesIO(b))
+                  for f in z.infolist()[:20]:
+                      if f.file_size<10000000:inspect(f.filename,z.read(f))
+              elif n.lower().endswith(('csv','txt')):print('META',b[:1000])
+          for f in requests.get('https://api.figshare.com/v2/articles/26303875',timeout=45).json()['files']:
+              print('META',f['name'],f['downloadUrl'])
+              if f['size']<20000000:
+                  r=requests.get(f['downloadUrl'],timeout=40)
+                  if r.ok:inspect(f['name'],r.content)
+          PY
