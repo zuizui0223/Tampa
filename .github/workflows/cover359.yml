@@ -25,6 +25,13 @@ jobs:
           print('SOURCE',len(y),y.site.nunique(),y.columns.tolist())
           print('SUPPORT',y[['sg_cover','epiphyte_cover','algae_cover']].describe().to_dict())
           D=pd.read_csv('results/amphipods356.csv',index_col=0)
+          # UK supplementary classification only. Tube-making versus sediment burrows.
+          # https://www.pecriominho.org/en/invertebrata/leptocheirus-pilosus
+          D.loc['Leptocheirus pilosus',['builder','dweller']]=[1.,1.]
+          # https://helcom.fi/wp-content/uploads/2019/08/HELCOM-Red-List-Corophium-multisetosum.pdf
+          D.loc['Corophium multisetosum','dweller']=1.
+          # Treatise on Zoology, Crustacea 4B, discussion of mud tubes (Ledoyer 1969).
+          D.loc['Microprotopus maculatus','dweller']=1.
           code=Path('analysis/359_reversal.py').read_text()
           exec('def pairs('+code.split('def pairs(')[1].split('def panel(')[0])
           env=pd.DataFrame(dict(site=y.site,region='British Isles',block=y.site,d=y.sg_cover,epiphytes=y.epiphyte_cover,m=y.algae_cover))
