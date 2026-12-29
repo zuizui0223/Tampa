@@ -43,5 +43,5 @@ print('PAIRED365',a.shape)
 for row in a:print('EI365',','.join('%.9g'%v for v in row))
 # Check dependence on part and repeated mechanics labels
 from collections import Counter
-print('PARTS365',Counter(r.get('D') for r in m if key(r) in bend and len(widths[key(r)])==1),Counter(len(bend[k]) for k in bend if len(widths[k])==1))
-print('FIRST365',[r for r in m if key(r)==('0','1','1')][:10])
+print('PARTS365',Counter(r.get('D') for r in m if all(j in r for j in 'ABC') and key(r) in bend and len(widths[key(r)])==1),Counter(len(bend[k]) for k in bend if len(widths[k])==1))
+print('FIRST365',[r for r in m if all(j in r for j in 'ABC') and key(r)==('0','1','1')][:10])
