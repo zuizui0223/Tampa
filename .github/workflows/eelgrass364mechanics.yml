@@ -1,0 +1,19 @@
+name: Eelgrass 364 mechanics
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/364_mechanics.py','.github/workflows/eelgrass364mechanics.yml','analysis/364_collect.py']
+permissions:
+  contents: read
+jobs:
+  mechanics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/364_mechanics.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measured364
+          path: |
+            spring364.csv
+            *.xlsx*.json
