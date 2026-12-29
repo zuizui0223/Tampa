@@ -1,0 +1,4142 @@
+{
+  "ZEN": {
+    "builder": {
+      "n_units": 42,
+      "coexist": 26,
+      "positives": [
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Cymadusa compta",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Microdeutopus gryllotalpa",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Dexamine spinosa",
+        "Dexamine thea",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Eogammarus possjeticus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Phtisica marina",
+        "Pleustes panoplus",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens",
+        "Stenothoe minuta"
+      ],
+      "excess": {
+        "between": {
+          "sites": 26,
+          "r": -0.2336806928329806,
+          "p": 0.3103,
+          "slope": -0.042089574993489365
+        },
+        "by_region": {
+          "East.Atlantic": null,
+          "East.Pacific": {
+            "sites": 11,
+            "r": -0.39966632753787257,
+            "p": 0.2174,
+            "slope": -0.06049356394977852
+          },
+          "West.Atlantic": {
+            "sites": 6,
+            "r": -0.193269865113421,
+            "p": 0.6938,
+            "slope": -0.05348051903172521
+          },
+          "West.Pacific": {
+            "sites": 6,
+            "r": 0.44270258958806813,
+            "p": 0.3838,
+            "slope": 0.17026805877481987
+          }
+        },
+        "raw_density": {
+          "sites": 26,
+          "r": -0.34938445999820766,
+          "p": 0.1394,
+          "slope": -0.00017260810748213903
+        },
+        "additional28": {
+          "sites": 16,
+          "r": -0.2007949869329299,
+          "p": 0.5171,
+          "slope": -0.02994082863361346
+        },
+        "initial14": {
+          "sites": 8,
+          "r": -0.7461728451285913,
+          "p": 0.0527,
+          "slope": -0.19337712908705595
+        },
+        "paired_prefix": {
+          "sites": 22,
+          "r": -0.5108794727979791,
+          "p": 0.1497,
+          "slope": -0.07748620770628713
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.4394874714,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.5219076981,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.1784643344,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": -0.2298850575,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": 0.1428003972,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": null,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": 0.0948766603,
+          "density": 93.50331,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "excess": 0.0142857143,
+          "density": 319.90069,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": -0.067965368,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": 0.2387755102,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": -0.0196078431,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": -0.1428571429,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": -0.1587301587,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.3060606061,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": -0.3904320988,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.2518726592,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.4638005129,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.2787221218,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": -0.0218843969,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": -0.1947773973,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": 0.0069444444,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": null,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": -0.5134770889,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": 0.249122807,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": null,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": null,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": -0.3128147482,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": -0.2554260808,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": -0.3901515152,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.6425221192,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 26,
+          "r": -0.42430098550241563,
+          "p": 0.0659,
+          "slope": -0.08425188808066676
+        },
+        "additional28": {
+          "sites": 16,
+          "r": -0.45570200703082714,
+          "p": 0.1115,
+          "slope": -0.0752278998557339
+        },
+        "paired_prefix": {
+          "sites": 22,
+          "r": -0.3235045677834284,
+          "p": 0.2194,
+          "slope": -0.05091667405808428
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 26,
+          "r": -0.5835873757600654,
+          "p": 0.0112,
+          "slope": -1.1807580140766831
+        },
+        "additional28": {
+          "sites": 16,
+          "r": -0.6325320352491982,
+          "p": 0.0394,
+          "slope": -1.240578551385467
+        },
+        "paired_prefix": {
+          "sites": 22,
+          "r": -0.6168508640139345,
+          "p": 0.0921,
+          "slope": -1.3382522953563825
+        }
+      }
+    },
+    "dweller": {
+      "n_units": 42,
+      "coexist": 30,
+      "positives": [
+        "Ampelisca agassizi",
+        "Ampelisca macrocephala",
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe plumulosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Aora gracilis",
+        "Aoroides columbiae",
+        "Aoroides curvipes",
+        "Bemlos macromanus",
+        "Corophium volutator",
+        "Crassicorophium bonellii",
+        "Cymadusa compta",
+        "Ericthonius difformis",
+        "Ericthonius punctatus",
+        "Gammaropsis nitida",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Leptocheirus pinguis",
+        "Leptocheirus plumulosus",
+        "Microdeutopus gryllotalpa",
+        "Microprotopus raneyi",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum",
+        "Monocorophium uenoi",
+        "Photis brevipes",
+        "Sinocorophium heteroceratum",
+        "Sunamphitoe pelagica",
+        "Unciola irrorata"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Dexamine spinosa",
+        "Dexamine thea",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Eogammarus possjeticus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Phtisica marina",
+        "Pleustes panoplus",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens",
+        "Stenothoe minuta"
+      ],
+      "excess": {
+        "between": {
+          "sites": 30,
+          "r": -0.22316711404061598,
+          "p": 0.3302,
+          "slope": -0.04488520936681438
+        },
+        "by_region": {
+          "East.Atlantic": {
+            "sites": 6,
+            "r": -0.307077099494848,
+            "p": 0.553,
+            "slope": -0.04012356278950978
+          },
+          "East.Pacific": {
+            "sites": 11,
+            "r": -0.2102800478647075,
+            "p": 0.5341,
+            "slope": -0.03918205876147128
+          },
+          "West.Atlantic": {
+            "sites": 7,
+            "r": -0.5596961081414482,
+            "p": 0.2043,
+            "slope": -0.12817397613815065
+          },
+          "West.Pacific": {
+            "sites": 6,
+            "r": 0.30298428916393394,
+            "p": 0.535,
+            "slope": 0.14952185380798957
+          }
+        },
+        "raw_density": {
+          "sites": 30,
+          "r": -0.3135170344852088,
+          "p": 0.1508,
+          "slope": -0.00017439847813262212
+        },
+        "additional28": {
+          "sites": 20,
+          "r": -0.13458205766544964,
+          "p": 0.6646,
+          "slope": -0.02560397448377556
+        },
+        "initial14": {
+          "sites": 9,
+          "r": -0.7806430592685975,
+          "p": 0.0191,
+          "slope": -0.18166582564718897
+        },
+        "paired_prefix": {
+          "sites": 24,
+          "r": -0.49195177490846825,
+          "p": 0.0972,
+          "slope": -0.08285660754416654
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.49903869,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.5219076981,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.1946716698,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": -0.1557692308,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": 0.1428003972,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": -0.0124223602,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": 0.0948766603,
+          "density": 93.50331,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "excess": 0.0142857143,
+          "density": 319.90069,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": 0.123992674,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": 0.1966603053,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": 0.2875615764,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": -0.1365079365,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": -0.1587301587,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.3060606061,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": -0.0861876915,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.1076685753,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.1956962248,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.1875774687,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": -0.0429411765,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": -0.1947773973,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": 0.2015873016,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": 0.1666666667,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": -0.5134770889,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": 0.253092006,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": -0.1486842105,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": 0.153256705,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": -0.3128147482,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": -0.2554260808,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": -0.4204545455,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.7506868371,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 30,
+          "r": -0.33929765028234676,
+          "p": 0.1233,
+          "slope": -0.07628908073003449
+        },
+        "additional28": {
+          "sites": 20,
+          "r": -0.2902735128929647,
+          "p": 0.2885,
+          "slope": -0.052655283173932574
+        },
+        "paired_prefix": {
+          "sites": 24,
+          "r": -0.399341722164889,
+          "p": 0.1392,
+          "slope": -0.05671206101330218
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 30,
+          "r": -0.3695608902539927,
+          "p": 0.0973,
+          "slope": -0.643746017186822
+        },
+        "additional28": {
+          "sites": 20,
+          "r": -0.311406331773084,
+          "p": 0.277,
+          "slope": -0.4573941470582698
+        },
+        "paired_prefix": {
+          "sites": 24,
+          "r": -0.5112258312323102,
+          "p": 0.1211,
+          "slope": -0.7215883762288874
+        }
+      }
+    }
+  },
+  "NEP": {
+    "builder": {
+      "n_units": 481,
+      "coexist": 223,
+      "positives": [
+        "Ampithoe lacertosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Ericthonius brasiliensis",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "free": [
+        "Allorchestes angusta",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens"
+      ],
+      "excess": {
+        "between": {
+          "sites": 30,
+          "r": 0.03377017597590656,
+          "p": 0.8779,
+          "slope": 0.009143165852976087
+        },
+        "within": {
+          "n_sites": 25,
+          "n_units": 182,
+          "slope": -0.04217944537671017,
+          "site_flip_p": 0.3707
+        },
+        "by_region": {
+          "AK": {
+            "sites": 5,
+            "r": -0.5557714562167098,
+            "p": 0.3383,
+            "slope": -0.13329703423851805
+          },
+          "BB": {
+            "sites": 6,
+            "r": -0.4556918892874547,
+            "p": 0.3723,
+            "slope": -0.27046340160575744
+          },
+          "BC": {
+            "sites": 4,
+            "r": 0.811096456487134,
+            "p": 0.2951,
+            "slope": 0.14663133324648805
+          },
+          "OR": {
+            "sites": 5,
+            "r": -0.04113873507005159,
+            "p": 0.9773,
+            "slope": -0.022435982954957974
+          },
+          "SD": {
+            "sites": 5,
+            "r": 0.33952658773656247,
+            "p": 0.6143,
+            "slope": 0.08747914163270364
+          },
+          "WA": {
+            "sites": 5,
+            "r": -0.43322779335849976,
+            "p": 0.4874,
+            "slope": -0.048150987333191765
+          }
+        },
+        "raw_density": {
+          "sites": 30,
+          "r": 0.0811069211241781,
+          "p": 0.7512,
+          "slope": 0.00010083060864881866
+        }
+      },
+      "site_values": {
+        "AK.A": {
+          "excess": -0.4979036145,
+          "density": 773.5,
+          "region": "AK"
+        },
+        "AK.B": {
+          "excess": 0.1326732673,
+          "density": 269.4166666667,
+          "region": "AK"
+        },
+        "AK.C": {
+          "excess": null,
+          "density": 392.0833333333,
+          "region": "AK"
+        },
+        "AK.D": {
+          "excess": -0.0964120093,
+          "density": 112.0,
+          "region": "AK"
+        },
+        "AK.E": {
+          "excess": -0.0878628426,
+          "density": 365.0833333333,
+          "region": "AK"
+        },
+        "AK.F": {
+          "excess": 0.0425425425,
+          "density": 366.5454545455,
+          "region": "AK"
+        },
+        "BB.A": {
+          "excess": -0.1211134261,
+          "density": 281.046875,
+          "region": "BB"
+        },
+        "BB.B": {
+          "excess": -0.3793679009,
+          "density": 167.7199074074,
+          "region": "BB"
+        },
+        "BB.C": {
+          "excess": 0.1940575498,
+          "density": 130.8333333333,
+          "region": "BB"
+        },
+        "BB.D": {
+          "excess": -0.190938297,
+          "density": 112.4264705882,
+          "region": "BB"
+        },
+        "BB.E": {
+          "excess": 0.5074780356,
+          "density": 103.0277777778,
+          "region": "BB"
+        },
+        "BB.F": {
+          "excess": 0.0986515533,
+          "density": 179.3161764706,
+          "region": "BB"
+        },
+        "BC.A": {
+          "excess": null,
+          "density": 631.5294117647,
+          "region": "BC"
+        },
+        "BC.B": {
+          "excess": -0.3836471354,
+          "density": 96.2352941176,
+          "region": "BC"
+        },
+        "BC.C": {
+          "excess": -0.0741139847,
+          "density": 419.2941176471,
+          "region": "BC"
+        },
+        "BC.D": {
+          "excess": 0.27,
+          "density": 912.0,
+          "region": "BC"
+        },
+        "BC.E": {
+          "excess": -0.1400633947,
+          "density": 813.8888888889,
+          "region": "BC"
+        },
+        "OR.A": {
+          "excess": 0.3550232378,
+          "density": 74.8015873016,
+          "region": "OR"
+        },
+        "OR.B": {
+          "excess": -0.0750972673,
+          "density": 73.4126984127,
+          "region": "OR"
+        },
+        "OR.C": {
+          "excess": 0.0950262467,
+          "density": 53.2098765432,
+          "region": "OR"
+        },
+        "OR.D": {
+          "excess": 0.1185508366,
+          "density": 85.1851851852,
+          "region": "OR"
+        },
+        "OR.E": {
+          "excess": 0.22,
+          "density": 55.9259259259,
+          "region": "OR"
+        },
+        "SD.A": {
+          "excess": -0.0053025034,
+          "density": 252.125,
+          "region": "SD"
+        },
+        "SD.B": {
+          "excess": -0.1541687925,
+          "density": 401.5555555556,
+          "region": "SD"
+        },
+        "SD.C": {
+          "excess": 0.0292217576,
+          "density": 148.3333333333,
+          "region": "SD"
+        },
+        "SD.D": {
+          "excess": 0.3552620826,
+          "density": 573.8888888889,
+          "region": "SD"
+        },
+        "SD.E": {
+          "excess": -0.0651309744,
+          "density": 395.5294117647,
+          "region": "SD"
+        },
+        "WA.A": {
+          "excess": -0.4208682859,
+          "density": 44.875,
+          "region": "WA"
+        },
+        "WA.B": {
+          "excess": -0.349527592,
+          "density": 59.8823529412,
+          "region": "WA"
+        },
+        "WA.C": {
+          "excess": -0.2138269216,
+          "density": 38.7333333333,
+          "region": "WA"
+        },
+        "WA.D": {
+          "excess": -0.3677513618,
+          "density": 96.125,
+          "region": "WA"
+        },
+        "WA.E": {
+          "excess": -0.3029261927,
+          "density": 26.275,
+          "region": "WA"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 30,
+          "r": -0.010669184568024955,
+          "p": 0.9648,
+          "slope": -0.002879949011699696
+        },
+        "within": {
+          "n_sites": 25,
+          "n_units": 182,
+          "slope": -0.03705660524671392,
+          "site_flip_p": 0.3914
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 30,
+          "r": -0.08164327821123234,
+          "p": 0.6964,
+          "slope": -0.22055496830598678
+        },
+        "within": {
+          "n_sites": 25,
+          "n_units": 182,
+          "slope": -0.3198526882147522,
+          "site_flip_p": 0.309
+        }
+      }
+    },
+    "dweller": {
+      "n_units": 481,
+      "coexist": 246,
+      "positives": [
+        "Ampithoe lacertosa",
+        "Ampithoe plumulosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Bemlos macromanus",
+        "Ericthonius brasiliensis",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum",
+        "Photis brevipes"
+      ],
+      "free": [
+        "Allorchestes angusta",
+        "Caprella californica",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens"
+      ],
+      "excess": {
+        "between": {
+          "sites": 31,
+          "r": 0.029852435394405612,
+          "p": 0.8984,
+          "slope": 0.007699764610559415
+        },
+        "within": {
+          "n_sites": 25,
+          "n_units": 207,
+          "slope": -0.0269881783273768,
+          "site_flip_p": 0.4203
+        },
+        "by_region": {
+          "AK": {
+            "sites": 6,
+            "r": -0.5724351753126852,
+            "p": 0.2224,
+            "slope": -0.14956212886319664
+          },
+          "BB": {
+            "sites": 6,
+            "r": -0.49008820445473755,
+            "p": 0.3216,
+            "slope": -0.27722535696486184
+          },
+          "BC": {
+            "sites": 4,
+            "r": 0.8109866143696894,
+            "p": 0.2951,
+            "slope": 0.14663859563935247
+          },
+          "OR": {
+            "sites": 5,
+            "r": 0.15078097502201604,
+            "p": 0.8487,
+            "slope": 0.032861757417483935
+          },
+          "SD": {
+            "sites": 5,
+            "r": 0.29951542081971516,
+            "p": 0.6504,
+            "slope": 0.07107862562064741
+          },
+          "WA": {
+            "sites": 5,
+            "r": -0.060693961295827194,
+            "p": 0.901,
+            "slope": -0.00625622130208477
+          }
+        },
+        "raw_density": {
+          "sites": 31,
+          "r": 0.07577160751111409,
+          "p": 0.7724,
+          "slope": 8.994750133895752e-05
+        }
+      },
+      "site_values": {
+        "AK.A": {
+          "excess": -0.4979036145,
+          "density": 773.5,
+          "region": "AK"
+        },
+        "AK.B": {
+          "excess": 0.1326732673,
+          "density": 269.4166666667,
+          "region": "AK"
+        },
+        "AK.C": {
+          "excess": -0.3527777778,
+          "density": 392.0833333333,
+          "region": "AK"
+        },
+        "AK.D": {
+          "excess": -0.0964120093,
+          "density": 112.0,
+          "region": "AK"
+        },
+        "AK.E": {
+          "excess": -0.1660915784,
+          "density": 365.0833333333,
+          "region": "AK"
+        },
+        "AK.F": {
+          "excess": 0.0425425425,
+          "density": 366.5454545455,
+          "region": "AK"
+        },
+        "BB.A": {
+          "excess": -0.0816848069,
+          "density": 281.046875,
+          "region": "BB"
+        },
+        "BB.B": {
+          "excess": -0.3793679009,
+          "density": 167.7199074074,
+          "region": "BB"
+        },
+        "BB.C": {
+          "excess": 0.1797274785,
+          "density": 130.8333333333,
+          "region": "BB"
+        },
+        "BB.D": {
+          "excess": -0.1188876947,
+          "density": 112.4264705882,
+          "region": "BB"
+        },
+        "BB.E": {
+          "excess": 0.5074780356,
+          "density": 103.0277777778,
+          "region": "BB"
+        },
+        "BB.F": {
+          "excess": 0.0315467575,
+          "density": 179.3161764706,
+          "region": "BB"
+        },
+        "BC.A": {
+          "excess": null,
+          "density": 631.5294117647,
+          "region": "BC"
+        },
+        "BC.B": {
+          "excess": -0.3836471354,
+          "density": 96.2352941176,
+          "region": "BC"
+        },
+        "BC.C": {
+          "excess": -0.0698379815,
+          "density": 419.2941176471,
+          "region": "BC"
+        },
+        "BC.D": {
+          "excess": 0.27,
+          "density": 912.0,
+          "region": "BC"
+        },
+        "BC.E": {
+          "excess": -0.1400633947,
+          "density": 813.8888888889,
+          "region": "BC"
+        },
+        "OR.A": {
+          "excess": 0.2305244496,
+          "density": 74.8015873016,
+          "region": "OR"
+        },
+        "OR.B": {
+          "excess": 0.0747325726,
+          "density": 73.4126984127,
+          "region": "OR"
+        },
+        "OR.C": {
+          "excess": 0.0860119277,
+          "density": 53.2098765432,
+          "region": "OR"
+        },
+        "OR.D": {
+          "excess": 0.0930943581,
+          "density": 85.1851851852,
+          "region": "OR"
+        },
+        "OR.E": {
+          "excess": 0.1286713287,
+          "density": 55.9259259259,
+          "region": "OR"
+        },
+        "SD.A": {
+          "excess": -0.0036438833,
+          "density": 252.125,
+          "region": "SD"
+        },
+        "SD.B": {
+          "excess": -0.1659385926,
+          "density": 401.5555555556,
+          "region": "SD"
+        },
+        "SD.C": {
+          "excess": 0.0292217576,
+          "density": 148.3333333333,
+          "region": "SD"
+        },
+        "SD.D": {
+          "excess": 0.3134451806,
+          "density": 573.8888888889,
+          "region": "SD"
+        },
+        "SD.E": {
+          "excess": -0.0572556298,
+          "density": 395.5294117647,
+          "region": "SD"
+        },
+        "WA.A": {
+          "excess": -0.2484326837,
+          "density": 44.875,
+          "region": "WA"
+        },
+        "WA.B": {
+          "excess": -0.3874657483,
+          "density": 59.8823529412,
+          "region": "WA"
+        },
+        "WA.C": {
+          "excess": -0.2343986965,
+          "density": 38.7333333333,
+          "region": "WA"
+        },
+        "WA.D": {
+          "excess": -0.3309372315,
+          "density": 96.125,
+          "region": "WA"
+        },
+        "WA.E": {
+          "excess": -0.3818610069,
+          "density": 26.275,
+          "region": "WA"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 31,
+          "r": 0.002667582964530652,
+          "p": 0.992,
+          "slope": 0.0007024249393951001
+        },
+        "within": {
+          "n_sites": 25,
+          "n_units": 207,
+          "slope": -0.011282153276031054,
+          "site_flip_p": 0.7362
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 31,
+          "r": -0.049352445466170757,
+          "p": 0.8176,
+          "slope": -0.1280320549736507
+        },
+        "within": {
+          "n_sites": 25,
+          "n_units": 207,
+          "slope": -0.17786786532281798,
+          "site_flip_p": 0.4929
+        }
+      }
+    }
+  },
+  "MarineGEO": {
+    "builder": {
+      "n_units": 18,
+      "coexist": 13,
+      "positives": [
+        "Ampelisca verrilli",
+        "Ampithoe longimana",
+        "Apocorophium lacustre",
+        "Cymadusa compta",
+        "Ericthonius brasiliensis",
+        "Lembos websteri"
+      ],
+      "free": [
+        "Dulichiella appendiculata",
+        "Gammarus mucronatus",
+        "Gammarus tigrinus",
+        "Paracaprella tenuis"
+      ],
+      "excess": {
+        "between": {
+          "sites": 5,
+          "r": 0.30881409226950157,
+          "p": 0.8356,
+          "slope": 0.031323158808579714
+        },
+        "within": {
+          "n_sites": 1,
+          "n_units": 6,
+          "slope": 0.0790120742174786,
+          "site_flip_p": null
+        },
+        "by_region": {
+          "USA-IRL": null,
+          "USA-MDA": null
+        },
+        "raw_density": {
+          "sites": 5,
+          "r": 0.47580646764850115,
+          "p": 0.9177,
+          "slope": 0.0004051470940902904
+        }
+      },
+      "site_values": {
+        "Bear_Point_Seagrass": {
+          "excess": -0.0721949589,
+          "density": 129.2444444444,
+          "region": "USA-IRL"
+        },
+        "Cadle_Creek_SAV": {
+          "excess": 0.1312525618,
+          "density": 272.0,
+          "region": "USA-MDA"
+        },
+        "Canninghouse_Bay_SAV": {
+          "excess": 0.2095144953,
+          "density": 96.0,
+          "region": "USA-MDA"
+        },
+        "Round_Island_Seagrass": {
+          "excess": 0.1866694583,
+          "density": 352.0888888889,
+          "region": "USA-IRL"
+        },
+        "Sellman_Creek_SAV": {
+          "excess": 0.1873878726,
+          "density": 59.2,
+          "region": "USA-MDA"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 5,
+          "r": 0.24513647156700596,
+          "p": 0.8356,
+          "slope": 0.020039806785622217
+        },
+        "within": {
+          "n_sites": 1,
+          "n_units": 6,
+          "slope": 0.1379824209149791,
+          "site_flip_p": null
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 5,
+          "r": 0.4145989643132835,
+          "p": 0.8356,
+          "slope": 0.573272145167335
+        },
+        "within": {
+          "n_sites": 1,
+          "n_units": 6,
+          "slope": 0.4466810757620151,
+          "site_flip_p": null
+        }
+      }
+    },
+    "dweller": {
+      "n_units": 18,
+      "coexist": 13,
+      "positives": [
+        "Ampelisca verrilli",
+        "Ampithoe longimana",
+        "Ampithoe ramondi",
+        "Apocorophium lacustre",
+        "Cymadusa compta",
+        "Ericthonius brasiliensis",
+        "Lembos websteri"
+      ],
+      "free": [
+        "Dulichiella appendiculata",
+        "Gammarus mucronatus",
+        "Gammarus tigrinus",
+        "Paracaprella tenuis"
+      ],
+      "excess": {
+        "between": {
+          "sites": 5,
+          "r": 0.30881409226950196,
+          "p": 0.8356,
+          "slope": 0.031323158808579755
+        },
+        "within": {
+          "n_sites": 1,
+          "n_units": 6,
+          "slope": 0.07901207421747865,
+          "site_flip_p": null
+        },
+        "by_region": {
+          "USA-IRL": null,
+          "USA-MDA": null
+        },
+        "raw_density": {
+          "sites": 5,
+          "r": 0.47580646764850154,
+          "p": 0.9177,
+          "slope": 0.0004051470940902908
+        }
+      },
+      "site_values": {
+        "Bear_Point_Seagrass": {
+          "excess": -0.0721949589,
+          "density": 129.2444444444,
+          "region": "USA-IRL"
+        },
+        "Cadle_Creek_SAV": {
+          "excess": 0.1312525618,
+          "density": 272.0,
+          "region": "USA-MDA"
+        },
+        "Canninghouse_Bay_SAV": {
+          "excess": 0.2095144953,
+          "density": 96.0,
+          "region": "USA-MDA"
+        },
+        "Round_Island_Seagrass": {
+          "excess": 0.1866694583,
+          "density": 352.0888888889,
+          "region": "USA-IRL"
+        },
+        "Sellman_Creek_SAV": {
+          "excess": 0.1873878726,
+          "density": 59.2,
+          "region": "USA-MDA"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 5,
+          "r": 0.2451364715670065,
+          "p": 0.8356,
+          "slope": 0.020039806785622255
+        },
+        "within": {
+          "n_sites": 1,
+          "n_units": 6,
+          "slope": 0.13798242091497914,
+          "site_flip_p": null
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 5,
+          "r": 0.4145989643132835,
+          "p": 0.8356,
+          "slope": 0.573272145167335
+        },
+        "within": {
+          "n_sites": 1,
+          "n_units": 6,
+          "slope": 0.4466810757620152,
+          "site_flip_p": null
+        }
+      }
+    }
+  },
+  "MarineGEO_coverage": {
+    "n": 17,
+    "new_literature": [
+      "Ampelisca verrilli",
+      "Ampithoe ramondi",
+      "Ericthonius brasiliensis",
+      "Gammarus tigrinus",
+      "Lembos websteri"
+    ],
+    "new_ZEN": [
+      "Lembos websteri",
+      "Paracaprella tenuis"
+    ],
+    "builder_or_free": 10,
+    "dweller_or_free": 11
+  },
+  "AxIOM_coverage": {
+    "n": 55,
+    "new_literature": [
+      "Ampithoe ramondi",
+      "Gammarus aequicauda",
+      "Lembos websteri",
+      "Pseudoprotella phasma"
+    ],
+    "new_ZEN": [
+      "Lembos websteri",
+      "Phtisica marina"
+    ],
+    "builder_or_free": 6,
+    "dweller_or_free": 11
+  },
+  "ZEN_deletion": {
+    "Accedomoera vagor": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2314996930747891,
+        "p": 0.3154,
+        "slope": -0.04184032734503283
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5804227485305892,
+        "p": 0.0118,
+        "slope": -1.1761629445788095
+      }
+    },
+    "Allorchestes angusta": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2338480936785287,
+        "p": 0.3098,
+        "slope": -0.04213874855250629
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5845804581537055,
+        "p": 0.0109,
+        "slope": -1.184259755756733
+      }
+    },
+    "Ampithoe lacertosa": {
+      "excess": {
+        "sites": 22,
+        "r": -0.14852700751151396,
+        "p": 0.4661,
+        "slope": -0.025523674024651048
+      },
+      "log_mean_ratio": {
+        "sites": 22,
+        "r": -0.4627881289816796,
+        "p": 0.0267,
+        "slope": -1.0099724408219966
+      }
+    },
+    "Ampithoe longimana": {
+      "excess": {
+        "sites": 25,
+        "r": -0.1684791916469367,
+        "p": 0.4865,
+        "slope": -0.03277046620961839
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.4142805976042267,
+        "p": 0.0933,
+        "slope": -0.9270856693617598
+      }
+    },
+    "Ampithoe sectimana": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23369105254744418,
+        "p": 0.3103,
+        "slope": -0.04209259067192836
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5826239762212186,
+        "p": 0.0112,
+        "slope": -1.1781054370440036
+      }
+    },
+    "Ampithoe valida": {
+      "excess": {
+        "sites": 25,
+        "r": -0.29917217297792964,
+        "p": 0.1902,
+        "slope": -0.06336985460589818
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.5546945232641635,
+        "p": 0.0188,
+        "slope": -1.2948851171476443
+      }
+    },
+    "Aoroides columbiae": {
+      "excess": {
+        "sites": 26,
+        "r": -0.22538124333376397,
+        "p": 0.332,
+        "slope": -0.04134597182177455
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.6410757147921261,
+        "p": 0.0052,
+        "slope": -1.4488190252586202
+      }
+    },
+    "Apherusa cirrus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Calliopius laeviusculus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Caprella californica": {
+      "excess": {
+        "sites": 26,
+        "r": -0.12425920609585896,
+        "p": 0.6086,
+        "slope": -0.02516792793338606
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.49541507597155715,
+        "p": 0.0401,
+        "slope": -1.053739803540745
+      }
+    },
+    "Caprella carinata": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23445147907545616,
+        "p": 0.3093,
+        "slope": -0.04217368614453955
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5879248508227093,
+        "p": 0.0107,
+        "slope": -1.1858750703086172
+      }
+    },
+    "Caprella drepanochir": {
+      "excess": {
+        "sites": 25,
+        "r": -0.3857117643618373,
+        "p": 0.0869,
+        "slope": -0.0783811520775251
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.6112809336262511,
+        "p": 0.0073,
+        "slope": -1.413232605321739
+      }
+    },
+    "Caprella equilibra": {
+      "excess": {
+        "sites": 25,
+        "r": -0.3196739870272653,
+        "p": 0.1708,
+        "slope": -0.058882363621466045
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.6206902554074083,
+        "p": 0.0053,
+        "slope": -1.229991043595094
+      }
+    },
+    "Caprella incisa": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2375769147609969,
+        "p": 0.3016,
+        "slope": -0.04274465235485636
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5841562708777367,
+        "p": 0.011,
+        "slope": -1.1819083202264533
+      }
+    },
+    "Caprella kroyeri": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23656150288530525,
+        "p": 0.2934,
+        "slope": -0.0437343794727142
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5826836898599707,
+        "p": 0.0103,
+        "slope": -1.200741483046455
+      }
+    },
+    "Caprella laeviuscula": {
+      "excess": {
+        "sites": 26,
+        "r": -0.22182973990472396,
+        "p": 0.3528,
+        "slope": -0.0429169443373859
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5712269875329246,
+        "p": 0.0148,
+        "slope": -1.1716210501727868
+      }
+    },
+    "Caprella mutica": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2356598905544275,
+        "p": 0.3066,
+        "slope": -0.04253842038682201
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5907517603584589,
+        "p": 0.0102,
+        "slope": -1.2029677916378734
+      }
+    },
+    "Caprella penantis": {
+      "excess": {
+        "sites": 26,
+        "r": -0.22036492597947502,
+        "p": 0.3488,
+        "slope": -0.038333820438232004
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5542474684547803,
+        "p": 0.0199,
+        "slope": -1.0798871752468608
+      }
+    },
+    "Caprella scaura": {
+      "excess": {
+        "sites": 25,
+        "r": -0.23881545323813885,
+        "p": 0.3048,
+        "slope": -0.04308353161719665
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.58278507260077,
+        "p": 0.0118,
+        "slope": -1.180137519184155
+      }
+    },
+    "Cymadusa compta": {
+      "excess": {
+        "sites": 26,
+        "r": -0.22228395273532225,
+        "p": 0.3279,
+        "slope": -0.041362221279610374
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5859897947033011,
+        "p": 0.0103,
+        "slope": -1.2162353828387777
+      }
+    },
+    "Dexamine spinosa": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2557071889411956,
+        "p": 0.2635,
+        "slope": -0.04564728939196573
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5715424486031371,
+        "p": 0.0132,
+        "slope": -1.1620240021101762
+      }
+    },
+    "Dexamine thea": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Dulichiella appendiculata": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23380771497011496,
+        "p": 0.3107,
+        "slope": -0.04205511674742655
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5859996374532556,
+        "p": 0.011,
+        "slope": -1.178787473282501
+      }
+    },
+    "Echinogammarus marinus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Elasmopus levis": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2461262077354404,
+        "p": 0.2649,
+        "slope": -0.047760832869940074
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5732268023272333,
+        "p": 0.011,
+        "slope": -1.2201221189765206
+      }
+    },
+    "Elasmopus rapax": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2742906089448991,
+        "p": 0.2294,
+        "slope": -0.05023302176646303
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5886171856943588,
+        "p": 0.011,
+        "slope": -1.2275589631073671
+      }
+    },
+    "Eogammarus confervicolus": {
+      "excess": {
+        "sites": 25,
+        "r": -0.2291759320025964,
+        "p": 0.3349,
+        "slope": -0.040918288605943924
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.5804361145526703,
+        "p": 0.012,
+        "slope": -1.1369826814239448
+      }
+    },
+    "Eogammarus possjeticus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23065737096239372,
+        "p": 0.3162,
+        "slope": -0.04176114177195811
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.584653261005395,
+        "p": 0.0111,
+        "slope": -1.1819882347099646
+      }
+    },
+    "Gammarus lawrencianus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Gammarus locusta": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2501620282450221,
+        "p": 0.2772,
+        "slope": -0.04473031575574492
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5916518776011339,
+        "p": 0.0102,
+        "slope": -1.194050007099233
+      }
+    },
+    "Gammarus mucronatus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.20092304049439466,
+        "p": 0.387,
+        "slope": -0.0356720943150305
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.555836364873777,
+        "p": 0.0161,
+        "slope": -1.1355348095798359
+      }
+    },
+    "Gammarus oceanicus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Gammarus salinus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Gammarus tigrinus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Grandidierella japonica": {
+      "excess": {
+        "sites": 26,
+        "r": -0.24166135530707905,
+        "p": 0.2998,
+        "slope": -0.04275711857484916
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5849288506700413,
+        "p": 0.0113,
+        "slope": -1.177538951152248
+      }
+    },
+    "Ischyrocerus anguipes": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23478904522132962,
+        "p": 0.3094,
+        "slope": -0.04248259040606528
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5845260850575029,
+        "p": 0.0111,
+        "slope": -1.1798674502723878
+      }
+    },
+    "Lembos websteri": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Melita palmata": {
+      "excess": {
+        "sites": 25,
+        "r": -0.2150377348015824,
+        "p": 0.3544,
+        "slope": -0.03871616883812864
+      },
+      "log_mean_ratio": {
+        "sites": 25,
+        "r": -0.5748031364087522,
+        "p": 0.0137,
+        "slope": -1.1636322639730097
+      }
+    },
+    "Metacaprella anomala": {
+      "excess": {
+        "sites": 26,
+        "r": -0.24089914562316203,
+        "p": 0.2988,
+        "slope": -0.04394736759657007
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5898478655941803,
+        "p": 0.0105,
+        "slope": -1.2053648964981192
+      }
+    },
+    "Microdeutopus gryllotalpa": {
+      "excess": {
+        "sites": 22,
+        "r": -0.3709920178951545,
+        "p": 0.1233,
+        "slope": -0.06798698654303424
+      },
+      "log_mean_ratio": {
+        "sites": 22,
+        "r": -0.7398221027594959,
+        "p": 0.0017,
+        "slope": -1.5558185103250455
+      }
+    },
+    "Monocorophium acherusicum": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2257965539471416,
+        "p": 0.3256,
+        "slope": -0.0411095885334612
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5791114423780739,
+        "p": 0.0129,
+        "slope": -1.1657812551619087
+      }
+    },
+    "Monocorophium insidiosum": {
+      "excess": {
+        "sites": 26,
+        "r": -0.18695314559027715,
+        "p": 0.4326,
+        "slope": -0.03634334769561235
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5411522216727461,
+        "p": 0.0224,
+        "slope": -1.1417920536044308
+      }
+    },
+    "Paracaprella tenuis": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2450026803090439,
+        "p": 0.2849,
+        "slope": -0.044126317433129954
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5909048969451918,
+        "p": 0.0101,
+        "slope": -1.1985792671308322
+      }
+    },
+    "Paradexamine barnardi": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2324136677768633,
+        "p": 0.3186,
+        "slope": -0.04131899941517708
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5833144106830184,
+        "p": 0.0108,
+        "slope": -1.1854556389900572
+      }
+    },
+    "Parallorchestes cowani": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23395413338806054,
+        "p": 0.3091,
+        "slope": -0.04217040199941231
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5846475662478982,
+        "p": 0.0109,
+        "slope": -1.1845457385888336
+      }
+    },
+    "Phtisica marina": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2346105055447721,
+        "p": 0.3088,
+        "slope": -0.04225365381435963
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5921434956368816,
+        "p": 0.0104,
+        "slope": -1.1976793467026066
+      }
+    },
+    "Pleustes panoplus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23927477000553576,
+        "p": 0.3006,
+        "slope": -0.0429848421438225
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5783326222790708,
+        "p": 0.0123,
+        "slope": -1.1699458647068806
+      }
+    },
+    "Podocerus brasiliensis": {
+      "excess": {
+        "sites": 26,
+        "r": -0.24079860443082568,
+        "p": 0.2958,
+        "slope": -0.04347171823171806
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5871760785597272,
+        "p": 0.011,
+        "slope": -1.2132162307102654
+      }
+    },
+    "Podocerus fulanus": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2336806928329806,
+        "p": 0.3103,
+        "slope": -0.042089574993489365
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5835873757600654,
+        "p": 0.0112,
+        "slope": -1.1807580140766831
+      }
+    },
+    "Pontogeneia rostrata": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2072720197704239,
+        "p": 0.3539,
+        "slope": -0.03799054570081893
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5294917921353071,
+        "p": 0.0181,
+        "slope": -1.2630531004188754
+      }
+    },
+    "Protohyale frequens": {
+      "excess": {
+        "sites": 26,
+        "r": -0.2451643395617058,
+        "p": 0.3248,
+        "slope": -0.05253521385947143
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.3845989318463,
+        "p": 0.1302,
+        "slope": -0.8718887679123883
+      }
+    },
+    "Stenothoe minuta": {
+      "excess": {
+        "sites": 26,
+        "r": -0.23380771497011496,
+        "p": 0.3107,
+        "slope": -0.04205511674742655
+      },
+      "log_mean_ratio": {
+        "sites": 26,
+        "r": -0.5859996374532556,
+        "p": 0.011,
+        "slope": -1.178787473282501
+      }
+    }
+  },
+  "diet_0": {
+    "builder": {
+      "n_units": 42,
+      "coexist": 12,
+      "positives": [
+        "Aoroides columbiae",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Eogammarus possjeticus",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Phtisica marina",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Stenothoe minuta"
+      ],
+      "excess": {
+        "between": {
+          "sites": 12,
+          "r": -0.2468334388671415,
+          "p": 0.3517,
+          "slope": -0.06201339387606287
+        },
+        "by_region": {
+          "East.Atlantic": null,
+          "East.Pacific": {
+            "sites": 7,
+            "r": -0.6150307220450505,
+            "p": 0.1418,
+            "slope": -0.09073382280600827
+          },
+          "West.Atlantic": null,
+          "West.Pacific": null
+        },
+        "raw_density": {
+          "sites": 12,
+          "r": -0.16338426963077868,
+          "p": 0.4788,
+          "slope": -0.00016057076195618545
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.1920713306,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.4606412571,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.1187530925,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": null,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": null,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": null,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": null,
+          "density": 93.50331,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "excess": null,
+          "density": 319.90069,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": -0.2545588778,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": 0.3464231355,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": null,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": null,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": null,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.4166666667,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": null,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.2435897436,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": null,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.513622975,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": 0.0477272727,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": -0.3963133641,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": null,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": null,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": null,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": null,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": null,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": null,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": null,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": null,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": -0.2487872488,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.3668229918,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 12,
+          "r": -0.2537336868907435,
+          "p": 0.4227,
+          "slope": -0.06976823137266598
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 12,
+          "r": -0.15976593939287148,
+          "p": 0.483,
+          "slope": -0.42829780640792237
+        }
+      }
+    },
+    "dweller": {
+      "n_units": 42,
+      "coexist": 17,
+      "positives": [
+        "Aora gracilis",
+        "Aoroides columbiae",
+        "Aoroides curvipes",
+        "Corophium volutator",
+        "Crassicorophium bonellii",
+        "Ericthonius difformis",
+        "Ericthonius punctatus",
+        "Gammaropsis nitida",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Leptocheirus pinguis",
+        "Leptocheirus plumulosus",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum",
+        "Monocorophium uenoi",
+        "Photis brevipes",
+        "Sinocorophium heteroceratum"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Eogammarus possjeticus",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Phtisica marina",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Stenothoe minuta"
+      ],
+      "excess": {
+        "between": {
+          "sites": 17,
+          "r": -0.1974638279873014,
+          "p": 0.5051,
+          "slope": -0.06523206662009533
+        },
+        "by_region": {
+          "East.Atlantic": null,
+          "East.Pacific": {
+            "sites": 9,
+            "r": -0.28845326240601543,
+            "p": 0.4507,
+            "slope": -0.07614495300948465
+          },
+          "West.Atlantic": null,
+          "West.Pacific": {
+            "sites": 5,
+            "r": 0.15379091315370563,
+            "p": 0.8013,
+            "slope": 0.1749669161076858
+          }
+        },
+        "raw_density": {
+          "sites": 17,
+          "r": -0.13551751933287642,
+          "p": 0.6906,
+          "slope": -0.00011820236950248424
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.3877099912,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.4606412571,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.2549069807,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": null,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": null,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": null,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": null,
+          "density": 93.50331,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "excess": null,
+          "density": 319.90069,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": 0.2498253564,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": 0.2568878974,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": 0.6003787879,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": -0.3666666667,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": null,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.4166666667,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": 0.2203431373,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": 0.2535818106,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.0598471764,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.2530434783,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": 0.0638945233,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": -0.3963133641,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": 0.4507168459,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": null,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": null,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": null,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": null,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": null,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": null,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": null,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": -0.3479340709,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.6654015887,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 17,
+          "r": 0.030355475907899963,
+          "p": 0.92,
+          "slope": 0.00978026930361891
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 17,
+          "r": -0.005779837184040086,
+          "p": 0.988,
+          "slope": -0.01826806821503014
+        }
+      }
+    }
+  },
+  "diet_1": {
+    "builder": {
+      "n_units": 42,
+      "coexist": 15,
+      "positives": [
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Cymadusa compta",
+        "Microdeutopus gryllotalpa"
+      ],
+      "free": [
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Caprella mutica",
+        "Dexamine spinosa",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Protohyale frequens"
+      ],
+      "excess": {
+        "between": {
+          "sites": 14,
+          "r": -0.5619301143817778,
+          "p": 0.0752,
+          "slope": -0.1252918450672933
+        },
+        "by_region": {
+          "East.Atlantic": null,
+          "East.Pacific": {
+            "sites": 6,
+            "r": -0.7825275858338028,
+            "p": 0.0886,
+            "slope": -0.16941175031599967
+          },
+          "West.Atlantic": {
+            "sites": 5,
+            "r": -0.7315901241799309,
+            "p": 0.1828,
+            "slope": -0.21262300336250747
+          },
+          "West.Pacific": null
+        },
+        "raw_density": {
+          "sites": 14,
+          "r": -0.5646119585497765,
+          "p": 0.077,
+          "slope": -0.00028936668920097135
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.4512195122,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.2352941176,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.0793650794,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": null,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": 0.0716960942,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": null,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": 0.0989010989,
+          "density": 93.50331,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "excess": 0.0142857143,
+          "density": 319.90069,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": null,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": null,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": null,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": null,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": null,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.2393162393,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": null,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.2594523703,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.4809308207,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.1669463087,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": -0.1316526611,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": null,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": null,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": null,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": null,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": 0.4485683987,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": null,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": null,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": -0.3818984547,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": -0.3863636364,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": null,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.9506688963,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 14,
+          "r": -0.7929448886109608,
+          "p": 0.0032,
+          "slope": -0.1698629814779089
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 14,
+          "r": -0.8031428729598594,
+          "p": 0.0035,
+          "slope": -2.2936078986918154
+        }
+      }
+    },
+    "dweller": {
+      "n_units": 42,
+      "coexist": 16,
+      "positives": [
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe plumulosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Bemlos macromanus",
+        "Cymadusa compta",
+        "Microdeutopus gryllotalpa",
+        "Sunamphitoe pelagica"
+      ],
+      "free": [
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Caprella mutica",
+        "Dexamine spinosa",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Protohyale frequens"
+      ],
+      "excess": {
+        "between": {
+          "sites": 15,
+          "r": -0.5680623015492764,
+          "p": 0.0614,
+          "slope": -0.1266046602135843
+        },
+        "by_region": {
+          "East.Atlantic": {
+            "sites": 4,
+            "r": 0.6029280260138312,
+            "p": 0.4162,
+            "slope": 0.10450123459479319
+          },
+          "East.Pacific": {
+            "sites": 6,
+            "r": -0.7920229502781931,
+            "p": 0.0864,
+            "slope": -0.1712784720291513
+          },
+          "West.Atlantic": {
+            "sites": 5,
+            "r": -0.7315901241799309,
+            "p": 0.1828,
+            "slope": -0.21262300336250747
+          },
+          "West.Pacific": null
+        },
+        "raw_density": {
+          "sites": 15,
+          "r": -0.570977368782795,
+          "p": 0.0709,
+          "slope": -0.00029233033058867236
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.4512195122,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.2352941176,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.0793650794,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": null,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": 0.0716960942,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": null,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": 0.0989010989,
+          "density": 93.50331,
+          "region": "East.Atlantic"
+        },
+        "FR.B": {
+          "excess": 0.0142857143,
+          "density": 319.90069,
+          "region": "East.Atlantic"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": null,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": null,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": null,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": null,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": null,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.2393162393,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": null,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.2767687886,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.4945205479,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.1669463087,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": -0.1316526611,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": null,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": null,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": null,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": null,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": 0.4485683987,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": null,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": 0.2222222222,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": -0.3818984547,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": -0.3863636364,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": null,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.9506688963,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 15,
+          "r": -0.6995358853381265,
+          "p": 0.0142,
+          "slope": -0.1669687572956157
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 15,
+          "r": -0.7674600136019244,
+          "p": 0.0068,
+          "slope": -2.0143012758681924
+        }
+      }
+    }
+  },
+  "split_FR": {
+    "builder": {
+      "n_units": 42,
+      "coexist": 26,
+      "positives": [
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Aoroides columbiae",
+        "Cymadusa compta",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Microdeutopus gryllotalpa",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Dexamine spinosa",
+        "Dexamine thea",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Eogammarus possjeticus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Phtisica marina",
+        "Pleustes panoplus",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens",
+        "Stenothoe minuta"
+      ],
+      "excess": {
+        "between": {
+          "sites": 25,
+          "r": -0.27903245623896433,
+          "p": 0.2249,
+          "slope": -0.051139649325537086
+        },
+        "by_region": {
+          "East.Atlantic": null,
+          "East.Pacific": {
+            "sites": 11,
+            "r": -0.39966632753787257,
+            "p": 0.2174,
+            "slope": -0.06049356394977852
+          },
+          "Mediterranean": null,
+          "West.Atlantic": {
+            "sites": 6,
+            "r": -0.193269865113421,
+            "p": 0.6938,
+            "slope": -0.05348051903172521
+          },
+          "West.Pacific": {
+            "sites": 6,
+            "r": 0.44270258958806813,
+            "p": 0.3838,
+            "slope": 0.17026805877481987
+          }
+        },
+        "raw_density": {
+          "sites": 25,
+          "r": -0.37700909128257143,
+          "p": 0.1133,
+          "slope": -0.00018595284539136577
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.4394874714,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.5219076981,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.1784643344,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": -0.2298850575,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": 0.1428003972,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": null,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": 0.0948766603,
+          "density": 93.50331,
+          "region": "Mediterranean"
+        },
+        "FR.B": {
+          "excess": 0.0142857143,
+          "density": 319.90069,
+          "region": "Mediterranean"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": -0.067965368,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": 0.2387755102,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": -0.0196078431,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": -0.1428571429,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": -0.1587301587,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.3060606061,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": -0.3904320988,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.2518726592,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.4638005129,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.2787221218,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": -0.0218843969,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": -0.1947773973,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": 0.0069444444,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": null,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": -0.5134770889,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": 0.249122807,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": null,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": null,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": -0.3128147482,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": -0.2554260808,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": -0.3901515152,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.6425221192,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 25,
+          "r": -0.4663552149425103,
+          "p": 0.0431,
+          "slope": -0.09467171752302735
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 25,
+          "r": -0.6289647098362806,
+          "p": 0.0068,
+          "slope": -1.3020474782630298
+        }
+      }
+    },
+    "dweller": {
+      "n_units": 42,
+      "coexist": 30,
+      "positives": [
+        "Ampelisca agassizi",
+        "Ampelisca macrocephala",
+        "Ampithoe lacertosa",
+        "Ampithoe longimana",
+        "Ampithoe plumulosa",
+        "Ampithoe sectimana",
+        "Ampithoe valida",
+        "Aora gracilis",
+        "Aoroides columbiae",
+        "Aoroides curvipes",
+        "Bemlos macromanus",
+        "Corophium volutator",
+        "Crassicorophium bonellii",
+        "Cymadusa compta",
+        "Ericthonius difformis",
+        "Ericthonius punctatus",
+        "Gammaropsis nitida",
+        "Grandidierella japonica",
+        "Ischyrocerus anguipes",
+        "Lembos websteri",
+        "Leptocheirus pinguis",
+        "Leptocheirus plumulosus",
+        "Microdeutopus gryllotalpa",
+        "Microprotopus raneyi",
+        "Monocorophium acherusicum",
+        "Monocorophium insidiosum",
+        "Monocorophium uenoi",
+        "Photis brevipes",
+        "Sinocorophium heteroceratum",
+        "Sunamphitoe pelagica",
+        "Unciola irrorata"
+      ],
+      "free": [
+        "Accedomoera vagor",
+        "Allorchestes angusta",
+        "Apherusa cirrus",
+        "Calliopius laeviusculus",
+        "Caprella californica",
+        "Caprella carinata",
+        "Caprella drepanochir",
+        "Caprella equilibra",
+        "Caprella incisa",
+        "Caprella kroyeri",
+        "Caprella laeviuscula",
+        "Caprella mutica",
+        "Caprella penantis",
+        "Caprella scaura",
+        "Dexamine spinosa",
+        "Dexamine thea",
+        "Dulichiella appendiculata",
+        "Echinogammarus marinus",
+        "Elasmopus levis",
+        "Elasmopus rapax",
+        "Eogammarus confervicolus",
+        "Eogammarus possjeticus",
+        "Gammarus lawrencianus",
+        "Gammarus locusta",
+        "Gammarus mucronatus",
+        "Gammarus oceanicus",
+        "Gammarus salinus",
+        "Gammarus tigrinus",
+        "Melita palmata",
+        "Metacaprella anomala",
+        "Paracaprella tenuis",
+        "Paradexamine barnardi",
+        "Parallorchestes cowani",
+        "Phtisica marina",
+        "Pleustes panoplus",
+        "Podocerus brasiliensis",
+        "Podocerus fulanus",
+        "Pontogeneia rostrata",
+        "Protohyale frequens",
+        "Stenothoe minuta"
+      ],
+      "excess": {
+        "between": {
+          "sites": 30,
+          "r": -0.23332131262452294,
+          "p": 0.3201,
+          "slope": -0.04869586634978472
+        },
+        "by_region": {
+          "East.Atlantic": {
+            "sites": 4,
+            "r": -0.46282461311097506,
+            "p": 0.6697,
+            "slope": -0.11816452126579093
+          },
+          "East.Pacific": {
+            "sites": 11,
+            "r": -0.2102800478647075,
+            "p": 0.5341,
+            "slope": -0.03918205876147128
+          },
+          "Mediterranean": null,
+          "West.Atlantic": {
+            "sites": 7,
+            "r": -0.5596961081414482,
+            "p": 0.2043,
+            "slope": -0.12817397613815065
+          },
+          "West.Pacific": {
+            "sites": 6,
+            "r": 0.30298428916393394,
+            "p": 0.535,
+            "slope": 0.14952185380798957
+          }
+        },
+        "raw_density": {
+          "sites": 30,
+          "r": -0.318252449632593,
+          "p": 0.1451,
+          "slope": -0.00017915053338299594
+        }
+      },
+      "site_values": {
+        "BB.A": {
+          "excess": -0.49903869,
+          "density": 327.06264,
+          "region": "East.Pacific"
+        },
+        "BB.B": {
+          "excess": -0.5219076981,
+          "density": 389.9287,
+          "region": "East.Pacific"
+        },
+        "BC.A": {
+          "excess": 0.1946716698,
+          "density": 75.03001,
+          "region": "East.Pacific"
+        },
+        "BC.B": {
+          "excess": -0.1557692308,
+          "density": 210.08403,
+          "region": "East.Pacific"
+        },
+        "ES.A": {
+          "excess": 0.1428003972,
+          "density": 725.74484,
+          "region": "West.Atlantic"
+        },
+        "ES.B": {
+          "excess": null,
+          "density": 472.68908,
+          "region": "West.Atlantic"
+        },
+        "FI.A": {
+          "excess": null,
+          "density": 206.90094,
+          "region": "East.Atlantic"
+        },
+        "FI.B": {
+          "excess": -0.0124223602,
+          "density": 466.32289,
+          "region": "East.Atlantic"
+        },
+        "FR.A": {
+          "excess": 0.0948766603,
+          "density": 93.50331,
+          "region": "Mediterranean"
+        },
+        "FR.B": {
+          "excess": 0.0142857143,
+          "density": 319.90069,
+          "region": "Mediterranean"
+        },
+        "IR.A": {
+          "excess": null,
+          "density": 615.92819,
+          "region": "East.Atlantic"
+        },
+        "IR.B": {
+          "excess": null,
+          "density": 334.2246,
+          "region": "East.Atlantic"
+        },
+        "JN.A": {
+          "excess": 0.123992674,
+          "density": 133.68984,
+          "region": "West.Pacific"
+        },
+        "JN.B": {
+          "excess": 0.1966603053,
+          "density": 192.57703,
+          "region": "West.Pacific"
+        },
+        "JS.A": {
+          "excess": 0.2875615764,
+          "density": 120.95747,
+          "region": "West.Pacific"
+        },
+        "JS.B": {
+          "excess": -0.1365079365,
+          "density": 95.49274,
+          "region": "West.Pacific"
+        },
+        "KO.A": {
+          "excess": -0.1587301587,
+          "density": 78.82166,
+          "region": "West.Pacific"
+        },
+        "KO.B": {
+          "excess": -0.3060606061,
+          "density": 160.82803,
+          "region": "West.Pacific"
+        },
+        "LI.2": {
+          "excess": null,
+          "density": 323.08378,
+          "region": "West.Atlantic"
+        },
+        "MA.A": {
+          "excess": null,
+          "density": 214.85867,
+          "region": "West.Atlantic"
+        },
+        "MA.B": {
+          "excess": -0.0861876915,
+          "density": 318.30914,
+          "region": "West.Atlantic"
+        },
+        "MX.A": {
+          "excess": -0.1076685753,
+          "density": 358.09778,
+          "region": "East.Pacific"
+        },
+        "MX.B": {
+          "excess": -0.1956962248,
+          "density": 1807.99593,
+          "region": "East.Pacific"
+        },
+        "NC.A": {
+          "excess": 0.1875774687,
+          "density": 590.6403,
+          "region": "West.Atlantic"
+        },
+        "NC.B": {
+          "excess": -0.0429411765,
+          "density": 419.37229,
+          "region": "West.Atlantic"
+        },
+        "OR.A": {
+          "excess": -0.1947773973,
+          "density": 170.29539,
+          "region": "East.Pacific"
+        },
+        "OR.B": {
+          "excess": 0.2015873016,
+          "density": 216.45022,
+          "region": "East.Pacific"
+        },
+        "PO.A": {
+          "excess": null,
+          "density": 251.46422,
+          "region": "East.Atlantic"
+        },
+        "QU.A": {
+          "excess": null,
+          "density": 558.63254,
+          "region": "West.Atlantic"
+        },
+        "QU.B": {
+          "excess": 0.1666666667,
+          "density": 622.29437,
+          "region": "West.Atlantic"
+        },
+        "SD.A": {
+          "excess": null,
+          "density": 356.50624,
+          "region": "East.Pacific"
+        },
+        "SD.B": {
+          "excess": null,
+          "density": 1059.96944,
+          "region": "East.Pacific"
+        },
+        "SF.A": {
+          "excess": null,
+          "density": 48.35,
+          "region": "East.Pacific"
+        },
+        "SF.B": {
+          "excess": -0.5134770889,
+          "density": 34.55,
+          "region": "East.Pacific"
+        },
+        "SW.A": {
+          "excess": null,
+          "density": 1373.65666,
+          "region": "East.Atlantic"
+        },
+        "SW.B": {
+          "excess": 0.253092006,
+          "density": 570.40507,
+          "region": "East.Atlantic"
+        },
+        "UK.A": {
+          "excess": -0.1486842105,
+          "density": 737.13696,
+          "region": "East.Atlantic"
+        },
+        "UK.B": {
+          "excess": 0.153256705,
+          "density": 238.73186,
+          "region": "East.Atlantic"
+        },
+        "VA.A": {
+          "excess": -0.3128147482,
+          "density": 1858.92539,
+          "region": "West.Atlantic"
+        },
+        "VA.B": {
+          "excess": -0.2554260808,
+          "density": 1327.34912,
+          "region": "West.Atlantic"
+        },
+        "WA.A": {
+          "excess": -0.4204545455,
+          "density": 103.45047,
+          "region": "East.Pacific"
+        },
+        "WA.B": {
+          "excess": -0.7506868371,
+          "density": 1047.23708,
+          "region": "East.Pacific"
+        }
+      },
+      "share": {
+        "between": {
+          "sites": 30,
+          "r": -0.32452561328168605,
+          "p": 0.1307,
+          "slope": -0.0752917962004876
+        }
+      },
+      "log_mean_ratio": {
+        "between": {
+          "sites": 30,
+          "r": -0.36721727393600945,
+          "p": 0.0898,
+          "slope": -0.6625363621643007
+        }
+      }
+    }
+  },
+  "diet_difference_excess": {
+    "sites": 7,
+    "r": -0.5238298968085409,
+    "p": 0.3392,
+    "slope": -0.11827673874450277
+  },
+  "diet_difference_share": {
+    "sites": 7,
+    "r": -0.44956534729390574,
+    "p": 0.4973,
+    "slope": -0.06674470630066368
+  },
+  "diet_difference_log_mean_ratio": {
+    "sites": 7,
+    "r": -0.7975751095291781,
+    "p": 0.1215,
+    "slope": -1.8729896627008384
+  }
+}
