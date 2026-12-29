@@ -1,0 +1,39 @@
+name: Eelgrass 354
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['.github/workflows/eelgrass354.yml','analysis/354_environment.py','results/amphipods353.csv','data/352/**','data/353/**','analysis/349_scales.py','analysis/354_prepare.py','data/354/**','results/environment354.json','results/amphipods354.csv']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/354_environment.py
+      - run: cmp amphipods354.csv results/amphipods354.csv
+      - run: |
+          python - <<'PY'
+          import json,numpy as np
+          a,b=[json.load(open(p)) for p in ['results/environment354.json','environment354.json']]
+          def check(x,y):
+              if isinstance(x,dict):
+                  assert x.keys()==y.keys()
+                  for k in x: check(x[k],y[k])
+              elif isinstance(x,list):
+                  assert len(x)==len(y)
+                  for i,j in zip(x,y):check(i,j)
+              elif isinstance(x,float):np.testing.assert_allclose(x,y,atol=1e-7)
+              else:assert x==y
+          check(a,b)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-panel-354
+          path: |
+            environment354.json
+            amphipods354.csv
