@@ -1,0 +1,17 @@
+name: Eelgrass 367 periods
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/367_archive.py','.github/workflows/eelgrass367archive.yml']
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/367_archive.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wave-periods
+          path: period367.csv
