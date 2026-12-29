@@ -1,0 +1,22 @@
+name: Eelgrass 366 flume
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/366_extract.py','.github/workflows/eelgrass366.yml','analysis/366_modes.py','data/365/paired.csv','data/366/**','results/modes366.json']
+permissions:
+  contents: read
+jobs:
+  flume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: python analysis/366_extract.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Villanueva-CC-BY-NC-SA-4.0
+          path: waves366.csv
