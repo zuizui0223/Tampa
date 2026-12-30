@@ -1,0 +1,37 @@
+name: Eelgrass mechanics 440 seasonal waves
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/438-seasonal-waves']
+    paths: ['eelgrass-mechanics/analysis/*440.*','.github/workflows/eelgrass440.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52732552577
+          name: buoy438
+          path: eelgrass-mechanics/buoy438
+          merge-multiple: true
+      - run: python analysis/adcp440.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: current440
+          path: eelgrass-mechanics/currents440
