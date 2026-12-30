@@ -1,0 +1,20 @@
+name: Core 402 manifest
+on:
+  push:
+    branches: ['audit/eelgrass-core-402']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: git rev-parse 'b8d9d60cc304caa3a5b35762f32176f74e4387ca^{tree}'
+      - uses: actions/checkout@v4
+        with:
+          ref: 4f9759f82479f40a4967067add8760e8284767ae
+          persist-credentials: false
+      - run: |
+          git ls-tree -r HEAD analysis data docs results | grep -E '(analysis/|data/)(34[9]|3[5-9][0-9]|40[0-2])|docs/.*(39[0-9]|40[0-2])|results/.*(341|35[46]|372|39[0-9]|40[0-2])' | sed 's/^/ITEM /'
