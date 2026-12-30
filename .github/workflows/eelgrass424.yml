@@ -1,0 +1,52 @@
+name: Eelgrass mechanics 424 four-load tradeoff
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/421-joint-loads']
+    paths: ['eelgrass-mechanics/analysis/*424.*','.github/workflows/eelgrass424.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52711939029
+          pattern: fine421-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52711941671
+          pattern: fine422-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52712178699
+          pattern: fine423-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52712416539
+          pattern: fine425-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - run: cd eelgrass-mechanics && python analysis/audit424.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint424
+          path: eelgrass-mechanics/joint424_*
+          if-no-files-found: error
