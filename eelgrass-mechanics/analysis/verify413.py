@@ -1,5 +1,5 @@
 from pathlib import Path
-exec(Path('analysis/grid411.py').read_text().split('part=int(sys.argv')[0])
+exec(Path('analysis/grid411.py').read_text().rsplit('part=int(sys.argv',1)[0])
 edges=pd.concat([pd.read_csv(f'results412_flips{a}.csv').assign(axis=a) for a in [1,3]])
 cases=sorted({(row.i,j,k) for row in edges.itertuples() for j in [row.start,row.end] for k in [.5,2]})
 for N,cy,mo in [(1200,12,7),(1200,20,8)]:
