@@ -30,7 +30,7 @@ jobs:
           name: buoy438
           path: eelgrass-mechanics/buoy438
           merge-multiple: true
-      - run: cd eelgrass-mechanics && python analysis/adcp440.py
+      - run: python analysis/adcp440.py
       - uses: actions/upload-artifact@v4
         with:
           name: current440
