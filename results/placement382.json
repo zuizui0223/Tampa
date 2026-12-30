@@ -1,0 +1,869 @@
+{
+ "stations_tail_midpoint_and_span": {
+  "Aoroides columbiae": [
+   0.47355,
+   0.16407
+  ],
+  "Ampithoe valida": [
+   0.46965,
+   0.15471
+  ],
+  "Grandidierella japonica": [
+   0.5079,
+   0.16179
+  ],
+  "Ampithoe lacertosa": [
+   0.4774,
+   0.1492
+  ],
+  "Caprella californica": [
+   0.13088,
+   0.18691
+  ],
+  "Caprella penantis": [
+   0.14949,
+   0.20137
+  ],
+  "Ischyrocerus anguipes": [
+   0.49454,
+   0.15267
+  ],
+  "Podocerus fulanus": [
+   0.52318,
+   0.156
+  ]
+ },
+ "area_columns": [
+  "fit",
+  "both",
+  "force",
+  "moment"
+ ],
+ "area": {
+  "Aoroides columbiae": [
+   0.980112,
+   0.980112,
+   0.980112,
+   0.980112
+  ],
+  "Ampithoe valida": [
+   0.958034,
+   0.957837,
+   0.957837,
+   0.958034
+  ],
+  "Grandidierella japonica": [
+   0.956517,
+   0.95618,
+   0.95618,
+   0.956517
+  ],
+  "Ampithoe lacertosa": [
+   0.918315,
+   0.909775,
+   0.910478,
+   0.915562
+  ],
+  "Caprella californica": [
+   0.89882,
+   0.819522,
+   0.885449,
+   0.819522
+  ],
+  "Caprella penantis": [
+   0.955449,
+   0.927556,
+   0.955028,
+   0.927556
+  ],
+  "Ischyrocerus anguipes": [
+   0.959831,
+   0.959831,
+   0.959831,
+   0.959831
+  ],
+  "Podocerus fulanus": [
+   0.981629,
+   0.981629,
+   0.981629,
+   0.981629
+  ]
+ },
+ "loss_columns": [
+  "baseline",
+  "toward_tail",
+  "toward_head",
+  "wider",
+  "narrower"
+ ],
+ "loss": {
+  "Aoroides columbiae": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Ampithoe valida": [
+   0.000197,
+   0.000197,
+   0.000225,
+   0.000197,
+   0.000197
+  ],
+  "Grandidierella japonica": [
+   0.000337,
+   0.000281,
+   0.000309,
+   0.000337,
+   0.000337
+  ],
+  "Ampithoe lacertosa": [
+   0.008539,
+   0.013174,
+   0.007781,
+   0.007837,
+   0.017107
+  ],
+  "Caprella californica": [
+   0.079298,
+   0.087612,
+   0.071461,
+   0.055983,
+   0.126573
+  ],
+  "Caprella penantis": [
+   0.027893,
+   0.030253,
+   0.025309,
+   0.020646,
+   0.043596
+  ],
+  "Ischyrocerus anguipes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "Podocerus fulanus": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "forecast381": [
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "seen",
+   "group": "all",
+   "n": 1424,
+   "sites": 19,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.1175104183,
+    "geometry": 0.1175265116,
+    "both": 0.1175180493,
+    "force": 0.1175071996,
+    "moment": 0.1175209642,
+    "common": 0.117517712,
+    "tail": 0.1175247808,
+    "head": 0.1175102533
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.25198328,
+     "geometry": 0.251765577,
+     "both": 0.251724303
+    },
+    "OR": {
+     "raw": 0.044038623,
+     "geometry": 0.043964327,
+     "both": 0.043883722
+    },
+    "SD": {
+     "raw": 0.132774776,
+     "geometry": 0.13313259,
+     "both": 0.133206352
+    },
+    "WA": {
+     "raw": 0.041244995,
+     "geometry": 0.041243552,
+     "both": 0.04125782
+    }
+   },
+   "wins": 10
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "seen",
+   "group": "other",
+   "n": 1068,
+   "sites": 19,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.1276889185,
+    "geometry": 0.1276642471,
+    "both": 0.1276071171,
+    "force": 0.127647695,
+    "moment": 0.1276118236,
+    "common": 0.1276742808,
+    "tail": 0.1276275107,
+    "head": 0.1275849481
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.296361876,
+     "geometry": 0.296178104,
+     "both": 0.296116658
+    },
+    "OR": {
+     "raw": 0.053993066,
+     "geometry": 0.053879445,
+     "both": 0.053800359
+    },
+    "SD": {
+     "raw": 0.110572502,
+     "geometry": 0.110814532,
+     "both": 0.110757492
+    },
+    "WA": {
+     "raw": 0.049828231,
+     "geometry": 0.049784907,
+     "both": 0.049753959
+    }
+   },
+   "wins": 11
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "seen",
+   "group": "all",
+   "n": 1186,
+   "sites": 19,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.1875780648,
+    "geometry": 0.1883225085,
+    "both": 0.1890478082,
+    "force": 0.1880306102,
+    "moment": 0.1893062777,
+    "common": 0.1870651859,
+    "tail": 0.1888551462,
+    "head": 0.1892495665
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.249016424,
+     "geometry": 0.248692183,
+     "both": 0.247427392
+    },
+    "OR": {
+     "raw": 0.132714791,
+     "geometry": 0.132450143,
+     "both": 0.131961581
+    },
+    "SD": {
+     "raw": 0.21148541,
+     "geometry": 0.211283993,
+     "both": 0.212748505
+    },
+    "WA": {
+     "raw": 0.157095635,
+     "geometry": 0.160863715,
+     "both": 0.164053756
+    }
+   },
+   "wins": 8,
+   "permutation_p": 0.91,
+   "null_median": 0.1878257122501741
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "seen",
+   "group": "other",
+   "n": 905,
+   "sites": 19,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.1688486575,
+    "geometry": 0.1694313218,
+    "both": 0.1703556528,
+    "force": 0.1689490701,
+    "moment": 0.1706631534,
+    "common": 0.1686629367,
+    "tail": 0.1701297253,
+    "head": 0.170599617
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.256481168,
+     "geometry": 0.256491828,
+     "both": 0.2562718
+    },
+    "OR": {
+     "raw": 0.109671044,
+     "geometry": 0.109390445,
+     "both": 0.108945937
+    },
+    "SD": {
+     "raw": 0.179430949,
+     "geometry": 0.179099819,
+     "both": 0.180970218
+    },
+    "WA": {
+     "raw": 0.12981147,
+     "geometry": 0.132743195,
+     "both": 0.135234656
+    }
+   },
+   "wins": 8,
+   "permutation_p": 0.845,
+   "null_median": 0.16878002701348901
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "share",
+   "group": "all",
+   "n": 1376,
+   "sites": 18,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.036426824,
+    "geometry": 0.0364136976,
+    "both": 0.0364120154,
+    "force": 0.0364225707,
+    "moment": 0.0364165831,
+    "common": 0.0364296731,
+    "tail": 0.0364098312,
+    "head": 0.0364127294
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.052627999,
+     "geometry": 0.052463245,
+     "both": 0.052389278
+    },
+    "OR": {
+     "raw": 0.045644189,
+     "geometry": 0.045536853,
+     "both": 0.045453303
+    },
+    "SD": {
+     "raw": 0.042022371,
+     "geometry": 0.04224233,
+     "both": 0.042393964
+    },
+    "WA": {
+     "raw": 0.005412737,
+     "geometry": 0.005412362,
+     "both": 0.005411518
+    }
+   },
+   "wins": 11
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "share",
+   "group": "other",
+   "n": 1032,
+   "sites": 18,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.0380320457,
+    "geometry": 0.0380512167,
+    "both": 0.038037415,
+    "force": 0.0380468762,
+    "moment": 0.0380450641,
+    "common": 0.0380335721,
+    "tail": 0.0380326911,
+    "head": 0.0380416739
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.039309057,
+     "geometry": 0.03928009,
+     "both": 0.039217724
+    },
+    "OR": {
+     "raw": 0.057735649,
+     "geometry": 0.057639787,
+     "both": 0.057509947
+    },
+    "SD": {
+     "raw": 0.048075823,
+     "geometry": 0.04827793,
+     "both": 0.048416836
+    },
+    "WA": {
+     "raw": 0.007007654,
+     "geometry": 0.00700706,
+     "both": 0.007005153
+    }
+   },
+   "wins": 9
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "share",
+   "group": "all",
+   "n": 1144,
+   "sites": 18,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.0438897726,
+    "geometry": 0.044253845,
+    "both": 0.044455006,
+    "force": 0.0442806893,
+    "moment": 0.04449501,
+    "common": 0.0441350007,
+    "tail": 0.0443404568,
+    "head": 0.0445815351
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.070675171,
+     "geometry": 0.07078089,
+     "both": 0.070455329
+    },
+    "OR": {
+     "raw": 0.04731881,
+     "geometry": 0.047255767,
+     "both": 0.047191675
+    },
+    "SD": {
+     "raw": 0.031056555,
+     "geometry": 0.031030157,
+     "both": 0.03095252
+    },
+    "WA": {
+     "raw": 0.026508554,
+     "geometry": 0.027948566,
+     "both": 0.0292205
+    }
+   },
+   "wins": 10,
+   "permutation_p": 0.72,
+   "null_median": 0.044365196867063444
+  },
+  {
+   "panel": "full",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "share",
+   "group": "other",
+   "n": 872,
+   "sites": 18,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.0379526268,
+    "geometry": 0.0382686422,
+    "both": 0.03835671,
+    "force": 0.0382453702,
+    "moment": 0.038399702,
+    "common": 0.0381485534,
+    "tail": 0.0382759315,
+    "head": 0.038443917
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.048611955,
+     "geometry": 0.048823894,
+     "both": 0.048617462
+    },
+    "OR": {
+     "raw": 0.055155189,
+     "geometry": 0.055142845,
+     "both": 0.054915035
+    },
+    "SD": {
+     "raw": 0.02636796,
+     "geometry": 0.026348616,
+     "both": 0.026186284
+    },
+    "WA": {
+     "raw": 0.021675403,
+     "geometry": 0.022759214,
+     "both": 0.023708059
+    }
+   },
+   "wins": 10,
+   "permutation_p": 0.675,
+   "null_median": 0.03830241649614488
+  }
+ ],
+ "forecast382": [
+  {
+   "panel": "all",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "seen",
+   "group": "all",
+   "n": 1424,
+   "sites": 19,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.1175104183,
+    "geometry": 0.1175265116,
+    "both": 0.1175180493,
+    "toward_tail": 0.1175120898,
+    "toward_head": 0.1175208434,
+    "wider": 0.1175148562,
+    "narrower": 0.1175027311
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.25198328,
+     "geometry": 0.251765577,
+     "both": 0.251724303
+    },
+    "OR": {
+     "raw": 0.044038623,
+     "geometry": 0.043964327,
+     "both": 0.043883722
+    },
+    "SD": {
+     "raw": 0.132774776,
+     "geometry": 0.13313259,
+     "both": 0.133206352
+    },
+    "WA": {
+     "raw": 0.041244995,
+     "geometry": 0.041243552,
+     "both": 0.04125782
+    }
+   },
+   "wins": 10
+  },
+  {
+   "panel": "all",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "seen",
+   "group": "all",
+   "n": 1186,
+   "sites": 19,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.1875780648,
+    "geometry": 0.1883225085,
+    "both": 0.1890478082,
+    "toward_tail": 0.1889780163,
+    "toward_head": 0.1889575848,
+    "wider": 0.1884873264,
+    "narrower": 0.1891723793
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.249016424,
+     "geometry": 0.248692183,
+     "both": 0.247427392
+    },
+    "OR": {
+     "raw": 0.132714791,
+     "geometry": 0.132450143,
+     "both": 0.131961581
+    },
+    "SD": {
+     "raw": 0.21148541,
+     "geometry": 0.211283993,
+     "both": 0.212748505
+    },
+    "WA": {
+     "raw": 0.157095635,
+     "geometry": 0.160863715,
+     "both": 0.164053756
+    }
+   },
+   "wins": 8
+  },
+  {
+   "panel": "all",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "share",
+   "group": "all",
+   "n": 1376,
+   "sites": 18,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.036426824,
+    "geometry": 0.0364136976,
+    "both": 0.0364120154,
+    "toward_tail": 0.0364050171,
+    "toward_head": 0.0364162386,
+    "wider": 0.0364243384,
+    "narrower": 0.0363906185
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.052627999,
+     "geometry": 0.052463245,
+     "both": 0.052389278
+    },
+    "OR": {
+     "raw": 0.045644189,
+     "geometry": 0.045536853,
+     "both": 0.045453303
+    },
+    "SD": {
+     "raw": 0.042022371,
+     "geometry": 0.04224233,
+     "both": 0.042393964
+    },
+    "WA": {
+     "raw": 0.005412737,
+     "geometry": 0.005412362,
+     "both": 0.005411518
+    }
+   },
+   "wins": 11
+  },
+  {
+   "panel": "all",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "share",
+   "group": "all",
+   "n": 1144,
+   "sites": 18,
+   "taxa": 8,
+   "mse": {
+    "raw": 0.0438897726,
+    "geometry": 0.044253845,
+    "both": 0.044455006,
+    "toward_tail": 0.0445491664,
+    "toward_head": 0.0443751625,
+    "wider": 0.0442602932,
+    "narrower": 0.0450595874
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.070675171,
+     "geometry": 0.07078089,
+     "both": 0.070455329
+    },
+    "OR": {
+     "raw": 0.04731881,
+     "geometry": 0.047255767,
+     "both": 0.047191675
+    },
+    "SD": {
+     "raw": 0.031056555,
+     "geometry": 0.031030157,
+     "both": 0.03095252
+    },
+    "WA": {
+     "raw": 0.026508554,
+     "geometry": 0.027948566,
+     "both": 0.0292205
+    }
+   },
+   "wins": 10
+  },
+  {
+   "panel": "other",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "seen",
+   "group": "other",
+   "n": 1068,
+   "sites": 19,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.1252922678,
+    "geometry": 0.1252006966,
+    "both": 0.1251629519,
+    "toward_tail": 0.1251433465,
+    "toward_head": 0.1251791493,
+    "wider": 0.1251731371,
+    "narrower": 0.1251409133
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.294932764,
+     "geometry": 0.294637176,
+     "both": 0.294492145
+    },
+    "OR": {
+     "raw": 0.050100075,
+     "geometry": 0.049856501,
+     "both": 0.049847212
+    },
+    "SD": {
+     "raw": 0.107231934,
+     "geometry": 0.107466202,
+     "both": 0.107484717
+    },
+    "WA": {
+     "raw": 0.048904298,
+     "geometry": 0.048842907,
+     "both": 0.048827733
+    }
+   },
+   "wins": 14
+  },
+  {
+   "panel": "other",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "seen",
+   "group": "other",
+   "n": 905,
+   "sites": 19,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.1719819661,
+    "geometry": 0.1729644451,
+    "both": 0.1725913611,
+    "toward_tail": 0.1723162503,
+    "toward_head": 0.1726710849,
+    "wider": 0.1726238168,
+    "narrower": 0.1720168939
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.258985425,
+     "geometry": 0.25884565,
+     "both": 0.258856942
+    },
+    "OR": {
+     "raw": 0.133775515,
+     "geometry": 0.13334997,
+     "both": 0.133222774
+    },
+    "SD": {
+     "raw": 0.130820429,
+     "geometry": 0.13035902,
+     "both": 0.12803606
+    },
+    "WA": {
+     "raw": 0.164346495,
+     "geometry": 0.16930314,
+     "both": 0.170249669
+    }
+   },
+   "wins": 10,
+   "permutation_p": 0.085,
+   "null_median": 0.1726258592612973
+  },
+  {
+   "panel": "other",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "site",
+   "target": "share",
+   "group": "other",
+   "n": 1032,
+   "sites": 18,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.0363325368,
+    "geometry": 0.0363731256,
+    "both": 0.0363472804,
+    "toward_tail": 0.0363364215,
+    "toward_head": 0.0363477153,
+    "wider": 0.0363446071,
+    "narrower": 0.0363319004
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.035230612,
+     "geometry": 0.035227636,
+     "both": 0.035297283
+    },
+    "OR": {
+     "raw": 0.057243357,
+     "geometry": 0.05718904,
+     "both": 0.057022637
+    },
+    "SD": {
+     "raw": 0.045732709,
+     "geometry": 0.045950013,
+     "both": 0.045941971
+    },
+    "WA": {
+     "raw": 0.00712347,
+     "geometry": 0.007125813,
+     "both": 0.007127231
+    }
+   },
+   "wins": 8
+  },
+  {
+   "panel": "other",
+   "c": 0.1,
+   "transects": 178,
+   "axis": "region",
+   "target": "share",
+   "group": "other",
+   "n": 872,
+   "sites": 18,
+   "taxa": 6,
+   "mse": {
+    "raw": 0.0366936212,
+    "geometry": 0.0369079604,
+    "both": 0.0368206488,
+    "toward_tail": 0.0368101371,
+    "toward_head": 0.0368113338,
+    "wider": 0.0368143109,
+    "narrower": 0.036802943
+   },
+   "regions": {
+    "BB": {
+     "raw": 0.049993382,
+     "geometry": 0.050173383,
+     "both": 0.050165992
+    },
+    "OR": {
+     "raw": 0.056823864,
+     "geometry": 0.056989971,
+     "both": 0.05669561
+    },
+    "SD": {
+     "raw": 0.024506141,
+     "geometry": 0.024513843,
+     "both": 0.02449809
+    },
+    "WA": {
+     "raw": 0.015451098,
+     "geometry": 0.015954645,
+     "both": 0.015922903
+    }
+   },
+   "wins": 13,
+   "permutation_p": 0.665,
+   "null_median": 0.036818418811296175
+  }
+ ]
+}
