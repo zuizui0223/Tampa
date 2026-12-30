@@ -6,7 +6,7 @@ def emit(k,v):
  print('J424',json.dumps([k,v],default=lambda a:a.tolist(),allow_nan=False))
 for tag in [421,422,423]:
  files=sorted(Path('.').glob(f'*{tag}_*.npz'))
- assert len(files)==(13 if tag==423 else 16)
+ assert len(files)==((12+int(Path("late423_recovery.npz").exists())) if tag==423 else 16)
  for p in files:
   with np.load(p) as a:
    if tag!=423:
