@@ -62,6 +62,7 @@ i=np.arange(n)
 diag=table[:,:,i,i]
 assert diag.shape==(178,4,n)
 def analyse(c,mask,label):
+ i=np.arange(n)
  names=['geometry','both','toward_tail','toward_head','wider','narrower']
  F=np.stack([diag[:,0]]+[table[:,1,i,i+j*n] for j in range(5)],axis=1)
  use=np.arange(n) if label=='all' else np.where(~length.index.str.startswith('Caprella '))[0]
