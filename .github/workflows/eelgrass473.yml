@@ -1,4 +1,4 @@
-name: Eelgrass mechanics 473 repeated loading
+name: Eelgrass mechanics 473 sensor force
 on:
   workflow_dispatch:
   push:
@@ -33,4 +33,4 @@ jobs:
           run-id: 52756783676
           name: small471
           path: eelgrass-mechanics
-      - run: python analysis/physics465.py ${{ matrix.scenario }} && OPENBLAS_NUM_THREADS=1 python analysis/force473.py ${{ matrix.scenario }}
+      - run: sed -i 's/ma\*(du\*cos(a)-an)\*vn+mf\*du\*mx/(mf-ms)*9.81*my+ma*(du*cos(a)-an)*vn+mf*du*mx/' beam429.cpp && grep -F '9.81*my' beam429.cpp && python analysis/physics465.py ${{ matrix.scenario }} && OPENBLAS_NUM_THREADS=1 python analysis/force473.py ${{ matrix.scenario }}
