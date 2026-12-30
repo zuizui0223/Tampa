@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: ['analysis/eelgrass-403-matched-waves']
-    paths: ['eelgrass-mechanics/**','.github/workflows/eelgrass403.yml']
+    paths: ['eelgrass-mechanics/analysis/403_field.py','.github/workflows/eelgrass403.yml']
 permissions:
   contents: read
 jobs:
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mode: [spread, pair]
+        mode: [spread, pair, moderate]
     runs-on: ubuntu-latest
     defaults:
       run:
