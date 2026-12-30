@@ -1,0 +1,25 @@
+name: Eelgrass 375 attachment position
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/375_beam.cpp','analysis/375_test.py','data/365/paired.csv','data/366/fig11.csv','.github/workflows/eelgrass375.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - run: g++ -std=c++17 -O3 analysis/375_beam.cpp -o beam375
+      - run: python analysis/375_test.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beam375
+          path: |
+            summary375.json
+            positions375.csv
+            profiles*.npz
