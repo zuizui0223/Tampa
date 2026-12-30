@@ -39,7 +39,7 @@ elif mode=='pair':
  inertia=1000*aa.b.to_numpy()*blade.thickness.median()/1000+1000*np.pi*aa.b.to_numpy()**2/4
  natural=2*np.pi*aa.L.to_numpy()**2*np.sqrt(inertia/blade.EI.median())/1.875104**2
  near=np.abs(np.log(th/natural))<np.abs(np.log(tl/natural))
- for name,jointwt in [('observed',joint),('independent',.0625),('long',.25),('short',0.),('near',near*.25),('far',(~near)*.25)]:
+ for name,jointwt in [('paired',joint),('independent',.0625),('long',.25),('short',0.),('near',near*.25),('far',(~near)*.25)]:
   plan(name,{ll:.5+jointwt,lh:.25-jointwt,hl:.25-jointwt,hh:jointwt})
  print('PAIR403',int(near.sum()),np.quantile(joint,[0,.5,1]),np.quantile(natural,[0,.5,1]))
 else:raise ValueError(mode)
@@ -106,6 +106,7 @@ for target in ['seen','share']:
    if not test.any():continue
    w=z.loc[test,['site','region','taxon','id',target]].rename(columns={target:'observed'}).copy()
    w['raw']=predict(np.column_stack([base,raw]),y,train,test,5)
+   assert set(w.columns).isdisjoint(models)
    for name,v in models.items():
     w[name]=np.mean([predict(np.column_stack([base,raw,col]),y,train,test,5) for col in v.T],axis=0)
    blocks.append(w)
@@ -119,7 +120,7 @@ for target in ['seen','share']:
     delta=reg.loc[r,'static']-old[2][r]['orbital_load']
     print('CHECK403',mode,target,r,delta,flush=True)
     assert abs(reg.loc[r,'raw']-old[2][r]['raw'])<1e-7
-    assert abs(delta)<.0005
+    assert abs(delta)<1e-7
   print('STAT403',mode,json.dumps([target,label,len(w),len(loss),reg.to_dict('index'),reg.mean().to_dict(),loss.lt(loss.constant,axis=0).sum().to_dict()]),flush=True)
   if label=='complete':
    for beta in [0,1,1.5,2,2.5,3]:
