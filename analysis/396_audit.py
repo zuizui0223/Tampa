@@ -1,8 +1,9 @@
 from pathlib import Path
 src=Path('analysis/395_field.py').read_text()
-exec(src.split('  blocks=[]')[0])
+exec(src.split('if True:')[0])
 # Verify quadrat missingness before summation. Audit records outside the model too.
-species=f.taxon.unique()
+species=length.index[~length.index.str.startswith('Caprella ')]
+q=pd.read_csv('20230824_allepifauna_wide_macrophyte.csv',encoding='latin1')
 data=q[q.transect_unique_code.astype(str).str.startswith('WA.')]
 focus=data[data.transect_unique_code.isin(aa[aa.region=='WA'].index)]
 for name,df in [('all',data),('model',focus)]:
