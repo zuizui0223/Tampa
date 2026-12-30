@@ -1,0 +1,25 @@
+name: Eelgrass mechanics 419 decomposition
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/415-energy']
+    paths: ['eelgrass-mechanics/analysis/*419.*','.github/workflows/eelgrass419.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52710560807
+          name: audit418
+          path: eelgrass-mechanics
+      - run: cd eelgrass-mechanics && python analysis/screen419.py
