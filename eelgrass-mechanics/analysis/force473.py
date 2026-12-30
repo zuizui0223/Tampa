@@ -22,7 +22,7 @@ for key in names:
  zz=q[p+'Z'].ravel()/100
  cols=[q['IE_U_Raw_'+key+f'_Z{j:02d}_u_phi'][:,0] for j in range(1,len(zz)+1) if 'IE_U_Raw_'+key+f'_Z{j:02d}_u_phi' in q]
  if len(cols)!=len(zz):continue
- flow=np.array(cols)
+ flow=np.array([np.interp(np.arange(402)/402,np.arange(len(c))/len(c),c,period=1.) for c in cols])
  good=np.isfinite(flow).all(1)&np.isfinite(zz)
  if good.sum()<3:continue
  c=np.fft.rfft(flow[good],axis=1)[:,:4]/flow.shape[1]
