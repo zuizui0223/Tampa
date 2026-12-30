@@ -1,0 +1,48 @@
+name: Eelgrass 474 manuscript checks
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eelgrass474.yml','eelgrass-mechanics/paper/*474.*','eelgrass-mechanics/results/wave474.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy matplotlib
+      - run: |
+          python - <<'PY'
+          import json,xml.etree.ElementTree as ET
+          from pathlib import Path
+          d=json.load(open('results/wave474.json'))
+          assert [z['mode'] for z in d]==list(range(6))
+          for z in d:
+              assert z['meadow'][1][0]==309 and len(z['force'])==2 and len(z['jac'])==4
+              for j,c in enumerate(z['counts']):
+                  assert sum(c.values())==178 and c.get('pass',0)==sum(x[1]==j+2 for x in z['pass'])
+              assert len(z['field'])==24
+              for _,target,axis,key,n,v in z['field']:
+                  assert n==(1068 if target=='seen' else 1032)
+                  if key=='balanced': assert v['hold']<v['area']
+          assert len(d[-1]['pass'])==6 and all(52<=x[0]<127 and x[1]==3 for x in d[-1]['pass'])
+          for i in range(1,6):
+              f=f'fig{i}.svg'
+              ET.parse('paper/'+f)
+              assert f in Path('paper/manuscript474.md').read_text()
+          PY
+          python paper/figures474.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: figures474
+          path: |
+            eelgrass-mechanics/paper/fig?.svg
+            eelgrass-mechanics/paper/fig?.png
+            eelgrass-mechanics/paper/*474.md
+            eelgrass-mechanics/results/wave474.json
