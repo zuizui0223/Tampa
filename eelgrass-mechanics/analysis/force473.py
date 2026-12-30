@@ -24,7 +24,10 @@ for key in names:
  if len(cols)!=len(zz):continue
  flow=np.array([np.interp(np.arange(402)/402,np.arange(len(c))/len(c),c,period=1.) for c in cols])
  good=np.isfinite(flow).all(1)&np.isfinite(zz)
- if good.sum()<3:continue
+ print('PROFILE',key,len(cols),good.sum(),zz)
+ order=np.argsort(zz);zz=zz[order];flow=flow[order];good=good[order]
+ if good.sum()<3:
+  print("SKIP",key);continue
  c=np.fft.rfft(flow[good],axis=1)[:,:4]/flow.shape[1]
  grid=np.linspace(.045,.145,21)
  co=np.array([np.interp(grid,zz[good],a) for a in c.T])
