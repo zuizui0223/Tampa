@@ -1,0 +1,25 @@
+name: Eelgrass mechanics 427 joint checks
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/421-joint-loads']
+    paths: ['eelgrass-mechanics/analysis/*427.*','.github/workflows/eelgrass427.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52712609281
+          name: joint424
+          path: eelgrass-mechanics
+      - run: cd eelgrass-mechanics && python analysis/attrition427.py
