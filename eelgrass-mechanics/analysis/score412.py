@@ -71,3 +71,19 @@ for i in range(178):
  for j in range(9):rows.append([m['ids'][i],reg[i],m['site'][i],j,*x[i,j,[3,4,7,8]],*a[i,j]])
 pd.DataFrame(rows,columns='id region site scenario U T Ca ratio pose motion phase bed total phaseBed poseBed motionBed'.split()).to_csv('results412_grid.csv',index=False)
 json.dump(out,open('results412_summary.json','w'),default=lambda v:v.tolist(),allow_nan=False)
+# Within-transect sign changes over adjacent levels. No extrapolated zero crossing.
+for axis in [1,3]:
+ edges=[(j,j+axis) for j in range(9) if (j%3<2 if axis==1 else j<6)]
+ stable=(q[...,2]<.01).all(axis=(2,3))
+ flip=[]
+ for j,k in edges:
+  for i in range(178):
+   y,z=a[i,j,4],a[i,k,4]
+   if y*z<0 and min(abs(y),abs(z))>.01:
+    flip.append([i,j,k,*x[i,j,7:9],*x[i,k,7:9],y,z,stable[i,j] and stable[i,k]])
+ f=pd.DataFrame(flip,columns='i start end Ca1 R1 Ca2 R2 gain1 gain2 stable'.split())
+ if len(f):
+  f['region']=reg[f.i]
+  f.to_csv(f'results412_flips{axis}.csv',index=False)
+  report('flip'+str(axis),[[str(sign),len(g),int(g.i.nunique()),int(g.stable.sum()),g.region.value_counts().to_dict(),g[['Ca1','R1','Ca2','R2','gain1','gain2']].quantile([.25,.5,.75]).values] for sign,g in f.groupby(f.gain1>0)])
+json.dump(out,open('results412_summary.json','w'),default=lambda v:v.tolist(),allow_nan=False)
