@@ -61,6 +61,7 @@ diag=table[:,:,i,i]
 assert diag.shape==(178,4,n)
 print('AREA381',json.dumps(dict(zip(length.index,diag.mean(axis=0).T.round(6).tolist()))))
 def analyse(c,mask,label):
+ i=np.arange(n)
  names=['geometry','both','force','moment','common','tail','head']
  F=np.concatenate([diag,table[:,1:2,:,-1],sim[:,1][:,i,i,:].transpose(0,2,1)],axis=1)
  frames=[]
