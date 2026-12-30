@@ -1,0 +1,25 @@
+name: Eelgrass 386 feeding mechanics
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/386_factor.py','analysis/376_motion.cpp','analysis/376_loads.cpp','data/385/**','analysis/385_feed.py','data/383/**','data/381/**','analysis/371_sources.py','data/371/**','analysis/371_routes.py','analysis/370_connect.py','analysis/370_map.py','data/370/**','analysis/369_trade.py','data/369/**','analysis/368_event.py','data/368/**','.github/workflows/eelgrass386.yml','analysis/367_field.py','results/amphipods356.csv','data/352/**','data/353/**','analysis/349_scales.py','data/354/structure.csv','data/355/**','data/361/**','analysis/362_release.py','data/365/**','data/367/**','analysis/366_modes.py','analysis/366_rod.cpp','results/amphipods354.csv','analysis/364_fit.py','data/364/**','data/363/**','analysis/363_grip.py','results/marine341.csv','analysis/361_turnover.py','results/patch372.json','analysis/356_density.py','analysis/357_dual.py','analysis/358_switch.py','analysis/359_reversal.py','analysis/360_conditions.py','data/360/**','data/358/**']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install openpyxl==3.1.5
+      - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
+      - run: g++ -O3 analysis/376_motion.cpp -o motion && g++ -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/386_feed.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grip386
+          path: 'factor386.csv'
