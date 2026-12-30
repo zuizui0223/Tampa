@@ -1,4 +1,4 @@
-name: Eelgrass mechanics 472 repeated loading
+name: Eelgrass mechanics 472 meadow height
 on:
   workflow_dispatch:
   push:
@@ -27,4 +27,4 @@ jobs:
       - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
       - run: g++ -O3 analysis/376_motion.cpp -o motion && g++ -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
       - run: g++ -std=c++17 -O3 -shared -fPIC analysis/beam405.cpp -o beam405.so && sed 's/int M=8, S=80/int M=10, S=80/;s/solve421/solve429/;s/double \*stats){/double *stats,double cm){/;s/cd=2,cm=1,zeta/cd=2,zeta/' analysis/beam421.cpp > beam429.cpp && g++ -std=c++17 -O3 -shared -fPIC beam429.cpp -o beam429.so
-      - run: sed -i 's/ms=rho\*b\*d/ms=920*b*d/;s/u=U\*sin(w\*time)/u=U*sin(w*time)/' beam429.cpp && python analysis/physics465.py ${{ matrix.scenario }} && sed -i 's/double bulk=u,/double bulk=u+params[0],/' beam429new.cpp && g++ -std=c++17 -O3 -shared -fPIC beam429new.cpp -o beam429.so && OPENBLAS_NUM_THREADS=1 python analysis/meadow472.py ${{ matrix.scenario }}
+      - run: sed -i 's/ma\*(du\*cos(a)-an)\*vn+mf\*du\*mx/(mf-ms)*9.81*my+ma*(du*cos(a)-an)*vn+mf*du*mx/' beam429.cpp && grep -F '9.81*my' beam429.cpp && sed -i 's/ms=rho\*b\*d/ms=920*b*d/;s/u=U\*sin(w\*time)/u=U*sin(w*time)/' beam429.cpp && python analysis/physics465.py ${{ matrix.scenario }} && sed -i 's/double bulk=u,/double bulk=u+params[0],/' beam429new.cpp && g++ -std=c++17 -O3 -shared -fPIC beam429new.cpp -o beam429.so && OPENBLAS_NUM_THREADS=1 python analysis/meadow472.py ${{ matrix.scenario }}
