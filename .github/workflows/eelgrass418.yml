@@ -1,0 +1,45 @@
+name: Eelgrass mechanics 418 decomposition
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/415-energy']
+    paths: ['eelgrass-mechanics/analysis/*418.*','.github/workflows/eelgrass418.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52709975170
+          pattern: fine415-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52709979778
+          pattern: fine416-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52710109519
+          pattern: fine417-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - run: cd eelgrass-mechanics && python analysis/audit418.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit418
+          path: eelgrass-mechanics/audit418*
+          if-no-files-found: error
