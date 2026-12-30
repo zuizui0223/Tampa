@@ -17,7 +17,7 @@ jobs:
       - run: pip install openpyxl==3.1.5
       - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
       - run: g++ -O3 analysis/376_motion.cpp -o motion && g++ -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
-      - run: OPENBLAS_NUM_THREADS=1 python analysis/386_feed.py
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/386_factor.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
