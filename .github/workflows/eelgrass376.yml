@@ -1,0 +1,30 @@
+name: Eelgrass 376 phase and finite bodies
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/376*','data/376/**','data/365/paired.csv','.github/workflows/eelgrass376.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - run: |
+          g++ -std=c++17 -O3 analysis/376_motion.cpp -o motion
+          g++ -std=c++17 -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
+          python analysis/376_export.py
+          python analysis/376_body.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mechanics376
+          path: |
+            summary376.json
+            area376.csv
+            models376.csv
+            phase376.csv
+            body376.npz
