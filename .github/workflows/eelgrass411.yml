@@ -2,7 +2,7 @@ name: Eelgrass mechanics 411 crossed Ca period ratio
 on:
   workflow_dispatch:
   push:
-    branches: ['analysis/411-phase-contact']
+    branches: ['analysis/410-phase-contact']
     paths: ['eelgrass-mechanics/analysis/*411.*','.github/workflows/eelgrass411.yml']
 permissions:
   contents: read
