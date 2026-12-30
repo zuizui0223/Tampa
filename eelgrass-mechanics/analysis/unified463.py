@@ -10,7 +10,8 @@ valid=keep
 count=valid.sum(1)
 source=Path('analysis/real409.py').read_text().split('def means(')[0]
 source=source.replace('rank=U.argsort','rank=np.where(valid,U,np.inf).argsort').replace('[84,151,165]','[70,126,138]')
-exec(source)
+exec(source.replace('from sim405 import *','valid=keep;count=valid.sum(1)'))
+assert (freq.sum(1)==140).all()
 ff=feats(np.where(keep[:,:,None],x['wave'],np.nan),.03)
 mc=feats(np.where(keep[:,:,None],A,np.nan),.03)
 ff.update({'pC':mc['peak'],'hC':mc['hours'],'rC':mc['rest']})
