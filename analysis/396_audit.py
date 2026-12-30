@@ -7,8 +7,10 @@ q=pd.read_csv('20230824_allepifauna_wide_macrophyte.csv',encoding='latin1')
 data=q[q.transect_unique_code.astype(str).str.startswith('WA.')]
 focus=data[data.transect_unique_code.isin(aa[aa.region=='WA'].index)]
 for name,df in [('all',data),('model',focus)]:
+ print('GEN396',json.dumps([name,df[['Ampithoe sp.','Aoroides sp.','Ischyrocerus sp.','Podocerus sp.']].sum().to_dict()]))
  print('QUAD396',json.dumps([name,len(df),df[species].isna().sum().to_dict(),df[species].sum().to_dict(),[c for c in df if c.split(' ')[0] in {s.split(' ')[0] for s in species} and c not in species and pd.to_numeric(df[c],errors='coerce').sum()>0]]))
 # Use the exact v395 out-of-region predictions.
+src=Path('analysis/395_field.py').read_text()
 exec(src[src.index('if True:'):])
 for target in ['seen','share']:
  p=pd.read_csv('pred395_'+target+'.csv')
