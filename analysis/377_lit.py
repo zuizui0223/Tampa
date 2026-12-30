@@ -12,7 +12,7 @@ for a in api(root+'collections/6841665/articles'):
  for f in api(root+'articles/'+str(a['id']))['files']:
   print(a['doi'],f['name'],flush=True)
   if not f['name'].lower().endswith('xlsx'):continue
-  b=get(f['downloadUrl'])
+  b=get(f['download_url'])
   assert hashlib.md5(b).hexdigest()==f['computed_md5']
   d=pd.read_excel(io.BytesIO(b))
   print('DATA377',a['doi'],f['computed_md5'],d.shape,d.count().to_dict(),flush=True)
