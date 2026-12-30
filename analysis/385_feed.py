@@ -23,7 +23,6 @@ def stations(d):
  v,w=t[[d['v'],d['vii']]]/t[-1]
  return [1-(v+w)/2,w-v]
 traits=np.array([stations(d) for d in db])
-print('TRAIT381',json.dumps(dict(zip(length.index,traits.round(5).tolist()))))
 n=len(mm)
 lib=ct.CDLL('./loads.so')
 ptr=np.ctypeslib.ndpointer(dtype=float,flags='C_CONTIGUOUS')
@@ -85,3 +84,16 @@ for t in [1.1,2.]:
     v=y.pivot(index='key',columns='U',values='Jup')
     result=dict(T=t,mm=mm0,g=grip,u=[lo,hi],leaves=len(v),plants=y.plant.nunique(),fall=int((v[hi]<v[lo]).sum()),**r.round(7).to_dict('list'))
     print('PAIR385',json.dumps(result))
+# Full triplets avoid a change of support on opposite sides of a peak
+for t in [1.1,2.]:
+ for mm0 in [13,30]:
+  for grip in [.025,.05,.1]:
+   x=a[(a['T']==t)&(a.mm==mm0)&(a.grip==grip)]
+   for us in zip(U,U[1:],U[2:]):
+    y=x[x.U.isin(us)]
+    y=y[y.groupby('key').U.transform('size')==3]
+    if y.empty:continue
+    r=y.groupby(['plant','U'])[['up','front','Jup','Jtilt','free','Jfront']].mean().groupby(level=1).mean()
+    v=y.groupby(['plant','U']).Jup.mean().unstack()
+    peak=(v[us[1]]>v[us[0]])&(v[us[1]]>v[us[2]])
+    print('TRI385',json.dumps(dict(T=t,mm=mm0,g=grip,u=us,leaves=y.key.nunique(),plants=len(v),peak=int(peak.sum()),**r.round(7).to_dict('list'))))
