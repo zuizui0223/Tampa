@@ -1,0 +1,17 @@
+name: Eelgrass 399 hourly observations
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/399_waves.py','.github/workflows/eelgrass399.yml']
+permissions:
+  contents: read
+jobs:
+  waves:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python analysis/399_waves.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ndbc399
+          path: waves399.b64
