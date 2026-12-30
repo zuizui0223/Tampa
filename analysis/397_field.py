@@ -10,7 +10,7 @@ for target in ['seen','share']:
  raw=np.log1p(z.area.values)
  area=z.area.values
  T=z.predpd.to_numpy()
- U=.1*np.pi*z.prehs.to_numpy()/T*z.scale.to_numpy()
+ U=.1*np.pi*z.prehs.to_numpy()/T*aa["scale"].to_numpy()[z.jj.values]
  L=z.L.to_numpy();d=z.d.to_numpy();b=z.b.to_numpy()
  swimmer=z.taxon.map(mot).eq('Swimmer').values
  assert z.taxon[swimmer].nunique()==2
