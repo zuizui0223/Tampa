@@ -1,0 +1,26 @@
+name: Eelgrass 391 balance
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/391_balance.py','analysis/390_size.py','analysis/389*','analysis/388*','analysis/385_feed.py','data/381/**','analysis/376*','data/376/**','data/365/paired.csv','.github/workflows/eelgrass391.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - run: |
+          g++ -std=c++17 -O3 analysis/376_motion.cpp -o motion
+          g++ -std=c++17 -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
+          python analysis/376_export.py
+          g++ -std=c++17 -O3 -shared -fPIC analysis/389_sweep.cpp -o sweep.so
+          python analysis/391_balance.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: balance391
+          path: balance391.csv
