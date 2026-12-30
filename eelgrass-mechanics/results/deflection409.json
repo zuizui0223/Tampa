@@ -3770,7 +3770,7 @@
  ],
  "keys": {
   "units": "fractions and squared errors, not percentages. seen=detection, share=relative count",
-  "QC": "shape,min height/L,contact count,drift>=.01,retries,max adjacent rotation",
+  "QC": "shape,min height/L,contact count,drift>=.01,retries,max angular change per step",
   "RES": "state,variant,abs delta quantiles [0,.5,.9,.95,1],mean absolute delta",
   "INTER": "scenario,pooled,by region,by species. Vectors [soft-stiff weak,soft-stiff strong,strong minus weak gains]",
   "CHECK": "as INTER, half time step",
