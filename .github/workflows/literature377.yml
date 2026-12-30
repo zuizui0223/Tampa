@@ -1,0 +1,23 @@
+name: Eelgrass 377 sources
+on:
+  push:
+    branches: ['analysis/global-range-spread-strategies-20261206']
+    paths: ['analysis/377_lit.py','.github/workflows/literature377.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install openpyxl==3.1.5
+      - run: python -u analysis/377_lit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sources377
+          path: '*377.csv'
