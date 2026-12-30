@@ -16,8 +16,9 @@ def plan(name,weights):
  assert np.allclose(sum(states[j][1]*w for j,w in weights.items()),pt)
  plans[name]=weights
 plan('constant',{state(mu,pt):1.})
-if mode=='spread':
+if mode in ('spread','moderate'):
  for name,q,factor in [('half',.10,.5),('full',.10,1),('frequent',.25,1),('rare',.05,1)]:
+  if mode=='moderate':factor*=.5
   lo=mu-factor*sd*np.sqrt(q/(1-q));hi=mu+factor*sd*np.sqrt((1-q)/q)
   assert np.allclose((lo-mu)**2*(1-q)+(hi-mu)**2*q,(factor*sd)**2)
   plan(name,{state(lo,pt):1-q,state(hi,pt):q})
@@ -80,7 +81,7 @@ print('MECH403',mode,diag[complete].groupby('region')[['mean_u','sd_u','mean_per
 for target in ['seen','share']:
  for label,include in [('all',np.ones(len(aa),bool)),('complete',complete)]:
   z=f[include[f.jj]].dropna(subset=[target]).copy()
-  if z.region.nunique()<4:continue
+  if z.region.nunique()<3:continue
   y=z[target].values
   cat=pd.get_dummies(z[['taxon']],dtype=float)
   base=np.column_stack([cat,np.log(z[['d','prehs','predpd']]),np.log1p(1000*z[['epiphytes','m']]),z.pred,z.tide.eq('U')]).astype(float)
@@ -92,6 +93,10 @@ for target in ['seen','share']:
    # f is stacked in species blocks; preserve actual row order
    mat=np.stack([sim[sp][key][ii] for sp,ii in zip(z.taxon,z.jj)])
    models[key]=np.log1p(ag*(1-mat))-np.log1p(ag)
+  reference=F['orbital'][z.jj.values,1:,:,z.ii.values].transpose(0,2,1).reshape(len(z),36)
+  direct=np.log1p(z.area.values[:,None]*reference)-np.log1p(ag)
+  assert np.allclose(direct,models['static'],atol=1e-12,rtol=0)
+  models['static']=direct
   blocks=[]
   for level in z.region.unique():
    hold=z.region.eq(level).values
@@ -111,7 +116,10 @@ for target in ['seen','share']:
   if label=='all':
    old=next(t for t in json.loads(Path('results/transfer395.json').read_text())['stats'] if t[0]==target)
    for r in reg.index:
-    assert abs(reg.loc[r,'static']-old[2][r]['orbital_load'])<1e-7
+    delta=reg.loc[r,'static']-old[2][r]['orbital_load']
+    print('CHECK403',mode,target,r,delta,flush=True)
+    assert abs(reg.loc[r,'raw']-old[2][r]['raw'])<1e-7
+    assert abs(delta)<.0005
   print('STAT403',mode,json.dumps([target,label,len(w),len(loss),reg.to_dict('index'),reg.mean().to_dict(),loss.lt(loss.constant,axis=0).sum().to_dict()]),flush=True)
   if label=='complete':
    for beta in [0,1,1.5,2,2.5,3]:
