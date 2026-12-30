@@ -1,0 +1,38 @@
+name: Eelgrass mechanics 406 matched contrasts
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/404-large-deflection']
+    paths: ['eelgrass-mechanics/analysis/*406.*','.github/workflows/eelgrass406.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install openpyxl==3.1.5
+      - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
+      - run: g++ -O3 analysis/376_motion.cpp -o motion && g++ -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
+      - run: g++ -std=c++17 -O3 -shared -fPIC analysis/beam405.cpp -o beam405.so
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52706571673
+          pattern: beam405-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/score406.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: effects406
+          path: 'eelgrass-mechanics/*406_*'
+          if-no-files-found: error
