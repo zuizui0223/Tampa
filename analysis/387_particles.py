@@ -56,6 +56,6 @@ for tag,x in d.groupby(['epi','r0','settle','f0','exponent']):
   alt+=int(not yy[0] and yy.any() and not yy[-1])
   reverse+=int(yy[0] and not yy[-1])
   inside+=int(0<q.F.argmax()<len(q)-1)
- print('STAT387',json.dumps([*tag,int((u[13]>u[30]).sum()),int((pk.U!=prev.U).sum()),cycles,inside,alt,reverse]))
+ print('STAT387',json.dumps([*tag,int((u[13]>u[30]).sum()),int((pk.U!=prev.U).sum()),cycles,inside,alt,reverse],default=float))
 for tag,x in d[(d.key==1)&(d['T']==1.1)&(d.g==.05)&(d.r0==.5)&(d.settle==1)&(d.f0.isin([.25,1]))].groupby(['mm','epi','exponent','f0']):
- print('REF387',json.dumps([*tag,x[['U','W','L','B','F','S','sepF','sepS']].round(7).values.tolist()]))
+ print('REF387',json.dumps([*tag,x[['U','W','L','B','F','S','sepF','sepS']].round(7).values.tolist()],default=float))
