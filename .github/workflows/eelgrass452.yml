@@ -1,0 +1,22 @@
+name: Eelgrass mechanics 452 repeated loading
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/446-repeated-load']
+    paths: ['eelgrass-mechanics/analysis/*452.*','.github/workflows/eelgrass452.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install netCDF4 pandas && python3 analysis/check452.py
