@@ -13,8 +13,9 @@ emit('kept',len(d),int((d.rate<0).sum()),d.L.describe().to_dict(),d.rate.describ
 
 r=requests.get('https://erddap.bco-dmo.org/erddap/tabledap/bcodmo_dataset_743755.csv',timeout=45)
 b=pd.read_csv(io.BytesIO(r.content),skiprows=[1])
-assert set(b.Plant_ID)==set(a.Plant_ID)
-b=b.set_index('Plant_ID').loc[a.Plant_ID]
+assert len(b)==len(a)
+emit('IDs',len(set(b.Plant_ID)&set(a.Plant_ID)),sorted(set(b.Plant_ID)-set(a.Plant_ID))[:6],sorted(set(a.Plant_ID)-set(b.Plant_ID))[:6])
+emit('row_alignment',int((b.Plant_ID==a.Plant_ID).sum()),int(np.isclose(b.No_Choice_Amphipod_Size_mm,a['No.Choice_Amphipod_Size_mm']).sum()))
 emit('crosscheck',len(b),int(np.isclose(b.mg_wm,a['mg.wm'],equal_nan=True).sum()),int(np.isclose(b.dm_wm_ratio,a['dm.wm.ratio'],equal_nan=True).sum()))
 for x,resp in [(a,'mg.wm'),(d,'rate'),(d,'dry')]:
  y=x[resp].values
