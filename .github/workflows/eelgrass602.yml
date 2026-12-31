@@ -1,0 +1,20 @@
+name: Eelgrass 602 independent source audit
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eelgrass602.yml','eelgrass-mechanics/analysis/external602.py']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests openpyxl scipy
+      - run: python eelgrass-mechanics/analysis/external602.py | tee inventory.txt
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external602
+          path: inventory.txt
