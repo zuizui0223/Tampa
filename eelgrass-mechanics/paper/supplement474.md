@@ -88,3 +88,6 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 
 
 [Sections S13–S15 and Figure S7. Selective retention of feeding roles](select495.md)
+
+
+[Sections S16–S18 and Figure S8. Food choice and annual responses](feeding505.md)
