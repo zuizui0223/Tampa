@@ -45,25 +45,7 @@ def rd(n):
 
 f=rd(930967)
 
-for l in [f]:
- l['sum']=l.iloc[:,12:20].sum(1)
- l['occ']=(l.iloc[:,12:20]>0).sum(1)
-def panels(df,col):return df.assign(Plot=df.Plot.str.extract(r'(\d+)')[0].astype(int)).pivot(index='Plot',columns='Period',values=col)
-c=panels(f,'sum')
-m=panels(rd(931119),'Shoot den [#/m**2]')
-assert c.index.equals(m.index)
-emit('cont',c.groupby([(c.T1>0).astype(int),(c.T2>0).astype(int)]).size().to_list())
-f['Plot']=f.Plot.str.replace(r'^P0*','P',regex=True)
-x=f[f.Period=='T1'].assign(Plot=lambda z:z.Plot.str[1:].astype(int)).set_index('Plot').loc[c.index]
-treatment=pd.get_dummies(x.Treat,dtype=float).values
-for name,idx in [('all',range(12,20)),('no_ph',list(range(12,18))+[19]),('gammarus',range(14,18))]:
- f['sub']=f.iloc[:,list(idx)].sum(1)
- cnt=panels(f,'sub')
- past=np.log1p(cnt.T1);recent=np.log1p(cnt.T2)
- again=((cnt.T1>0)&(cnt.T2>0)).astype(float)
- for label,y,base in [('early',m.T2,m['T0']),('late',m.T3,m.T2)]:
-  X=np.column_stack([treatment,np.log1p(base),past,recent,again])
-  z=np.log1p(y).values
-  def fit(i):return np.linalg.lstsq(X[i],z[i],rcond=None)[0][-1]
-  vals=[fit(np.arange(len(X))!=j) for j in range(len(X))]
-  emit('quebec',name,label,int(again.sum()),int(np.linalg.matrix_rank(X)),X.shape[1],fit(np.ones(len(X),bool)),min(vals),max(vals))
+for i in [930967,931119]:
+ a=rd(i)
+ emit('audit',i,a.groupby('Period').Plot.apply(list).to_dict())
+ emit('duplicate',i,a[a.duplicated(['Period','Plot'],False)].iloc[:,:10].to_csv(index=False)[:650])
