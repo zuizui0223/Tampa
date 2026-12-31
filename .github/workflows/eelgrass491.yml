@@ -1,0 +1,31 @@
+name: Eelgrass 491 interaction evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/test491.py','.github/workflows/eelgrass491.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy pandas scipy requests openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52877923418
+          name: shard475-0
+          path: eelgrass-mechanics/panel0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52877923418
+          name: shard475-5
+          path: eelgrass-mechanics/panel5
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/test491.py
