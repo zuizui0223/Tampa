@@ -1,6 +1,7 @@
 import sys,subprocess
 from pathlib import Path
-job=int(sys.argv[1])
+sys.argv.append("0")
+job=0
 q492=1
 sys.argv[1]=str(q492)
 beam=Path('analysis/beam405.cpp').read_text()
