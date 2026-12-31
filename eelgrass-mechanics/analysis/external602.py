@@ -12,7 +12,7 @@ def inspect(name,b):
   for ws in load_workbook(io.BytesIO(b),read_only=True):
    log(name,ws.title,ws.max_row,ws.max_column,str(list(ws.iter_rows(max_row=3,values_only=True)))[:410])
  elif name.endswith('mat'):
-  log(name,[(k,v.shape) for k,v in loadmat(io.BytesIO(b)).items() if not k.startswith('_')][:20])
+  log(name,[(k,v.shape,str(v.dtype.names)[:95]) for k,v in loadmat(io.BytesIO(b)).items() if not k.startswith('_')][:20])
  elif zipfile.is_zipfile(io.BytesIO(b)):
   z=zipfile.ZipFile(io.BytesIO(b))
   log(name,len(z.namelist()),z.namelist()[:5])
@@ -25,7 +25,9 @@ def run(id):
    j=req('https://data.uni-hannover.de/api/3/action/package_show?id=seagrasswavedynamics_rv').json()['result']['resources']
    log(id,len(j),[(a['name'],a.get('size')) for a in j[:5]])
    for a in j:
-    if 'preliminary' in a['name'].lower() and int(a.get('size') or 0)<1e6:inspect('RV.mat',req(a['url']).content)
+    if int(a.get('size') or 0)<2e6 and '.mat' in a['url'].lower():
+     try:inspect(a['name']+'.mat',req(a['url']).content)
+     except Exception as e:log('RV',str(e)[:100])
   elif id.isdigit():
    fs=req('https://zenodo.org/api/records/'+id).json()['files']
    log(id,[(x['key'],x['size']) for x in fs[:12]])
@@ -38,7 +40,11 @@ def run(id):
    base='https://datadryad.org'
    u=base+'/api/v2/datasets/doi%3A10.5061%2Fdryad.'+id
    j=req(u).json()
-   fs=req(base+j['_links']['stash:files']['href']).json()['_embedded']['stash:files']
+   log(id,list(j['_links']))
+   version=j['_links']['stash:version']['href']
+   files=req(base+version+'/files').json()
+   fs=files['_embedded']['stash:files']
+   log(id,fs[0]['_links'])
    log(id,[x['path'] for x in fs][:22])
    for a in fs:
     if not any(k in a['path'].lower() for k in ['grass_plot','plot_data','mobileepifauna','vegetation','infauna','zip','site_data']):continue
