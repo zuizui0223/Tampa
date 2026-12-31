@@ -32,12 +32,17 @@ for mode in [0,5]:
    loo=np.stack([fit(p.site!=k) for k in p.site.unique()])
    lor=np.stack([fit(p.region!=k) for k in sorted(p.region.unique())])
    slopes=np.column_stack([np.ones(len(p)),X[:,:3]])@np.vstack([b,loo,lor]).T
-   def cv(X):
+   def cv(Zraw):
     loss=[]
     for k in p.site.unique():
      m=(p.site!=k).values
      if not (B[m].sum(0)>0).all():continue
-     X=(X-X[m].mean(0))/np.maximum(X[m].std(0),1e-9);X[:,:B.shape[1]]=B;pen=np.eye(X.shape[1])*5;pen[:B.shape[1],:B.shape[1]]=0
+     Xraw=p[['H0','E0','M0','A0','D0',n+'0']].values
+     X=(Xraw-Xraw[m].mean(0))/np.maximum(Xraw[m].std(0),1e-9)
+     if Zraw.shape[1]==Z.shape[1]:
+      I=X[:,:3]*X[:,5,None]
+      X=np.column_stack([X,(I-I[m].mean(0))/np.maximum(I[m].std(0),1e-9)])
+     X=np.column_stack([B,X]);pen=np.eye(X.shape[1])*5;pen[:B.shape[1],:B.shape[1]]=0
      pred=X[~m]@np.linalg.solve(X[m].T@X[m]+pen,X[m].T@y[m])
      loss.append(np.mean((y[~m]-pred)**2))
     return np.mean(loss)
