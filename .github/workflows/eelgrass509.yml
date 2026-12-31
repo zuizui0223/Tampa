@@ -1,0 +1,38 @@
+name: Eelgrass mechanics 509 resource interactions
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*509.*','.github/workflows/eelgrass509.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install requests
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52889538974
+          name: data508
+          path: eelgrass-mechanics/data508
+      - run: pip install openpyxl
+      - run: python analysis/time509.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inventory509
+          path: eelgrass-mechanics/data509
