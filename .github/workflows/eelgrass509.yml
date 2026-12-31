@@ -28,7 +28,7 @@ jobs:
         with:
           github-token: ${{ github.token }}
           run-id: 52889538974
-          name: data508
+          name: inventory508
           path: eelgrass-mechanics/data508
       - run: pip install openpyxl
       - run: python analysis/time509.py
