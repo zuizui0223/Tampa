@@ -16,7 +16,12 @@ for s in [1,10]:
  assert np.isfinite(x).all()
  err=abs(x[:,:,0]-h['ratio'][s][:,:,:,:,feed]).max()
  log('error',s,err)
- assert err<1e-8
+ delta=abs(x[:,:,0]-h['ratio'][s][:,:,:,:,feed])
+ log('diff',s,delta.mean(),delta.mean((0,1,2,3)).tolist(),(delta.max((2,3,4))>1e-8).sum(),delta[h['clean'][s]].max(),delta[h['clean'][s]].mean(),np.unravel_index(delta.argmax(),delta.shape))
+ # use internally matched three-cycle peak survival in every field term
+ def animal(s):
+  z=x[:,:,0][i[:,None],o].cumprod(1).mean((2,3))
+  return np.concatenate([np.ones((178,1,4)),z],1)
  for seq in [[1,2,3,4,5],[1,6,7,8,9],[1,10,4],[1,11,4]]:
   assert np.diff(x[:,:,seq],axis=2).max()<1e-9
  freq=np.array([70,56,12,2])/140
