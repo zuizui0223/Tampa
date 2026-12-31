@@ -44,5 +44,5 @@ for mode in [0,5]:
     if axis=='site' and not (block[m].sum(0)>0).all():continue
     err.append([np.mean((fit(m,j)[~m]-y[~m])**2,axis=0) for j in [0,1]])
    if err:
-    a,b=np.mean(err,axis=0)
-    emit(mode,lam,axis,len(err),(100*(1-b/a)).round(3).tolist())
+    mse0,mse1=np.mean(err,axis=0)
+    emit(mode,lam,axis,len(err),(100*(1-mse1/mse0)).round(3).tolist())
