@@ -109,3 +109,5 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 [Sections S37–S39 and Figure S15. Wave reversal, interception and search](burst574.md)
 
 [Sections S40–S42 and Figure S16. Mechanical reserve and continuous activity windows](window578.md)
+
+[Sections S43–S45 and Figure S17. Fixed-time tests of activity interruption](fragment580.md)
