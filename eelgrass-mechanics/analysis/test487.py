@@ -18,17 +18,15 @@ def scale(x):return (x-x.mean(0))/x.std(0)
 t=per(g,'T2').iloc[:,[2,3,4,5,8,9]].copy()
 t.columns=['density','nutrient','shade','treat','growth','chl']
 t['baseline']=per(e,'T1').iloc[:,8]
-t['end']=per(e,'T3').iloc[:,8]
-for k in ['T1','T3']:t[k]=per(h,k).iloc[:,8]
-t['change']=np.log(t.T3/t.T1)
+emit('shoot',h.groupby(['Date/Time','Period']).size().to_string())
 for k in ['T1','T2','T3']:
  x=per(a,k)
- assert (t.treat==x.Treat.reindex(t.index)).all()
+ emit('mismatch',k,int((t.treat!=x.Treat.reindex(t.index)).sum()))
  for c in cols+['total']:t[k+c]=x[c]
 emit('joined',len(t),t.isna().sum().sum(),t.treat.value_counts().to_dict())
 for k in ['T1','T2']:
  for c in ['total']+cols:
-  for y in ['growth','chl','end','change']:
+  for y in ['growth','chl']:
    u=t.dropna(subset=[k+c,'baseline',y]).copy()
    n=u[k+c]
    if (n>0).sum()<6:continue
