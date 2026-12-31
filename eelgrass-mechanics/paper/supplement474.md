@@ -113,3 +113,5 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 [Sections S43–S45 and Figure S17. Fixed-time tests of activity interruption](fragment580.md)
 
 [Sections S46–S48 and Figures S18–S19. Measured velocity profiles and paired rigid–flexible comparisons](waves592.md)
+
+[Sections S49–S51 and Figure S20. Velocity distribution and temporal order](matched601.md)
