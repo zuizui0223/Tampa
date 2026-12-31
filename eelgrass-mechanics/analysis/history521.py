@@ -7,17 +7,17 @@ qs=['"seagrass" AND "'+x+'"' for x in ['bite marks','grazing scars','leaf damage
 qs=["\"seagrass\" AND \"herbivory\"","\"seagrass\" AND \"amphipod\"","\"seagrass\" AND \"mesoherbivory\"","\"seagrass\" AND \"grazing scars\"","\"seagrass\" AND \"bite marks\"","\"seagrass\" AND \"leaf damage\"","\"seagrass\" AND \"herbivores\"","\"Zostera\" AND \"epifauna\"","\"Zostera\" AND \"macroalgae\""]
 def get(q):
  try:
-  j=requests.get('https://api.datacite.org/dois',params={'query':q,'resource-type-id':'dataset','page[size]':100},timeout=65).json()
+  j=requests.get('https://api.datacite.org/dois',params={'query':q,'resource-type-id':'dataset','page[size]':100},timeout=42).json()
   emit('n',q,j['meta']['total'],len(j['data']))
   for x in j['data']:
    a=x['attributes'];t=a['titles'][0]['title']
    yield [x['id'],t,' '.join(v['description'] for v in a['descriptions']),q]
  except Exception as e:emit('err',q,str(e)[:80])
-with cf.ThreadPoolExecutor(3) as pool: rows=sum(list(pool.map(lambda q:list(get(q)),qs)),[])
-rows+=pd.read_csv("catalogue517.csv").iloc[:,:4].values.tolist()
+with cf.ThreadPoolExecutor(5) as pool: rows=sum(list(pool.map(lambda q:list(get(q)),qs)),[])
+rows+=pd.read_csv("catalogue517.csv",keep_default_na=False).iloc[:,:4].values.tolist()
 d=pd.DataFrame(rows,columns=['doi','title','description','first_query']).drop_duplicates('doi')
 patterns=['amphipod|ampithoe|cymadusa|gammarus','epiphyt','macroalg|seaweed|ulva','bite mark|grazing scar|leaf damage|herbivor|grazing rate','elongation|growth|productivity|leaf area','time series|season|monthly|weekly|repeated|temporal|time-series']
-for i,r in enumerate(patterns):d[str(i)]=(d.title+' '+d.description).str.contains(r,case=False).astype(int)
+for i,r in enumerate(patterns):d[str(i)]=(d.title.fillna("")+' '+d.description.fillna("")).str.contains(r,case=False).astype(int)
 d['score']=d.iloc[:,4:].sum(1);d=d.sort_values('score',ascending=False);d.to_csv('catalogue521.csv',index=False)
 emit('size',len(d),d.score.value_counts().to_dict())
 for _,x in d[(d.score>=3)|d.title.str.contains('bite mark|scar|herbivor|mesograz',case=False)].head(90).iterrows():emit('cand',x.doi,x.title[:115],x.score)
