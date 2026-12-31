@@ -4,7 +4,7 @@
 
 ![Figure S11](history539.svg)
 
-**Figure S11.** Each row uses the same 30 meadows in six regions and 164 paired transects in 2019 and 2021. The first six rows adjust separately for the indicated variables in addition to the base predictors. The last row omits tidal composition, blade area and shoot density. Effects are percentage points per SD across transects of log(1 + earlier macroalgal wet mass in g). Exploratory 95% intervals use HC3 and residual degrees of freedom.
+**Figure S11.** Each row uses the same 30 meadows in six regions and 164 paired transects in 2019 and 2021. The first seven rows adjust separately for the indicated variables in addition to the base predictors. The last row omits tidal composition, blade area and shoot density. Effects are percentage points per SD across transects of log(1 + earlier macroalgal wet mass in g). Exploratory 95% intervals use HC3 and residual degrees of freedom.
 
 We aggregated the S23 predictors and outcome to meadows, weighted by matched transect number, and fitted regional intercepts. This reproduces the between-meadow slope (+14.49 points). The 30 independent units and 13 parameters make leverage important. HC3 gives a wider interval (−1.66 to +30.64, p = .076) than the transect model in S23. Equal meadow weights give +15.04 (p = .045). Omitting all three structural and sampling predictors gives +14.43 (p = .010). Modeling the change in scar prevalence gives +20.12 (p = .093). The same data underlie these specifications. The sign is more stable than the precision.
 
