@@ -80,3 +80,6 @@ Ampithoe lacertosa, A. valida, Aoroides columbiae, Grandidierella japonica, Isch
 
 
 Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705) · [459](https://github.com/zuizui0223/Tampa/actions/runs/52745151348) · [462](https://github.com/zuizui0223/Tampa/actions/runs/52745386676) · [460](https://github.com/zuizui0223/Tampa/actions/runs/52745199778) · [461](https://github.com/zuizui0223/Tampa/actions/runs/52745501889) · [463](https://github.com/zuizui0223/Tampa/actions/runs/52745717697)
+
+
+[Sections S6–S8 and Figure S5. Biotic interactions, grazing and temporal direction](biotic481.md)
