@@ -54,22 +54,18 @@ jobs:
               assert len(rows)==4 and all(x[10]<x[3] for x in rows)
           a=json.load(open('results/grazing481.json'))
           assert all(len(a[m])==32 for m in ['481M0','481M5'])
-          assert 'biotic481.md' in Path('paper/manuscript474.md').read_text()
+          main=Path('paper/manuscript474.md').read_text()
+          si=Path('paper/supplement474.md').read_text()
+          assert 'supplement474.md' in main
+          for table in ('Table S2','Table S4'):
+              assert table in main and table in si
+          for i in range(1,5):
+              assert f'**Table S{i}.**' in si
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: figures474
           path: |
             eelgrass-mechanics/paper/fig?.svg
-            eelgrass-mechanics/paper/fig?.png
-            eelgrass-mechanics/paper/*474.md
-            eelgrass-mechanics/results/wave474.json
-            eelgrass-mechanics/paper/biotic481.md
-            eelgrass-mechanics/paper/biotic479.*
-            eelgrass-mechanics/results/biotic479.json
-            eelgrass-mechanics/results/grazing481.json
-            eelgrass-mechanics/paper/switch490.*
-            eelgrass-mechanics/paper/switch491.md
-            eelgrass-mechanics/results/switch490.json
-            eelgrass-mechanics/results/experiments489.csv
-            eelgrass-mechanics/results/joint491.json
+            eelgrass-mechanics/paper/manuscript474.md
+            eelgrass-mechanics/paper/supplement474.md
