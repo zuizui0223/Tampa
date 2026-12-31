@@ -39,9 +39,15 @@ jobs:
           PY
           python paper/figures474.py
           python paper/biotic479.py
+          python paper/switch490.py
           python - <<'PY'
           import json
           from pathlib import Path
+          t=json.load(open('results/switch490.json'))
+          assert t['488'][0][1][0]==600
+          assert len([x for x in t['490'] if x[0]=='both' and x[1]=='total'])==2
+          assert len(json.load(open('results/joint491.json')))==9
+          assert Path('paper/switch491.md').exists()
           r=json.load(open('results/biotic479.json'))
           for model in ['476M0','476M5']:
               rows=[t[4] for t in r[model] if t[1] in ('seen','share') and t[3]=='balanced']
@@ -62,3 +68,8 @@ jobs:
             eelgrass-mechanics/paper/biotic479.*
             eelgrass-mechanics/results/biotic479.json
             eelgrass-mechanics/results/grazing481.json
+            eelgrass-mechanics/paper/switch490.*
+            eelgrass-mechanics/paper/switch491.md
+            eelgrass-mechanics/results/switch490.json
+            eelgrass-mechanics/results/experiments489.csv
+            eelgrass-mechanics/results/joint491.json
