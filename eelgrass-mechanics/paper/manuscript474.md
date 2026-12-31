@@ -12,7 +12,9 @@ For a small grazer, a blade of eelgrass is both a feeding surface and a moving s
 
 Flume experiments have established that reconfiguration often reduces force on flexible vegetation and that oscillatory forcing can also amplify loads (Luhar & Nepf 2016). Spatially resolved stem tracking reveals differences in phase along the same stem (Jacobsen et al. 2019). These observations motivate a comparison across two scales. The integrated force and basal moment determine the mechanical demand on a blade. The velocity and rotation at a particular attachment site determine the demand on an animal.
 
-We asked three questions. Can lower whole-blade loads coincide with higher loads on an attached animal? Does this sign reversal require contact with the bed? Does accounting for the portion of a blade that an animal could hold improve predictions of occurrence and numerical dominance across meadows and regions?
+An animal that stays on a blade also has time to feed. Amphipods can consume epiphytes that compete with eelgrass for light, so retention could affect the plant through grazing. Experiments have shown that the effects of grazers on epiphytes depend on shoot density and grazer composition (Voigt & Hovel 2019). This raises a further question. Does the ability to stay attached change how the abundance of grazers relates to the food remaining on a blade?
+
+We first asked three mechanical and distributional questions. Can lower whole-blade loads coincide with higher loads on an attached animal? Does this sign reversal require contact with the bed? Does accounting for the portion of a blade that an animal could hold improve predictions of occurrence and numerical dominance across meadows and regions?
 
 ## Methods
 
@@ -43,6 +45,10 @@ In an earlier reference-model diagnostic we repeated 454 previously unresolved s
 Field observations covered 19 sites and 36 site-date combinations. We modeled detection in 1,068 taxon–transect combinations and proportional abundance among classified amphipods in 1,032 combinations with positive denominators. These are relative counts and include absences. We fit ridge fractional logistic models leaving out one entire region or site. We retained all six taxa and restricted predictions to training ranges for each covariate. We averaged squared errors within site, then equally across sites within region and across regions. Our taxon-only comparator estimates a separate baseline for each species. The environmental comparator adds shoot density, wave height and period, epiphytes, macroalgae, shrimp presence, tidal zone and blade area.
 
 We used the most recent 140 valid hourly records within the preceding week. Four speed bins represented wave exposure at the paired periods. We calculated the fraction of feasible attachment area satisfying modeled grip constraints in each bin and compounded these fractions across hours under repeated redistribution. We added the implied log-area adjustment to the environmental comparator, averaging predictions across 36 grip and support scenarios. Field fits use reference stiffness, whereas the paired loading test contrasts two stiffnesses. All four regions informed model development.
+
+### Linking attachment to grazing
+
+In exploratory analyses we let the association of blade area with each outcome vary with epiphyte and macroalgal load. We then tested the additional predictive contribution of holding area. To examine the reciprocal link, we treated epiphyte load as the response. We summed counts weighted by laboratory epiphyte feeding rates for five taxa (Best & Stachowicz 2013) and tested whether the relationship with epiphytes varied with modeled retention, blade area and shoot density within site and date. We also compared annual lags in both directions ([Supplementary analyses](biotic481.md)).
 
 ## Results
 
@@ -80,6 +86,12 @@ The bed constraint activated in 353 of the 454 cases at the finer of two setting
 
 Across specifications, regional gains ranged from 4.05 to 6.26% for detection and 1.47 to 3.53% for share. M5 improved both outcomes in every region, with detection gains ranging from 0.06% in San Diego to 15.79% in Oregon. Site holdouts gave balanced gains of 4.31% and 3.45%. Under M5, the holding model surpassed taxon identity alone only for share in held-out sites (Table S4). M3 also narrowly surpassed that comparator for regional share.
 
+### Attachment and algal resources
+
+After allowing blade area to interact with both algal measures, adding the holding adjustment under M5 reduced detection and share errors by 3.25% and 2.61% across regions and 3.05% and 3.16% across sites. Interactions of the holding adjustment itself with the two algal measures provided no consistent further gain.
+
+Within surveys, grazer abundance weighted by potential feeding was more negatively associated with epiphyte load where modeled retention was higher (standardized interaction −0.55). Two sites supplied 94% of the variation in the interaction term. The estimate fell to −0.17 without them and to −0.03 in a separate comparison restricted to variation within tidal zones. Unweighted counts gave similar results. Higher potential feeding did not precede lower epiphyte loads at the next annual survey.
+
 ## Discussion
 
 A blade can reduce its integrated load while increasing the speed of water relative to an animal attached to a small part of its surface. The distinction between whole-organ and local loading makes the apparent conflict physically plausible without requiring a transfer of conserved energy from plant to animal. The matched simulations identify conditions under which the conflict is possible. They do not imply a typical cost of flexibility. Even a large increase in predicted torque may have little biological effect when the absolute load remains below the animal's holding limit.
@@ -89,6 +101,8 @@ The strong dependence on flow structure has two implications. First, varying the
 San Diego provided every surviving reversal but the smallest regional prediction gains. This contrast cautions against interpreting improved prediction as evidence for the reversal itself. Holding area integrates a wide range of exposures, including conditions in which both organisms benefit from flexibility.
 
 In the field, the modest but consistent benefit over geometric area supports examining attachment constraints alongside habitat quantity. The strongest evidence concerns local variation in relative abundance. A large part of geographic variation is already captured by species identity. Genus-level records in Washington and the small Oregon panel further limit regional interpretation. The holding model integrates uncertain postures and force thresholds, so its performance cannot identify individual grip strengths. Neither fatigue nor recolonization was observed. The field comparison does not independently demonstrate that load reversals caused changes in abundance.
+
+These surveys suggest a way to distinguish access to food from removal of food. Epiphytes can attract amphipods and decline as amphipods feed. Tidal exposure can change both processes and also alter algal production. The weak within-zone relationship leaves these pathways unresolved. A crossed experiment could vary leaf motion and grazer access at equal initial epiphyte load and shoot density. Paired grazer exclusions would measure algal loss under flow alone. Measuring subsequent loss per grazer-hour alongside residence time would distinguish a longer feeding opportunity from faster consumption while attached.
 
 The distinction between available surface and mechanically accessible surface suggests a direct experiment. At fixed blade area and orbital excursion, vary wave period and flexural rigidity independently. Simultaneously measure basal moment, relative flow at marked attachment positions and retention of animals with known grip strength. A useful falsification would be a reversal in the modeled regime that disappears when the observed blade trajectory replaces the simulated trajectory.
 
@@ -101,3 +115,6 @@ The distinction between available surface and mechanically accessible surface su
 
 - Vettori D (2025). [Wave attenuation of seagrass in combined wave-current flows](https://doi.org/10.5281/zenodo.14712025). Zenodo, version 1.
 - Zhang X, Nepf H (2024). [Laboratory data on individual plant reconfiguration, force and meadow flow](https://doi.org/10.5194/essd-16-1047-2024). Earth System Science Data 16, 1047. [Data archive](https://doi.org/10.6084/m9.figshare.24117144).
+
+- Best RJ, Stachowicz JJ (2013). [Phylogeny as a proxy for ecology in seagrass amphipods](https://doi.org/10.1371/journal.pone.0057550). PLOS ONE 8, e57550.
+- Voigt EP, Hovel KA (2019). [Eelgrass structural complexity mediates mesograzer herbivory on epiphytic algae](https://doi.org/10.1007/s00442-018-4312-2). Oecologia.
