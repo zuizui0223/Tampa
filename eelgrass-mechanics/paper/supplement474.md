@@ -97,3 +97,5 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 
 
 [Sections S22–S24 and Figure S10. Resource history and grazing scars](history530.md)
+
+[Sections S25–S27 and Figure S11. Community change, potential sources and habitat persistence](history539.md)
