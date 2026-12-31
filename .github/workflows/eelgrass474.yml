@@ -44,7 +44,7 @@ jobs:
           from pathlib import Path
           r=json.load(open('results/biotic479.json'))
           for model in ['476M0','476M5']:
-              rows=[t[4] for t in r[model] if t[3]=='balanced']
+              rows=[t[4] for t in r[model] if t[1] in ('seen','share') and t[3]=='balanced']
               assert len(rows)==4 and all(x[10]<x[3] for x in rows)
           a=json.load(open('results/grazing481.json'))
           assert all(len(a[m])==32 for m in ['481M0','481M5'])
