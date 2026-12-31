@@ -38,6 +38,18 @@ jobs:
               assert f in Path('paper/manuscript474.md').read_text()
           PY
           python paper/figures474.py
+          python paper/biotic479.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.load(open('results/biotic479.json'))
+          for model in ['476M0','476M5']:
+              rows=[t[4] for t in r[model] if t[3]=='balanced']
+              assert len(rows)==4 and all(x[10]<x[3] for x in rows)
+          a=json.load(open('results/grazing481.json'))
+          assert all(len(a[m])==32 for m in ['481M0','481M5'])
+          assert 'biotic481.md' in Path('paper/manuscript474.md').read_text()
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: figures474
@@ -46,3 +58,7 @@ jobs:
             eelgrass-mechanics/paper/fig?.png
             eelgrass-mechanics/paper/*474.md
             eelgrass-mechanics/results/wave474.json
+            eelgrass-mechanics/paper/biotic481.md
+            eelgrass-mechanics/paper/biotic479.*
+            eelgrass-mechanics/results/biotic479.json
+            eelgrass-mechanics/results/grazing481.json
