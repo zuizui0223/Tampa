@@ -21,10 +21,25 @@ def inspect(name,b):
  else:log(name,len(b.splitlines()),b[:340].decode(errors='replace'))
 def run(id):
  try:
-  if id=='RV':
+  if id=='ZEN2':
+   import csv
+   b=req('https://datadocs.bco-dmo.org/dataset/724015/file/l880lRkF2gvLEO/crustacean_survival.csv').content
+   inspect('ZEN2.csv',b)
+   rows=list(csv.DictReader(io.StringIO(b.decode('utf-8-sig'))))
+   assert rows and len(rows[0])>3
+   for k in rows[0]:
+    vals=sorted(set(str(x[k]) for x in rows))
+    log('ZEN2',k,len(vals),vals[:4])
+  elif id=='RV':
    j=req('https://data.uni-hannover.de/api/3/action/package_show?id=seagrasswavedynamics_rv').json()['result']['resources']
    log(id,len(j),[(a['name'],a.get('size')) for a in j[:5]])
    for a in j:
+    if 20e6<int(a.get('size') or 0)<30e6:
+     b=req(a['url']).content
+     z=zipfile.ZipFile(io.BytesIO(b))
+     keys=[p for p in z.namelist() if p.lower().endswith('.mat') and not p.startswith('__')]
+     log('time series',len(keys),keys[:4],hashlib.sha256(b).hexdigest())
+     for p in keys[:2]:inspect(p,z.read(p))
     if int(a.get('size') or 0)<2e6 and '.mat' in a['url'].lower():
      try:inspect(a['name']+'.mat',req(a['url']).content)
      except Exception as e:log('RV',str(e)[:100])
@@ -51,4 +66,4 @@ def run(id):
     try:inspect(a['path'],req(base+a['_links']['stash:download']['href']).content)
     except Exception as e:log(id,str(e)[:165]);break
  except Exception as e:log(id,str(e)[:200])
-with concurrent.futures.ThreadPoolExecutor(5) as pool:list(pool.map(run,['RV','10366932','4jr00','j86rt6b','np5hqc00p']))
+with concurrent.futures.ThreadPoolExecutor(6) as pool:list(pool.map(run,['ZEN2','RV','10366932','4jr00','j86rt6b','np5hqc00p']))
