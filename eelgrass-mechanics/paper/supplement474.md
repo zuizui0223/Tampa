@@ -85,3 +85,6 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 [Sections S6–S8 and Figure S5. Biotic interactions, grazing and temporal direction](biotic481.md)
 
 [Sections S9–S12 and Figure S6. Independent experiments, feeding and host performance](switch491.md)
+
+
+[Sections S13–S15 and Figure S7. Selective retention of feeding roles](select495.md)
