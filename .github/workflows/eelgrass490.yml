@@ -1,0 +1,19 @@
+name: Eelgrass 490 interaction evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/test490.py','.github/workflows/eelgrass490.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy pandas scipy requests openpyxl
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/test490.py
