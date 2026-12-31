@@ -1,7 +1,7 @@
 import requests,re,hashlib,json,concurrent.futures as cf
 from pathlib import Path
 p=Path('out');p.mkdir(exist_ok=True)
-def log(*a):print('R485',json.dumps(a))
+def log(*a):print('R485',json.dumps(a,default=str))
 def fetch(k,url):
  try:
   r=requests.get(url,timeout=16);log(k,r.status_code,len(r.content),r.content[:120].decode(errors='replace'))
