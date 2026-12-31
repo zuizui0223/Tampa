@@ -91,3 +91,6 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 
 
 [Sections S16–S18 and Figure S8. Food choice and annual responses](feeding505.md)
+
+
+[Sections S19–S21 and Figure S9. Grazing through time and cumulative exposure](time516.md)
