@@ -11,7 +11,7 @@ def inspect(name,b):
  if name.endswith('xlsx'):
   for ws in load_workbook(io.BytesIO(b),read_only=True):
    log(name,ws.title,ws.max_row,ws.max_column,str(list(ws.iter_rows(max_row=3,values_only=True)))[:410])
- elif name.endswith('mat'):
+ elif name.lower().endswith('mat'):
   log(name,[(k,v.shape,str(v.dtype.names)[:95]) for k,v in loadmat(io.BytesIO(b)).items() if not k.startswith('_')][:20])
  elif zipfile.is_zipfile(io.BytesIO(b)):
   z=zipfile.ZipFile(io.BytesIO(b))
@@ -27,6 +27,9 @@ def run(id):
    inspect('ZEN2.csv',b)
    rows=list(csv.DictReader(io.StringIO(b.decode('utf-8-sig'))))
    assert rows and len(rows[0])>3
+   for taxon in ['Amphipod','Isopod']:
+    z=[x for x in rows if x['Taxon']==taxon]
+    log('coverage',taxon,len(z),len(set(x['Site'] for x in z)),{k:sum(x['Basin']==k for x in z) for k in ['A','P']},len(set((x['Site'],x['Patch_location'],x['Shoot_reduction']) for x in z)),sum(all(x[k].replace('.','',1).isdigit() for k in ['Size_mm','Calc_shoot_dens','Epiphyte_biomass','Status']) for x in z))
    for k in rows[0]:
     vals=sorted(set(str(x[k]) for x in rows))
     log('ZEN2',k,len(vals),vals[:4])
