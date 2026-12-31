@@ -94,3 +94,6 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 
 
 [Sections S19–S21 and Figure S9. Grazing through time and cumulative exposure](time516.md)
+
+
+[Sections S22–S24 and Figure S10. Resource history and grazing scars](history530.md)
