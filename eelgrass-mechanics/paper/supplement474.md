@@ -103,3 +103,5 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 [Sections S28–S30 and Figure S12. Raft transport, capture and subsequent herbivory](transport555.md)
 
 [Sections S31–S33 and Figure S13. Residence times and the sign of grazing effects](duration565.md)
+
+[Sections S34–S36 and Figure S14. Algal passage and grazer retention under shared flow](paired569.md)
