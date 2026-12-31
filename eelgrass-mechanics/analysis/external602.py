@@ -1,0 +1,48 @@
+import requests,io,zipfile,json,hashlib,concurrent.futures
+from openpyxl import load_workbook
+from scipy.io import loadmat
+def log(*x):print('D602 '+json.dumps(x,default=str))
+def req(url):
+ r=requests.get(url,timeout=35)
+ r.raise_for_status()
+ return r
+def inspect(name,b):
+ log(name,len(b),hashlib.sha256(b).hexdigest())
+ if name.endswith('xlsx'):
+  for ws in load_workbook(io.BytesIO(b),read_only=True):
+   log(name,ws.title,ws.max_row,ws.max_column,str(list(ws.iter_rows(max_row=3,values_only=True)))[:410])
+ elif name.endswith('mat'):
+  log(name,[(k,v.shape) for k,v in loadmat(io.BytesIO(b)).items() if not k.startswith('_')][:20])
+ elif zipfile.is_zipfile(io.BytesIO(b)):
+  z=zipfile.ZipFile(io.BytesIO(b))
+  log(name,len(z.namelist()),z.namelist()[:5])
+  for p in z.namelist():
+   if p.lower().endswith('.csv') and z.getinfo(p).file_size<20e6:inspect(p,z.read(p))
+ else:log(name,len(b.splitlines()),b[:340].decode(errors='replace'))
+def run(id):
+ try:
+  if id=='RV':
+   j=req('https://data.uni-hannover.de/api/3/action/package_show?id=seagrasswavedynamics_rv').json()['result']['resources']
+   log(id,len(j),[(a['name'],a.get('size')) for a in j[:5]])
+   for a in j:
+    if 'preliminary' in a['name'].lower() and int(a.get('size') or 0)<1e6:inspect('RV.mat',req(a['url']).content)
+  elif id.isdigit():
+   fs=req('https://zenodo.org/api/records/'+id).json()['files']
+   log(id,[(x['key'],x['size']) for x in fs[:12]])
+   for a in fs[:4]:
+    if a['size']>80e6:continue
+    b=req(a['links']['self']).content
+    assert 'md5:'+hashlib.md5(b).hexdigest()==a['checksum']
+    inspect(a['key'],b)
+  else:
+   base='https://datadryad.org'
+   u=base+'/api/v2/datasets/doi%3A10.5061%2Fdryad.'+id
+   j=req(u).json()
+   fs=req(base+j['_links']['stash:files']['href']).json()['_embedded']['stash:files']
+   log(id,[x['path'] for x in fs][:22])
+   for a in fs:
+    if not any(k in a['path'].lower() for k in ['grass_plot','plot_data','mobileepifauna','vegetation','infauna','zip','site_data']):continue
+    try:inspect(a['path'],req(base+a['_links']['stash:download']['href']).content)
+    except Exception as e:log(id,str(e)[:165]);break
+ except Exception as e:log(id,str(e)[:200])
+with concurrent.futures.ThreadPoolExecutor(5) as pool:list(pool.map(run,['RV','10366932','4jr00','j86rt6b','np5hqc00p']))
