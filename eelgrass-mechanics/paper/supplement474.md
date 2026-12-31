@@ -101,3 +101,5 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 [Sections S25–S27 and Figure S11. Community change, potential sources and habitat persistence](history539.md)
 
 [Sections S28–S30 and Figure S12. Raft transport, capture and subsequent herbivory](transport555.md)
+
+[Sections S31–S33 and Figure S13. Residence times and the sign of grazing effects](duration565.md)
