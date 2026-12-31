@@ -26,7 +26,8 @@ a['midscar']=Y.reindex(a.index)
 
 end=e[[j+'1' for j in sp]].sum().values
 obs=np.log1p(np.sum((A[:,f]==0)*end[:,f],1)/e.size())
-ctrl=a.loc[new.index].copy()
+ctrl=a.loc[Y.index].copy()
+emit('balancedN',int(e.size().sum()),ctrl.Region1.nunique())
 ctrl['prior']=e.mean0.mean()
 ctrl['mid']=new
 ctrl['current']=obs
