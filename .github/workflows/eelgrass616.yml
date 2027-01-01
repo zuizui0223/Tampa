@@ -1,0 +1,36 @@
+name: Eelgrass transfer 616
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eelgrass616.yml','eelgrass-mechanics/analysis/transfer616.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pandas==2.2.3 numpy==2.3.5 scipy openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53035431986
+          name: survey603
+          path: eelgrass-mechanics/inputs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53075560692
+          name: survey612
+          path: eelgrass-mechanics/pred
+      - run: python -u analysis/transfer616.py
+        working-directory: eelgrass-mechanics
+      - uses: actions/upload-artifact@v4
+        with:
+          name: survey616
+          path: eelgrass-mechanics/out
