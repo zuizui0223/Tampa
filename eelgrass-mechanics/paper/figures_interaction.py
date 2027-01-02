@@ -8,13 +8,14 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
-R=Path('results'); P=Path('paper')
+R=Path('results'); P=Path('paper'); F=P/'submission'/'figures'; F.mkdir(parents=True,exist_ok=True)
 def load(name):return json.loads((R/name).read_text())
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'axes.titlesize':12,'axes.labelsize':11,'svg.fonttype':'none','axes.spines.top':False,'axes.spines.right':False,'figure.dpi':160,'savefig.facecolor':'white'})
 green='#19736a'; brown='#b85a40'; navy='#29435b'; grey='#71808b'; gold='#bc9451'
 def finish(fig,n):
  fig.savefig(P/f'interaction_fig{n}.svg',bbox_inches='tight',pad_inches=.12)
  fig.savefig(P/f'interaction_fig{n}.png',bbox_inches='tight',pad_inches=.12)
+ fig.savefig(F/f'Figure_{n}.pdf',bbox_inches='tight',pad_inches=.12)
  plt.close(fig)
 def label(ax,s):ax.set_title(s,loc='left',fontweight='bold')
 def err(ax,x,y,lo,hi,**kw):ax.errorbar(x,y,yerr=[np.asarray(y)-np.asarray(lo),np.asarray(hi)-np.asarray(y)],**kw)
@@ -55,16 +56,23 @@ finish(fig,1)
 # Fig. 2 wave-level paired experimental design and crossover decomposition.
 matched=load('matched601.json')['601']['rows'];arms=np.array([next(r[3][:3] for r in matched if r[:3]==['arm',cl,arm]) for cl,arm in [(1,0),(1,3),(2,3)]])
 contr=[next(r for r in matched if r[:4]==['contrast',cl,'pooled','all']) for cl in (1,2)]
-fig,axs=plt.subplots(1,2,figsize=(10,4),layout='constrained');ax=axs[0];x=np.arange(3)
+fig=plt.figure(figsize=(10,7.4),layout='constrained');gs=fig.add_gridspec(2,2,height_ratios=[1,1.05]);ax=fig.add_subplot(gs[0,:]);x=np.arange(3)
 for i,(c,l) in enumerate([(green,'Flexible'),(brown,'Rigid')]):
  ax.plot(x,arms[:,i],'-o',lw=2.2,label=l,color=c)
  for k,y in enumerate(arms[:,i]):ax.annotate(f'{y:.1f}%',(k,y),xytext=(0,8 if i==0 else -14),textcoords='offset points',ha='center',color=c,fontsize=10)
 ax.set(xticks=x,xticklabels=['Regular','Swash','Flume\nfluctuations'],ylim=(0,110),xlim=(-.32,2.32),ylabel='Activity opportunity (%)');ax.legend(frameon=False,loc='lower left');label(ax,'A  Variable forcing amplifies the gap')
-ax=axs[1];xm=np.arange(3);w=.32
+ax=fig.add_subplot(gs[1,0]);xm=np.arange(3);w=.32
 for i,(r,c,l) in enumerate(zip(contr,[green,navy],['Swash','Flume fluctuations'])):
  vals=np.asarray(r[5][:3]);ci=np.array(r[7][:3]);xx=xm+(i-.5)*w
  ax.bar(xx,vals,width=w,color=c,label=l,alpha=.88);err(ax,xx,vals,ci[:,0],ci[:,1],fmt='none',ecolor=navy,capsize=3,lw=1)
 ax.axhline(0,color=grey,lw=.8);ax.set(xticks=xm,xticklabels=['Net increase','Velocity\ndistribution','Temporal\norder'],ylabel='Change in flexible advantage (pp)');ax.legend(frameon=False,fontsize=9);label(ax,'B  Velocity extremes vs temporal order')
+ax=fig.add_subplot(gs[1,1]);x=np.arange(3);w=.32
+# Common 91-template strict set: archived v592 paired gaps (SI S2).
+for i,(v,col,lab) in enumerate([(arms[:,0]-arms[:,1],navy,'All 178'),([17.17,52.72,52.37],green,'Strict 91')]):
+ xx=x+(i-.5)*w;ax.bar(xx,v,width=w,color=col,label=lab)
+ for z,y in zip(xx,v):ax.text(z,y+1.1,f'{y:.1f}',ha='center',fontsize=9,color=col)
+ax.set(xticks=x,xticklabels=['Regular','Swash','Flume'],ylabel='Flexible advantage (pp)',ylim=(0,75))
+ax.legend(frameon=False,fontsize=9,loc='upper left');label(ax,'C  Gap persists after screening')
 finish(fig,2)
 # Fig. 3 — paired functional gain and conditional dependence on diet-mechanics pairing.
 d634=load('interaction634/diet_summary634.json')['records']
@@ -109,7 +117,7 @@ finish(fig,3)
 sw=load('switch490.json');rec=next(x for x in sw['488'] if x[0]=='epi');d=rec[2]
 names=sorted(d['+']);r=np.array([np.exp(np.mean([2*np.arctanh(d[k][n]) for k in ('+','-')])) for n in names]);order=np.argsort(r)
 fig,axs=plt.subplots(1,2,figsize=(9.6,4.8),gridspec_kw={'width_ratios':[1.4,1]},layout='constrained');ax=axs[0]
-ax.axvline(1,color=grey,lw=1);ax.scatter(r[order],np.arange(len(r)),s=36,c=np.where(r[order]<1,green,brown));ax.set(yticks=np.arange(len(r)),yticklabels=np.array(names)[order],xlabel='Chlorophyll ratio (access / deterrence)',xscale='log');ax.axvline(np.exp(np.log(r).mean()),color=green,ls='--',lw=1.4);label(ax,'A  Grazer access removes competitors');ax.set_xticks([.2,.3,.5,.75,1,1.3]);ax.set_xticklabels(['0.2','0.3','0.5','0.75','1.0','1.3']);ax.text(.02,.97,'12 of 15 sites lower; ratio = 0.784',transform=ax.transAxes,va='top',color=navy,fontsize=9)
+ax.axvline(1,color=grey,lw=1);ax.scatter(r[order],np.arange(len(r)),s=36,c=np.where(r[order]<1,green,brown));ax.set(yticks=np.arange(len(r)),yticklabels=np.array(names)[order],xlabel='Chlorophyll ratio (access / deterrence)',xscale='log');ax.axvline(np.exp(np.log(r).mean()),color=green,ls='--',lw=1.4);label(ax,'A  Grazer access reduces epiphytes');ax.set_xticks([.2,.3,.5,.75,1,1.3]);ax.set_xticklabels(['0.2','0.3','0.5','0.75','1.0','1.3']);ax.text(.02,.97,'12 of 15 sites lower; ratio = 0.784',transform=ax.transAxes,va='top',color=navy,fontsize=9)
 ax=axs[1];ax.bar([0,1],[-47,-28],color=[green,brown],width=.57);ax.axhline(0,color=grey,lw=.8);ax.set(xticks=[0,1],xticklabels=['Epiphytes per\nplant mass','Eelgrass\nmass'],ylabel='Approx. change vs control (%)',ylim=(-60,5));label(ax,'B  A consumer can also damage its host');ax.text(.5,-53,'First 15 days',ha='center',fontsize=10,color=grey);ax.text(0,-44,'−47%',ha='center',va='bottom',color='white',fontweight='bold');ax.text(1,-25,'−28%',ha='center',va='bottom',color='white',fontweight='bold')
 finish(fig,4)
 # Fig. 5 size-resolved gain and joint bootstrap uncertainty.
@@ -149,4 +157,4 @@ ax.axhline(0,color=grey,lw=.8);ax.set(xticks=[1,2,3,4],xlabel='Species-relative 
 ax=axs[1];s29=load('size629.json')['log'];a=np.array(json.loads(next(r.split('five ',1)[1] for r in s29 if r.startswith('full external five '))))
 i=[4,5,6,7];xx=np.arange(len(i));err(ax,xx,a[i,0],a[i,1],a[i,2],fmt='o',color=navy,capsize=3)
 ax.axhline(0,color=grey,lw=.8);ax.set(xticks=xx,xticklabels=['Middle','Tails','Middle −\ntails','Total'],ylabel='Log₂(1 + count) slope');label(ax,'B  Chesapeake count response')
-fig.savefig(P/'interaction_figS9.svg',bbox_inches='tight',pad_inches=.12);fig.savefig(P/'interaction_figS9.png',bbox_inches='tight',pad_inches=.12);plt.close(fig)
+finish(fig,'S9')

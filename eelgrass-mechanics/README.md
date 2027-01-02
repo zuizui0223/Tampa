@@ -1,19 +1,19 @@
 # Wave loading and amphipods on eelgrass
 
-## Review-branch paper — v635 (2027-01-02)
+## Interaction paper — v636 (2027-01-02)
 
 **Habitat mechanics can amplify and bias opposing consumer interactions**
 
-[Manuscript](paper/manuscript_interaction.md) · [Supporting Information](paper/supplement_interaction.md) · [v635 integration audit](paper/interaction_audit635.md) · [v632 evidence ledger](paper/interaction_audit632.md)
+[Manuscript](paper/manuscript_interaction.md) · [Supporting Information](paper/supplement_interaction.md) · [v636 integration audit](paper/interaction_audit636.md) · [v632 evidence ledger](paper/interaction_audit632.md)
 
-This is a review draft derived from the v633 main version and v634 diagnostic branch, not a submission or merge.
+Submission-preparation version derived from v635. [Submission files and reproducible exports](paper/submission/README.md). Not submitted to a journal.
 
 - R1. Variable forcing increases the flexibility advantage in mechanical activity.
 - R2. Shared opportunity follows when species gain together; differences in mechanical gain aligned with resource use can bias the two pathways.
 - R3. Independent experimental evidence establishes opposite trophic consequences; the tidal-zone sensitivity limits the field mediation claim.
 - R4. Under stronger forcing the largest size quartile has 1.69-fold [1.39, 2.07] greater intake-weighted gain than the smallest. Independent vegetation-associated size structure remains in the manuscript and Supporting Information.
 
-[Reassignment and bootstrap results](results/interaction634/README.md) · [v633 framework](results/interaction_framework633.json) · [v635 editorial assessment](paper/submission_ecology_letters635.md) · [Cover letter draft](paper/cover_letter635.md).
+[Reassignment and bootstrap results](results/interaction634/README.md) · [v633 framework](results/interaction_framework633.json) · [Editorial assessment and author checklist](paper/submission_ecology_letters636.md) · [Cover letter](paper/cover_letter636.md).
 
 **Figures:** [1 — framework](paper/interaction_fig1.svg) · [2 — wave shape](paper/interaction_fig2.svg) · [3 — common gain and role bias](paper/interaction_fig3.svg) · [4 — independent experiments](paper/interaction_fig4.svg) · [5 — size and forcing](paper/interaction_fig5.svg) · [S9 — natural size composition](paper/interaction_figS9.svg).
 

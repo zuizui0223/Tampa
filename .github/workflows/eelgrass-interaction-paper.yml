@@ -2,11 +2,13 @@ name: Eelgrass interaction paper verification
 on:
   workflow_dispatch:
   push:
-    branches: [main, review/interaction-paper-v635]
+    branches: [main, review/interaction-paper-v636]
     paths:
       - 'eelgrass-mechanics/paper/*interaction*'
-      - 'eelgrass-mechanics/paper/submission_ecology_letters635.md'
-      - 'eelgrass-mechanics/paper/cover_letter635.md'
+      - 'eelgrass-mechanics/paper/submission_ecology_letters636.md'
+      - 'eelgrass-mechanics/paper/cover_letter636.md'
+      - 'eelgrass-mechanics/paper/export_submission636.py'
+      - 'eelgrass-mechanics/paper/submission/**'
       - 'eelgrass-mechanics/results/size632.json'
       - 'eelgrass-mechanics/results/interaction_framework633.json'
       - 'eelgrass-mechanics/results/interaction634/**'
@@ -22,18 +24,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install numpy==2.3.5 matplotlib
+      - run: pip install numpy==2.3.5 matplotlib python-docx
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends pandoc libreoffice-writer fonts-liberation
       - name: Verify frozen results, rebuild figures, check claims and local links
         working-directory: eelgrass-mechanics
         run: |
           python analysis/interaction_framework633.py
           git diff --exit-code -- results/interaction_framework633.json
           python paper/figures_interaction.py
-          python paper/verify_interaction635.py --full-links
+          python paper/export_submission636.py
+          python paper/verify_interaction636.py --full-links
       - uses: actions/upload-artifact@v4
         with:
-          name: interaction-paper-figures-v635
+          name: interaction-submission-v636
           path: |
             eelgrass-mechanics/paper/interaction_fig*.png
             eelgrass-mechanics/paper/interaction_fig*.svg
+            eelgrass-mechanics/paper/submission/
           if-no-files-found: error
+          retention-days: 90

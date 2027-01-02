@@ -1,6 +1,6 @@
 # Research archive for the eelgrass mechanics project
 
-These working notes preserve the original analysis numbers, diagnostics and exploratory extensions. Numbering is local to the archive. The [mechanics manuscript](manuscript474.md) and [supplement](supplement474.md) are preserved as the earlier reading copy; the canonical interaction paper is now [v633](manuscript_interaction.md), with [Supporting Information](supplement_interaction.md).
+These working notes preserve the original analysis numbers, diagnostics and exploratory extensions. Numbering is local to the archive. The [mechanics manuscript](manuscript474.md) and [supplement](supplement474.md) are preserved as the earlier reading copy; the canonical interaction paper is now [v636](manuscript_interaction.md), with [Supporting Information](supplement_interaction.md).
 
 ## S1. Perturbations
 
@@ -117,3 +117,4 @@ Actions runs [458](https://github.com/zuizui0223/Tampa/actions/runs/52744834705)
 [Sections S46–S48 and Figures S18–S19. Measured velocity profiles and paired rigid–flexible comparisons](waves592.md)
 
 [Sections S49–S51 and Figure S20. Velocity distribution and temporal order](matched601.md)
+
