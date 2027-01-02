@@ -1,0 +1,44 @@
+name: Eelgrass mechanics 585 paired release
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*585.*','.github/workflows/eelgrass585.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy pandas openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52756783676
+          name: small471
+          path: eelgrass-mechanics
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53027534629
+          name: sources584
+          path: eelgrass-mechanics/sources
+      - run: python analysis/history585.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bank585
+          path: |
+            eelgrass-mechanics/bank584.npz
+            eelgrass-mechanics/labels.json

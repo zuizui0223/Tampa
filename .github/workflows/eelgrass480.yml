@@ -1,0 +1,37 @@
+name: Eelgrass mechanics 480 biotic interactions
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*480.*','.github/workflows/eelgrass480.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [5,0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52877923418
+          name: shard475-${{ matrix.scenario }}
+          path: eelgrass-mechanics
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/grazing480.py ${{ matrix.scenario }} | tee results480.log
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interaction480-${{ matrix.scenario }}
+          path: eelgrass-mechanics/results480.log

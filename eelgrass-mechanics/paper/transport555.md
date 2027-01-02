@@ -1,0 +1,46 @@
+# Transport potential, retention and grazing
+
+## S28. Evidence for rafting and transport
+
+![Figure S12](transport555.svg)
+
+**Figure S12.** A. Ranking previously undetected taxa across recipient meadows, averaged equally over region-by-taxon strata with both outcomes (numbers in parentheses). B. Percent change in leave-one-meadow-out mean squared error relative to environmental controls. Positive values indicate improvement. The three sets use pooled, 2019–20 or 2021 mechanical estimates and have different coverage. The pooled flow-plus-retention term had a negative coefficient throughout, so better prediction does not support increased damage by arrivals.
+
+We matched 164 lines across six regions (S22). A [species crosswalk](../results/raft545.csv) links eight of 23 taxa to reports about floating macroalgae. The six-taxon sensitivity excludes the older combination Corophium acherusicum and the contextual A. valida record. No record means unknown status. The source screen of 145 dataset DOIs included unrelated occurrence downloads and one unsuccessful query. The [independent Sargasso Sea observations](https://doi.org/10.1594/PANGAEA.931830) yielded 666 seaweed rows from 42 station–sample combinations among 1,033 rows. None matched a focal binomial exactly. We did not assign genus records to species. No local raft abundance or voyage was measured.
+
+We extracted [HYCOM GOFS 3.1](https://www.hycom.org/dataserver/gofs-3pt1/analysis) GLBy0.08 experiment 93.0 uv3z, depth 0 m, stride 96 nominal three-hour steps (about 12 days), for 2019–21. The nearest grid point with at least 80% coverage per year gave 2,790 meadow-date records. From July 2019 through April 2021 there were 1,710 values at 57 times across 22 unique cells. Offsets were 0.82–45.96 km (median 10.67 km). The [NOAA Global Drifter Program](https://www.aoml.noaa.gov/phod/gdp/interpolated/data/all.php) 6-hourly December 2024 archive supplied 71,169 complete observations from 129 trajectories in the broad 30–58°N, 137–115°W window in this interval. We averaged kernels over observations within 200 or 300 km of each source. These offshore velocities cannot resolve tidal channels or individual meadow exchange.
+
+For source j and recipient i in the same region, multiply earlier conspecifics per matched line by exp(−distance/20 km), then average the additional factor exp[2(cos θ − 1) − travel time/2 days] over snapshots before summing sources. θ is source-current deviation from the recipient bearing. Travel time divides straight-line distance by speed floored at 0.001 m/s. Self-sources are excluded. Reversing the vector, omitting direction, varying range (5–100 km) and time (0.5–7 days), and weighting donor abundance by exp(mean log(1 + macroalgal wet mass)) − 1 probe assumptions. The index ignores land barriers, windage and path evolution. It gives relative transport potential, not a probability of settlement.
+
+## S29. Capture and detection
+
+A geometric interception index 1 − exp(−density × width × length), with lengths in metres and density back-transformed from mean log(1 + shoots), estimates potential blade encounters over a path of one leaf length. It assumes random spacing and one effective blade per shoot. We multiplied this by species-specific S21 cumulative modeled retention divided by 140 and averaged across settings and available lines and years at a meadow. The pooled estimate covers 17 meadows in four regions. The other 13 receive no imputed retention. Scenarios using earlier records (13 meadows) or only 2021 (12) test temporal mismatch. The six-region analysis stops at interception.
+
+Six new direct-feeder detections among 92 previously unoccupied combinations involved three species in just two regions. Four occurred in Bodega Bay, two in San Diego. Pooled HYCOM AUC was .934 with regional supply alone and .928 with directional transport. The latter fell to .250 within the four informative region–species strata, versus .333 for distance, .583 for reversed vectors and .250 after capture. The direct-feeder result also failed to improve on distance using drifters (.333 versus .333). New detection may reflect missed residents.
+
+## S30. Timing and prediction
+
+The balanced series contained 102 lines in 23 meadows across five regions. After regional centering, 2020 abundance of direct feeders undetected on those lines in 2019 correlated weakly with the 2019–21 change in scar prevalence (r = −.189, within-region permutation p = .669). For 2021 abundance r = .204 (p = .463). Using all endpoint lines for the 2021 predictor with only matched lines for change had given r = .631 in run 550. We prefer the balanced analysis. Even here the change spans the intermediate survey. We cannot date individual scars or attribute them to amphipods.
+
+Ridge regressions used region indicators, S23 controls and initial scars. We standardized predictors in training folds, clipped to ±3 SD, used penalty 5 (sensitivities 1, 20) and bounded predictions to [0,1]. Each fold had equal weight. We summed potential loads for initially undetected direct consumers before log1p transformation. The observed alternative uses endpoint counts of new detections per matched line. It is a contemporaneous predictor.
+
+| Predictor | All 30, meadow MSE | All 30, region MSE | Pooled 17, meadow MSE | Pooled 17, region MSE |
+|---|---:|---:|---:|---:|
+| Environment | .035648 | .084355 | .033458 | .056459 |
+| Directional supply | .036724 | .087324 | .032880 | .059665 |
+| Supply × capture | .036732 | .087268 | .031215 | .053790 |
+| Supply × capture × retention | — | — | .030543 | .053089 |
+| With additional donor macroalgal weighting and all available stages | .036790 | .088585 | .027394 | .051181 |
+| Observed new-feeder abundance | .029758 | .074513 | .024778 | .037227 |
+
+The pooled 17-meadow reduction for directional supply × capture × retention was 8.7% for held-out meadows and 6.0% for held-out regions. Reversing directions increased errors to .035154 and .056987. At penalty 20 the regional gain disappeared. With earlier mechanical records alone the two errors changed from .035554 to .034573 and .057742 to .060600. With 2021 records alone meadow error rose from .015106 to .016190. Directional kernels based on offshore drifters gave only 3.6% lower meadow error in the pooled 17 and lost that advantage upon removing BB.C.
+
+In the pooled 17 the donor-macroalgae-weighted index was nonzero only at five Bodega Bay meadows. Entering that index alongside observed new-feeder counts lowered errors to .019788 and .031796. Its coefficient was negative in all 17 meadow folds and all four regional folds, while the observed association was positive in every fold. The signed contrast cannot establish protection, feeding or transport. The two-predictor fit in all six regions without retention (.030409 and .078372) did worse than observed new-feeder counts alone. The BB.C observation contained 95 of 107 newly detected direct feeders.
+
+Removing Bodega Bay increased held-out meadow error under the unweighted full model from .015106 to .016185 in the remaining 12 meadows. The macroalgal-weighted predictor had no remaining variation. A second extraction of the same HYCOM product at 37 snapshots in 2020 yielded .030735 across the pooled 17 and .016201 without Bodega Bay. This checks temporal sampling, not independent replication.
+
+### Reproduction
+
+[Source audit](../results/transport_sources.json) · [Transport and prediction](../results/transport_models.json) · [Additional checks](../results/transport_checks.json). Candidate snippets in the source audit are search hits only, including false matches. Use the curated crosswalk for analysis. For AUC arrays the order is eligible pairs, events, pooled AUC, stratified AUC and informative strata. For checks 555–557 each prediction array gives MSE, median coefficient on the last standardized predictor, positive fits and fold count. In 557 the first number distinguishes 57 snapshots from the additional 37 in 2020. Rebuild the upstream 524 and 507 artifacts if expired. Run 544, 546 and 547 before dependent jobs and update artifact run numbers. No credentials are required for the data used in these models.
+
+[542](https://github.com/zuizui0223/Tampa/actions/runs/52902853359) · [543](https://github.com/zuizui0223/Tampa/actions/runs/52902941010) · [544](https://github.com/zuizui0223/Tampa/actions/runs/52903011791) · [545](https://github.com/zuizui0223/Tampa/actions/runs/52903139794) · [546](https://github.com/zuizui0223/Tampa/actions/runs/52903181713) · [547](https://github.com/zuizui0223/Tampa/actions/runs/52903216406) · [548](https://github.com/zuizui0223/Tampa/actions/runs/52903257873) · [549](https://github.com/zuizui0223/Tampa/actions/runs/52903383758) · [550](https://github.com/zuizui0223/Tampa/actions/runs/52903456641) · [551](https://github.com/zuizui0223/Tampa/actions/runs/52903525243) · [552](https://github.com/zuizui0223/Tampa/actions/runs/52903662195) · [553](https://github.com/zuizui0223/Tampa/actions/runs/52903720948) · [554](https://github.com/zuizui0223/Tampa/actions/runs/52903825663) · [555](https://github.com/zuizui0223/Tampa/actions/runs/52903870698) · [556](https://github.com/zuizui0223/Tampa/actions/runs/52903976914) · [557](https://github.com/zuizui0223/Tampa/actions/runs/52904141275)

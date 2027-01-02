@@ -1,0 +1,38 @@
+# Residence time, food depletion and eelgrass performance
+
+## S31. What was measured?
+
+![Figure S13](duration565.svg)
+
+**Figure S13.** A. Eight high-origin tanks at Ria Formosa from [S19](time516.md). Red marks are first recorded bites. Green squares show first observed Ulva cover at or below 10% of starting cover. A tie is interval-censored. B. Conditional model using 702 paired initial masses and feeding rates, four days to physical export, k = 0.00667 per day, equal post-depletion damage and pre-depletion benefit rates, and two assumptions for early damage. Bars represent fractions of input rows, not observed frequencies of a host effect. The panels come from independent systems.
+
+[Measured or published quantities](../results/duration565.csv) retain their original contexts. No source measured the full sequence. We did not convert panel loss to grip force.
+
+* [Biber 2007](https://doi.org/10.3354/meps06893) observed drift red algae leaving sparse seagrass often within one day, but entangled clumps lasted up to four days in dense vegetation. These are bounds, not means. [Sargassum horneri](https://www.sfjo-lamer.org/la_mer/54-3_4/54-3-4-1.pdf) gave five drag curves (45 thalli, 186 speed observations). The drag calculation uses m/s and N in the tested range. [Denny et al.](https://static1.squarespace.com/static/5f8727713ecbb72c5beec2b8/t/5f88ba61e8205809e1549807/1602796131667/Denny_et_al_1997_JEB.pdf) report a 6.57 m bull kelp with 12.51 N net buoyancy. Attached thalli and detached clumps have different boundary conditions. Neither force series parameterized drift through eelgrass.
+* [MacLeod, chapter 5](https://pureadmin.uhi.ac.uk/ws/portalfiles/portal/3084813/Adrian_Macleod_thesis.pdf) found that two-hour attachment on experimental panels differed between Caprella mutica and Jassa marmorata. Voluntary swimming also occurred. In run 561 the constant-hazard extrapolations are illustrative and excluded from field calibration.
+* [Filbee-Dexter et al., S1 Data](https://doi.org/10.1371/journal.pbio.3001702.s011) contains 420 rows in sheet B and 96 site × species × retrieval summaries in C. The latter yield median exponential losses of 1.63% and 2.63% over four days for Laminaria hyperborea and Saccharina latissima. These short-window projections from litterbags do not estimate breakdown of detached Ulva or Gracilaria.
+* We used the paired starting wet mass and control-corrected 24 h wet consumption of [Ampithoe valida on Gracilaria](https://doi.org/10.6084/m9.figshare.5809323). The median loss was 5.39 mg per consumer. We set 59 negative rates to zero for mass balance, and separately restricted the analysis to 631 positive rates not exceeding starting mass. Length-normalized rates were not used for mass balance.
+
+## S32. When would the sign change?
+
+Let the fraction of consumers remaining be exp(−t/τ), where τ denotes mean residence. Per initial consumer, available mass changes at −kM − r exp(−t/τ). Time T is the earlier of mass depletion and physical export. The fraction of cumulative consumer time after food loss is q = exp(−T/τ). This distinguishes declining abundance (564) from a continuously present consumer (561). At benefit rate B before T and damage rate D after T, and early damage fraction p relative to D, the net effect divided by τD is
+
+**(B/D − p)(1 − q) − q.**
+
+A positive effect requires B/D > p. If B/D = 1 and p = 0, the sign changes at τ/T = 1/ln(2), about 1.44. No benefit-to-damage conversion was fitted. For τ of four days the fraction of model inputs yielding a negative sign was 22.65% under the figure assumptions, rising to 28.35% with p = .25. Restriction to 631 rows gave 23.30% and 29.64%. With p = 0 and B/D of .25 or 4 the corresponding full-input fractions were 100% or 0%. Rates from different assays cannot identify these benefit and damage units.
+
+In Portugal all seven tanks reaching zero Ulva had prior scars. The eighth had scars without reaching zero. Six of eight tanks showed scars before the 90% reduction threshold, two in the same observation interval. Timing of that threshold did not clearly track subsequent proportional LAI change from week 3 to 6 (r = −.287, exact within-treatment exchange p = .375). The interval can overlap depletion. Neither scar onset nor area loss measures the counterfactual response to excluding consumers. The [San Francisco Bay experiment](https://doi.org/10.3390/d6040751) independently supports simultaneous epiphyte removal and host loss by A. valida, without a residence contrast.
+
+## S33. Transfer to the field
+
+We compared changes from 2019 to 2021 in scar fraction, log(1 + blade area) and log(1 + shoot density). Only 44 lines in nine meadows (21 Bodega Bay lines, 23 San Diego lines) had a matched starting mechanical simulation. Nineteen had both macroalgae and consumers with a positive live-leaf assay. The four candidate consumers in the simulation are listed in S13. The 68-line sensitivity borrowed meadow information from 2019–20 and also included Washington. This is not independent replication.
+
+We used an illustrative export time of 1 + 3C(1 − f) days, with C the initial encounter index from S29 and f the proportion of S28 snapshots at or above 0.10 m/s (also 0.20 in 562). The two-grab total wet stock was divided by initial direct-feeder count. Run 565 uses group mean modeled residence for depletion and species-level exposure for damage. We treated each retained simulation step as 0.25 or 1 h for sensitivity. Neither the conversion nor the export function is calibrated. The 140-step cap limits inferred residence. The field index assumes initially detected animals and available macroalgae, without observed joint arrival.
+
+Base ridge regressions included regional indicators, tidal stratum, starting plant, food and scar variables, direct-feeder abundance, total retained consumer exposure and export time. The additional term was log(1 + summed retained consumer-days after food loss). We used the training-fold transformation in S30. With one hour per step and baseline forcing, leave-one-meadow-out MSE changed from .089196 to .089457 for scars, .263731 to .264609 for area and .456708 to .459270 for density. Across the two step lengths and two forcing scenarios no matched-line scar comparison improved in 565. Under the shorter step only one of 19 co-occurrences exceeded the equal-payoff threshold, versus all 19 under the longer step. These scenarios measure uncertainty in translating modeled holding to elapsed time. They do not estimate the frequency of antagonism.
+
+### Reproduction
+
+[Assay and timing results](../results/duration_inputs.json) · [Field results](../results/duration_field.json). Run 559 assembles the workbook and feeding data. The 13-query DataCite search in 558 is a separate candidate screen. Rebuild 508, 524, 507 and 553 if required and update artifact IDs. In 564 simulation rows list subset, k, τ, export day, early fraction, n, fraction depleted by export, mean q and fractions negative at B/D = .25, 1 and 4. The final five fields of field CV rows are baseline error, extended error, improved folds, median coefficient and positive coefficients.
+
+[558](https://github.com/zuizui0223/Tampa/actions/runs/52905322954) · [559](https://github.com/zuizui0223/Tampa/actions/runs/52905546791) · [560](https://github.com/zuizui0223/Tampa/actions/runs/52905665258) · [561](https://github.com/zuizui0223/Tampa/actions/runs/52905776641) · [562](https://github.com/zuizui0223/Tampa/actions/runs/52905825723) · [563](https://github.com/zuizui0223/Tampa/actions/runs/52905907813) · [564](https://github.com/zuizui0223/Tampa/actions/runs/52905963588) · [565](https://github.com/zuizui0223/Tampa/actions/runs/52906020904)

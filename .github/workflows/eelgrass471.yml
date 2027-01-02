@@ -1,0 +1,36 @@
+name: Eelgrass mechanics 471 repeated loading
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*471.*','.github/workflows/eelgrass471.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy pandas netCDF4 openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52756393769
+          name: SMCW
+          path: eelgrass-mechanics
+      - run: python analysis/reduce471.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: small471
+          path: eelgrass-mechanics/reduced471.npz
