@@ -2,12 +2,12 @@ name: Eelgrass interaction paper verification
 on:
   workflow_dispatch:
   push:
-    branches: [main, review/interaction-paper-v636]
+    branches: [main, review/interaction-paper-v637]
     paths:
       - 'eelgrass-mechanics/paper/*interaction*'
-      - 'eelgrass-mechanics/paper/submission_ecology_letters636.md'
-      - 'eelgrass-mechanics/paper/cover_letter636.md'
-      - 'eelgrass-mechanics/paper/export_submission636.py'
+      - 'eelgrass-mechanics/paper/submission_ecology_letters637.md'
+      - 'eelgrass-mechanics/paper/cover_letter637.md'
+      - 'eelgrass-mechanics/paper/export_submission637.py'
       - 'eelgrass-mechanics/paper/submission/**'
       - 'eelgrass-mechanics/results/size632.json'
       - 'eelgrass-mechanics/results/interaction_framework633.json'
@@ -32,11 +32,11 @@ jobs:
           python analysis/interaction_framework633.py
           git diff --exit-code -- results/interaction_framework633.json
           python paper/figures_interaction.py
-          python paper/export_submission636.py
-          python paper/verify_interaction636.py --full-links
+          python paper/export_submission637.py
+          python paper/verify_interaction637.py --full-links
       - uses: actions/upload-artifact@v4
         with:
-          name: interaction-submission-v636
+          name: interaction-submission-v637
           path: |
             eelgrass-mechanics/paper/interaction_fig*.png
             eelgrass-mechanics/paper/interaction_fig*.svg

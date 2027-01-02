@@ -1,21 +1,22 @@
 # Wave loading and amphipods on eelgrass
 
-## Interaction paper — v636 (2027-01-02)
+## Interaction paper — v637 (2027-01-02)
 
-**Habitat mechanics can amplify and bias opposing consumer interactions**
+**The mechanics of living habitats can amplify opposing trophic interactions**
 
-[Manuscript](paper/manuscript_interaction.md) · [Supporting Information](paper/supplement_interaction.md) · [v636 integration audit](paper/interaction_audit636.md) · [v632 evidence ledger](paper/interaction_audit632.md)
+[Manuscript](paper/manuscript_interaction.md) · [Supporting Information](paper/supplement_interaction.md) · [v637 narrative and coverage audit](paper/interaction_audit637.md) · [v632 evidence ledger](paper/interaction_audit632.md)
 
-Submission-preparation version derived from v635. [Submission files and reproducible exports](paper/submission/README.md). Not submitted to a journal.
+Submission-preparation version derived from v636. [Submission files and reproducible exports](paper/submission/README.md). Not submitted to a journal.
 
-- R1. Variable forcing increases the flexibility advantage in mechanical activity.
-- R2. Shared opportunity follows when species gain together; differences in mechanical gain aligned with resource use can bias the two pathways.
-- R3. Independent experimental evidence establishes opposite trophic consequences; the tidal-zone sensitivity limits the field mediation claim.
-- R4. Under stronger forcing the largest size quartile has 1.69-fold [1.39, 2.07] greater intake-weighted gain than the smallest. Independent vegetation-associated size structure remains in the manuscript and Supporting Information.
+- R1. Matched fluid–structure interventions isolate the mechanical opportunity to act: substrate responsiveness buffers the effects of extreme velocities.
+- R2. Under strong forcing larger consumers recover more activity opportunity despite lower absolute retention; coupling mechanics and intake predicts the 1.69-fold size-dependent gain.
+- R3. Resource use allocates the physical gain among opposing feeding pathways. Separate experiments establish their relevance to host ecology, without demonstrating mechanical mediation.
 
-[Reassignment and bootstrap results](results/interaction634/README.md) · [v633 framework](results/interaction_framework633.json) · [Editorial assessment and author checklist](paper/submission_ecology_letters636.md) · [Cover letter](paper/cover_letter636.md).
+Three results follow one mechanism. Detailed conditional estimates, numerical screens, natural size structure, resource history and field transfer remain in SI.
 
-**Figures:** [1 — framework](paper/interaction_fig1.svg) · [2 — wave shape](paper/interaction_fig2.svg) · [3 — common gain and role bias](paper/interaction_fig3.svg) · [4 — independent experiments](paper/interaction_fig4.svg) · [5 — size and forcing](paper/interaction_fig5.svg) · [S9 — natural size composition](paper/interaction_figS9.svg).
+[Reassignment and bootstrap results](results/interaction634/README.md) · [v633 framework](results/interaction_framework633.json) · [Editorial assessment and author checklist](paper/submission_ecology_letters637.md) · [Cover letter](paper/cover_letter637.md).
+
+**Figures:** [1 — substrate mechanics and trophic pathways](paper/interaction_fig1.svg) · [2 — waveform and activity](paper/interaction_fig2.svg) · [3 — size and intake](paper/interaction_fig3.svg) · [4 — trophic allocation](paper/interaction_fig4.svg) · [5 — independent experiments](paper/interaction_fig5.svg) · [S9 — natural size composition](paper/interaction_figS9.svg) · [S10 — diagnostics and conditional effects](paper/interaction_figS10.svg).
 
 [Actual run 632](https://github.com/zuizui0223/Tampa/actions/runs/53249074351) · [Results](results/size632.json) · [Figure build](paper/figures_interaction.py) · [Historical synthesis through v628](paper/interaction-synthesis.md)
 
