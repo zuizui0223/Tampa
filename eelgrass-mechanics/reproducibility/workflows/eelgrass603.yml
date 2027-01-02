@@ -1,0 +1,21 @@
+name: Eelgrass transfer 603
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eelgrass603.yml','eelgrass-mechanics/analysis/transfer603.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pandas openpyxl scipy xlrd
+      - run: python -u analysis/transfer603.py
+        working-directory: eelgrass-mechanics
+      - uses: actions/upload-artifact@v4
+        with:
+          name: survey603
+          path: eelgrass-mechanics/out

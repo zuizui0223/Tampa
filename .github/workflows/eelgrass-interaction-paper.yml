@@ -1,0 +1,42 @@
+name: Eelgrass interaction paper verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'eelgrass-mechanics/paper/*interaction*'
+      - 'eelgrass-mechanics/results/size632.json'
+      - '.github/workflows/eelgrass-interaction-paper.yml'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy matplotlib
+      - name: Verify input results, rebuild figures and resolve local links
+        working-directory: eelgrass-mechanics
+        run: |
+          python paper/figures_interaction.py
+          python - <<'PY'
+          import json, pathlib, re, xml.etree.ElementTree as ET
+          p=pathlib.Path('paper')
+          s=json.loads(pathlib.Path('results/size632.json').read_text())
+          d=next(r for r in s['deltas'] if r['subset']=='all' and r['metric']=='cumulative' and r['forcing']==1)
+          vals=[r['adjusted_gain'] for r in d['quarters']]
+          assert len(vals)==4 and vals==sorted(vals) and 1.6<vals[-1]/vals[0]<1.8
+          for i in range(1,6):
+              ET.parse(p/f'interaction_fig{i}.svg')
+              assert (p/f'interaction_fig{i}.png').stat().st_size>1000
+          for n in ('manuscript_interaction.md','supplement_interaction.md','interaction_audit632.md'):
+              for link in re.findall(r'\]\(([^)]+)\)',(p/n).read_text()):
+                  if link.startswith(('http','mailto:','#')):continue
+                  assert (p/link.split('#')[0]).exists(), (n,link)
+          print('Validated five figures, size result, and manuscript/SI/audit links.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interaction-paper-figures
+          path: eelgrass-mechanics/paper/interaction_fig*.png

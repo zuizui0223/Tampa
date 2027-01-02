@@ -1,0 +1,48 @@
+name: Eelgrass mechanics 601 paired release
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*601.*','.github/workflows/eelgrass601.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy pandas openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52914702256
+          name: pair566
+          path: eelgrass-mechanics
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53030101833
+          pattern: sim597-*
+          path: eelgrass-mechanics/panels
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53030490721
+          pattern: sim600-*
+          path: eelgrass-mechanics/panels
+      - run: python analysis/history601.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched601
+          path: eelgrass-mechanics/contrast601_*.csv

@@ -1,6 +1,6 @@
 # Flexible habitat can preserve both beneficial and damaging consumer functions
 
-**Working synthesis of the completed analyses through v628 (2027-01-02).** This is the reading order for the interaction-centred paper, not a new analysis or a claim of a measured causal chain. It reorganizes the evidence in the existing wave-mechanics branch. Keep the original numbered analysis files and their provenance. v629 was still running at this checkpoint and is not included.
+**Historical v628 working synthesis (2027-01-02), retained for provenance.** The canonical v632 version is the [interaction-centred manuscript](manuscript_interaction.md), [SI](supplement_interaction.md), and [evidence audit](interaction_audit632.md). The proposed additional size calculation below is complete: [v632 results](../results/size632.json). This is the reading order for the interaction-centred paper, not a new analysis or a claim of a measured causal chain. It reorganizes the evidence in the existing wave-mechanics branch. Keep the original numbered analysis files and their provenance. v629 was still running at this checkpoint and is not included.
 
 ## Ecological question
 

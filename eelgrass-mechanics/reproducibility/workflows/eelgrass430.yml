@@ -1,0 +1,34 @@
+name: Eelgrass mechanics 430 matched materials
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/429-matched-similarity']
+    paths: ['eelgrass-mechanics/analysis/*430.*','.github/workflows/eelgrass430.yml']
+permissions:
+  contents: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install openpyxl==3.1.5
+      - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
+      - run: g++ -O3 analysis/376_motion.cpp -o motion && g++ -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
+      - run: g++ -std=c++17 -O3 -shared -fPIC analysis/beam405.cpp -o beam405.so && sed 's/int M=8, S=80/int M=10, S=80/;s/solve421/solve429/;s/double \*stats){/double *stats,double cm){/;s/cd=2,cm=1,zeta/cd=2,zeta/' analysis/beam421.cpp > beam429.cpp && g++ -std=c++17 -O3 -shared -fPIC beam429.cpp -o beam429.so
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/matched429.py ${{ matrix.scenario }} 430
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine430-${{ matrix.scenario }}
+          path: 'eelgrass-mechanics/*430_*'
+          if-no-files-found: error
