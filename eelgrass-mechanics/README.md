@@ -1,6 +1,8 @@
 # Wave loading and amphipods on eelgrass
 
-[Manuscript](paper/manuscript474.md) · [Supporting information](paper/supplement474.md) · [Research archive and reproducibility notes](paper/analysis-archive.md)
+**Current interaction-centred reading order:** [Ecological synthesis through v628](paper/interaction-synthesis.md) — mechanical activity opportunities, both feeding pathways, independent experiments, and size composition. This is the proposed manuscript spine; the earlier mechanics draft and all exploratory analyses remain intact.
+
+[Earlier mechanics manuscript](paper/manuscript474.md) · [Supporting information](paper/supplement474.md) · [Research archive and reproducibility notes](paper/analysis-archive.md)
 
 ## Earlier seven-day experiment
 
