@@ -1,0 +1,48 @@
+name: Eelgrass 634 | diagnostic diet reassignment and clustered uncertainty
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/interaction-634-selectivity-uncertainty']
+    paths: ['eelgrass-mechanics/analysis/*634.py','.github/workflows/eelgrass634.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 matplotlib
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52884644452
+          pattern: shard492-*
+          path: eelgrass-mechanics/panels
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53249074351
+          pattern: size632-*
+          path: eelgrass-mechanics/panels
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53249074351
+          name: combined632
+          path: eelgrass-mechanics/combined632
+      - run: sha256sum -c results/interaction634/input_sha256.txt
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/diet_selectivity634.py
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/size_uncertainty634.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interaction634
+          path: eelgrass-mechanics/out634
+          if-no-files-found: error
