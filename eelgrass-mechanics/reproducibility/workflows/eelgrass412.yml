@@ -1,0 +1,38 @@
+name: Eelgrass mechanics 412 decomposition
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/410-phase-contact']
+    paths: ['eelgrass-mechanics/analysis/*412.*','.github/workflows/eelgrass412.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52708433587
+          pattern: fine410-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52708573607
+          pattern: fine411-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - run: cd eelgrass-mechanics && python analysis/score412.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contrasts412
+          path: eelgrass-mechanics/results412_*
+          if-no-files-found: error

@@ -1,0 +1,31 @@
+name: Eelgrass mechanics 502 food choice archive
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*502.*','.github/workflows/eelgrass502.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install requests
+      - run: python analysis/select502.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: choice502
+          path: eelgrass-mechanics/archive502

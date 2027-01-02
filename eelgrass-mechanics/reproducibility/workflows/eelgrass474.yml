@@ -1,0 +1,71 @@
+name: Eelgrass 474 manuscript checks
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eelgrass474.yml','eelgrass-mechanics/paper/*474.*','eelgrass-mechanics/results/wave474.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy matplotlib
+      - run: |
+          python - <<'PY'
+          import json,xml.etree.ElementTree as ET
+          from pathlib import Path
+          d=json.load(open('results/wave474.json'))
+          assert [z['mode'] for z in d]==list(range(6))
+          for z in d:
+              assert z['meadow'][1][0]==309 and len(z['force'])==2 and len(z['jac'])==4
+              for j,c in enumerate(z['counts']):
+                  assert sum(c.values())==178 and c.get('pass',0)==sum(x[1]==j+2 for x in z['pass'])
+              assert len(z['field'])==24
+              for _,target,axis,key,n,v in z['field']:
+                  assert n==(1068 if target=='seen' else 1032)
+                  if key=='balanced': assert v['hold']<v['area']
+          assert len(d[-1]['pass'])==6 and all(52<=x[0]<127 and x[1]==3 for x in d[-1]['pass'])
+          for i in range(1,6):
+              f=f'fig{i}.svg'
+              ET.parse('paper/'+f)
+              assert f in Path('paper/manuscript474.md').read_text()
+          PY
+          python paper/figures474.py
+          python paper/biotic479.py
+          python paper/switch490.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          t=json.load(open('results/switch490.json'))
+          assert t['488'][0][1][0]==600
+          assert len([x for x in t['490'] if x[0]=='both' and x[1]=='total'])==2
+          assert len(json.load(open('results/joint491.json')))==9
+          assert Path('paper/switch491.md').exists()
+          r=json.load(open('results/biotic479.json'))
+          for model in ['476M0','476M5']:
+              rows=[t[4] for t in r[model] if t[1] in ('seen','share') and t[3]=='balanced']
+              assert len(rows)==4 and all(x[10]<x[3] for x in rows)
+          a=json.load(open('results/grazing481.json'))
+          assert all(len(a[m])==32 for m in ['481M0','481M5'])
+          main=Path('paper/manuscript474.md').read_text()
+          si=Path('paper/supplement474.md').read_text()
+          assert 'supplement474.md' in main
+          for table in ('Table S2','Table S4'):
+              assert table in main and table in si
+          for i in range(1,5):
+              assert f'**Table S{i}.**' in si
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: figures474
+          path: |
+            eelgrass-mechanics/paper/fig?.svg
+            eelgrass-mechanics/paper/manuscript474.md
+            eelgrass-mechanics/paper/supplement474.md

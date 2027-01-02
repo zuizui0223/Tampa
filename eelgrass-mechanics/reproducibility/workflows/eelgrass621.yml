@@ -1,0 +1,21 @@
+name: ZEN2 size refuge 621
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eelgrass621.yml','eelgrass-mechanics/analysis/refuge621.py']
+permissions:
+  contents: read
+jobs:
+  refuge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pandas scipy requests
+      - run: OPENBLAS_NUM_THREADS=1 python -u eelgrass-mechanics/analysis/refuge621.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: refuge621
+          path: out

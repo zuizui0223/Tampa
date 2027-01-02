@@ -1,0 +1,52 @@
+name: Eelgrass mechanics 433 matched tradeoff
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/429-matched-similarity']
+    paths: ['eelgrass-mechanics/analysis/*433.*','.github/workflows/eelgrass433.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52714073555
+          pattern: fine429-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52714079059
+          pattern: fine430-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52714162259
+          pattern: fine431-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52714331818
+          pattern: fine432-*
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - run: cd eelgrass-mechanics && python analysis/score433.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: match433
+          path: eelgrass-mechanics/match433_*
+          if-no-files-found: error

@@ -1,0 +1,66 @@
+name: Eelgrass mechanics 590 paired release
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/464-wave-paper']
+    paths: ['eelgrass-mechanics/analysis/*590.*','.github/workflows/eelgrass590.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 scipy==1.17.0
+      - run: pip install openpyxl==3.1.5
+      - run: g++ -O3 -shared -fPIC analysis/366_rod.cpp -o rod366.so
+      - run: g++ -O3 analysis/376_motion.cpp -o motion && g++ -O3 -shared -fPIC analysis/376_loads.cpp -o loads.so
+      - run: g++ -std=c++17 -O3 -shared -fPIC analysis/beam405.cpp -o beam405.so && sed 's/int M=8, S=80/int M=10, S=80/;s/solve421/solve429/;s/double \*stats){/double *stats,double cm){/;s/cd=2,cm=1,zeta/cd=2,zeta/' analysis/beam421.cpp > beam429.cpp && g++ -std=c++17 -O3 -shared -fPIC beam429.cpp -o beam429.so
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52732552577
+          name: buoy438
+          path: eelgrass-mechanics/buoy438
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52738302938
+          name: shard454-0
+          path: eelgrass-mechanics
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52877923418
+          name: shard475-5
+          path: eelgrass-mechanics
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52914702256
+          name: pair566
+          path: eelgrass-mechanics
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53027795546
+          name: bank585
+          path: eelgrass-mechanics
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/history590.py ${{ matrix.scenario }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sim590-${{ matrix.scenario }}
+          path: eelgrass-mechanics/sim590.json

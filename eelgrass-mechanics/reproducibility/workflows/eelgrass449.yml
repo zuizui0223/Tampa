@@ -1,0 +1,22 @@
+name: Eelgrass mechanics 449 repeated loading
+on:
+  workflow_dispatch:
+  push:
+    branches: ['analysis/446-repeated-load']
+    paths: ['eelgrass-mechanics/analysis/*449.*','.github/workflows/eelgrass449.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  controls:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [0]
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: eelgrass-mechanics
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 analysis/radar449.py
