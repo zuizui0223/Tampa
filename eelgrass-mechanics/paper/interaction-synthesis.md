@@ -1,6 +1,6 @@
 # Flexible habitat can preserve both beneficial and damaging consumer functions
 
-**Historical v628 working synthesis (2027-01-02), retained for provenance.** The current v633 version is the [interaction-centred manuscript](manuscript_interaction.md), [SI](supplement_interaction.md), and [integration audit](interaction_audit633.md). The [v632 evidence audit](interaction_audit632.md) remains the detailed family-level ledger. The proposed additional size calculation below is complete: [v632 results](../results/size632.json). This is the reading order for the interaction-centred paper, not a new analysis or a claim of a measured causal chain. It reorganizes the evidence in the existing wave-mechanics branch. Keep the original numbered analysis files and their provenance. v629 was still running at this checkpoint and is not included.
+**Historical v628 working synthesis (2027-01-02), retained for provenance.** The review-branch v635 version is the [interaction-centred manuscript](manuscript_interaction.md), [SI](supplement_interaction.md), and [v635 integration audit](interaction_audit635.md). The v633 baseline and its [audit](interaction_audit633.md) remain available on main. The [v632 evidence audit](interaction_audit632.md) remains the detailed family-level ledger. The proposed additional size calculation below is complete: [v632 results](../results/size632.json). This is the reading order for the interaction-centred paper, not a new analysis or a claim of a measured causal chain. It reorganizes the evidence in the existing wave-mechanics branch. Keep the original numbered analysis files and their provenance. v629 was still running at this checkpoint and is not included.
 
 ## Ecological question
 
@@ -92,3 +92,4 @@ A size-resolved mechanical opportunity × consumption comparison could connect R
 * Feeding role and independent experimental outputs: [select495](../results/select495.json), [experiments489](../results/experiments489.csv), [joint491](../results/joint491.json), [feeding505](../results/feeding505.json), [time516](../results/time516.json).
 * Field limitations: [grazing481](../results/grazing481.json), [transfer607](../results/transfer607.json).
 * Size outputs: [size625](../results/size625.json), [size628](../results/size628.json), [refuge622](../results/refuge622.json).
+

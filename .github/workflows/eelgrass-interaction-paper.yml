@@ -2,14 +2,18 @@ name: Eelgrass interaction paper verification
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, review/interaction-paper-v635]
     paths:
       - 'eelgrass-mechanics/paper/*interaction*'
+      - 'eelgrass-mechanics/paper/submission_ecology_letters635.md'
+      - 'eelgrass-mechanics/paper/cover_letter635.md'
       - 'eelgrass-mechanics/results/size632.json'
       - 'eelgrass-mechanics/results/interaction_framework633.json'
+      - 'eelgrass-mechanics/results/interaction634/**'
       - 'eelgrass-mechanics/analysis/interaction_framework633.py'
-      - 'eelgrass-mechanics/paper/submission_ecology_letters633.md'
       - '.github/workflows/eelgrass-interaction-paper.yml'
+permissions:
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -18,38 +22,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install numpy matplotlib
-      - name: Verify input results, rebuild figures and resolve local links
+      - run: pip install numpy==2.3.5 matplotlib
+      - name: Verify frozen results, rebuild figures, check claims and local links
         working-directory: eelgrass-mechanics
         run: |
           python analysis/interaction_framework633.py
           git diff --exit-code -- results/interaction_framework633.json
           python paper/figures_interaction.py
-          python - <<'PY'
-          import json, pathlib, re, xml.etree.ElementTree as ET
-          p=pathlib.Path('paper')
-          s=json.loads(pathlib.Path('results/size632.json').read_text())
-          d=next(r for r in s['deltas'] if r['subset']=='all' and r['metric']=='cumulative' and r['forcing']==1)
-          vals=[r['adjusted_gain'] for r in d['quarters']]
-          assert len(vals)==4 and vals==sorted(vals) and 1.6<vals[-1]/vals[0]<1.8
-          f=json.loads(pathlib.Path('results/interaction_framework633.json').read_text())['strong_forcing']
-          assert abs(f['common_pp']-6.43931)<1e-6 and abs(f['selective_pp']-0.02353)<1e-6
-          assert abs(f['normalized_cost_threshold']-1.007335)<1e-6
-          manuscript=(p/'manuscript_interaction.md').read_text()
-          abstract=manuscript.split('## Abstract\n',1)[1].split('## Introduction',1)[0]
-          body=manuscript.split('## Introduction',1)[1].split('## References',1)[0]
-          assert len(abstract.split())<=150 and len(body.split())<=5000
-          assert len(re.findall(r'!\[Figure [1-5]\]',body))==5
-          for i in range(1,6):
-              ET.parse(p/f'interaction_fig{i}.svg')
-              assert (p/f'interaction_fig{i}.png').stat().st_size>1000
-          for n in ('manuscript_interaction.md','supplement_interaction.md','interaction_audit632.md','interaction_audit633.md','submission_ecology_letters633.md'):
-              for link in re.findall(r'\]\(([^)]+)\)',(p/n).read_text()):
-                  if link.startswith(('http','mailto:','#')):continue
-                  assert (p/link.split('#')[0]).exists(), (n,link)
-          print('Validated five figures, size result, two-channel decomposition, manuscript word count and links.')
-          PY
+          python paper/verify_interaction635.py --full-links
       - uses: actions/upload-artifact@v4
         with:
-          name: interaction-paper-figures
-          path: eelgrass-mechanics/paper/interaction_fig*.png
+          name: interaction-paper-figures-v635
+          path: |
+            eelgrass-mechanics/paper/interaction_fig*.png
+            eelgrass-mechanics/paper/interaction_fig*.svg
+          if-no-files-found: error

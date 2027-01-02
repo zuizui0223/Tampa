@@ -37,16 +37,20 @@ box(5.55,1.65,4.35,.82,'Consume host tissues\n(e.g. eelgrass)','#f8e8df',brown)
 arrow(3.95,3.15,2.15,2.47,green);arrow(5.75,3.15,7.7,2.47,brown)
 ax.text(2.1,1.31,'Potential benefit (+)',ha='center',color=green,fontweight='bold',fontsize=10.5)
 ax.text(7.72,1.31,'Potential cost (−)',ha='center',color=brown,fontweight='bold',fontsize=10.5)
-ax.text(5,.67,'Consumer-mediated host response:  ΔY ≈ bΔPₑ − cΔPₗ',ha='center',fontsize=11,color=navy)
-ax.text(5,.20,'Mechanics changes opportunity; resource use and host response set consequences.',ha='center',fontsize=9.2,color=grey)
-ax=axs[1];ratio=np.linspace(0,2,201);y=1-ratio
-ax.plot(ratio,y,color=navy,lw=2.3);ax.fill_between(ratio,y,0,where=y>=0,color=green,alpha=.17);ax.fill_between(ratio,y,0,where=y<=0,color=brown,alpha=.17)
-ax.axhline(0,color=grey,lw=1);ax.axvline(1,ls='--',color=grey,lw=1);ax.scatter([1],[0],color=navy,zorder=3)
-ax.set(xlim=(0,2),ylim=(-1.1,1.1),xlabel='Relative host-response coefficient (c / b)',ylabel='Illustrative ΔY / b (arbitrary units)')
-label(ax,'B  Equal gains, contrasting host responses')
-ax.text(.10,.33,'Host benefit',color=green,fontsize=11,weight='bold')
-ax.text(1.42,-.20,'Host cost',color=brown,fontsize=11,weight='bold')
-ax.text(.06,.035,'Illustration: ΔPₑ = ΔPₗ = 1; not fitted',transform=ax.transAxes,color=grey,fontsize=8.8)
+ax.text(5,.67,'Role gain:  ΔPₖ = Σ wᵢₖ Gᵢ',ha='center',fontsize=11,color=navy)
+ax.text(5,.20,'Relative feeding weights allocate the mechanical gain among functions.',ha='center',fontsize=9.4,color=grey)
+ax=axs[1]
+# Illustrative two-type cases: common gain, then heterogeneous G with two weight alignments.
+x=np.arange(3);width=.32
+G=np.array([[5,5],[2,8],[2,8]])
+wE=np.array([[.8,.2],[.8,.2],[.2,.8]]);wL=1-wE
+vE=(G*wE).sum(1);vL=(G*wL).sum(1)
+for vals,off,col,lab in [(vE,-width/2,green,'Epiphyte removal'),(vL,width/2,brown,'Host-tissue consumption')]:
+ ax.bar(x+off,vals,width=width,color=col,label=lab)
+ for xx,y in zip(x+off,vals):ax.text(xx,y+.14,f'{y:.1f}',ha='center',fontsize=9,color=col)
+ax.set(xticks=x,xticklabels=['Equal gains\n(5, 5)','Unequal gains\nE weights low gain','Same unequal gains\nE weights high gain'],ylabel='Illustrative pathway gain',ylim=(0,8.7),xlim=(-.55,2.55))
+ax.tick_params(axis='x',labelsize=8.6);label(ax,'B  Trait alignment biases shared gains');ax.legend(frameon=False,fontsize=9,loc='upper left')
+
 finish(fig,1)
 # Fig. 2 wave-level paired experimental design and crossover decomposition.
 matched=load('matched601.json')['601']['rows'];arms=np.array([next(r[3][:3] for r in matched if r[:3]==['arm',cl,arm]) for cl,arm in [(1,0),(1,3),(2,3)]])
@@ -62,25 +66,44 @@ for i,(r,c,l) in enumerate(zip(contr,[green,navy],['Swash','Flume fluctuations']
  ax.bar(xx,vals,width=w,color=c,label=l,alpha=.88);err(ax,xx,vals,ci[:,0],ci[:,1],fmt='none',ecolor=navy,capsize=3,lw=1)
 ax.axhline(0,color=grey,lw=.8);ax.set(xticks=xm,xticklabels=['Net increase','Velocity\ndistribution','Temporal\norder'],ylabel='Change in flexible advantage (pp)');ax.legend(frameon=False,fontsize=9);label(ax,'B  Velocity extremes vs temporal order')
 finish(fig,2)
-# Fig. 3 separately normalized feeding potential and paired gains.
-sel=load('select495.json');roles=['best_epi','best_eel'];vals=np.array([next(r[2] for r in sel['493'] if r[:2]==['week',k]) for k in roles])*100
-fig,axs=plt.subplots(1,3,figsize=(15,4.5),gridspec_kw={'width_ratios':[1.35,1.05,1]},layout='constrained');ax=axs[0]
-for i,(col,l) in enumerate([(green,'Epiphyte removal'),(brown,'Live eelgrass consumption')]):
- for f in range(4):
-  x=np.arange(3)+f*3.8;ax.plot(x,vals[i,f*3:f*3+3],'-o',lw=1.8,ms=4,color=col,label=l if f==0 else None)
-ax.set(xticks=[1,4.8,8.6,12.4],xticklabels=['Ref. waves','Ref. + current','1.5× waves','1.5× + current'],ylabel='Retained initial potential (%)',ylim=(35,100));ax.legend(frameon=False,fontsize=9);label(ax,'A  Retained functional potential')
-ax.text(.03,.04,'Triplets: soft, reference, stiff',transform=ax.transAxes,fontsize=8.5,color=grey)
-ax=axs[1];x=np.arange(4);width=.32
-for i,(col,l,tg) in enumerate([(green,'Epiphyte removal','soft_minus_stiff_epi'),(brown,'Live eelgrass consumption','soft_minus_stiff_eel')]):
- v=next(r[2] for r in sel['495'] if r[:2]==['all',tg]);ax.bar(x+(i-.5)*width,v,width=width,color=col,label=l)
-ax.set(xticks=x,xticklabels=['Ref.','+ current','1.5×','1.5× +\ncurrent'],ylabel='Soft minus stiff gain (pp)',ylim=(0,8));ax.annotate('6.46 / 6.42 pp',xy=(3,6.48),xytext=(2.25,7.3),arrowprops={'arrowstyle':'-','color':grey},ha='center',fontsize=10);label(ax,'B  Both functions gain opportunity')
-ax=axs[2];fr=load('interaction_framework633.json')['rows'];r=[r for r in fr if r['panel'] in ('BB','OR','SD','WA','all') and r['forcing']==3]
-ax.plot([4.7,7.55],[4.7,7.55],ls='--',color=grey,lw=1)
-offsets={'BB':(-10,-15),'OR':(5,-12),'SD':(7,-17),'WA':(5,8),'all':(-38,9)}
-for row in r:
- name=row['panel'];x=row['epiphyte_pp'];y=row['leaf_pp'];ax.scatter(x,y,c=navy if name=='all' else green,marker='D' if name=='all' else 'o',s=60 if name=='all' else 32,zorder=3);ax.annotate('Mean' if name=='all' else name,(x,y),xytext=offsets[name],textcoords='offset points',fontsize=9)
-ax.set(xlim=(4.7,7.55),ylim=(4.7,7.55),xlabel='Epiphyte-removal gain (pp)',ylabel='Live-tissue consumption gain (pp)');ax.set_aspect('equal',adjustable='box');label(ax,'C  Alignment of paired gains')
-ax.text(.02,.035,'1.5× waves + current',transform=ax.transAxes,color=grey,fontsize=9)
+# Fig. 3 — paired functional gain and conditional dependence on diet-mechanics pairing.
+d634=load('interaction634/diet_summary634.json')['records']
+def diet(sub,fr):return next(r for r in d634 if r['subset']==sub and r['forcing']==fr)
+strong=diet('all',3);clean=diet('clean',3)
+fig,axs=plt.subplots(2,2,figsize=(10.9,8.3),layout='constrained')
+ax=axs[0,0];x=np.arange(4);width=.32;v=np.asarray([diet('all',f)['observed'] for f in range(4)])
+for k,(c,l) in enumerate([(green,'Epiphyte removal'),(brown,'Live eelgrass consumption')]):
+ ax.bar(x+(k-.5)*width,v[:,k],width=width,color=c,label=l)
+ax.set(xticks=x,xticklabels=['Ref.\nwaves','Ref. waves\n+ current','1.5×\nwaves','1.5× waves\n+ current'],ylabel='Flexible − stiff gain (pp)',ylim=(0,8.1))
+ax.legend(frameon=False,fontsize=9,loc='upper left');label(ax,'A  Current and waves alter both pathways')
+ax.text(3,6.7,'6.46 / 6.42',fontsize=9.2,ha='center',color=navy)
+ax=axs[0,1];ys=[3,2,1,0]
+for rec,y in zip([strong,clean],ys[:2]):
+ lo,hi=rec['exact_min']['difference'],rec['exact_max']['difference']
+ q=rec['permutation_difference_quantile'];ax.hlines(y,lo,hi,color=navy,lw=1.4);ax.plot([lo,hi],[y,y],'|',color=navy,ms=8)
+ ax.hlines(y,q[0],q[2],color=green,lw=4.8);ax.scatter(rec['observed_difference'],y,marker='D',s=28,c=brown,zorder=4)
+for rec,y in zip([strong,clean],ys[2:]):
+ lo,hi=rec['assumption_exact_difference_extrema_range'];ax.hlines(y,lo,hi,color=navy,lw=1.4);ax.plot([lo,hi],[y,y],'|',color=navy,ms=8)
+ax.axvline(0,lw=.9,color=grey,ls='--');ax.set(yticks=ys,yticklabels=['178: mean profile','81: mean profile','178: across settings','81: across settings'],xlabel='Epiphyte − tissue gain (pp)',ylim=(-.75,3.7),xlim=(-23,17));label(ax,'B  Averaging conceals possible bias')
+from matplotlib.lines import Line2D
+ax.legend(handles=[Line2D([0],[0],c=navy,lw=1.4,label='Exact extrema'),Line2D([0],[0],c=green,lw=4.5,label='Reassignment 95%'),Line2D([0],[0],marker='D',c=brown,lw=0,label='Observed pairing')],frameon=False,fontsize=8,ncol=1,loc='upper left',bbox_to_anchor=(0,1))
+ax=axs[1,0]
+for b in strong['size_association_bins']:
+ lo,hi=b['size_diff_range_mm'];ql,med,qh=b['difference_quantile'];x=(lo+hi)/2
+ ax.hlines(med,lo,hi,color=grey,lw=1.0);ax.errorbar(x,med,yerr=[[med-ql],[qh-med]],fmt='o',color=green,capsize=3,lw=1.6)
+ax.scatter(strong['size_difference_observed_mm'],strong['observed_difference'],marker='D',color=brown,s=40,label='Observed pairing',zorder=4)
+ax.axhline(0,color=grey,ls='--',lw=.9);ax.set(xlabel='Epiphyte − tissue weighted length (mm)',ylabel='Epiphyte − tissue gain (pp)',ylim=(-1.2,1.5))
+ax.text(.03,.95,'Reassignment r = 0.61',transform=ax.transAxes,va='top',color=navy,fontsize=9.5);ax.legend(frameon=False,loc='lower right',fontsize=9);label(ax,'C  Body-size alignment shifts role bias')
+ax=axs[1,1]
+names=['BB','OR','SD','WA'];xx=np.arange(8,dtype=float);xx[4:]+=.8
+for k,(c,l) in enumerate([(green,'Epiphyte'),(brown,'Tissue')]):
+ v=[diet(r,f)['observed'][k] for f in (2,3) for r in names]
+ ax.scatter(xx+(k-.5)*.18,v,color=c,s=35,marker='o' if k==0 else 's',label=l,zorder=3)
+for i,(f,r) in enumerate((f,r) for f in (2,3) for r in names):
+ v=diet(r,f)['observed'];ax.plot([xx[i]-.09,xx[i]+.09],v,color=grey,lw=1)
+ax.axhline(0,color=grey,ls='--',lw=.9);ax.axvline(3.9,color='#d2d8da',lw=1)
+ax.text(1.5,8.1,'1.5× waves',ha='center',fontsize=9);ax.text(6.3,8.1,'1.5× + current',ha='center',fontsize=9)
+ax.set(xticks=xx,xticklabels=names*2,ylabel='Flexible − stiff gain (pp)',ylim=(-3.7,9.0));ax.legend(frameon=False,fontsize=8.5,loc='lower right');label(ax,'D  Regional forcing changes gain direction')
 finish(fig,3)
 # Fig. 4 parallel empirical pathways (no pooled effect size).
 sw=load('switch490.json');rec=next(x for x in sw['488'] if x[0]=='epi');d=rec[2]
@@ -89,24 +112,41 @@ fig,axs=plt.subplots(1,2,figsize=(9.6,4.8),gridspec_kw={'width_ratios':[1.4,1]},
 ax.axvline(1,color=grey,lw=1);ax.scatter(r[order],np.arange(len(r)),s=36,c=np.where(r[order]<1,green,brown));ax.set(yticks=np.arange(len(r)),yticklabels=np.array(names)[order],xlabel='Chlorophyll ratio (access / deterrence)',xscale='log');ax.axvline(np.exp(np.log(r).mean()),color=green,ls='--',lw=1.4);label(ax,'A  Grazer access removes competitors');ax.set_xticks([.2,.3,.5,.75,1,1.3]);ax.set_xticklabels(['0.2','0.3','0.5','0.75','1.0','1.3']);ax.text(.02,.97,'12 of 15 sites lower; ratio = 0.784',transform=ax.transAxes,va='top',color=navy,fontsize=9)
 ax=axs[1];ax.bar([0,1],[-47,-28],color=[green,brown],width=.57);ax.axhline(0,color=grey,lw=.8);ax.set(xticks=[0,1],xticklabels=['Epiphytes per\nplant mass','Eelgrass\nmass'],ylabel='Approx. change vs control (%)',ylim=(-60,5));label(ax,'B  A consumer can also damage its host');ax.text(.5,-53,'First 15 days',ha='center',fontsize=10,color=grey);ax.text(0,-44,'−47%',ha='center',va='bottom',color='white',fontweight='bold');ax.text(1,-25,'−28%',ha='center',va='bottom',color='white',fontweight='bold')
 finish(fig,4)
-# Fig. 5 new body-size link and independent Chesapeake size structure.
-s=load('size632.json');l=np.array(s['sizes']);curve=s['curve'];fig,axs=plt.subplots(2,3,figsize=(13,7.3),layout='constrained');ax=axs[0,0]
-ax.plot(l,curve['dry'],color=navy,lw=2);ax.fill_between(l,curve['lo'],curve['hi'],color=grey,alpha=.22);ax.scatter([r['size'] for r in s['groups']],[r['raw_dry'] for r in s['groups']],color=navy,marker='D',s=28,label='Observed quartile mean');ax.set(xlabel='A. valida length (mm)',ylabel='Dry mass loss (mg/day)');ax.legend(frameon=False,fontsize=8);label(ax,'A  No-choice macroalgal intake')
-for ax,field,yl,lab in [(axs[0,1],'holding','Mean retained opportunity','B  Mechanical opportunity'),(axs[0,2],'potential','Intake-weighted opportunity','C  Potential feeding function')]:
- for sc,col,name in [(2,green,'Flexible'),(3,brown,'Stiff')]:
-  row=next(r for r in s['scenarios'] if r['subset']=='all' and r['metric']=='cumulative' and r['scenario']==sc)
-  ax.plot(l,row[field],color=col,marker='o',ms=3,lw=2,label=name)
- ax.set(xlabel='A. valida length (mm)',ylabel=yl);label(ax,lab)
- if field=='holding':ax.set_ylim(0,1.02);ax.legend(frameon=False,fontsize=9)
-ax=axs[1,1];s28=load('size628.json')[0]['log'];species=['Ampithoe longimana','Caprella penantis','Cymadusa compta','Elasmopus levis','Gammarus mucronatus']
+# Fig. 5 size-resolved gain and joint bootstrap uncertainty.
+s=load('size632.json');l=np.array(s['sizes']);curve=s['curve'];u=load('interaction634/size_uncertainty634.json')['records']
+def size(sub,f):return next(r for r in u if r['subset']==sub and r['forcing']==f)
+fig,axs=plt.subplots(2,2,figsize=(10.7,7.7),layout='constrained');ax=axs[0,0]
+ax.plot(l,curve['dry'],color=navy,lw=2);ax.fill_between(l,curve['lo'],curve['hi'],color=grey,alpha=.22);ax.scatter([r['size'] for r in s['groups']],[r['raw_dry'] for r in s['groups']],color=navy,marker='D',s=28,label='Observed quartile mean');ax.set(xlabel='A. valida length (mm)',ylabel='Dry mass loss (mg/day)');ax.legend(frameon=False,fontsize=9);label(ax,'A  Larger consumers eat more')
+ax=axs[0,1]
+for sc,col,name in [(2,green,'Flexible'),(3,brown,'Stiff')]:
+ row=next(r for r in s['scenarios'] if r['subset']=='all' and r['metric']=='cumulative' and r['scenario']==sc)
+ ax.plot(l,row['holding'],color=col,marker='o',ms=3,lw=2,label=name)
+ax.set(xlabel='A. valida length (mm)',ylabel='Mean retained opportunity',ylim=(.48,.76));ax.legend(frameon=False,fontsize=9);label(ax,'B  Flexibility recovers more opportunity')
+ax=axs[1,0]
+for sub,co,shift,name in [('all',navy,-.06,'178 templates'),('clean',green,.06,'81 clean templates')]:
+ rec=size(sub,1);v=np.asarray(rec['point_adjusted']);x=np.arange(1,5)+shift
+ ax.plot(x,v,'-o',color=co,lw=1.8,ms=5,label=name)
+ for j,k in [(0,'q1'),(3,'q4')]:
+  ql,_,qh=rec['joint'][k];ax.errorbar(x[j],v[j],yerr=[[v[j]-ql],[qh-v[j]]],fmt='none',color=co,capsize=3,lw=1.3)
+ax.set(xticks=[1,2,3,4],xlabel='Measured length quartile',ylabel='Intake-weighted gain',ylim=(0,.086));ax.axhline(0,color=grey,lw=.8)
+ax.legend(frameon=False,loc='upper left',fontsize=9);label(ax,'C  Largest consumers gain more')
+ax.text(.02,.76,'Q4 / Q1: 1.69 [1.39, 2.07]\nClean: 1.78 [1.46, 2.19]',transform=ax.transAxes,fontsize=8.8,color=navy,va='top')
+ax=axs[1,1];names=[('all',1,'Strong: 178'),('clean',1,'Strong: 81'),('all',0,'Reference: 178'),('clean',0,'Reference: 81')]
+for y,(sub,f,n) in zip([3,2,1,0],names):
+ rec=size(sub,f);v=rec['point_adjusted'][3]-rec['point_adjusted'][0];lo,_,hi=rec['joint']['difference_q4_minus_q1'];co=navy if sub=='all' else green
+ ax.errorbar(v,y,xerr=[[v-lo],[hi-v]],fmt='o',color=co,lw=1.5,capsize=3,ms=5)
+ ax.text(.044,y,f"{rec['settings_q4_gt_q1']}/36",va='center',ha='left',fontsize=9,color=co)
+ax.axvline(0,color=grey,ls='--',lw=.9);ax.set(yticks=[3,2,1,0],yticklabels=[x[2] for x in names],xlabel='Q4 − Q1 intake-weighted gain',xlim=(-.006,.054),ylim=(-.65,3.65))
+ax.text(.044,3.45,'Settings',fontsize=8.5,color=grey);label(ax,'D  Size advantage depends on forcing')
+finish(fig,5)
+# Fig. S9: independent natural size composition, preserving v633 empirical data.
+fig,axs=plt.subplots(1,2,figsize=(10.2,4.1),layout='constrained')
+ax=axs[0];s28=load('size628.json')[0]['log'];species=['Ampithoe longimana','Caprella penantis','Cymadusa compta','Elasmopus levis','Gammarus mucronatus']
 short=['A. longimana','C. penantis','C. compta','E. levis','G. mucronatus']
 rows=[np.array(json.loads(next(r.split(' grass ',1)[1] for r in s28 if r.startswith('full '+sp+' grass ')))) for sp in species]
 for i,(a,n) in enumerate(zip(rows,short)):ax.plot(np.arange(4)+1,a[:4,0],'-o',ms=3,label=n,alpha=.8)
-ax.axhline(0,color=grey,lw=.8);ax.set(xticks=[1,2,3,4],xlabel='Species-relative sieve rank quartile',ylabel='Share slope (pp / grass doubling)');ax.plot(np.arange(4)+1,np.mean([a[:4,0] for a in rows],axis=0),'--o',color=navy,lw=2.4,ms=4,label='Mean');label(ax,'E  Chesapeake size composition');ax.legend(frameon=False,fontsize=7,ncol=2)
-ax=axs[1,2];s29=load('size629.json')['log'];a=np.array(json.loads(next(r.split('five ',1)[1] for r in s29 if r.startswith('full external five '))))
+ax.axhline(0,color=grey,lw=.8);ax.set(xticks=[1,2,3,4],xlabel='Species-relative sieve rank quartile',ylabel='Share slope (pp / grass doubling)');ax.plot(np.arange(4)+1,np.mean([a[:4,0] for a in rows],axis=0),'--o',color=navy,lw=2.4,ms=4,label='Mean');label(ax,'A  Chesapeake size composition');ax.legend(frameon=False,fontsize=8,ncol=2)
+ax=axs[1];s29=load('size629.json')['log'];a=np.array(json.loads(next(r.split('five ',1)[1] for r in s29 if r.startswith('full external five '))))
 i=[4,5,6,7];xx=np.arange(len(i));err(ax,xx,a[i,0],a[i,1],a[i,2],fmt='o',color=navy,capsize=3)
-ax.axhline(0,color=grey,lw=.8);ax.set(xticks=xx,xticklabels=['Middle','Tails','Middle −\ntails','Total'],ylabel='Log₂(1 + count) slope');label(ax,'F  Chesapeake count response')
-ax=axs[1,0];delta=next(r for r in s['deltas'] if r['subset']=='all' and r['metric']=='cumulative' and r['forcing']==1)
-vals=[r['adjusted_gain'] for r in delta['quarters']];ax.bar(np.arange(1,5),vals,color=green,width=.55);ax.axhline(0,color=grey,lw=.8);ax.set(xticks=[1,2,3,4],xlabel='A. valida measured length quartile',ylabel='Flexible − stiff potential');label(ax,'D  Size-specific functional gain');ax.set_ylim(0,max(vals)*1.24);ax.annotate(f'{vals[-1]/vals[0]:.2f}× Q1',xy=(4,vals[-1]),xytext=(3.55,max(vals)*1.13),ha='center',color=navy,fontsize=10,weight='bold',arrowprops={'arrowstyle':'-','color':grey})
-finish(fig,5)
-
+ax.axhline(0,color=grey,lw=.8);ax.set(xticks=xx,xticklabels=['Middle','Tails','Middle −\ntails','Total'],ylabel='Log₂(1 + count) slope');label(ax,'B  Chesapeake count response')
+fig.savefig(P/'interaction_figS9.svg',bbox_inches='tight',pad_inches=.12);fig.savefig(P/'interaction_figS9.png',bbox_inches='tight',pad_inches=.12);plt.close(fig)
