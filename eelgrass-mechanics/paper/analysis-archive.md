@@ -1,6 +1,6 @@
 # Research archive for the eelgrass mechanics project
 
-These working notes preserve the original analysis numbers, diagnostics and exploratory extensions. Numbering is local to the archive. The [manuscript](manuscript474.md) and [submission supplement](supplement474.md) form the reading copy.
+These working notes preserve the original analysis numbers, diagnostics and exploratory extensions. Numbering is local to the archive. The [mechanics manuscript](manuscript474.md) and [supplement](supplement474.md) are preserved as the earlier reading copy; the canonical interaction paper is now [v633](manuscript_interaction.md), with [Supporting Information](supplement_interaction.md).
 
 ## S1. Perturbations
 

@@ -1,15 +1,17 @@
 # Wave loading and amphipods on eelgrass
 
-## Current paper — v632 (2027-01-02)
+## Current paper — v633 (2027-01-02)
 
-**Flexible eelgrass blades preserve opposing consumer functions under variable waves**
+**Habitat-forming traits can amplify opposing consumer interactions**
 
-[Manuscript](paper/manuscript_interaction.md) · [Supplementary information](paper/supplement_interaction.md) · [Evidence and integration audit](paper/interaction_audit632.md)
+[Manuscript](paper/manuscript_interaction.md) · [Supplementary information](paper/supplement_interaction.md) · [Evidence and integration audit](paper/interaction_audit633.md) · [v632 evidence ledger](paper/interaction_audit632.md)
 
 - R1. Variable forcing makes flexible blades retain more activity opportunities.
 - R2. Flexibility preserves both epiphyte removal and host-tissue consumption potential.
 - R3. Independent field and feeding experiments establish the importance of both functions.
 - R4. Size-resolved mechanical simulations connected to measured *A. valida* consumption show a 1.69-fold greater flexibility-mediated gain in the largest than smallest observed length quartile under strong forcing. Independent Chesapeake surveys establish vegetation-associated size composition and count responses.
+
+The framework separates common mechanical opportunity (both functional gains) from the conditional sign of consumer-mediated host response. See [v633 two-channel result](results/interaction_framework633.json) and [submission preparation](paper/submission_ecology_letters633.md).
 
 **Figures:** [1 — framework](paper/interaction_fig1.svg) · [2 — wave shape](paper/interaction_fig2.svg) · [3 — feeding roles](paper/interaction_fig3.svg) · [4 — independent experiments](paper/interaction_fig4.svg) · [5 — body size](paper/interaction_fig5.svg).
 
